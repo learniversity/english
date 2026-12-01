@@ -7,10 +7,66 @@
   "definition": "Read short narratives and identify their main ideas and details.",
   "rules": [
     "Read the whole story before answering.",
-    "Look for who, where, what happened and why."
+    "Look for who, where, what happened and why.",
+    "Read the title and predict what the story may be about.",
+    "Find characters (who), setting (where and when), events (what) and reasons (why).",
+    "Notice sequence words: first, next, then and finally.",
+    "Use evidence from the story to support an answer.",
+    "Work out simple meanings using nearby words.",
+    "Retell the main events in your own words.",
+    "Distinguish what the story directly says from what you infer."
   ],
   "grammar": [],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "character",
+      "description": "person or animal in a story"
+    },
+    {
+      "expression": "setting",
+      "description": "place and time of story"
+    },
+    {
+      "expression": "event",
+      "description": "something that happens"
+    },
+    {
+      "expression": "beginning",
+      "description": "first part of story"
+    },
+    {
+      "expression": "middle",
+      "description": "part between beginning and end"
+    },
+    {
+      "expression": "ending",
+      "description": "last part of story"
+    },
+    {
+      "expression": "problem",
+      "description": "difficulty a character faces"
+    },
+    {
+      "expression": "solution",
+      "description": "way a problem is solved"
+    },
+    {
+      "expression": "clue",
+      "description": "detail helping you understand"
+    },
+    {
+      "expression": "main idea",
+      "description": "most important idea"
+    },
+    {
+      "expression": "sequence",
+      "description": "order of events"
+    },
+    {
+      "expression": "retell",
+      "description": "tell a story again"
+    }
+  ],
   "examples": [
     {
       "question": "Aina takes a kite to the park. The wind is strong. She flies it with Ben. Where does she go?",
@@ -25,6 +81,62 @@
         "The first sentence introduces the animal."
       ],
       "answer": "puppy"
+    },
+    {
+      "question": "The Lost Lunchbox: Hana leaves her lunchbox on a bench. At lunchtime she cannot find it. Her friend Amir remembers the bench and helps her. Who helps Hana?",
+      "answer": "Amir",
+      "steps": [
+        "Amir remembers the bench and helps."
+      ]
+    },
+    {
+      "question": "In The Lost Lunchbox, where is the lunchbox?",
+      "answer": "on a bench",
+      "steps": [
+        "The first sentence tells us."
+      ]
+    },
+    {
+      "question": "The Rainy Walk: Ravi takes an umbrella when dark clouds appear. It rains on his way home. Why does he take the umbrella?",
+      "answer": "to stay dry",
+      "steps": [
+        "Dark clouds suggest rain."
+      ]
+    },
+    {
+      "question": "A New Plant: Mei puts a seed in a pot. She waters it daily. After a week a tiny leaf appears. What happens last?",
+      "answer": "A tiny leaf appears.",
+      "steps": [
+        "The final sentence gives the last event."
+      ]
+    },
+    {
+      "question": "The Broken Kite: Tom's kite tears. He asks Dad for help. Dad patches the kite. What is the problem?",
+      "answer": "The kite tears.",
+      "steps": [
+        "The first sentence describes the problem."
+      ]
+    },
+    {
+      "question": "The Broken Kite: How is the problem solved?",
+      "answer": "Dad patches the kite.",
+      "steps": [
+        "The last sentence gives the solution."
+      ]
+    },
+    {
+      "question": "A Kind Friend: Lina drops her pencils. Sara picks them up and gives them back. What can we infer about Sara?",
+      "answer": "She is helpful.",
+      "steps": [
+        "Her actions show kindness."
+      ]
+    },
+    {
+      "question": "The Library: Ben borrows a book about whales. He reads it at home and tells his sister about whales. What is the main idea?",
+      "answer": "Ben learns about whales from a book.",
+      "steps": [
+        "Choose an idea covering the whole story."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +181,85 @@
       "question": "Ben drops his books. Sara helps him pick them up. Who helps Ben?",
       "answer": "Sara",
       "solution": "The second sentence names the person who helps."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Nina packs a hat and water. She walks to the park with Mum. Where does she go?",
+      "answer": "park",
+      "solution": "The second sentence names the place."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Nina packs a hat and water. Who walks with her?",
+      "answer": "Mum",
+      "solution": "The second sentence names Mum."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Dan sees a kitten under a tree. He calls an adult for help. Which animal does he see?",
+      "answer": "kitten",
+      "solution": "The first sentence names the animal."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Ali plants a seed, waters it and sees a leaf. What does he do first?",
+      "answer": "plants a seed",
+      "solution": "The first action is planting."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Ali plants a seed, waters it and sees a leaf. What happens last?",
+      "answer": "sees a leaf",
+      "solution": "The leaf is the last event."
+    },
+    {
+      "id": "q12",
+      "type": "open",
+      "question": "Mei forgets her pencil. A friend lends her one. What is the problem?",
+      "answer": "She forgets her pencil.",
+      "solution": "The first sentence gives the problem."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "question": "Mei forgets her pencil. A friend lends her one. How is the problem solved?",
+      "answer": "A friend lends her a pencil.",
+      "solution": "The second sentence shows the solution."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "The ground is wet and Sara carries an umbrella. What weather might have occurred?",
+      "answer": "rain",
+      "solution": "Wet ground and an umbrella suggest rain."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Ben visits a library to find a book. Why does he go there?",
+      "answer": "to find a book",
+      "solution": "The sentence gives the reason."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Lina shares her snack with a hungry friend. What does this tell us about her?",
+      "answer": "She is kind.",
+      "solution": "Sharing suggests kindness."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Retell: A boy loses his key, searches his bag and finds it.",
+      "answer": "A boy loses his key, looks in his bag and finds it.",
+      "solution": "Include the events in order."
     }
   ],
-  "summary": "Read short narratives and identify their main ideas and details. Read the whole story before answering.",
+  "summary": "Read the title and predict what the story may be about. Read the whole story before answering. Find characters (who), setting (where and when), events (what) and reasons (why).",
   "relatedTopics": []
 }
