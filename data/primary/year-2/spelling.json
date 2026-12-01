@@ -7,10 +7,147 @@
   "definition": "Practise spelling familiar words and checking each letter.",
   "rules": [
     "Say the word, look at its spelling, cover it, write it and check.",
-    "Notice repeated letters and familiar letter groups."
+    "Notice repeated letters and familiar letter groups.",
+    "Say a word, look at it, cover it, write it and check.",
+    "Learn words in groups with shared patterns: light, night, bright.",
+    "Add -ing to most verbs: jump becomes jumping.",
+    "Drop final e before -ing: make becomes making.",
+    "Double a final consonant in short stressed words: swim becomes swimming.",
+    "Learn common irregular spellings: because, friend, people, beautiful.",
+    "Learn plural spelling patterns: box/boxes, baby/babies.",
+    "Check capital letters in day names and proper names."
   ],
   "grammar": [],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "because",
+      "description": "common connective"
+    },
+    {
+      "expression": "friend",
+      "description": "person you like and trust"
+    },
+    {
+      "expression": "people",
+      "description": "plural of person in ordinary use"
+    },
+    {
+      "expression": "beautiful",
+      "description": "very pleasing to look at"
+    },
+    {
+      "expression": "different",
+      "description": "not the same"
+    },
+    {
+      "expression": "favourite",
+      "description": "liked most"
+    },
+    {
+      "expression": "school",
+      "description": "place for learning"
+    },
+    {
+      "expression": "teacher",
+      "description": "person who teaches"
+    },
+    {
+      "expression": "children",
+      "description": "plural of child"
+    },
+    {
+      "expression": "Wednesday",
+      "description": "day after Tuesday"
+    },
+    {
+      "expression": "Thursday",
+      "description": "day after Wednesday"
+    },
+    {
+      "expression": "Saturday",
+      "description": "day after Friday"
+    },
+    {
+      "expression": "breakfast",
+      "description": "morning meal"
+    },
+    {
+      "expression": "vegetable",
+      "description": "edible plant food"
+    },
+    {
+      "expression": "library",
+      "description": "place for borrowing books"
+    },
+    {
+      "expression": "picture",
+      "description": "image"
+    },
+    {
+      "expression": "through",
+      "description": "from one side to another"
+    },
+    {
+      "expression": "thought",
+      "description": "idea or past form of think"
+    },
+    {
+      "expression": "light",
+      "description": "brightness"
+    },
+    {
+      "expression": "night",
+      "description": "dark part of day"
+    },
+    {
+      "expression": "bright",
+      "description": "giving much light"
+    },
+    {
+      "expression": "train",
+      "description": "rail vehicle"
+    },
+    {
+      "expression": "rain",
+      "description": "water falling from clouds"
+    },
+    {
+      "expression": "paint",
+      "description": "coloured substance"
+    },
+    {
+      "expression": "swimming",
+      "description": "action of swimming"
+    },
+    {
+      "expression": "running",
+      "description": "action of running"
+    },
+    {
+      "expression": "sitting",
+      "description": "action of sitting"
+    },
+    {
+      "expression": "making",
+      "description": "action of making"
+    },
+    {
+      "expression": "writing",
+      "description": "action of writing"
+    },
+    {
+      "expression": "boxes",
+      "description": "plural of box"
+    },
+    {
+      "expression": "babies",
+      "description": "plural of baby"
+    },
+    {
+      "expression": "watches",
+      "description": "plural of watch"
+    }
+  ],
   "examples": [
     {
       "question": "Choose the correct spelling: because or becaus.",
@@ -25,6 +162,62 @@
         "Friend contains the letter group ie."
       ],
       "answer": "friend"
+    },
+    {
+      "question": "Choose: becaus or because.",
+      "answer": "because",
+      "steps": [
+        "Remember the final e."
+      ]
+    },
+    {
+      "question": "Choose: peple or people.",
+      "answer": "people",
+      "steps": [
+        "Remember eo in people."
+      ]
+    },
+    {
+      "question": "Choose: runing or running.",
+      "answer": "running",
+      "steps": [
+        "Double n before ing."
+      ]
+    },
+    {
+      "question": "Choose: makeing or making.",
+      "answer": "making",
+      "steps": [
+        "Drop final e."
+      ]
+    },
+    {
+      "question": "Write the plural of box.",
+      "answer": "boxes",
+      "steps": [
+        "Add es after x."
+      ]
+    },
+    {
+      "question": "Write the plural of baby.",
+      "answer": "babies",
+      "steps": [
+        "Change y to ies."
+      ]
+    },
+    {
+      "question": "Choose: Wensday or Wednesday.",
+      "answer": "Wednesday",
+      "steps": [
+        "Remember the written d."
+      ]
+    },
+    {
+      "question": "Complete: br__t (igh or ee), giving much light.",
+      "answer": "bright",
+      "steps": [
+        "Bright uses igh."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +262,85 @@
       "question": "Choose: beautiful or beautifull.",
       "answer": "beautiful",
       "solution": "The adjective suffix -ful has one l."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Choose: differant or different.",
+      "answer": "different",
+      "solution": "Different uses ent."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Choose: favorit or favourite. (British English)",
+      "answer": "favourite",
+      "solution": "British English uses our."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Choose: vegtable or vegetable.",
+      "answer": "vegetable",
+      "solution": "Vegetable includes e after g."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Choose: libary or library.",
+      "answer": "library",
+      "solution": "Library contains two r letters."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Choose: swiming or swimming.",
+      "answer": "swimming",
+      "solution": "Double m."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Choose: siting or sitting, for the action of sitting.",
+      "answer": "sitting",
+      "solution": "Double t."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Choose: writeing or writing.",
+      "answer": "writing",
+      "solution": "Drop final e."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Write the plural of box.",
+      "answer": "boxes",
+      "solution": "Add es after x."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Write the plural of baby.",
+      "answer": "babies",
+      "solution": "Change y to ies."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: n__t (igh or ee), dark part of day.",
+      "answer": "night",
+      "solution": "Night uses igh."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Correct the day name: thursday",
+      "answer": "Thursday",
+      "solution": "Day names begin with capitals."
     }
   ],
-  "summary": "Practise spelling familiar words and checking each letter. Say the word, look at its spelling, cover it, write it and check.",
+  "summary": "Say a word, look at it, cover it, write it and check. Learn words in groups with shared patterns: light, night, bright. Add -ing to most verbs: jump becomes jumping.",
   "relatedTopics": []
 }
