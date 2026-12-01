@@ -1,0 +1,372 @@
+{
+  "id": "primary-3-directions",
+  "title": "Asking for and Giving Directions",
+  "level": "primary-3",
+  "category": "Speaking",
+  "introduction": "Use landmarks, position words and simple instructions to explain a route.",
+  "definition": "Use landmarks, position words and simple instructions to explain a route.",
+  "rules": [
+    "Ask Excuse me, where is...? or How do I get to...? politely.",
+    "Use action verbs to give directions: go, walk, turn, cross and continue.",
+    "Use left and right from the traveller's point of view.",
+    "Use landmarks such as a shop, school or junction to make directions clear.",
+    "Use next to, opposite, between and behind to describe a destination.",
+    "Use first, then and finally to explain a route in order.",
+    "Ask for clarification if an instruction is not clear.",
+    "Use marked crossings and follow traffic signals when walking."
+  ],
+  "grammar": [
+    {
+      "expression": "Excuse me, where is the bank?",
+      "description": "Polite question"
+    },
+    {
+      "expression": "Go straight ahead.",
+      "description": "Instruction using base verb"
+    },
+    {
+      "expression": "Turn left at the junction.",
+      "description": "Action and landmark"
+    },
+    {
+      "expression": "The library is opposite the school.",
+      "description": "Position"
+    },
+    {
+      "expression": "First cross at the lights, then turn right.",
+      "description": "Sequence"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "direction",
+      "description": "information about where to go"
+    },
+    {
+      "expression": "route",
+      "description": "way from one place to another"
+    },
+    {
+      "expression": "map",
+      "description": "drawing showing places"
+    },
+    {
+      "expression": "landmark",
+      "description": "recognisable place used for guidance"
+    },
+    {
+      "expression": "left",
+      "description": "direction opposite right"
+    },
+    {
+      "expression": "right",
+      "description": "direction opposite left"
+    },
+    {
+      "expression": "straight ahead",
+      "description": "directly forwards"
+    },
+    {
+      "expression": "turn left",
+      "description": "change direction to the left"
+    },
+    {
+      "expression": "turn right",
+      "description": "change direction to the right"
+    },
+    {
+      "expression": "go past",
+      "description": "move beyond a place"
+    },
+    {
+      "expression": "cross",
+      "description": "move from one side to another"
+    },
+    {
+      "expression": "continue",
+      "description": "keep going"
+    },
+    {
+      "expression": "corner",
+      "description": "place where two lines or roads meet"
+    },
+    {
+      "expression": "junction",
+      "description": "place where roads meet"
+    },
+    {
+      "expression": "crossroads",
+      "description": "place where roads cross"
+    },
+    {
+      "expression": "roundabout",
+      "description": "circular road junction"
+    },
+    {
+      "expression": "pavement",
+      "description": "path beside a road for people walking"
+    },
+    {
+      "expression": "pedestrian crossing",
+      "description": "marked place for crossing a road"
+    },
+    {
+      "expression": "traffic lights",
+      "description": "lights controlling road traffic"
+    },
+    {
+      "expression": "footbridge",
+      "description": "bridge for people walking"
+    },
+    {
+      "expression": "entrance",
+      "description": "way into a place"
+    },
+    {
+      "expression": "exit",
+      "description": "way out"
+    },
+    {
+      "expression": "opposite",
+      "description": "across from"
+    },
+    {
+      "expression": "beside",
+      "description": "next to"
+    },
+    {
+      "expression": "between",
+      "description": "in the space separating two places"
+    },
+    {
+      "expression": "near",
+      "description": "close to"
+    },
+    {
+      "expression": "far",
+      "description": "a long distance away"
+    },
+    {
+      "expression": "block",
+      "description": "area of buildings surrounded by streets"
+    },
+    {
+      "expression": "destination",
+      "description": "place someone intends to reach"
+    },
+    {
+      "expression": "signpost",
+      "description": "sign showing directions"
+    },
+    {
+      "expression": "lost",
+      "description": "not knowing where you are"
+    },
+    {
+      "expression": "excuse me",
+      "description": "polite way to gain attention"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Ask for directions to a library.",
+      "steps": [
+        "Begin politely."
+      ],
+      "answer": "Excuse me, how do I get to the library?"
+    },
+    {
+      "question": "Give an instruction to continue forwards.",
+      "steps": [
+        "Straight ahead means forwards."
+      ],
+      "answer": "Go straight ahead."
+    },
+    {
+      "question": "Tell someone to turn at a junction.",
+      "steps": [
+        "Give a direction and landmark."
+      ],
+      "answer": "Turn left at the junction."
+    },
+    {
+      "question": "Describe a bank across the road from a school.",
+      "steps": [
+        "Use opposite."
+      ],
+      "answer": "The bank is opposite the school."
+    },
+    {
+      "question": "Describe a cafe in the space separating a bank and a shop.",
+      "steps": [
+        "Use between."
+      ],
+      "answer": "The cafe is between the bank and the shop."
+    },
+    {
+      "question": "Route: Go past the market and turn right at the bank. Which place is the turning point?",
+      "steps": [
+        "The instruction names the bank."
+      ],
+      "answer": "bank"
+    },
+    {
+      "question": "Route: First turn left, then go straight, finally stop at the library. What happens last?",
+      "steps": [
+        "Finally introduces the last step."
+      ],
+      "answer": "stop at the library"
+    },
+    {
+      "question": "Ask for clarification.",
+      "steps": [
+        "Use a polite request."
+      ],
+      "answer": "Could you repeat the directions, please?"
+    },
+    {
+      "question": "Explain where to cross a road safely.",
+      "steps": [
+        "Use a marked crossing."
+      ],
+      "answer": "Cross at a pedestrian crossing when it is safe."
+    },
+    {
+      "question": "Give a two-step fictional route.",
+      "steps": [
+        "Use ordered instructions."
+      ],
+      "answer": "Go straight ahead, then turn right at the park."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What means directly forwards?",
+      "answer": "straight ahead",
+      "solution": "Straight ahead means forwards."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What is a recognisable place used for guidance?",
+      "answer": "landmark",
+      "solution": "Landmarks help identify a location."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What means across from?",
+      "answer": "opposite",
+      "solution": "Opposite means across from."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What means the space separating two places?",
+      "answer": "between",
+      "solution": "Between means in the middle."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What is a place where roads meet?",
+      "answer": "junction",
+      "solution": "Roads meet at junctions."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is a circular road junction?",
+      "answer": "roundabout",
+      "solution": "A roundabout is circular."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: Turn ___ (left or high) at the school.",
+      "answer": "left",
+      "solution": "Left is a direction."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: Go ___ the shop and stop at the park. (past or under)",
+      "answer": "past",
+      "solution": "Past means beyond."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Route: Go straight, turn right at the cafe, stop at the bank. Where do you turn?",
+      "answer": "cafe",
+      "solution": "The cafe is the landmark."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Route: First turn left, then cross at the lights. What comes first?",
+      "answer": "turn left",
+      "solution": "First identifies the first step."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "The post office is across from the market. It is ___ the market.",
+      "answer": "opposite",
+      "solution": "Opposite means across from."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "The cafe is beside the bank. It is ___ to the bank.",
+      "answer": "next",
+      "solution": "Next to means beside."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which word makes a request polite: please or now?",
+      "answer": "please",
+      "solution": "Please softens a request."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which is a marked place for crossing a road?",
+      "answer": "pedestrian crossing",
+      "solution": "It marks a crossing place."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Should you check traffic before crossing? (yes or no)",
+      "answer": "yes",
+      "solution": "Check that it is safe."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Ask politely where the hospital is.",
+      "answer": "Excuse me, where is the hospital?",
+      "solution": "Use a polite question."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Give two ordered directions to a fictional place.",
+      "answer": "Go straight ahead, then turn left at the bank.",
+      "solution": "Use action verbs and a landmark."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Describe a place using between.",
+      "answer": "The library is between the school and the park.",
+      "solution": "Name two reference places."
+    }
+  ],
+  "summary": "Ask Excuse me, where is...? or How do I get to...? politely. Use action verbs to give directions: go, walk, turn, cross and continue. Use left and right from the traveller's point of view.",
+  "relatedTopics": []
+}
