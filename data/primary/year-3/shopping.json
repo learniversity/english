@@ -1,0 +1,451 @@
+{
+  "id": "primary-3-shopping",
+  "title": "Shopping, Quantities and Polite Requests",
+  "level": "primary-3",
+  "category": "Speaking",
+  "introduction": "Practise everyday shopping language, reading prices, expressing quantities and asking for help politely.",
+  "definition": "Practise everyday shopping language, reading prices, expressing quantities and asking for help politely.",
+  "rules": [
+    "Use How much is...? to ask the price of one item and How much are...? for plural items.",
+    "Use How many for countable objects and How much for uncountable amounts.",
+    "Use a packet of, a bottle of, a carton of and a kilogram of to express quantities.",
+    "Use I'd like or May I have for polite requests.",
+    "Use some in positive statements and many polite offers or requests.",
+    "Use any in many questions and negative statements.",
+    "Read price labels carefully and use ringgit and sen in Malaysia.",
+    "A receipt records purchases and payment. Change is money returned after paying more than the price.",
+    "Say thank you after receiving help."
+  ],
+  "grammar": [
+    {
+      "expression": "How much is this bag?",
+      "description": "Ask singular price"
+    },
+    {
+      "expression": "How much are these shoes?",
+      "description": "Ask plural price"
+    },
+    {
+      "expression": "How many apples would you like?",
+      "description": "Countable quantity"
+    },
+    {
+      "expression": "How much rice do you need?",
+      "description": "Uncountable quantity"
+    },
+    {
+      "expression": "I'd like a loaf of bread, please.",
+      "description": "Polite request"
+    },
+    {
+      "expression": "Have you got any milk?",
+      "description": "Ask availability"
+    },
+    {
+      "expression": "We haven't got any eggs.",
+      "description": "Negative quantity"
+    },
+    {
+      "expression": "Here is your receipt.",
+      "description": "Complete purchase"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "customer",
+      "description": "person buying goods or services"
+    },
+    {
+      "expression": "shop assistant",
+      "description": "person who helps shoppers"
+    },
+    {
+      "expression": "cashier",
+      "description": "person receiving payment"
+    },
+    {
+      "expression": "shopping basket",
+      "description": "container for carrying goods in a shop"
+    },
+    {
+      "expression": "trolley",
+      "description": "wheeled container for shopping"
+    },
+    {
+      "expression": "shelf",
+      "description": "surface holding items"
+    },
+    {
+      "expression": "price tag",
+      "description": "label showing cost"
+    },
+    {
+      "expression": "receipt",
+      "description": "record of a purchase"
+    },
+    {
+      "expression": "cash",
+      "description": "money in coins or notes"
+    },
+    {
+      "expression": "change",
+      "description": "money returned after a payment"
+    },
+    {
+      "expression": "total",
+      "description": "combined amount"
+    },
+    {
+      "expression": "cost",
+      "description": "amount paid for something"
+    },
+    {
+      "expression": "cheap",
+      "description": "not costing much"
+    },
+    {
+      "expression": "expensive",
+      "description": "costing a lot"
+    },
+    {
+      "expression": "available",
+      "description": "ready to be bought"
+    },
+    {
+      "expression": "out of stock",
+      "description": "not currently available"
+    },
+    {
+      "expression": "size",
+      "description": "how large or small something is"
+    },
+    {
+      "expression": "small",
+      "description": "not large"
+    },
+    {
+      "expression": "medium",
+      "description": "between small and large"
+    },
+    {
+      "expression": "large",
+      "description": "big"
+    },
+    {
+      "expression": "quantity",
+      "description": "amount or number"
+    },
+    {
+      "expression": "a packet of biscuits",
+      "description": "biscuits in a packet"
+    },
+    {
+      "expression": "a bottle of water",
+      "description": "water in a bottle"
+    },
+    {
+      "expression": "a carton of milk",
+      "description": "milk in a carton"
+    },
+    {
+      "expression": "a tin of beans",
+      "description": "beans in a metal container"
+    },
+    {
+      "expression": "a loaf of bread",
+      "description": "one whole shaped bread"
+    },
+    {
+      "expression": "a slice of bread",
+      "description": "one thin piece of bread"
+    },
+    {
+      "expression": "a dozen eggs",
+      "description": "twelve eggs"
+    },
+    {
+      "expression": "a kilogram of rice",
+      "description": "one kilogram of rice"
+    },
+    {
+      "expression": "a litre of milk",
+      "description": "one litre of milk"
+    },
+    {
+      "expression": "a bunch of bananas",
+      "description": "bananas joined together"
+    },
+    {
+      "expression": "a bar of soap",
+      "description": "one solid piece of soap"
+    },
+    {
+      "expression": "a tube of toothpaste",
+      "description": "toothpaste in a tube"
+    },
+    {
+      "expression": "a pair of shoes",
+      "description": "two matching shoes"
+    },
+    {
+      "expression": "ringgit",
+      "description": "Malaysian currency unit"
+    },
+    {
+      "expression": "sen",
+      "description": "one hundredth of a ringgit"
+    },
+    {
+      "expression": "offer",
+      "description": "special price or deal"
+    },
+    {
+      "expression": "discount",
+      "description": "reduction in price"
+    },
+    {
+      "expression": "pay",
+      "description": "give money for goods"
+    },
+    {
+      "expression": "buy",
+      "description": "obtain something by paying"
+    },
+    {
+      "expression": "sell",
+      "description": "provide something in return for payment"
+    },
+    {
+      "expression": "choose",
+      "description": "select from options"
+    },
+    {
+      "expression": "I'd like",
+      "description": "polite way to express a wish"
+    },
+    {
+      "expression": "May I have",
+      "description": "polite request"
+    },
+    {
+      "expression": "Here you are",
+      "description": "words used when handing something over"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Ask the price of a pencil.",
+      "steps": [
+        "Use is for one item."
+      ],
+      "answer": "How much is this pencil?"
+    },
+    {
+      "question": "Ask the price of shoes.",
+      "steps": [
+        "Use are for plural shoes."
+      ],
+      "answer": "How much are these shoes?"
+    },
+    {
+      "question": "Ask for two bottles of water politely.",
+      "steps": [
+        "Use a polite request and plural bottles."
+      ],
+      "answer": "May I have two bottles of water, please?"
+    },
+    {
+      "question": "Ask whether milk is available.",
+      "steps": [
+        "Use any in the question."
+      ],
+      "answer": "Have you got any milk?"
+    },
+    {
+      "question": "Complete: a ___ of toothpaste. (tube or loaf)",
+      "steps": [
+        "Toothpaste comes in tubes."
+      ],
+      "answer": "tube"
+    },
+    {
+      "question": "Complete: How ___ bananas do you need? (many or much)",
+      "steps": [
+        "Bananas can be counted."
+      ],
+      "answer": "many"
+    },
+    {
+      "question": "A notebook costs RM4 and you pay RM5. What is your change?",
+      "steps": [
+        "Five minus four equals one."
+      ],
+      "answer": "RM1"
+    },
+    {
+      "question": "Read: Customer: I'd like a loaf of bread. Assistant: Here you are. What does the customer buy?",
+      "steps": [
+        "The customer names the item."
+      ],
+      "answer": "a loaf of bread"
+    },
+    {
+      "question": "Ask for help finding a size.",
+      "steps": [
+        "Use a polite availability question."
+      ],
+      "answer": "Have you got this shirt in a medium size?"
+    },
+    {
+      "question": "Write a short shopping conversation.",
+      "steps": [
+        "Ask a price and give a reply."
+      ],
+      "answer": "Customer: How much is this bag? Assistant: It is twenty ringgit. Customer: Thank you."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Who helps customers in a shop?",
+      "answer": "shop assistant",
+      "solution": "Shop assistants help customers."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Who receives payments at a counter?",
+      "answer": "cashier",
+      "solution": "Cashiers handle payments."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What shows the price of an item?",
+      "answer": "price tag",
+      "solution": "Price tags show costs."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What records a purchase?",
+      "answer": "receipt",
+      "solution": "Receipts record purchases."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What is money returned after payment called?",
+      "answer": "change",
+      "solution": "Change is returned money."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: a ___ of milk. (carton or slice)",
+      "answer": "carton",
+      "solution": "Milk can be sold in cartons."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: a ___ of bread. (loaf or bottle)",
+      "answer": "loaf",
+      "solution": "Bread can be bought as a loaf."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: a ___ of soap. (bar or bunch)",
+      "answer": "bar",
+      "solution": "Soap comes in bars."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: a ___ of bananas. (bunch or tube)",
+      "answer": "bunch",
+      "solution": "Bananas grow in bunches."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "How many eggs are in a dozen?",
+      "answer": "twelve",
+      "solution": "A dozen means twelve."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "How ___ is this bag? (much or many)",
+      "answer": "much",
+      "solution": "Use How much to ask price."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "How much ___ these shoes? (is or are)",
+      "answer": "are",
+      "solution": "Shoes is plural."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "How ___ oranges would you like? (much or many)",
+      "answer": "many",
+      "solution": "Oranges can be counted."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "How ___ milk do you need? (much or many)",
+      "answer": "much",
+      "solution": "Milk is uncountable here."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: Have you got ___ rice? (any or a)",
+      "answer": "any",
+      "solution": "Any is common in questions."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "A drink costs RM3 and you pay RM5. What is your change?",
+      "answer": "RM2",
+      "solution": "Five minus three equals two."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a polite request for two apples.",
+      "answer": "May I have two apples, please?",
+      "solution": "Use a polite request and quantity."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Ask the price of a pair of shoes.",
+      "answer": "How much are these shoes?",
+      "solution": "Use How much and are."
+    },
+    {
+      "id": "q19",
+      "type": "open",
+      "question": "Write a short exchange asking whether bread is available.",
+      "answer": "Customer: Have you got any bread? Assistant: Yes, we have.",
+      "solution": "Ask and respond politely."
+    },
+    {
+      "id": "q20",
+      "type": "open",
+      "question": "Write a sentence saying an item is unavailable.",
+      "answer": "The blue shirt is out of stock.",
+      "solution": "Use out of stock."
+    }
+  ],
+  "summary": "Use How much is...? to ask the price of one item and How much are...? for plural items. Use How many for countable objects and How much for uncountable amounts. Use a packet of, a bottle of, a carton of and a kilogram of to express quantities.",
+  "relatedTopics": []
+}
