@@ -1,0 +1,287 @@
+{
+  "id": "primary-3-routines",
+  "title": "Daily Routines and Frequency",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Describe how often and when everyday activities happen.",
+  "definition": "Describe how often and when everyday activities happen.",
+  "rules": [
+    "Use always, usually, often, sometimes and never to show frequency.",
+    "Place frequency adverbs before most main verbs: She often reads.",
+    "Place frequency adverbs after be: He is always early.",
+    "Ask How often...? to learn about frequency.",
+    "Use every day, twice a week and once a month to state a routine.",
+    "Use at with clock times, on with days and in with parts of the day."
+  ],
+  "grammar": [
+    {
+      "expression": "I often read.",
+      "description": "Frequency before main verb"
+    },
+    {
+      "expression": "She is always early.",
+      "description": "Frequency after be"
+    },
+    {
+      "expression": "How often do you swim?",
+      "description": "Ask frequency"
+    },
+    {
+      "expression": "I swim twice a week.",
+      "description": "State frequency"
+    },
+    {
+      "expression": "We eat at seven.",
+      "description": "Clock time with at"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "always",
+      "description": "on every occasion"
+    },
+    {
+      "expression": "usually",
+      "description": "on most occasions"
+    },
+    {
+      "expression": "often",
+      "description": "many times"
+    },
+    {
+      "expression": "sometimes",
+      "description": "on some occasions"
+    },
+    {
+      "expression": "never",
+      "description": "on no occasion"
+    },
+    {
+      "expression": "once a week",
+      "description": "one time each week"
+    },
+    {
+      "expression": "twice a week",
+      "description": "two times each week"
+    },
+    {
+      "expression": "three times a week",
+      "description": "three occasions each week"
+    },
+    {
+      "expression": "every morning",
+      "description": "each morning"
+    },
+    {
+      "expression": "daily",
+      "description": "each day"
+    },
+    {
+      "expression": "weekly",
+      "description": "each week"
+    },
+    {
+      "expression": "monthly",
+      "description": "each month"
+    },
+    {
+      "expression": "early",
+      "description": "before the expected time"
+    },
+    {
+      "expression": "late",
+      "description": "after the expected time"
+    },
+    {
+      "expression": "regularly",
+      "description": "at repeated times"
+    },
+    {
+      "expression": "routine",
+      "description": "usual pattern of activities"
+    },
+    {
+      "expression": "break time",
+      "description": "period for resting"
+    },
+    {
+      "expression": "after school",
+      "description": "following the school day"
+    },
+    {
+      "expression": "before breakfast",
+      "description": "earlier than the morning meal"
+    },
+    {
+      "expression": "at noon",
+      "description": "at midday"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Place often in She reads comics.",
+      "steps": [
+        "Put often before reads."
+      ],
+      "answer": "She often reads comics."
+    },
+    {
+      "question": "Place always in He is ready.",
+      "steps": [
+        "Put always after is."
+      ],
+      "answer": "He is always ready."
+    },
+    {
+      "question": "Ask how often Ali plays chess.",
+      "steps": [
+        "Use does and base verb."
+      ],
+      "answer": "How often does Ali play chess?"
+    },
+    {
+      "question": "Describe swimming on two days each week.",
+      "steps": [
+        "Twice means two times."
+      ],
+      "answer": "I swim twice a week."
+    },
+    {
+      "question": "Choose: at or on seven o'clock.",
+      "steps": [
+        "Use at with clock times."
+      ],
+      "answer": "at"
+    },
+    {
+      "question": "Choose: in or on Monday.",
+      "steps": [
+        "Use on with days."
+      ],
+      "answer": "on"
+    },
+    {
+      "question": "Read: Mei practises piano every day. How often?",
+      "steps": [
+        "The frequency is stated."
+      ],
+      "answer": "every day"
+    },
+    {
+      "question": "Describe a routine with never.",
+      "steps": [
+        "Never means on no occasion."
+      ],
+      "answer": "I never leave litter in the park."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "I ___ brush my teeth every morning. (always or never)",
+      "answer": "always",
+      "solution": "Every morning means always."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "She ___ plays tennis. (often or at)",
+      "answer": "often",
+      "solution": "Often describes frequency."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Put in order: always / is / he / polite.",
+      "answer": "He is always polite.",
+      "solution": "Frequency follows be."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Put in order: reads / often / she.",
+      "answer": "She often reads.",
+      "solution": "Frequency precedes main verb."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "How ___ do you read? (often or old)",
+      "answer": "often",
+      "solution": "How often asks frequency."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Two times a week means ___ a week.",
+      "answer": "twice",
+      "solution": "Twice means two times."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "One time a month means ___ a month.",
+      "answer": "once",
+      "solution": "Once means one time."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "I wake up ___ seven. (at or on)",
+      "answer": "at",
+      "solution": "Use at for clock times."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "We swim ___ Fridays. (on or in)",
+      "answer": "on",
+      "solution": "Use on with days."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "I study ___ the evening. (in or at)",
+      "answer": "in",
+      "solution": "Use in with the evening."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "He ___ never late. (is or are)",
+      "answer": "is",
+      "solution": "He takes is."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Does she ___ every day? (read or reads)",
+      "answer": "read",
+      "solution": "Does takes base verb."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "question": "Write a sentence with sometimes.",
+      "answer": "I sometimes play chess.",
+      "solution": "Place sometimes before the verb."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "question": "Ask a friend about frequency.",
+      "answer": "How often do you read?",
+      "solution": "Use How often."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Describe your fictional weekly routine.",
+      "answer": "I swim twice a week.",
+      "solution": "Include a frequency phrase."
+    }
+  ],
+  "summary": "Use always, usually, often, sometimes and never to show frequency. Place frequency adverbs before most main verbs: She often reads. Place frequency adverbs after be: He is always early.",
+  "relatedTopics": []
+}
