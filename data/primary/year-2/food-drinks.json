@@ -7,9 +7,42 @@
   "definition": "Ask for food and describe amounts in familiar situations.",
   "rules": [
     "Use some with amounts that are not specified.",
-    "Use a or an with one countable item."
+    "Use a or an with one countable item.",
+    "Group foods into fruit, vegetables, grains, protein foods, dairy and drinks.",
+    "Countable foods can be counted: an apple, two apples, three eggs.",
+    "Uncountable foods include rice, water, milk, bread and flour when referring to a substance.",
+    "Use some for an unspecified amount and any in many questions and negatives.",
+    "Use containers and measures: a bowl of soup, two slices of bread, a carton of milk.",
+    "Ask How many...? for countable foods and How much...? for uncountable amounts.",
+    "Describe tastes with sweet, sour, salty, bitter and spicy.",
+    "Use polite ordering phrases: May I have...? and I would like..."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "an egg",
+      "description": "One countable item"
+    },
+    {
+      "expression": "some rice",
+      "description": "Unspecified uncountable amount"
+    },
+    {
+      "expression": "two slices of bread",
+      "description": "Count portions rather than bread itself"
+    },
+    {
+      "expression": "How many apples?",
+      "description": "Ask about count"
+    },
+    {
+      "expression": "How much water?",
+      "description": "Ask about amount"
+    },
+    {
+      "expression": "May I have some soup?",
+      "description": "Polite request"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "some rice",
@@ -22,6 +55,210 @@
     {
       "expression": "a glass of water",
       "description": "a measured serving"
+    },
+    {
+      "expression": "papaya",
+      "description": "soft tropical fruit"
+    },
+    {
+      "expression": "guava",
+      "description": "tropical fruit with seeds"
+    },
+    {
+      "expression": "dragon fruit",
+      "description": "fruit with bright skin and small seeds"
+    },
+    {
+      "expression": "rambutan",
+      "description": "fruit with hairy red skin"
+    },
+    {
+      "expression": "pear",
+      "description": "sweet fruit usually wider at base"
+    },
+    {
+      "expression": "lemon",
+      "description": "sour citrus fruit"
+    },
+    {
+      "expression": "lime",
+      "description": "small sour citrus fruit"
+    },
+    {
+      "expression": "spinach",
+      "description": "leafy green vegetable"
+    },
+    {
+      "expression": "broccoli",
+      "description": "green vegetable with florets"
+    },
+    {
+      "expression": "cauliflower",
+      "description": "vegetable with a pale flower head"
+    },
+    {
+      "expression": "lettuce",
+      "description": "leafy salad vegetable"
+    },
+    {
+      "expression": "beans",
+      "description": "seeds or pods eaten as food"
+    },
+    {
+      "expression": "peas",
+      "description": "small round green seeds"
+    },
+    {
+      "expression": "pumpkin",
+      "description": "large round squash"
+    },
+    {
+      "expression": "tofu",
+      "description": "food made from soybeans"
+    },
+    {
+      "expression": "tempeh",
+      "description": "fermented soybean food"
+    },
+    {
+      "expression": "chicken",
+      "description": "meat from a chicken"
+    },
+    {
+      "expression": "beef",
+      "description": "meat from cattle"
+    },
+    {
+      "expression": "prawn",
+      "description": "small shellfish"
+    },
+    {
+      "expression": "fish",
+      "description": "aquatic animal eaten as food"
+    },
+    {
+      "expression": "cheese",
+      "description": "food made from milk"
+    },
+    {
+      "expression": "yoghurt",
+      "description": "cultured milk food"
+    },
+    {
+      "expression": "butter",
+      "description": "fat made from milk"
+    },
+    {
+      "expression": "oats",
+      "description": "grain often eaten as porridge"
+    },
+    {
+      "expression": "cereal",
+      "description": "grain-based breakfast food"
+    },
+    {
+      "expression": "pasta",
+      "description": "food made from dough"
+    },
+    {
+      "expression": "porridge",
+      "description": "soft food made by cooking grains"
+    },
+    {
+      "expression": "pancake",
+      "description": "flat cake cooked in a pan"
+    },
+    {
+      "expression": "dumpling",
+      "description": "small piece of dough with or without filling"
+    },
+    {
+      "expression": "fried rice",
+      "description": "rice cooked with oil and other ingredients"
+    },
+    {
+      "expression": "noodle soup",
+      "description": "noodles served in broth"
+    },
+    {
+      "expression": "salad",
+      "description": "dish of vegetables or other ingredients"
+    },
+    {
+      "expression": "plain water",
+      "description": "water without added flavour"
+    },
+    {
+      "expression": "soy milk",
+      "description": "drink made from soybeans"
+    },
+    {
+      "expression": "fruit juice",
+      "description": "juice from fruit"
+    },
+    {
+      "expression": "lemonade",
+      "description": "drink flavoured with lemon"
+    },
+    {
+      "expression": "a slice of bread",
+      "description": "one flat piece of bread"
+    },
+    {
+      "expression": "a loaf of bread",
+      "description": "whole shaped bread"
+    },
+    {
+      "expression": "a carton of milk",
+      "description": "milk in a carton"
+    },
+    {
+      "expression": "a bottle of water",
+      "description": "water in a bottle"
+    },
+    {
+      "expression": "a cup of tea",
+      "description": "one cup of tea"
+    },
+    {
+      "expression": "a plate of noodles",
+      "description": "noodles served on a plate"
+    },
+    {
+      "expression": "a spoonful of sugar",
+      "description": "sugar measured with a spoon"
+    },
+    {
+      "expression": "a piece of cake",
+      "description": "one portion of cake"
+    },
+    {
+      "expression": "a bunch of grapes",
+      "description": "group of grapes on stems"
+    },
+    {
+      "expression": "a packet of biscuits",
+      "description": "biscuits in a packet"
+    },
+    {
+      "expression": "sweet",
+      "description": "tasting like sugar"
+    },
+    {
+      "expression": "sour",
+      "description": "tasting like lemon"
+    },
+    {
+      "expression": "salty",
+      "description": "tasting of salt"
+    },
+    {
+      "expression": "bitter",
+      "description": "sharp taste like unsweetened cocoa"
+    },
+    {
+      "expression": "spicy",
+      "description": "having strong spice or heat"
     }
   ],
   "examples": [
@@ -38,6 +275,62 @@
         "Apple starts with a vowel sound."
       ],
       "answer": "an"
+    },
+    {
+      "question": "Complete: ___ orange. (a or an)",
+      "answer": "an",
+      "steps": [
+        "Orange starts with a vowel sound."
+      ]
+    },
+    {
+      "question": "Complete: some ___ (rice or apple, for an uncountable food)",
+      "answer": "rice",
+      "steps": [
+        "Rice is uncountable here."
+      ]
+    },
+    {
+      "question": "What do we call two flat pieces of bread?",
+      "answer": "two slices of bread",
+      "steps": [
+        "Count slices."
+      ]
+    },
+    {
+      "question": "Ask about the number of eggs.",
+      "answer": "How many eggs are there?",
+      "steps": [
+        "Use How many with countable nouns."
+      ]
+    },
+    {
+      "question": "Ask about the amount of milk.",
+      "answer": "How much milk is there?",
+      "steps": [
+        "Use How much with uncountable nouns."
+      ]
+    },
+    {
+      "question": "What taste does a lemon have?",
+      "answer": "sour",
+      "steps": [
+        "Lemons taste sour."
+      ]
+    },
+    {
+      "question": "Order a glass of water politely.",
+      "answer": "May I have a glass of water, please?",
+      "steps": [
+        "Use a polite request."
+      ]
+    },
+    {
+      "question": "Read: Aina orders a bowl of soup and a slice of bread. What does she drink or eat from a bowl?",
+      "answer": "soup",
+      "steps": [
+        "The bowl contains soup."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +375,92 @@
       "question": "Complete: I would like a ___. (sandwich or rice)",
       "answer": "sandwich",
       "solution": "A requires one countable item."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: ___ egg. (a or an)",
+      "answer": "an",
+      "solution": "Egg starts with a vowel sound."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: some ___. (milk or apple, for an uncountable drink)",
+      "answer": "milk",
+      "solution": "Milk is uncountable."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Two ___ of bread. (slice or slices)",
+      "answer": "slices",
+      "solution": "Two requires plural slices."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "A ___ of grapes. (bunch or cup, for grapes on stems)",
+      "answer": "bunch",
+      "solution": "Grapes grow in bunches."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "A ___ of milk. (carton or slice)",
+      "answer": "carton",
+      "solution": "Milk can be sold in cartons."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "How ___ apples are there? (many or much)",
+      "answer": "many",
+      "solution": "Apples are countable."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "How ___ water is there? (many or much)",
+      "answer": "much",
+      "solution": "Water is uncountable."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which tastes sour: lemon or sugar?",
+      "answer": "lemon",
+      "solution": "Lemon tastes sour."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which food is made from soybeans: tofu or cheese?",
+      "answer": "tofu",
+      "solution": "Tofu is made from soybeans."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which food is a leafy vegetable: spinach or pasta?",
+      "answer": "spinach",
+      "solution": "Spinach has edible leaves."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: a spoonful ___ sugar.",
+      "answer": "of",
+      "solution": "Use of after the measure."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a polite order for food and a drink.",
+      "answer": "I would like a sandwich and a glass of water, please.",
+      "solution": "Use a polite request and quantities."
     }
   ],
-  "summary": "Ask for food and describe amounts in familiar situations. Use some with amounts that are not specified.",
+  "summary": "Group foods into fruit, vegetables, grains, protein foods, dairy and drinks. Countable foods can be counted: an apple, two apples, three eggs. Uncountable foods include rice, water, milk, bread and flour when referring to a substance.",
   "relatedTopics": []
 }
