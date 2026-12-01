@@ -741,6 +741,48 @@
       "title": "Comparing People, Animals and Objects",
       "path": "data/primary/year-3/comparatives.json",
       "category": "Grammar"
+    },
+    {
+      "id": "primary-3-occupations",
+      "level": "primary-3",
+      "title": "Occupations and Workplaces",
+      "path": "data/primary/year-3/occupations.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-time",
+      "level": "primary-3",
+      "title": "Telling the Time and Planning the Day",
+      "path": "data/primary/year-3/time.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-community",
+      "level": "primary-3",
+      "title": "Places in Town and Community Services",
+      "path": "data/primary/year-3/community.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-directions",
+      "level": "primary-3",
+      "title": "Asking for and Giving Directions",
+      "path": "data/primary/year-3/directions.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-3-meals",
+      "level": "primary-3",
+      "title": "Meals, Ingredients and Healthy Food Choices",
+      "path": "data/primary/year-3/meals.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-shopping",
+      "level": "primary-3",
+      "title": "Shopping, Quantities and Polite Requests",
+      "path": "data/primary/year-3/shopping.json",
+      "category": "Speaking"
     }
   ]
 }
