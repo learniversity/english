@@ -3,27 +3,240 @@
   "title": "Clothes and What We Wear",
   "level": "primary-1",
   "category": "Vocabulary",
-  "introduction": "Name familiar clothes and describe their colours using simple sentences.",
-  "definition": "Name familiar clothes and describe their colours using simple sentences.",
+  "introduction": "Learn the names of clothes, footwear and accessories. Describe what you wear, its colour and when you wear it.",
+  "definition": "Learn the names of clothes, footwear and accessories. Describe what you wear, its colour and when you wear it.",
   "rules": [
-    "Name familiar clothes and describe their colours using simple sentences."
+    "Everyday clothes include shirts, T-shirts, trousers, shorts, skirts and dresses.",
+    "Footwear includes shoes, trainers, sandals, slippers and boots.",
+    "Accessories include hats, caps, belts, scarves, gloves and ties.",
+    "Socks, trousers and shorts are normally plural: These are my socks.",
+    "Use a or an with one item: a shirt, an orange dress.",
+    "Put the colour before the clothing word: a red cap, blue trousers.",
+    "Use I wear for usual clothing: I wear a uniform to school.",
+    "Choose suitable clothes: a raincoat for rain, a swimsuit for swimming, pyjamas for bedtime."
   ],
-  "grammar": [],
-  "vocabulary": [],
-  "examples": [
+  "grammar": [
     {
-      "question": "What do you wear on your feet: shoes or hats?",
-      "steps": [
-        "Read the prompt and choose the word that fits."
-      ],
-      "answer": "shoes"
+      "expression": "a shirt",
+      "description": "Use a before one shirt"
     },
     {
-      "question": "What do you wear on your head: a hat or socks?",
+      "expression": "an orange dress",
+      "description": "Use an before a vowel sound"
+    },
+    {
+      "expression": "These are my socks.",
+      "description": "Use are for plural socks"
+    },
+    {
+      "expression": "I wear a uniform.",
+      "description": "Use wear for usual clothing"
+    },
+    {
+      "expression": "My cap is blue.",
+      "description": "Use is for one cap"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "shirt",
+      "description": "a top with buttons"
+    },
+    {
+      "expression": "T-shirt",
+      "description": "a casual top with short sleeves"
+    },
+    {
+      "expression": "blouse",
+      "description": "a light top"
+    },
+    {
+      "expression": "trousers",
+      "description": "clothes covering both legs"
+    },
+    {
+      "expression": "shorts",
+      "description": "short trousers"
+    },
+    {
+      "expression": "jeans",
+      "description": "trousers made of denim"
+    },
+    {
+      "expression": "skirt",
+      "description": "clothing hanging from the waist"
+    },
+    {
+      "expression": "dress",
+      "description": "one piece of clothing covering the upper body and legs"
+    },
+    {
+      "expression": "jacket",
+      "description": "a short outer coat"
+    },
+    {
+      "expression": "coat",
+      "description": "an outer garment for warmth"
+    },
+    {
+      "expression": "sweater",
+      "description": "a warm knitted top"
+    },
+    {
+      "expression": "uniform",
+      "description": "special clothes worn by a group"
+    },
+    {
+      "expression": "pyjamas",
+      "description": "clothes worn for sleeping"
+    },
+    {
+      "expression": "raincoat",
+      "description": "a coat keeping rain off"
+    },
+    {
+      "expression": "swimsuit",
+      "description": "clothes worn for swimming"
+    },
+    {
+      "expression": "shoes",
+      "description": "footwear covering the feet"
+    },
+    {
+      "expression": "trainers",
+      "description": "shoes for sport or casual wear"
+    },
+    {
+      "expression": "sandals",
+      "description": "open footwear"
+    },
+    {
+      "expression": "slippers",
+      "description": "soft indoor footwear"
+    },
+    {
+      "expression": "boots",
+      "description": "footwear covering the ankle or more"
+    },
+    {
+      "expression": "socks",
+      "description": "clothing worn on the feet"
+    },
+    {
+      "expression": "hat",
+      "description": "a head covering"
+    },
+    {
+      "expression": "cap",
+      "description": "a hat often with a front peak"
+    },
+    {
+      "expression": "scarf",
+      "description": "cloth worn around the neck"
+    },
+    {
+      "expression": "gloves",
+      "description": "clothing covering the hands"
+    },
+    {
+      "expression": "belt",
+      "description": "a band worn around the waist"
+    },
+    {
+      "expression": "tie",
+      "description": "a strip of cloth worn around the neck"
+    },
+    {
+      "expression": "pocket",
+      "description": "a small part of clothing holding things"
+    },
+    {
+      "expression": "button",
+      "description": "a small fastener on clothing"
+    },
+    {
+      "expression": "zip",
+      "description": "a fastener with interlocking teeth"
+    },
+    {
+      "expression": "apron",
+      "description": "a cover protecting clothes when cooking"
+    },
+    {
+      "expression": "helmet",
+      "description": "a hard protective head covering"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Name the item 👕.",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "It is a casual top."
       ],
-      "answer": "a hat"
+      "answer": "T-shirt"
+    },
+    {
+      "question": "Name the footwear 👢.",
+      "steps": [
+        "It covers the ankle."
+      ],
+      "answer": "boots"
+    },
+    {
+      "question": "Describe a red cap.",
+      "steps": [
+        "Put colour before the noun."
+      ],
+      "answer": "This is a red cap."
+    },
+    {
+      "question": "Describe blue trousers.",
+      "steps": [
+        "Trousers is plural."
+      ],
+      "answer": "These are blue trousers."
+    },
+    {
+      "question": "What do you wear to school?",
+      "steps": [
+        "Use the phrase I wear."
+      ],
+      "answer": "I wear a school uniform."
+    },
+    {
+      "question": "What protects clothes when cooking?",
+      "steps": [
+        "An apron covers other clothes."
+      ],
+      "answer": "an apron"
+    },
+    {
+      "question": "What do you wear when it rains?",
+      "steps": [
+        "Choose clothing that keeps rain off."
+      ],
+      "answer": "a raincoat"
+    },
+    {
+      "question": "What do you wear to sleep?",
+      "steps": [
+        "Choose bedtime clothing."
+      ],
+      "answer": "pyjamas"
+    },
+    {
+      "question": "Read: Lina has a green skirt and white socks. What colour are her socks?",
+      "steps": [
+        "Find the colour before socks."
+      ],
+      "answer": "white"
+    },
+    {
+      "question": "Ask a friend about a cap.",
+      "steps": [
+        "Use Is this your...?"
+      ],
+      "answer": "Is this your cap?"
     }
   ],
   "exercises": [
@@ -61,8 +274,396 @@
       "question": "Complete: These ___ my trousers.",
       "answer": "are",
       "solution": "These and trousers are plural, so use are."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which covers your hands: gloves or socks?",
+      "answer": "gloves",
+      "solution": "Gloves cover hands."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which keeps rain off: raincoat or swimsuit?",
+      "answer": "raincoat",
+      "solution": "A raincoat protects against rain."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which is worn for sleeping: pyjamas or uniform?",
+      "answer": "pyjamas",
+      "solution": "Pyjamas are sleepwear."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which is open footwear: sandals or boots?",
+      "answer": "sandals",
+      "solution": "Sandals leave parts of the foot open."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which goes around the waist: belt or scarf?",
+      "answer": "belt",
+      "solution": "A belt goes around the waist."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which protects your head when cycling: helmet or tie?",
+      "answer": "helmet",
+      "solution": "A helmet protects the head."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which clothing has a front peak: cap or skirt?",
+      "answer": "cap",
+      "solution": "A cap often has a peak."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: These ___ my socks.",
+      "answer": "are",
+      "solution": "Socks is plural."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: I wear ___ orange dress. (a or an)",
+      "answer": "an",
+      "solution": "Orange starts with a vowel sound."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: My jacket ___ green.",
+      "answer": "is",
+      "solution": "One jacket takes is."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Read: Dan wears black shoes and a red shirt. What colour is his shirt?",
+      "answer": "red",
+      "solution": "Red describes shirt."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which holds small things in trousers: pocket or sleeve?",
+      "answer": "pocket",
+      "solution": "A pocket holds small objects."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Name this item: 🧣.",
+      "answer": "scarf",
+      "solution": "A scarf is worn around the neck."
+    },
+    {
+      "id": "q19",
+      "type": "open",
+      "question": "Write a sentence describing the colour of your shirt.",
+      "answer": "My shirt is blue.",
+      "solution": "Use a clothing noun and a colour."
     }
   ],
-  "summary": "Name familiar clothes and describe their colours using simple sentences.",
-  "relatedTopics": []
+  "summary": "Everyday clothes include shirts, T-shirts, trousers, shorts, skirts and dresses. Footwear includes shoes, trainers, sandals, slippers and boots. Accessories include hats, caps, belts, scarves, gloves and ties.",
+  "relatedTopics": [],
+  "visuals": [
+    {
+      "label": "T-shirt",
+      "description": "",
+      "alt": "T-shirt",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👕"
+        }
+      ]
+    },
+    {
+      "label": "shirt",
+      "description": "",
+      "alt": "shirt",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👔"
+        }
+      ]
+    },
+    {
+      "label": "trousers",
+      "description": "",
+      "alt": "trousers",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👖"
+        }
+      ]
+    },
+    {
+      "label": "shorts",
+      "description": "",
+      "alt": "shorts",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🩳"
+        }
+      ]
+    },
+    {
+      "label": "dress",
+      "description": "",
+      "alt": "dress",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👗"
+        }
+      ]
+    },
+    {
+      "label": "jacket",
+      "description": "",
+      "alt": "jacket",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🧥"
+        }
+      ]
+    },
+    {
+      "label": "shoes",
+      "description": "",
+      "alt": "shoes",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👞"
+        }
+      ]
+    },
+    {
+      "label": "trainers",
+      "description": "",
+      "alt": "trainers",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👟"
+        }
+      ]
+    },
+    {
+      "label": "sandals",
+      "description": "",
+      "alt": "sandals",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👡"
+        }
+      ]
+    },
+    {
+      "label": "slippers",
+      "description": "",
+      "alt": "slippers",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🩴"
+        }
+      ]
+    },
+    {
+      "label": "boots",
+      "description": "",
+      "alt": "boots",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "👢"
+        }
+      ]
+    },
+    {
+      "label": "socks",
+      "description": "",
+      "alt": "socks",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🧦"
+        }
+      ]
+    },
+    {
+      "label": "hat",
+      "description": "",
+      "alt": "hat",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🎩"
+        }
+      ]
+    },
+    {
+      "label": "cap",
+      "description": "",
+      "alt": "cap",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🧢"
+        }
+      ]
+    },
+    {
+      "label": "scarf",
+      "description": "",
+      "alt": "scarf",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🧣"
+        }
+      ]
+    },
+    {
+      "label": "gloves",
+      "description": "",
+      "alt": "gloves",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🧤"
+        }
+      ]
+    }
+  ]
 }
