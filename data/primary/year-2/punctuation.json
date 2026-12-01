@@ -7,10 +7,73 @@
   "definition": "Write sentences with correct capital letters and punctuation.",
   "rules": [
     "Start sentences and proper names with capital letters.",
-    "Use full stops for statements and question marks for direct questions."
+    "Use full stops for statements and question marks for direct questions.",
+    "Begin every sentence with a capital letter.",
+    "Capitalise names of people, places, countries and days.",
+    "Always write the pronoun I with a capital letter.",
+    "End a statement or ordinary instruction with a full stop.",
+    "End a direct question with a question mark.",
+    "Use an exclamation mark for strong feeling or excitement.",
+    "Use commas to separate items in a simple list.",
+    "Use apostrophes in familiar contractions: don't, can't, isn't.",
+    "Read each sentence aloud and check its beginning and ending."
   ],
-  "grammar": [],
-  "vocabulary": [],
+  "grammar": [
+    {
+      "expression": "I live in Malaysia.",
+      "description": "Capitals for I and a country"
+    },
+    {
+      "expression": "Where is my bag?",
+      "description": "Question mark"
+    },
+    {
+      "expression": "What a lovely day!",
+      "description": "Exclamation mark"
+    },
+    {
+      "expression": "I have apples, pears and grapes.",
+      "description": "Commas in a list"
+    },
+    {
+      "expression": "I can't swim.",
+      "description": "Apostrophe replaces missing letters"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "capital letter",
+      "description": "upper-case letter"
+    },
+    {
+      "expression": "full stop",
+      "description": "mark ending a statement"
+    },
+    {
+      "expression": "question mark",
+      "description": "mark ending a question"
+    },
+    {
+      "expression": "exclamation mark",
+      "description": "mark showing strong feeling"
+    },
+    {
+      "expression": "comma",
+      "description": "mark separating items or short parts"
+    },
+    {
+      "expression": "apostrophe",
+      "description": "mark showing omitted letters or possession"
+    },
+    {
+      "expression": "proper name",
+      "description": "specific name of a person or place"
+    },
+    {
+      "expression": "contraction",
+      "description": "shortened combination of words"
+    }
+  ],
   "examples": [
     {
       "question": "Correct: i play on monday.",
@@ -25,6 +88,62 @@
         "A direct question ends with a question mark."
       ],
       "answer": "Where is my scarf?"
+    },
+    {
+      "question": "Correct: i like music.",
+      "answer": "I like music.",
+      "steps": [
+        "Capitalise I."
+      ]
+    },
+    {
+      "question": "Correct: ben lives in malaysia.",
+      "answer": "Ben lives in Malaysia.",
+      "steps": [
+        "Capitalise names and places."
+      ]
+    },
+    {
+      "question": "Add punctuation: Where are my shoes",
+      "answer": "Where are my shoes?",
+      "steps": [
+        "A direct question ends with a question mark."
+      ]
+    },
+    {
+      "question": "Add punctuation: We play chess",
+      "answer": "We play chess.",
+      "steps": [
+        "A statement ends with a full stop."
+      ]
+    },
+    {
+      "question": "Show excitement: Hooray",
+      "answer": "Hooray!",
+      "steps": [
+        "Use an exclamation mark."
+      ]
+    },
+    {
+      "question": "Add commas: I have a pen a ruler and a book.",
+      "answer": "I have a pen, a ruler and a book.",
+      "steps": [
+        "Separate list items."
+      ]
+    },
+    {
+      "question": "Write do not as a contraction.",
+      "answer": "don't",
+      "steps": [
+        "Apostrophe replaces missing letters."
+      ]
+    },
+    {
+      "question": "Correct: we visit on tuesday",
+      "answer": "We visit on Tuesday.",
+      "steps": [
+        "Capitalise first word and day, then add a full stop."
+      ]
     }
   ],
   "exercises": [
@@ -75,8 +194,81 @@
       "answer": "She reads on Friday.",
       "solution": "Capitalise the first word and the day name.",
       "caseSensitive": true
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "caseSensitive": true,
+      "question": "Correct: i read books.",
+      "answer": "I read books.",
+      "solution": "Capitalise I."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "caseSensitive": true,
+      "question": "Correct: mei likes art.",
+      "answer": "Mei likes art.",
+      "solution": "Capitalise a person's name."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "caseSensitive": true,
+      "question": "Correct: we live in malaysia.",
+      "answer": "We live in Malaysia.",
+      "solution": "Capitalise first word and country."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Add the correct ending: Can you swim",
+      "answer": "Can you swim?",
+      "solution": "Use a question mark."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Add the correct ending: I have a pencil",
+      "answer": "I have a pencil.",
+      "solution": "Use a full stop."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Add an exclamation mark: Well done",
+      "answer": "Well done!",
+      "solution": "Use an exclamation mark."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Write cannot as a contraction.",
+      "answer": "can't",
+      "solution": "Use an apostrophe."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Write is not as a contraction.",
+      "answer": "isn't",
+      "solution": "Use an apostrophe."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Add a comma: I have apples oranges and pears.",
+      "answer": "I have apples, oranges and pears.",
+      "solution": "Separate list items."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a question using correct punctuation.",
+      "answer": "Where is my book?",
+      "solution": "Use a capital letter and question mark."
     }
   ],
-  "summary": "Write sentences with correct capital letters and punctuation. Start sentences and proper names with capital letters.",
+  "summary": "Begin every sentence with a capital letter. Capitalise names of people, places, countries and days. Always write the pronoun I with a capital letter.",
   "relatedTopics": []
 }
