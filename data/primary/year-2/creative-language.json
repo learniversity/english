@@ -7,10 +7,71 @@
   "definition": "Enjoy rhythm and respond to characters, actions and settings in short texts.",
   "rules": [
     "Say rhyming lines aloud and listen to their rhythm.",
-    "Name characters and settings, and create short original lines with a partner."
+    "Name characters and settings, and create short original lines with a partner.",
+    "Rhyming words share a similar ending sound: light and night.",
+    "Rhyming depends on sound, not only spelling: blue and shoe rhyme.",
+    "A chant uses repeated words and a steady rhythm.",
+    "Read rhymes aloud and clap or tap the beat.",
+    "Use descriptive words to make a story interesting.",
+    "A story has characters, a setting and events.",
+    "Change a character or ending to create a new version.",
+    "Use imagination to write original lines, and respect different creative answers."
   ],
   "grammar": [],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "rhyme",
+      "description": "words with matching ending sounds"
+    },
+    {
+      "expression": "rhythm",
+      "description": "pattern of beats"
+    },
+    {
+      "expression": "chant",
+      "description": "words spoken with a repeated rhythm"
+    },
+    {
+      "expression": "verse",
+      "description": "group of lines in a poem"
+    },
+    {
+      "expression": "line",
+      "description": "row of words in a poem"
+    },
+    {
+      "expression": "repeat",
+      "description": "say something again"
+    },
+    {
+      "expression": "beat",
+      "description": "regular pulse in music or speech"
+    },
+    {
+      "expression": "character",
+      "description": "person or animal in a story"
+    },
+    {
+      "expression": "setting",
+      "description": "place and time of a story"
+    },
+    {
+      "expression": "imagine",
+      "description": "form a picture or idea in your mind"
+    },
+    {
+      "expression": "describe",
+      "description": "tell what something is like"
+    },
+    {
+      "expression": "ending",
+      "description": "last part of a story"
+    },
+    {
+      "expression": "title",
+      "description": "name of a poem or story"
+    }
+  ],
   "examples": [
     {
       "question": "Complete the rhyme: I see a bright light, shining in the ___. (night or day)",
@@ -25,6 +86,62 @@
         "Boat and coat share the same final sound."
       ],
       "answer": "coat"
+    },
+    {
+      "question": "Which rhymes with blue: shoe or cat?",
+      "answer": "shoe",
+      "steps": [
+        "Blue and shoe share the ending sound."
+      ]
+    },
+    {
+      "question": "Which rhymes with rain: train or tree?",
+      "answer": "train",
+      "steps": [
+        "Rain and train share the ending sound."
+      ]
+    },
+    {
+      "question": "Complete: A little bee, flies by a ___. (tree or dog)",
+      "answer": "tree",
+      "steps": [
+        "Bee and tree rhyme."
+      ]
+    },
+    {
+      "question": "Read and tap: Clap, clap, turn around. Tap, tap, touch the ground. Which words rhyme?",
+      "answer": "around and ground",
+      "steps": [
+        "They share the ending sound."
+      ]
+    },
+    {
+      "question": "Read: A tiny mouse hides in a red box. Who is the character?",
+      "answer": "a mouse",
+      "steps": [
+        "The mouse is the character."
+      ]
+    },
+    {
+      "question": "Read: A dragon sleeps beside a lake. Where is the setting?",
+      "answer": "beside a lake",
+      "steps": [
+        "The place is beside the lake."
+      ]
+    },
+    {
+      "question": "Create a different ending: The little bird cannot find its nest.",
+      "answer": "A friend shows the bird its nest.",
+      "steps": [
+        "Give an original solution."
+      ]
+    },
+    {
+      "question": "Write two rhyming lines about rain.",
+      "answer": "Rain falls on the lane. I watch it through the windowpane.",
+      "steps": [
+        "Lane and windowpane rhyme."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +186,85 @@
       "question": "Which rhymes with play: day or dog?",
       "answer": "day",
       "solution": "Play and day share the long a ending sound."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which rhymes with light: night or leaf?",
+      "answer": "night",
+      "solution": "Light and night rhyme."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which rhymes with star: car or sun?",
+      "answer": "car",
+      "solution": "Star and car rhyme."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which rhymes with boat: goat or bed?",
+      "answer": "goat",
+      "solution": "Boat and goat rhyme."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which rhymes with cake: lake or cup?",
+      "answer": "lake",
+      "solution": "Cake and lake rhyme."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which rhymes with shoe: blue or cat?",
+      "answer": "blue",
+      "solution": "They share an ending sound."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: I see a bee beside a ___. (tree or fish)",
+      "answer": "tree",
+      "solution": "Bee and tree rhyme."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Read: A fox walks through the forest. Who is the character?",
+      "answer": "fox",
+      "solution": "The fox is the character."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Read: A fox walks through the forest. Where is the setting?",
+      "answer": "forest",
+      "solution": "The forest is the place."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write an original two-line rhyme.",
+      "answer": "I see a bright star. It shines from afar.",
+      "solution": "Use matching ending sounds."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a new ending: A child finds a lost puppy.",
+      "answer": "The child asks an adult to help find its owner.",
+      "solution": "Create a safe and kind ending."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Describe an imaginary animal in one sentence.",
+      "answer": "The tiny blue dragon has silver wings.",
+      "solution": "Use descriptive words."
     }
   ],
-  "summary": "Enjoy rhythm and respond to characters, actions and settings in short texts. Say rhyming lines aloud and listen to their rhythm.",
+  "summary": "Rhyming words share a similar ending sound: light and night. Rhyming depends on sound, not only spelling: blue and shoe rhyme. A chant uses repeated words and a steady rhythm.",
   "relatedTopics": []
 }
