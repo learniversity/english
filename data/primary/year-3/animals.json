@@ -1,0 +1,401 @@
+{
+  "id": "primary-3-animals",
+  "title": "Animals and Their Habitats",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Describe animals, their homes, body parts and behaviour.",
+  "definition": "Describe animals, their homes, body parts and behaviour.",
+  "rules": [
+    "Use lives in for a habitat and eats for food.",
+    "Use has got for body features and can for abilities.",
+    "Use plural nouns when describing animals in general.",
+    "Herbivores eat plants, carnivores eat animals, and omnivores eat both.",
+    "Use because to explain how a feature helps an animal."
+  ],
+  "grammar": [
+    {
+      "expression": "A tiger can live in a forest.",
+      "description": "Use lives in or can live in to name a habitat."
+    },
+    {
+      "expression": "A bird has got feathers.",
+      "description": "Use has got with a singular subject."
+    },
+    {
+      "expression": "gills",
+      "description": "Many fish absorb oxygen through their gills."
+    },
+    {
+      "expression": "A camel can survive in dry places.",
+      "description": "Use can to express an ability."
+    },
+    {
+      "expression": "An animal that mainly eats plants.",
+      "description": "Herbivores feed on plant material."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "tiger",
+      "description": "large striped wild cat"
+    },
+    {
+      "expression": "elephant",
+      "description": "large mammal with a trunk"
+    },
+    {
+      "expression": "orangutan",
+      "description": "ape with long arms"
+    },
+    {
+      "expression": "tapir",
+      "description": "mammal with a short flexible snout"
+    },
+    {
+      "expression": "hornbill",
+      "description": "bird with a large bill"
+    },
+    {
+      "expression": "deer",
+      "description": "hoofed mammal"
+    },
+    {
+      "expression": "monkey",
+      "description": "primate that often climbs"
+    },
+    {
+      "expression": "otter",
+      "description": "mammal that swims well"
+    },
+    {
+      "expression": "crocodile",
+      "description": "large reptile with strong jaws"
+    },
+    {
+      "expression": "turtle",
+      "description": "reptile with a shell"
+    },
+    {
+      "expression": "frog",
+      "description": "amphibian that jumps"
+    },
+    {
+      "expression": "shark",
+      "description": "fish with a skeleton made of cartilage"
+    },
+    {
+      "expression": "dolphin",
+      "description": "marine mammal"
+    },
+    {
+      "expression": "whale",
+      "description": "large marine mammal"
+    },
+    {
+      "expression": "octopus",
+      "description": "sea animal with eight arms"
+    },
+    {
+      "expression": "crab",
+      "description": "animal with a hard outer covering and claws"
+    },
+    {
+      "expression": "butterfly",
+      "description": "insect with broad wings"
+    },
+    {
+      "expression": "bee",
+      "description": "insect that often collects nectar"
+    },
+    {
+      "expression": "owl",
+      "description": "bird often active at night"
+    },
+    {
+      "expression": "bat",
+      "description": "mammal that can fly"
+    },
+    {
+      "expression": "camel",
+      "description": "mammal adapted to dry places"
+    },
+    {
+      "expression": "penguin",
+      "description": "flightless swimming bird"
+    },
+    {
+      "expression": "polar bear",
+      "description": "bear found in the Arctic"
+    },
+    {
+      "expression": "habitat",
+      "description": "natural home of a living thing"
+    },
+    {
+      "expression": "rainforest",
+      "description": "forest with high rainfall"
+    },
+    {
+      "expression": "grassland",
+      "description": "area covered mainly in grass"
+    },
+    {
+      "expression": "desert",
+      "description": "very dry region"
+    },
+    {
+      "expression": "wetland",
+      "description": "land covered or soaked with water"
+    },
+    {
+      "expression": "coral reef",
+      "description": "marine habitat formed by corals"
+    },
+    {
+      "expression": "burrow",
+      "description": "hole used as a shelter"
+    },
+    {
+      "expression": "nest",
+      "description": "shelter built for eggs or young"
+    },
+    {
+      "expression": "fur",
+      "description": "hair covering an animal"
+    },
+    {
+      "expression": "feathers",
+      "description": "covering of a bird"
+    },
+    {
+      "expression": "scales",
+      "description": "small protective plates"
+    },
+    {
+      "expression": "claws",
+      "description": "sharp curved nails"
+    },
+    {
+      "expression": "gills",
+      "description": "organs used by many aquatic animals to breathe"
+    },
+    {
+      "expression": "herbivore",
+      "description": "animal that mainly eats plants"
+    },
+    {
+      "expression": "carnivore",
+      "description": "animal that mainly eats other animals"
+    },
+    {
+      "expression": "omnivore",
+      "description": "animal that eats plants and animals"
+    },
+    {
+      "expression": "nocturnal",
+      "description": "active mainly at night"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Where does a tiger live?",
+      "steps": [
+        "Use lives in or can live in to name a habitat."
+      ],
+      "answer": "A tiger can live in a forest."
+    },
+    {
+      "question": "Complete: A bird ___ got feathers.",
+      "steps": [
+        "Use has got with a singular subject."
+      ],
+      "answer": "has"
+    },
+    {
+      "question": "What helps a fish breathe underwater?",
+      "steps": [
+        "Many fish absorb oxygen through their gills."
+      ],
+      "answer": "gills"
+    },
+    {
+      "question": "Describe a camel.",
+      "steps": [
+        "Use can to express an ability."
+      ],
+      "answer": "A camel can survive in dry places."
+    },
+    {
+      "question": "What is a herbivore?",
+      "steps": [
+        "Herbivores feed on plant material."
+      ],
+      "answer": "An animal that mainly eats plants."
+    },
+    {
+      "question": "Read: An owl hunts at night. When is it active?",
+      "steps": [
+        "Find the time phrase in the sentence."
+      ],
+      "answer": "at night"
+    },
+    {
+      "question": "What does nocturnal mean?",
+      "steps": [
+        "Nocturnal animals are mainly active at night."
+      ],
+      "answer": "active mainly at night"
+    },
+    {
+      "question": "Which habitat is very dry?",
+      "steps": [
+        "Deserts receive little rainfall."
+      ],
+      "answer": "desert"
+    },
+    {
+      "question": "What covers a bird's body?",
+      "steps": [
+        "Birds have feathers."
+      ],
+      "answer": "feathers"
+    },
+    {
+      "question": "What is a young animal's shelter built by a bird called?",
+      "steps": [
+        "Birds build nests for eggs or young."
+      ],
+      "answer": "nest"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Where does a tiger live?",
+      "answer": "A tiger can live in a forest.",
+      "solution": "Use lives in or can live in to name a habitat."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: A bird ___ got feathers.",
+      "answer": "has",
+      "solution": "Use has got with a singular subject."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What helps a fish breathe underwater?",
+      "answer": "gills",
+      "solution": "Many fish absorb oxygen through their gills."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Describe a camel.",
+      "answer": "A camel can survive in dry places.",
+      "solution": "Use can to express an ability."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What is a herbivore?",
+      "answer": "An animal that mainly eats plants.",
+      "solution": "Herbivores feed on plant material."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Read: An owl hunts at night. When is it active?",
+      "answer": "at night",
+      "solution": "Find the time phrase in the sentence."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What does nocturnal mean?",
+      "answer": "active mainly at night",
+      "solution": "Nocturnal animals are mainly active at night."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which habitat is very dry?",
+      "answer": "desert",
+      "solution": "Deserts receive little rainfall."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What covers a bird's body?",
+      "answer": "feathers",
+      "solution": "Birds have feathers."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What is a young animal's shelter built by a bird called?",
+      "answer": "nest",
+      "solution": "Birds build nests for eggs or young."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which animal has a trunk?",
+      "answer": "elephant",
+      "solution": "An elephant has a long trunk."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What does an omnivore eat?",
+      "answer": "plants and animals",
+      "solution": "Omnivores eat both."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Frogs ___ jump. (can or has)",
+      "answer": "can",
+      "solution": "Can expresses ability."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: A turtle has got a ___.",
+      "answer": "shell",
+      "solution": "A shell protects a turtle's body."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Name a marine mammal from the lesson that has a blowhole and is often very large.",
+      "answer": "whale",
+      "solution": "Whales are marine mammals."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which word means a natural home?",
+      "answer": "habitat",
+      "solution": "A habitat is the natural home of an organism."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Describe an animal and its habitat.",
+      "answer": "An otter lives near water. It can swim well.",
+      "solution": "Name an animal, its habitat and an ability."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Compare two animal features.",
+      "answer": "A bird has feathers, but a fish has scales.",
+      "solution": "Use contrasting features."
+    }
+  ],
+  "summary": "Use lives in for a habitat and eats for food. Use has got for body features and can for abilities. Use plural nouns when describing animals in general.",
+  "relatedTopics": []
+}

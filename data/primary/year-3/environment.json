@@ -1,0 +1,397 @@
+{
+  "id": "primary-3-environment",
+  "title": "Nature and the Environment",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Describe natural places and explain simple ways to care for the environment.",
+  "definition": "Describe natural places and explain simple ways to care for the environment.",
+  "rules": [
+    "Use there is for one thing and there are for more than one.",
+    "Use should and should not to give advice.",
+    "Use adjectives before nouns: a clean river.",
+    "Use because to explain why an action matters.",
+    "Use the imperative for instructions: Turn off the tap."
+  ],
+  "grammar": [
+    {
+      "expression": "There is a river near the village.",
+      "description": "A river is singular."
+    },
+    {
+      "expression": "We should save water.",
+      "description": "Saving water reduces waste."
+    },
+    {
+      "expression": "Rubbish left in public places.",
+      "description": "Litter is waste left where it does not belong."
+    },
+    {
+      "expression": "We should put rubbish in a bin.",
+      "description": "Use should followed by the base verb."
+    },
+    {
+      "expression": "To reduce waste.",
+      "description": "A reusable bottle can be used again."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "mountain",
+      "description": "high natural landform"
+    },
+    {
+      "expression": "hill",
+      "description": "raised area of land"
+    },
+    {
+      "expression": "valley",
+      "description": "low land between hills"
+    },
+    {
+      "expression": "river",
+      "description": "flowing natural waterway"
+    },
+    {
+      "expression": "stream",
+      "description": "small flowing waterway"
+    },
+    {
+      "expression": "lake",
+      "description": "body of water surrounded by land"
+    },
+    {
+      "expression": "waterfall",
+      "description": "water falling from a height"
+    },
+    {
+      "expression": "coast",
+      "description": "land beside the sea"
+    },
+    {
+      "expression": "island",
+      "description": "land surrounded by water"
+    },
+    {
+      "expression": "forest",
+      "description": "large area of trees"
+    },
+    {
+      "expression": "rainforest",
+      "description": "forest with high rainfall"
+    },
+    {
+      "expression": "meadow",
+      "description": "grassy open area"
+    },
+    {
+      "expression": "soil",
+      "description": "earth in which plants grow"
+    },
+    {
+      "expression": "rock",
+      "description": "solid natural mineral material"
+    },
+    {
+      "expression": "sand",
+      "description": "tiny grains of rock"
+    },
+    {
+      "expression": "cloud",
+      "description": "visible droplets or ice in the sky"
+    },
+    {
+      "expression": "rain",
+      "description": "water falling from clouds"
+    },
+    {
+      "expression": "thunder",
+      "description": "sound caused by lightning"
+    },
+    {
+      "expression": "lightning",
+      "description": "electrical flash in the sky"
+    },
+    {
+      "expression": "breeze",
+      "description": "gentle wind"
+    },
+    {
+      "expression": "storm",
+      "description": "period of severe weather"
+    },
+    {
+      "expression": "flood",
+      "description": "water covering normally dry land"
+    },
+    {
+      "expression": "drought",
+      "description": "long period with too little rain"
+    },
+    {
+      "expression": "pollution",
+      "description": "harmful substances in the environment"
+    },
+    {
+      "expression": "litter",
+      "description": "rubbish left in public places"
+    },
+    {
+      "expression": "plastic",
+      "description": "material used in many products"
+    },
+    {
+      "expression": "recycle",
+      "description": "process used materials into new materials"
+    },
+    {
+      "expression": "reuse",
+      "description": "use something again"
+    },
+    {
+      "expression": "reduce",
+      "description": "use less"
+    },
+    {
+      "expression": "protect",
+      "description": "keep safe"
+    },
+    {
+      "expression": "conserve",
+      "description": "avoid wasting resources"
+    },
+    {
+      "expression": "wildlife",
+      "description": "wild animals and plants"
+    },
+    {
+      "expression": "seedling",
+      "description": "young plant"
+    },
+    {
+      "expression": "shade",
+      "description": "area protected from direct sunlight"
+    },
+    {
+      "expression": "clean",
+      "description": "free from dirt"
+    },
+    {
+      "expression": "dirty",
+      "description": "covered with dirt"
+    },
+    {
+      "expression": "fresh",
+      "description": "clean or recently produced"
+    },
+    {
+      "expression": "environment",
+      "description": "natural and built surroundings"
+    },
+    {
+      "expression": "reusable",
+      "description": "able to be used again"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: There ___ a river near the village.",
+      "steps": [
+        "A river is singular."
+      ],
+      "answer": "is"
+    },
+    {
+      "question": "Complete: We should ___ water. (save or waste)",
+      "steps": [
+        "Saving water reduces waste."
+      ],
+      "answer": "save"
+    },
+    {
+      "question": "What is litter?",
+      "steps": [
+        "Litter is waste left where it does not belong."
+      ],
+      "answer": "Rubbish left in public places."
+    },
+    {
+      "question": "Give advice about rubbish.",
+      "steps": [
+        "Use should followed by the base verb."
+      ],
+      "answer": "We should put rubbish in a bin."
+    },
+    {
+      "question": "Read: Mei brings a reusable bottle. Why?",
+      "steps": [
+        "A reusable bottle can be used again."
+      ],
+      "answer": "To reduce waste."
+    },
+    {
+      "question": "Describe a landscape.",
+      "steps": [
+        "Use there are with plural hills."
+      ],
+      "answer": "There are green hills beside the lake."
+    },
+    {
+      "question": "What is a small flowing waterway?",
+      "steps": [
+        "A stream is a small waterway."
+      ],
+      "answer": "stream"
+    },
+    {
+      "question": "What surrounds an island?",
+      "steps": [
+        "An island is surrounded by water."
+      ],
+      "answer": "water"
+    },
+    {
+      "question": "What is a long period with too little rain?",
+      "steps": [
+        "Drought means prolonged lack of rain."
+      ],
+      "answer": "drought"
+    },
+    {
+      "question": "What is the sound caused by lightning?",
+      "steps": [
+        "Thunder is the sound."
+      ],
+      "answer": "thunder"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: There ___ a river near the village.",
+      "answer": "is",
+      "solution": "A river is singular."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: We should ___ water. (save or waste)",
+      "answer": "save",
+      "solution": "Saving water reduces waste."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is litter?",
+      "answer": "Rubbish left in public places.",
+      "solution": "Litter is waste left where it does not belong."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Give advice about rubbish.",
+      "answer": "We should put rubbish in a bin.",
+      "solution": "Use should followed by the base verb."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Read: Mei brings a reusable bottle. Why?",
+      "answer": "To reduce waste.",
+      "solution": "A reusable bottle can be used again."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Describe a landscape.",
+      "answer": "There are green hills beside the lake.",
+      "solution": "Use there are with plural hills."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is a small flowing waterway?",
+      "answer": "stream",
+      "solution": "A stream is a small waterway."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What surrounds an island?",
+      "answer": "water",
+      "solution": "An island is surrounded by water."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is a long period with too little rain?",
+      "answer": "drought",
+      "solution": "Drought means prolonged lack of rain."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What is the sound caused by lightning?",
+      "answer": "thunder",
+      "solution": "Thunder is the sound."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: There ___ two hills. (is or are)",
+      "answer": "are",
+      "solution": "Hills is plural."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: We should ___ bottles again. (reuse or litter)",
+      "answer": "reuse",
+      "solution": "Reuse means use again."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What is a young plant called?",
+      "answer": "seedling",
+      "solution": "A seedling is a young plant."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What is a gentle wind?",
+      "answer": "breeze",
+      "solution": "A breeze is a gentle wind."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: Turn ___ the tap. (off or into)",
+      "answer": "off",
+      "solution": "Turn off means stop the water flow."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What means to use less?",
+      "answer": "reduce",
+      "solution": "Reduce means decrease the amount used."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two ways to protect nature.",
+      "answer": "We should save water. We should recycle paper.",
+      "solution": "Use should plus a base verb."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Describe a natural place.",
+      "answer": "There is a waterfall between the green hills.",
+      "solution": "Use a place word and descriptive detail."
+    }
+  ],
+  "summary": "Use there is for one thing and there are for more than one. Use should and should not to give advice. Use adjectives before nouns: a clean river.",
+  "relatedTopics": []
+}

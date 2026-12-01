@@ -783,6 +783,48 @@
       "title": "Shopping, Quantities and Polite Requests",
       "path": "data/primary/year-3/shopping.json",
       "category": "Speaking"
+    },
+    {
+      "id": "primary-3-animals",
+      "level": "primary-3",
+      "title": "Animals and Their Habitats",
+      "path": "data/primary/year-3/animals.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-environment",
+      "level": "primary-3",
+      "title": "Nature and the Environment",
+      "path": "data/primary/year-3/environment.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-countries",
+      "level": "primary-3",
+      "title": "Countries and Nationalities",
+      "path": "data/primary/year-3/countries.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-past-regular",
+      "level": "primary-3",
+      "title": "Regular Past-Tense Verbs",
+      "path": "data/primary/year-3/past-regular.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-3-past-irregular",
+      "level": "primary-3",
+      "title": "Irregular Past-Tense Verbs",
+      "path": "data/primary/year-3/past-irregular.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-3-past-experiences",
+      "level": "primary-3",
+      "title": "Talking About Past Experiences",
+      "path": "data/primary/year-3/past-experiences.json",
+      "category": "Speaking"
     }
   ]
 }

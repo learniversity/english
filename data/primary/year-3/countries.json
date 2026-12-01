@@ -1,0 +1,409 @@
+{
+  "id": "primary-3-countries",
+  "title": "Countries and Nationalities",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Talk about countries, nationalities and languages respectfully.",
+  "definition": "Talk about countries, nationalities and languages respectfully.",
+  "rules": [
+    "Capitalise country names, nationalities and languages.",
+    "Use from before a country: I am from Malaysia.",
+    "Use am, is or are before a nationality.",
+    "Use speak or speaks to describe languages.",
+    "People can speak more than one language; nationality does not determine language."
+  ],
+  "grammar": [
+    {
+      "expression": "I am from Malaysia. I am Malaysian.",
+      "description": "Use the nationality adjective."
+    },
+    {
+      "expression": "She speaks English.",
+      "description": "Capitalise the first word and language name."
+    },
+    {
+      "expression": "Japan",
+      "description": "Japanese is the nationality associated with Japan."
+    },
+    {
+      "expression": "He speaks Malay.",
+      "description": "Use speaks with he."
+    },
+    {
+      "expression": "Where are you from?",
+      "description": "Use a where question with are."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "Malaysia",
+      "description": "country in Southeast Asia"
+    },
+    {
+      "expression": "Malaysian",
+      "description": "nationality of Malaysia"
+    },
+    {
+      "expression": "Singapore",
+      "description": "country in Southeast Asia"
+    },
+    {
+      "expression": "Singaporean",
+      "description": "nationality of Singapore"
+    },
+    {
+      "expression": "Indonesia",
+      "description": "country in Southeast Asia"
+    },
+    {
+      "expression": "Indonesian",
+      "description": "nationality of Indonesia"
+    },
+    {
+      "expression": "Thailand",
+      "description": "country in Southeast Asia"
+    },
+    {
+      "expression": "Thai",
+      "description": "nationality or language associated with Thailand"
+    },
+    {
+      "expression": "Vietnam",
+      "description": "country in Southeast Asia"
+    },
+    {
+      "expression": "Vietnamese",
+      "description": "nationality or language associated with Vietnam"
+    },
+    {
+      "expression": "Philippines",
+      "description": "country in Southeast Asia"
+    },
+    {
+      "expression": "Filipino",
+      "description": "nationality or a language of the Philippines"
+    },
+    {
+      "expression": "Brunei",
+      "description": "country on Borneo"
+    },
+    {
+      "expression": "Bruneian",
+      "description": "nationality of Brunei"
+    },
+    {
+      "expression": "Japan",
+      "description": "country in East Asia"
+    },
+    {
+      "expression": "Japanese",
+      "description": "nationality or language associated with Japan"
+    },
+    {
+      "expression": "China",
+      "description": "country in East Asia"
+    },
+    {
+      "expression": "Chinese",
+      "description": "nationality or group of languages associated with China"
+    },
+    {
+      "expression": "India",
+      "description": "country in South Asia"
+    },
+    {
+      "expression": "Indian",
+      "description": "nationality of India"
+    },
+    {
+      "expression": "South Korea",
+      "description": "country in East Asia"
+    },
+    {
+      "expression": "South Korean",
+      "description": "nationality of South Korea"
+    },
+    {
+      "expression": "Australia",
+      "description": "country in Oceania"
+    },
+    {
+      "expression": "Australian",
+      "description": "nationality of Australia"
+    },
+    {
+      "expression": "New Zealand",
+      "description": "country in Oceania"
+    },
+    {
+      "expression": "New Zealander",
+      "description": "person from New Zealand"
+    },
+    {
+      "expression": "Canada",
+      "description": "country in North America"
+    },
+    {
+      "expression": "Canadian",
+      "description": "nationality of Canada"
+    },
+    {
+      "expression": "France",
+      "description": "country in Europe"
+    },
+    {
+      "expression": "French",
+      "description": "nationality or language associated with France"
+    },
+    {
+      "expression": "Egypt",
+      "description": "country in northeastern Africa"
+    },
+    {
+      "expression": "Egyptian",
+      "description": "nationality of Egypt"
+    },
+    {
+      "expression": "Brazil",
+      "description": "country in South America"
+    },
+    {
+      "expression": "Brazilian",
+      "description": "nationality of Brazil"
+    },
+    {
+      "expression": "Malay",
+      "description": "language spoken in Malaysia and elsewhere"
+    },
+    {
+      "expression": "English",
+      "description": "language spoken in many countries"
+    },
+    {
+      "expression": "Tamil",
+      "description": "language spoken in several countries"
+    },
+    {
+      "expression": "Mandarin",
+      "description": "a Chinese language"
+    },
+    {
+      "expression": "country",
+      "description": "nation or state"
+    },
+    {
+      "expression": "nationality",
+      "description": "membership of a nation"
+    },
+    {
+      "expression": "language",
+      "description": "system of communication"
+    },
+    {
+      "expression": "capital city",
+      "description": "city serving as a seat of government"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: I am from Malaysia. I am ___.",
+      "steps": [
+        "Use the nationality adjective."
+      ],
+      "answer": "Malaysian"
+    },
+    {
+      "question": "Correct: she speaks english.",
+      "steps": [
+        "Capitalise the first word and language name."
+      ],
+      "answer": "She speaks English."
+    },
+    {
+      "question": "Where is a Japanese person from?",
+      "steps": [
+        "Japanese is the nationality associated with Japan."
+      ],
+      "answer": "Japan"
+    },
+    {
+      "question": "Complete: He ___ Malay. (speak or speaks)",
+      "steps": [
+        "Use speaks with he."
+      ],
+      "answer": "speaks"
+    },
+    {
+      "question": "Ask someone about their country.",
+      "steps": [
+        "Use a where question with are."
+      ],
+      "answer": "Where are you from?"
+    },
+    {
+      "question": "Read: Ravi is Malaysian and speaks Tamil and English. How many languages are named?",
+      "steps": [
+        "Tamil and English are both named."
+      ],
+      "answer": "two"
+    },
+    {
+      "question": "Nationality of Canada?",
+      "steps": [
+        "Canadian is the nationality."
+      ],
+      "answer": "Canadian"
+    },
+    {
+      "question": "Nationality of Thailand?",
+      "steps": [
+        "Thai is the nationality."
+      ],
+      "answer": "Thai"
+    },
+    {
+      "question": "Complete: She is ___ France. (from or at)",
+      "steps": [
+        "Use from with a country of origin."
+      ],
+      "answer": "from"
+    },
+    {
+      "question": "Nationality of Indonesia?",
+      "steps": [
+        "Indonesian is the nationality."
+      ],
+      "answer": "Indonesian"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: I am from Malaysia. I am ___.",
+      "answer": "Malaysian",
+      "solution": "Use the nationality adjective."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Correct: she speaks english.",
+      "answer": "She speaks English.",
+      "solution": "Capitalise the first word and language name."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Where is a Japanese person from?",
+      "answer": "Japan",
+      "solution": "Japanese is the nationality associated with Japan."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: He ___ Malay. (speak or speaks)",
+      "answer": "speaks",
+      "solution": "Use speaks with he."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Ask someone about their country.",
+      "answer": "Where are you from?",
+      "solution": "Use a where question with are."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Read: Ravi is Malaysian and speaks Tamil and English. How many languages are named?",
+      "answer": "two",
+      "solution": "Tamil and English are both named."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Nationality of Canada?",
+      "answer": "Canadian",
+      "solution": "Canadian is the nationality."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Nationality of Thailand?",
+      "answer": "Thai",
+      "solution": "Thai is the nationality."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: She is ___ France. (from or at)",
+      "answer": "from",
+      "solution": "Use from with a country of origin."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Nationality of Indonesia?",
+      "answer": "Indonesian",
+      "solution": "Indonesian is the nationality."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Nationality of Brazil?",
+      "answer": "Brazilian",
+      "solution": "Brazilian is the nationality."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: They ___ Australian. (is or are)",
+      "answer": "are",
+      "solution": "Use are with they."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Nationality of Egypt?",
+      "answer": "Egyptian",
+      "solution": "Egyptian is the nationality."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which spelling is correct: japanese or Japanese?",
+      "answer": "Japanese",
+      "solution": "Nationalities and languages take capital letters."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Country associated with Vietnamese nationality?",
+      "answer": "Vietnam",
+      "solution": "Vietnamese is associated with Vietnam."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: I ___ from Brunei. (am or is)",
+      "answer": "am",
+      "solution": "Use am with I."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Introduce a fictional friend and their nationality.",
+      "answer": "This is Hana. She is from Japan. She is Japanese.",
+      "solution": "Use from and a nationality."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write about languages you speak or want to learn.",
+      "answer": "I speak Malay and I would like to learn Japanese.",
+      "solution": "Capitalise language names."
+    }
+  ],
+  "summary": "Capitalise country names, nationalities and languages. Use from before a country: I am from Malaysia. Use am, is or are before a nationality.",
+  "relatedTopics": []
+}

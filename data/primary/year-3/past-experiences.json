@@ -1,0 +1,378 @@
+{
+  "id": "primary-3-past-experiences",
+  "title": "Talking About Past Experiences",
+  "level": "primary-3",
+  "category": "Speaking",
+  "introduction": "Ask about finished events and recount experiences in a clear order.",
+  "definition": "Ask about finished events and recount experiences in a clear order.",
+  "rules": [
+    "Use the simple past for completed events.",
+    "Begin with when and where the event happened.",
+    "Use first, next, then and finally to order events.",
+    "Ask questions using did + subject + base verb.",
+    "Use was or were for past descriptions.",
+    "End a recount with a feeling or opinion."
+  ],
+  "grammar": [
+    {
+      "expression": "What did you do last weekend?",
+      "description": "Use did and the base verb do."
+    },
+    {
+      "expression": "First we packed our bags. Then we left home.",
+      "description": "Then links events in order."
+    },
+    {
+      "expression": "Melaka",
+      "description": "Find the place in the sentence."
+    },
+    {
+      "expression": "They missed the bus.",
+      "description": "The first clause gives the reason."
+    },
+    {
+      "expression": "I was excited.",
+      "description": "Use was with I."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "yesterday",
+      "description": "the day before today"
+    },
+    {
+      "expression": "last weekend",
+      "description": "the weekend before now"
+    },
+    {
+      "expression": "last month",
+      "description": "the month before now"
+    },
+    {
+      "expression": "this morning",
+      "description": "the morning of today"
+    },
+    {
+      "expression": "two days ago",
+      "description": "two days before now"
+    },
+    {
+      "expression": "first",
+      "description": "at the beginning"
+    },
+    {
+      "expression": "next",
+      "description": "after the first event"
+    },
+    {
+      "expression": "then",
+      "description": "after that"
+    },
+    {
+      "expression": "afterwards",
+      "description": "later"
+    },
+    {
+      "expression": "finally",
+      "description": "at the end"
+    },
+    {
+      "expression": "before",
+      "description": "earlier than"
+    },
+    {
+      "expression": "during",
+      "description": "within a period"
+    },
+    {
+      "expression": "trip",
+      "description": "journey to a place"
+    },
+    {
+      "expression": "visit",
+      "description": "time spent with someone or at a place"
+    },
+    {
+      "expression": "holiday",
+      "description": "time away from usual work or school"
+    },
+    {
+      "expression": "picnic",
+      "description": "meal eaten outdoors"
+    },
+    {
+      "expression": "outing",
+      "description": "short trip for enjoyment"
+    },
+    {
+      "expression": "celebration",
+      "description": "event marking a special occasion"
+    },
+    {
+      "expression": "experience",
+      "description": "something that happened to someone"
+    },
+    {
+      "expression": "memory",
+      "description": "something remembered"
+    },
+    {
+      "expression": "excited",
+      "description": "very pleased and eager"
+    },
+    {
+      "expression": "nervous",
+      "description": "worried or uneasy"
+    },
+    {
+      "expression": "surprised",
+      "description": "feeling something unexpected"
+    },
+    {
+      "expression": "proud",
+      "description": "pleased with an achievement"
+    },
+    {
+      "expression": "tired",
+      "description": "needing rest"
+    },
+    {
+      "expression": "delighted",
+      "description": "very pleased"
+    },
+    {
+      "expression": "disappointed",
+      "description": "sad because something did not happen as hoped"
+    },
+    {
+      "expression": "enjoyed",
+      "description": "liked doing something"
+    },
+    {
+      "expression": "travelled",
+      "description": "went from one place to another"
+    },
+    {
+      "expression": "explored",
+      "description": "looked around to learn about a place"
+    },
+    {
+      "expression": "returned",
+      "description": "came back"
+    },
+    {
+      "expression": "joined",
+      "description": "took part in"
+    },
+    {
+      "expression": "shared",
+      "description": "gave part to others"
+    },
+    {
+      "expression": "remembered",
+      "description": "recalled something"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Ask about a finished weekend.",
+      "steps": [
+        "Use did and the base verb do."
+      ],
+      "answer": "What did you do last weekend?"
+    },
+    {
+      "question": "Complete: First we packed our bags. ___ we left home. (Then or Yesterday)",
+      "steps": [
+        "Then links events in order."
+      ],
+      "answer": "Then"
+    },
+    {
+      "question": "Read: Amir visited Melaka on Saturday. Where did he go?",
+      "steps": [
+        "Find the place in the sentence."
+      ],
+      "answer": "Melaka"
+    },
+    {
+      "question": "Read: We missed the bus, so we walked. Why did they walk?",
+      "steps": [
+        "The first clause gives the reason."
+      ],
+      "answer": "They missed the bus."
+    },
+    {
+      "question": "Complete: I ___ (was or were) excited.",
+      "steps": [
+        "Use was with I."
+      ],
+      "answer": "was"
+    },
+    {
+      "question": "Tell someone how a trip ended.",
+      "steps": [
+        "End with a final event and feeling."
+      ],
+      "answer": "Finally, we returned home. I felt happy."
+    },
+    {
+      "question": "Which word marks the last event? (first or finally)",
+      "steps": [
+        "Finally marks the ending."
+      ],
+      "answer": "finally"
+    },
+    {
+      "question": "Complete: What ___ you do yesterday? (did or do)",
+      "steps": [
+        "Use did for a finished past event."
+      ],
+      "answer": "did"
+    },
+    {
+      "question": "Read: Sara joined a race and won. How might she feel? (proud or bored)",
+      "steps": [
+        "Proud describes pleasure at an achievement."
+      ],
+      "answer": "proud"
+    },
+    {
+      "question": "Complete: We ___ (visit or visited) the museum last week.",
+      "steps": [
+        "Last week signals past time."
+      ],
+      "answer": "visited"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Ask about a finished weekend.",
+      "answer": "What did you do last weekend?",
+      "solution": "Use did and the base verb do."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: First we packed our bags. ___ we left home. (Then or Yesterday)",
+      "answer": "Then",
+      "solution": "Then links events in order."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Read: Amir visited Melaka on Saturday. Where did he go?",
+      "answer": "Melaka",
+      "solution": "Find the place in the sentence."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Read: We missed the bus, so we walked. Why did they walk?",
+      "answer": "They missed the bus.",
+      "solution": "The first clause gives the reason."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: I ___ (was or were) excited.",
+      "answer": "was",
+      "solution": "Use was with I."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Tell someone how a trip ended.",
+      "answer": "Finally, we returned home. I felt happy.",
+      "solution": "End with a final event and feeling."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which word marks the last event? (first or finally)",
+      "answer": "finally",
+      "solution": "Finally marks the ending."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: What ___ you do yesterday? (did or do)",
+      "answer": "did",
+      "solution": "Use did for a finished past event."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Read: Sara joined a race and won. How might she feel? (proud or bored)",
+      "answer": "proud",
+      "solution": "Proud describes pleasure at an achievement."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: We ___ (visit or visited) the museum last week.",
+      "answer": "visited",
+      "solution": "Last week signals past time."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Read: Ben went to the zoo on Sunday. When did he go?",
+      "answer": "Sunday",
+      "solution": "Sunday is the time given."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: They ___ (was or were) tired.",
+      "answer": "were",
+      "solution": "Use were with they."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Did you ___ (enjoy or enjoyed) the trip?",
+      "answer": "enjoy",
+      "solution": "Use base form after did."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What word means a short trip for enjoyment?",
+      "answer": "outing",
+      "solution": "An outing is a short enjoyable trip."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: We ___ (return) home at six yesterday.",
+      "answer": "returned",
+      "solution": "Return is a regular verb."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which word means later: afterwards or before?",
+      "answer": "afterwards",
+      "solution": "Afterwards means later."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a short recount of a fictional outing.",
+      "answer": "Last Sunday we went to a park. First, we played football. Then we ate lunch. Finally, we went home. I felt happy.",
+      "solution": "Include time, place, sequence and feeling."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a short conversation about yesterday.",
+      "answer": "A: What did you do yesterday? B: I visited my cousin. A: Did you enjoy it? B: Yes, I did.",
+      "solution": "Use past questions and replies."
+    }
+  ],
+  "summary": "Use the simple past for completed events. Begin with when and where the event happened. Use first, next, then and finally to order events.",
+  "relatedTopics": []
+}

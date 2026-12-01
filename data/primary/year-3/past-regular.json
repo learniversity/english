@@ -1,0 +1,398 @@
+{
+  "id": "primary-3-past-regular",
+  "title": "Regular Past-Tense Verbs",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Use regular verbs to describe completed past actions.",
+  "definition": "Use regular verbs to describe completed past actions.",
+  "rules": [
+    "Add -ed to most regular verbs.",
+    "Add -d to verbs ending in e.",
+    "Change consonant + y to i before adding -ed.",
+    "Keep y after a vowel: play becomes played.",
+    "Double the final consonant in short stressed vowel-consonant patterns such as stop → stopped.",
+    "Use did not + base verb for negatives and did + subject + base verb for questions."
+  ],
+  "grammar": [
+    {
+      "expression": "Yesterday I walked home.",
+      "description": "Add -ed to walk."
+    },
+    {
+      "expression": "She studied last night.",
+      "description": "Change consonant + y to i and add -ed."
+    },
+    {
+      "expression": "The bus stopped here.",
+      "description": "Double p before adding -ed."
+    },
+    {
+      "expression": "He did not play.",
+      "description": "Use the base verb after did not."
+    },
+    {
+      "expression": "Did you visit Grandma?",
+      "description": "Use the base verb after did."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "walk",
+      "description": "walked"
+    },
+    {
+      "expression": "play",
+      "description": "played"
+    },
+    {
+      "expression": "visit",
+      "description": "visited"
+    },
+    {
+      "expression": "watch",
+      "description": "watched"
+    },
+    {
+      "expression": "wash",
+      "description": "washed"
+    },
+    {
+      "expression": "clean",
+      "description": "cleaned"
+    },
+    {
+      "expression": "help",
+      "description": "helped"
+    },
+    {
+      "expression": "cook",
+      "description": "cooked"
+    },
+    {
+      "expression": "open",
+      "description": "opened"
+    },
+    {
+      "expression": "close",
+      "description": "closed"
+    },
+    {
+      "expression": "like",
+      "description": "liked"
+    },
+    {
+      "expression": "love",
+      "description": "loved"
+    },
+    {
+      "expression": "dance",
+      "description": "danced"
+    },
+    {
+      "expression": "smile",
+      "description": "smiled"
+    },
+    {
+      "expression": "live",
+      "description": "lived"
+    },
+    {
+      "expression": "arrive",
+      "description": "arrived"
+    },
+    {
+      "expression": "move",
+      "description": "moved"
+    },
+    {
+      "expression": "carry",
+      "description": "carried"
+    },
+    {
+      "expression": "study",
+      "description": "studied"
+    },
+    {
+      "expression": "try",
+      "description": "tried"
+    },
+    {
+      "expression": "cry",
+      "description": "cried"
+    },
+    {
+      "expression": "tidy",
+      "description": "tidied"
+    },
+    {
+      "expression": "hurry",
+      "description": "hurried"
+    },
+    {
+      "expression": "stop",
+      "description": "stopped"
+    },
+    {
+      "expression": "plan",
+      "description": "planned"
+    },
+    {
+      "expression": "shop",
+      "description": "shopped"
+    },
+    {
+      "expression": "skip",
+      "description": "skipped"
+    },
+    {
+      "expression": "clap",
+      "description": "clapped"
+    },
+    {
+      "expression": "start",
+      "description": "started"
+    },
+    {
+      "expression": "finish",
+      "description": "finished"
+    },
+    {
+      "expression": "wait",
+      "description": "waited"
+    },
+    {
+      "expression": "listen",
+      "description": "listened"
+    },
+    {
+      "expression": "talk",
+      "description": "talked"
+    },
+    {
+      "expression": "paint",
+      "description": "painted"
+    },
+    {
+      "expression": "plant",
+      "description": "planted"
+    },
+    {
+      "expression": "rain",
+      "description": "rained"
+    },
+    {
+      "expression": "yesterday",
+      "description": "the day before today"
+    },
+    {
+      "expression": "last week",
+      "description": "the week before this one"
+    },
+    {
+      "expression": "ago",
+      "description": "before the present time"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: Yesterday I ___ (walk) home.",
+      "steps": [
+        "Add -ed to walk."
+      ],
+      "answer": "walked"
+    },
+    {
+      "question": "Complete: She ___ (study) last night.",
+      "steps": [
+        "Change consonant + y to i and add -ed."
+      ],
+      "answer": "studied"
+    },
+    {
+      "question": "Complete: The bus ___ (stop) here.",
+      "steps": [
+        "Double p before adding -ed."
+      ],
+      "answer": "stopped"
+    },
+    {
+      "question": "Complete: He did not ___ (played or play).",
+      "steps": [
+        "Use the base verb after did not."
+      ],
+      "answer": "play"
+    },
+    {
+      "question": "Complete: Did you ___ (visit or visited) Grandma?",
+      "steps": [
+        "Use the base verb after did."
+      ],
+      "answer": "visit"
+    },
+    {
+      "question": "Correct: We dance yesterday.",
+      "steps": [
+        "Add -d to dance to show past time."
+      ],
+      "answer": "We danced yesterday."
+    },
+    {
+      "question": "Past form of carry?",
+      "steps": [
+        "Change y to i and add -ed."
+      ],
+      "answer": "carried"
+    },
+    {
+      "question": "Past form of plan?",
+      "steps": [
+        "Double n and add -ed."
+      ],
+      "answer": "planned"
+    },
+    {
+      "question": "Past form of play?",
+      "steps": [
+        "Keep y after a vowel."
+      ],
+      "answer": "played"
+    },
+    {
+      "question": "Past form of arrive?",
+      "steps": [
+        "Add -d after e."
+      ],
+      "answer": "arrived"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: Yesterday I ___ (walk) home.",
+      "answer": "walked",
+      "solution": "Add -ed to walk."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: She ___ (study) last night.",
+      "answer": "studied",
+      "solution": "Change consonant + y to i and add -ed."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: The bus ___ (stop) here.",
+      "answer": "stopped",
+      "solution": "Double p before adding -ed."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: He did not ___ (played or play).",
+      "answer": "play",
+      "solution": "Use the base verb after did not."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: Did you ___ (visit or visited) Grandma?",
+      "answer": "visit",
+      "solution": "Use the base verb after did."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Correct: We dance yesterday.",
+      "answer": "We danced yesterday.",
+      "solution": "Add -d to dance to show past time."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Past form of carry?",
+      "answer": "carried",
+      "solution": "Change y to i and add -ed."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Past form of plan?",
+      "answer": "planned",
+      "solution": "Double n and add -ed."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Past form of play?",
+      "answer": "played",
+      "solution": "Keep y after a vowel."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Past form of arrive?",
+      "answer": "arrived",
+      "solution": "Add -d after e."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Past form of wash?",
+      "answer": "washed",
+      "solution": "Add -ed."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Past form of tidy?",
+      "answer": "tidied",
+      "solution": "Change y to i and add -ed."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: We ___ (help) yesterday.",
+      "answer": "helped",
+      "solution": "Add -ed."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Did she ___ (cook or cooked)?",
+      "answer": "cook",
+      "solution": "Use base form after did."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: They did not ___ (wait or waited).",
+      "answer": "wait",
+      "solution": "Use base form after did not."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Past form of clap?",
+      "answer": "clapped",
+      "solution": "Double p and add -ed."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two things you did yesterday using regular verbs.",
+      "answer": "I cleaned my room. I helped my sister.",
+      "solution": "Use regular past forms."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a past-tense question and negative reply.",
+      "answer": "Did you watch TV? No, I did not watch TV.",
+      "solution": "Use did and a base verb."
+    }
+  ],
+  "summary": "Add -ed to most regular verbs. Add -d to verbs ending in e. Change consonant + y to i before adding -ed.",
+  "relatedTopics": []
+}

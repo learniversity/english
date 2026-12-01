@@ -1,0 +1,402 @@
+{
+  "id": "primary-3-past-irregular",
+  "title": "Irregular Past-Tense Verbs",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Recognise and use common irregular verbs in the simple past.",
+  "definition": "Recognise and use common irregular verbs in the simple past.",
+  "rules": [
+    "Irregular past forms do not follow the usual -ed spelling rule.",
+    "Learn base and past forms together.",
+    "Use the same past verb for most subjects: I went, she went.",
+    "Be has two past forms: was and were.",
+    "Use the base form after did or did not.",
+    "Some verbs have the same spelling in the present and past."
+  ],
+  "grammar": [
+    {
+      "expression": "We went to the park.",
+      "description": "Went is the past form of go."
+    },
+    {
+      "expression": "She ate breakfast.",
+      "description": "Ate is the past form of eat."
+    },
+    {
+      "expression": "They were happy.",
+      "description": "Use were with they."
+    },
+    {
+      "expression": "Did he take the bus?",
+      "description": "Use the base verb after did."
+    },
+    {
+      "expression": "I bought a notebook yesterday.",
+      "description": "Bought is the past form of buy."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "go",
+      "description": "went"
+    },
+    {
+      "expression": "come",
+      "description": "came"
+    },
+    {
+      "expression": "see",
+      "description": "saw"
+    },
+    {
+      "expression": "eat",
+      "description": "ate"
+    },
+    {
+      "expression": "drink",
+      "description": "drank"
+    },
+    {
+      "expression": "take",
+      "description": "took"
+    },
+    {
+      "expression": "give",
+      "description": "gave"
+    },
+    {
+      "expression": "get",
+      "description": "got"
+    },
+    {
+      "expression": "make",
+      "description": "made"
+    },
+    {
+      "expression": "do",
+      "description": "did"
+    },
+    {
+      "expression": "have",
+      "description": "had"
+    },
+    {
+      "expression": "find",
+      "description": "found"
+    },
+    {
+      "expression": "buy",
+      "description": "bought"
+    },
+    {
+      "expression": "bring",
+      "description": "brought"
+    },
+    {
+      "expression": "think",
+      "description": "thought"
+    },
+    {
+      "expression": "write",
+      "description": "wrote"
+    },
+    {
+      "expression": "read",
+      "description": "read (pronounced red in the past)"
+    },
+    {
+      "expression": "run",
+      "description": "ran"
+    },
+    {
+      "expression": "swim",
+      "description": "swam"
+    },
+    {
+      "expression": "sing",
+      "description": "sang"
+    },
+    {
+      "expression": "sit",
+      "description": "sat"
+    },
+    {
+      "expression": "stand",
+      "description": "stood"
+    },
+    {
+      "expression": "sleep",
+      "description": "slept"
+    },
+    {
+      "expression": "wake",
+      "description": "woke"
+    },
+    {
+      "expression": "meet",
+      "description": "met"
+    },
+    {
+      "expression": "leave",
+      "description": "left"
+    },
+    {
+      "expression": "feel",
+      "description": "felt"
+    },
+    {
+      "expression": "hear",
+      "description": "heard"
+    },
+    {
+      "expression": "say",
+      "description": "said"
+    },
+    {
+      "expression": "tell",
+      "description": "told"
+    },
+    {
+      "expression": "lose",
+      "description": "lost"
+    },
+    {
+      "expression": "win",
+      "description": "won"
+    },
+    {
+      "expression": "break",
+      "description": "broke"
+    },
+    {
+      "expression": "choose",
+      "description": "chose"
+    },
+    {
+      "expression": "wear",
+      "description": "wore"
+    },
+    {
+      "expression": "ride",
+      "description": "rode"
+    },
+    {
+      "expression": "fly",
+      "description": "flew"
+    },
+    {
+      "expression": "cut",
+      "description": "cut"
+    },
+    {
+      "expression": "put",
+      "description": "put"
+    },
+    {
+      "expression": "be",
+      "description": "was or were"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: We ___ (go) to the park.",
+      "steps": [
+        "Went is the past form of go."
+      ],
+      "answer": "went"
+    },
+    {
+      "question": "Complete: She ___ (eat) breakfast.",
+      "steps": [
+        "Ate is the past form of eat."
+      ],
+      "answer": "ate"
+    },
+    {
+      "question": "Complete: They ___ (was or were) happy.",
+      "steps": [
+        "Use were with they."
+      ],
+      "answer": "were"
+    },
+    {
+      "question": "Complete: Did he ___ (take or took) the bus?",
+      "steps": [
+        "Use the base verb after did."
+      ],
+      "answer": "take"
+    },
+    {
+      "question": "Complete: I ___ (buy) a notebook yesterday.",
+      "steps": [
+        "Bought is the past form of buy."
+      ],
+      "answer": "bought"
+    },
+    {
+      "question": "Correct: He goed home.",
+      "steps": [
+        "Go has the irregular past form went."
+      ],
+      "answer": "He went home."
+    },
+    {
+      "question": "Past form of swim?",
+      "steps": [
+        "Swim changes to swam."
+      ],
+      "answer": "swam"
+    },
+    {
+      "question": "Past form of write?",
+      "steps": [
+        "Write changes to wrote."
+      ],
+      "answer": "wrote"
+    },
+    {
+      "question": "Past form of bring?",
+      "steps": [
+        "Bring changes to brought."
+      ],
+      "answer": "brought"
+    },
+    {
+      "question": "Past form of find?",
+      "steps": [
+        "Find changes to found."
+      ],
+      "answer": "found"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: We ___ (go) to the park.",
+      "answer": "went",
+      "solution": "Went is the past form of go."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: She ___ (eat) breakfast.",
+      "answer": "ate",
+      "solution": "Ate is the past form of eat."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: They ___ (was or were) happy.",
+      "answer": "were",
+      "solution": "Use were with they."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: Did he ___ (take or took) the bus?",
+      "answer": "take",
+      "solution": "Use the base verb after did."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: I ___ (buy) a notebook yesterday.",
+      "answer": "bought",
+      "solution": "Bought is the past form of buy."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Correct: He goed home.",
+      "answer": "He went home.",
+      "solution": "Go has the irregular past form went."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Past form of swim?",
+      "answer": "swam",
+      "solution": "Swim changes to swam."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Past form of write?",
+      "answer": "wrote",
+      "solution": "Write changes to wrote."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Past form of bring?",
+      "answer": "brought",
+      "solution": "Bring changes to brought."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Past form of find?",
+      "answer": "found",
+      "solution": "Find changes to found."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Past form of drink?",
+      "answer": "drank",
+      "solution": "Drink changes to drank."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Past form of cut?",
+      "answer": "cut",
+      "solution": "Cut stays the same."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Past form of sleep?",
+      "answer": "slept",
+      "solution": "Sleep changes to slept."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: I did not ___ (see or saw) it.",
+      "answer": "see",
+      "solution": "Use base form after did not."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: She ___ (have) lunch.",
+      "answer": "had",
+      "solution": "Have changes to had."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: We ___ (was or were) late.",
+      "answer": "were",
+      "solution": "Use were with we."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences using irregular past verbs.",
+      "answer": "I went to the library. I read a book.",
+      "solution": "Use correct irregular forms."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a question with did and an irregular base verb.",
+      "answer": "Did you eat breakfast?",
+      "solution": "Use eat, not ate, after did."
+    }
+  ],
+  "summary": "Irregular past forms do not follow the usual -ed spelling rule. Learn base and past forms together. Use the same past verb for most subjects: I went, she went.",
+  "relatedTopics": []
+}
