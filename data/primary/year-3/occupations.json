@@ -1,0 +1,423 @@
+{
+  "id": "primary-3-occupations",
+  "title": "Occupations and Workplaces",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Explore jobs, workplaces, tools and the ways people help their communities.",
+  "definition": "Explore jobs, workplaces, tools and the ways people help their communities.",
+  "rules": [
+    "An occupation is a person's job. People of any gender can do any of these jobs.",
+    "Use a or an before a singular occupation: a nurse, an engineer.",
+    "Use the simple present to describe regular duties: A pharmacist prepares and supplies medicines.",
+    "Ask What does she do? to find out someone's occupation.",
+    "Ask Where does he work? to learn about a workplace.",
+    "Use helps, teaches, repairs, delivers and designs to describe duties.",
+    "Use would like to be to talk about a future ambition."
+  ],
+  "grammar": [
+    {
+      "expression": "She is an engineer.",
+      "description": "An before a vowel sound"
+    },
+    {
+      "expression": "A mechanic repairs cars.",
+      "description": "Simple present with singular subject"
+    },
+    {
+      "expression": "Where does he work?",
+      "description": "Ask about workplace"
+    },
+    {
+      "expression": "What does she do?",
+      "description": "Ask about occupation"
+    },
+    {
+      "expression": "I would like to be a scientist.",
+      "description": "Express ambition"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "teacher",
+      "description": "person who teaches learners"
+    },
+    {
+      "expression": "doctor",
+      "description": "person trained to diagnose and treat illness"
+    },
+    {
+      "expression": "nurse",
+      "description": "person trained to care for patients"
+    },
+    {
+      "expression": "dentist",
+      "description": "person who cares for teeth"
+    },
+    {
+      "expression": "pharmacist",
+      "description": "person who prepares and supplies medicines"
+    },
+    {
+      "expression": "veterinarian",
+      "description": "doctor who treats animals"
+    },
+    {
+      "expression": "firefighter",
+      "description": "person trained to fight fires and rescue people"
+    },
+    {
+      "expression": "police officer",
+      "description": "person who helps enforce laws and protect the public"
+    },
+    {
+      "expression": "paramedic",
+      "description": "person providing emergency medical care"
+    },
+    {
+      "expression": "chef",
+      "description": "person who cooks professionally"
+    },
+    {
+      "expression": "baker",
+      "description": "person who makes bread and baked goods"
+    },
+    {
+      "expression": "farmer",
+      "description": "person who grows crops or raises animals"
+    },
+    {
+      "expression": "fisher",
+      "description": "person who catches fish"
+    },
+    {
+      "expression": "mechanic",
+      "description": "person who repairs machines or vehicles"
+    },
+    {
+      "expression": "electrician",
+      "description": "person who installs and repairs electrical systems"
+    },
+    {
+      "expression": "plumber",
+      "description": "person who installs and repairs water pipes"
+    },
+    {
+      "expression": "carpenter",
+      "description": "person who makes or repairs wooden objects"
+    },
+    {
+      "expression": "engineer",
+      "description": "person who designs or develops technical systems"
+    },
+    {
+      "expression": "architect",
+      "description": "person who designs buildings"
+    },
+    {
+      "expression": "scientist",
+      "description": "person who investigates the natural or physical world"
+    },
+    {
+      "expression": "pilot",
+      "description": "person who flies an aircraft"
+    },
+    {
+      "expression": "flight attendant",
+      "description": "person caring for passengers during flights"
+    },
+    {
+      "expression": "bus driver",
+      "description": "person who drives a bus"
+    },
+    {
+      "expression": "train driver",
+      "description": "person who operates a train"
+    },
+    {
+      "expression": "postie",
+      "description": "person who delivers letters and parcels"
+    },
+    {
+      "expression": "librarian",
+      "description": "person who helps people use a library"
+    },
+    {
+      "expression": "journalist",
+      "description": "person who reports news"
+    },
+    {
+      "expression": "photographer",
+      "description": "person who takes photographs"
+    },
+    {
+      "expression": "artist",
+      "description": "person who creates art"
+    },
+    {
+      "expression": "musician",
+      "description": "person who makes music"
+    },
+    {
+      "expression": "tailor",
+      "description": "person who makes or alters clothes"
+    },
+    {
+      "expression": "hairdresser",
+      "description": "person who cuts and styles hair"
+    },
+    {
+      "expression": "shop assistant",
+      "description": "person who helps customers in a shop"
+    },
+    {
+      "expression": "cashier",
+      "description": "person who handles payments"
+    },
+    {
+      "expression": "software developer",
+      "description": "person who creates computer software"
+    },
+    {
+      "expression": "hospital",
+      "description": "place providing medical treatment"
+    },
+    {
+      "expression": "clinic",
+      "description": "place providing health services"
+    },
+    {
+      "expression": "workshop",
+      "description": "place where things are made or repaired"
+    },
+    {
+      "expression": "fire station",
+      "description": "base for firefighters"
+    },
+    {
+      "expression": "farm",
+      "description": "place where crops or animals are raised"
+    },
+    {
+      "expression": "bakery",
+      "description": "place where baked goods are made or sold"
+    },
+    {
+      "expression": "library",
+      "description": "place providing books and information"
+    },
+    {
+      "expression": "airport",
+      "description": "place where aircraft arrive and leave"
+    },
+    {
+      "expression": "uniform",
+      "description": "special clothing worn for a role"
+    },
+    {
+      "expression": "tools",
+      "description": "objects used to perform tasks"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Who repairs a broken car?",
+      "steps": [
+        "Mechanics repair vehicles."
+      ],
+      "answer": "mechanic"
+    },
+    {
+      "question": "Who helps look after sick animals?",
+      "steps": [
+        "Veterinarians treat animals."
+      ],
+      "answer": "veterinarian"
+    },
+    {
+      "question": "Where does a librarian usually work?",
+      "steps": [
+        "Libraries are their usual workplace."
+      ],
+      "answer": "library"
+    },
+    {
+      "question": "Complete: She is ___ architect. (a or an)",
+      "steps": [
+        "Architect begins with a vowel sound."
+      ],
+      "answer": "an"
+    },
+    {
+      "question": "What does a baker do?",
+      "steps": [
+        "Use a singular subject and makes."
+      ],
+      "answer": "A baker makes bread and other baked goods."
+    },
+    {
+      "question": "Ask about a person's job.",
+      "steps": [
+        "Use does with he."
+      ],
+      "answer": "What does he do?"
+    },
+    {
+      "question": "Read: Aina works in a clinic. She cares for patients and helps the doctor. Which job might she have?",
+      "steps": [
+        "These are common nursing duties."
+      ],
+      "answer": "nurse"
+    },
+    {
+      "question": "Describe a future ambition.",
+      "steps": [
+        "Give a job and a reason."
+      ],
+      "answer": "I would like to be a pilot because I enjoy learning about aircraft."
+    },
+    {
+      "question": "What does a plumber repair?",
+      "steps": [
+        "Plumbers work with water systems."
+      ],
+      "answer": "water pipes"
+    },
+    {
+      "question": "Compare two jobs: teacher and chef.",
+      "steps": [
+        "Use distinct duty verbs."
+      ],
+      "answer": "A teacher teaches pupils. A chef prepares meals."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Who designs buildings?",
+      "answer": "architect",
+      "solution": "Architects design buildings."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Who repairs electrical wiring?",
+      "answer": "electrician",
+      "solution": "Electricians work with electrical systems."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Who treats teeth?",
+      "answer": "dentist",
+      "solution": "Dentists care for teeth."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Who supplies medicines professionally?",
+      "answer": "pharmacist",
+      "solution": "Pharmacists supply medicines."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Who grows crops?",
+      "answer": "farmer",
+      "solution": "Farmers grow crops."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Who delivers letters and parcels?",
+      "answer": "postie",
+      "solution": "A postie delivers mail."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Who styles hair?",
+      "answer": "hairdresser",
+      "solution": "Hairdressers cut and style hair."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Who makes or alters clothes?",
+      "answer": "tailor",
+      "solution": "Tailors work with clothing."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Who helps customers pay for goods?",
+      "answer": "cashier",
+      "solution": "Cashiers handle payments."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Where do firefighters usually start their shifts?",
+      "answer": "fire station",
+      "solution": "Fire stations are their bases."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: He is ___ artist. (a or an)",
+      "answer": "an",
+      "solution": "Artist begins with a vowel sound."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: A teacher ___ pupils. (teach or teaches)",
+      "answer": "teaches",
+      "solution": "A singular subject takes teaches."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Where ___ she work? (do or does)",
+      "answer": "does",
+      "solution": "Use does with she."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What does a software developer create?",
+      "answer": "software",
+      "solution": "Developers create software."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Read: Dan repairs a leaking pipe. Which job is he doing?",
+      "answer": "plumber",
+      "solution": "Plumbers repair water pipes."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write two sentences about a job you admire.",
+      "answer": "A nurse cares for patients. Nurses help people feel better.",
+      "solution": "Name the job and explain its duties."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Ask a fictional person about their job.",
+      "answer": "What do you do?",
+      "solution": "Use a suitable question."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write about a future ambition and give a reason.",
+      "answer": "I would like to be an engineer because I enjoy making things.",
+      "solution": "Use would like to be and because."
+    }
+  ],
+  "summary": "An occupation is a person's job. People of any gender can do any of these jobs. Use a or an before a singular occupation: a nurse, an engineer. Use the simple present to describe regular duties: A pharmacist prepares and supplies medicines.",
+  "relatedTopics": []
+}
