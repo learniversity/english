@@ -7,9 +7,34 @@
   "definition": "Describe the body and how it moves.",
   "rules": [
     "Use body-part words to describe movements.",
-    "Use can followed by an action verb."
+    "Use can followed by an action verb.",
+    "Name body parts precisely: elbow, wrist, knee and ankle are joints.",
+    "A joint is where bones meet and helps the body move.",
+    "Use bend, stretch, turn, lift and lower to describe movements.",
+    "Use action verbs such as hop, skip, crawl and march.",
+    "Use can followed by a base verb to describe ability.",
+    "Use left, right, forwards and backwards to explain direction.",
+    "Describe movements with carefully chosen adverbs: slowly, gently, quickly.",
+    "People have different physical abilities. Choose safe movements that suit you."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "I can bend my knee.",
+      "description": "Can plus base verb"
+    },
+    {
+      "expression": "She stretches her arms.",
+      "description": "Use stretches with she"
+    },
+    {
+      "expression": "He is lifting his leg.",
+      "description": "Describe action now"
+    },
+    {
+      "expression": "Turn to the left.",
+      "description": "Give an instruction"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "shoulder",
@@ -26,6 +51,166 @@
     {
       "expression": "stretch",
       "description": "extend a body part"
+    },
+    {
+      "expression": "neck",
+      "description": "joins head to body"
+    },
+    {
+      "expression": "chest",
+      "description": "front upper body"
+    },
+    {
+      "expression": "back",
+      "description": "rear of body"
+    },
+    {
+      "expression": "waist",
+      "description": "middle part of body"
+    },
+    {
+      "expression": "hip",
+      "description": "side of pelvis"
+    },
+    {
+      "expression": "elbow",
+      "description": "joint in arm"
+    },
+    {
+      "expression": "knee",
+      "description": "joint in leg"
+    },
+    {
+      "expression": "ankle",
+      "description": "joint above foot"
+    },
+    {
+      "expression": "heel",
+      "description": "back of foot"
+    },
+    {
+      "expression": "toes",
+      "description": "digits on feet"
+    },
+    {
+      "expression": "fingers",
+      "description": "digits on hands"
+    },
+    {
+      "expression": "thumb",
+      "description": "short thick digit on hand"
+    },
+    {
+      "expression": "palm",
+      "description": "inside of hand"
+    },
+    {
+      "expression": "forearm",
+      "description": "arm between elbow and wrist"
+    },
+    {
+      "expression": "thigh",
+      "description": "upper leg"
+    },
+    {
+      "expression": "calf",
+      "description": "back of lower leg"
+    },
+    {
+      "expression": "muscle",
+      "description": "body tissue that helps movement"
+    },
+    {
+      "expression": "joint",
+      "description": "place where bones meet"
+    },
+    {
+      "expression": "turn",
+      "description": "move to face another direction"
+    },
+    {
+      "expression": "twist",
+      "description": "rotate a body part"
+    },
+    {
+      "expression": "lift",
+      "description": "raise upwards"
+    },
+    {
+      "expression": "lower",
+      "description": "move downwards"
+    },
+    {
+      "expression": "reach",
+      "description": "extend towards something"
+    },
+    {
+      "expression": "clap",
+      "description": "strike hands together"
+    },
+    {
+      "expression": "wave",
+      "description": "move hand to greet"
+    },
+    {
+      "expression": "nod",
+      "description": "move head up and down"
+    },
+    {
+      "expression": "shake",
+      "description": "move rapidly side to side"
+    },
+    {
+      "expression": "hop",
+      "description": "jump on one foot"
+    },
+    {
+      "expression": "skip",
+      "description": "move with alternating steps and hops"
+    },
+    {
+      "expression": "crawl",
+      "description": "move close to ground"
+    },
+    {
+      "expression": "march",
+      "description": "walk with steady steps"
+    },
+    {
+      "expression": "balance",
+      "description": "stay steady without falling"
+    },
+    {
+      "expression": "kick",
+      "description": "strike with foot"
+    },
+    {
+      "expression": "throw",
+      "description": "send something through air"
+    },
+    {
+      "expression": "catch",
+      "description": "stop and hold a moving object"
+    },
+    {
+      "expression": "grasp",
+      "description": "hold firmly"
+    },
+    {
+      "expression": "point",
+      "description": "indicate using a finger"
+    },
+    {
+      "expression": "tiptoe",
+      "description": "walk on tips of toes"
+    },
+    {
+      "expression": "forwards",
+      "description": "towards the front"
+    },
+    {
+      "expression": "backwards",
+      "description": "towards the back"
     }
   ],
   "examples": [
@@ -42,6 +227,62 @@
         "The knee allows the upper and lower leg to bend."
       ],
       "answer": "knee"
+    },
+    {
+      "question": "What joint joins the upper and lower arm?",
+      "answer": "elbow",
+      "steps": [
+        "The elbow bends the arm."
+      ]
+    },
+    {
+      "question": "What joint is just above your foot?",
+      "answer": "ankle",
+      "steps": [
+        "The ankle connects foot and leg."
+      ]
+    },
+    {
+      "question": "What is the inside of your hand called?",
+      "answer": "palm",
+      "steps": [
+        "The palm is the inner surface."
+      ]
+    },
+    {
+      "question": "What movement means jumping on one foot?",
+      "answer": "hop",
+      "steps": [
+        "Hopping uses one foot."
+      ]
+    },
+    {
+      "question": "Describe raising both arms.",
+      "answer": "I lift my arms.",
+      "steps": [
+        "Lift means raise."
+      ]
+    },
+    {
+      "question": "What action shows agreement with your head?",
+      "answer": "nod",
+      "steps": [
+        "Nodding moves the head up and down."
+      ]
+    },
+    {
+      "question": "What action uses both hands to make a sound?",
+      "answer": "clap",
+      "steps": [
+        "Clapping brings hands together."
+      ]
+    },
+    {
+      "question": "Give a safe movement instruction.",
+      "answer": "Stretch your arms gently.",
+      "steps": [
+        "Use a base verb and gentle direction."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +327,85 @@
       "question": "Which body part helps you grasp a pencil: fingers or toes?",
       "answer": "fingers",
       "solution": "Fingers on the hand can hold objects."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which joint bends your arm?",
+      "answer": "elbow",
+      "solution": "The elbow bends the arm."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which joint is above the foot?",
+      "answer": "ankle",
+      "solution": "The ankle connects foot and leg."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which part is at the back of the foot?",
+      "answer": "heel",
+      "solution": "The heel is the rear of the foot."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which finger-like digit is short and thick?",
+      "answer": "thumb",
+      "solution": "The thumb helps grasp objects."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which movement uses one foot to jump?",
+      "answer": "hop",
+      "solution": "Hop means jump on one foot."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which movement means walking on the tips of your toes?",
+      "answer": "tiptoe",
+      "solution": "Tiptoe uses the front of the feet."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: I ___ my head to say yes. (nod or kick)",
+      "answer": "nod",
+      "solution": "Nodding indicates agreement."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: ___ your hands together. (Clap or Crawl)",
+      "answer": "Clap",
+      "solution": "Clap uses hands."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "She can ___ a ball. (throw or throws)",
+      "answer": "throw",
+      "solution": "Can takes base verb."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What is the opposite of lift?",
+      "answer": "lower",
+      "solution": "Lower means move down."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a movement instruction.",
+      "answer": "Raise your left hand.",
+      "solution": "Use an action and body part."
     }
   ],
-  "summary": "Describe the body and how it moves. Use body-part words to describe movements.",
+  "summary": "Name body parts precisely: elbow, wrist, knee and ankle are joints. A joint is where bones meet and helps the body move. Use bend, stretch, turn, lift and lower to describe movements.",
   "relatedTopics": []
 }
