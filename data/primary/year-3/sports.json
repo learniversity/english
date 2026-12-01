@@ -1,0 +1,368 @@
+{
+  "id": "primary-3-sports",
+  "title": "Sports, Games and Teamwork",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Explore sports, equipment, rules and ways to describe participation.",
+  "definition": "Explore sports, equipment, rules and ways to describe participation.",
+  "rules": [
+    "Use play with sports such as football and badminton.",
+    "Use go with swimming, skating and cycling.",
+    "Use do with gymnastics and martial arts.",
+    "Name players, teams, equipment and playing areas.",
+    "Use can for abilities and must for important game rules.",
+    "Describe teamwork with cooperate, share, practise and encourage.",
+    "Use comparative adjectives for simple descriptions: faster, stronger, longer."
+  ],
+  "grammar": [
+    {
+      "expression": "I play badminton.",
+      "description": "Play with sports"
+    },
+    {
+      "expression": "She goes swimming.",
+      "description": "Go with activities"
+    },
+    {
+      "expression": "We do gymnastics.",
+      "description": "Do with activities"
+    },
+    {
+      "expression": "Players must follow the rules.",
+      "description": "Express obligation"
+    },
+    {
+      "expression": "Can you catch a ball?",
+      "description": "Ask ability"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "football",
+      "description": "team game played by kicking a ball"
+    },
+    {
+      "expression": "badminton",
+      "description": "racket game with a shuttlecock"
+    },
+    {
+      "expression": "basketball",
+      "description": "game using a hoop and ball"
+    },
+    {
+      "expression": "volleyball",
+      "description": "game hitting a ball over a net"
+    },
+    {
+      "expression": "tennis",
+      "description": "racket game using a ball"
+    },
+    {
+      "expression": "table tennis",
+      "description": "racket game played on a table"
+    },
+    {
+      "expression": "hockey",
+      "description": "game using sticks to move a ball or puck"
+    },
+    {
+      "expression": "netball",
+      "description": "team game scoring through a ring"
+    },
+    {
+      "expression": "cricket",
+      "description": "bat-and-ball game"
+    },
+    {
+      "expression": "running",
+      "description": "moving quickly on foot"
+    },
+    {
+      "expression": "swimming",
+      "description": "moving through water"
+    },
+    {
+      "expression": "cycling",
+      "description": "riding a bicycle"
+    },
+    {
+      "expression": "skating",
+      "description": "moving on skates"
+    },
+    {
+      "expression": "gymnastics",
+      "description": "exercise involving controlled body movements"
+    },
+    {
+      "expression": "karate",
+      "description": "martial art using controlled techniques"
+    },
+    {
+      "expression": "chess",
+      "description": "strategy board game"
+    },
+    {
+      "expression": "team",
+      "description": "group working together"
+    },
+    {
+      "expression": "player",
+      "description": "person taking part"
+    },
+    {
+      "expression": "coach",
+      "description": "person training players"
+    },
+    {
+      "expression": "referee",
+      "description": "person applying game rules"
+    },
+    {
+      "expression": "opponent",
+      "description": "person or team competing against another"
+    },
+    {
+      "expression": "captain",
+      "description": "team leader"
+    },
+    {
+      "expression": "score",
+      "description": "points gained"
+    },
+    {
+      "expression": "goal",
+      "description": "target or point scored"
+    },
+    {
+      "expression": "court",
+      "description": "marked area for games"
+    },
+    {
+      "expression": "field",
+      "description": "outdoor playing area"
+    },
+    {
+      "expression": "pool",
+      "description": "place for swimming"
+    },
+    {
+      "expression": "track",
+      "description": "marked route for racing"
+    },
+    {
+      "expression": "racket",
+      "description": "tool for hitting a ball"
+    },
+    {
+      "expression": "shuttlecock",
+      "description": "object hit in badminton"
+    },
+    {
+      "expression": "net",
+      "description": "mesh barrier in a game"
+    },
+    {
+      "expression": "hoop",
+      "description": "ring used for scoring"
+    },
+    {
+      "expression": "bat",
+      "description": "tool used to hit a ball"
+    },
+    {
+      "expression": "whistle",
+      "description": "small device making a signal sound"
+    },
+    {
+      "expression": "helmet",
+      "description": "protective head covering"
+    },
+    {
+      "expression": "practice",
+      "description": "repeated activity to improve"
+    },
+    {
+      "expression": "teamwork",
+      "description": "working together"
+    },
+    {
+      "expression": "fair play",
+      "description": "following rules respectfully"
+    },
+    {
+      "expression": "warm-up",
+      "description": "gentle activity before exercise"
+    },
+    {
+      "expression": "cool-down",
+      "description": "gentle activity after exercise"
+    }
+  ],
+  "examples": [
+    {
+      "question": "What is hit in badminton?",
+      "steps": [
+        "Badminton uses a shuttlecock."
+      ],
+      "answer": "shuttlecock"
+    },
+    {
+      "question": "Who applies the rules during a game?",
+      "steps": [
+        "A referee checks fair play."
+      ],
+      "answer": "referee"
+    },
+    {
+      "question": "Where do swimmers practise?",
+      "steps": [
+        "Swimming takes place in a pool."
+      ],
+      "answer": "pool"
+    },
+    {
+      "question": "Complete: She goes ___. (cycling or cycle)",
+      "steps": [
+        "Use go with cycling."
+      ],
+      "answer": "cycling"
+    },
+    {
+      "question": "Name a team leader.",
+      "steps": [
+        "A captain leads a team."
+      ],
+      "answer": "captain"
+    },
+    {
+      "question": "Describe fair play.",
+      "steps": [
+        "Fair play means honest participation."
+      ],
+      "answer": "Players follow the rules and respect others."
+    },
+    {
+      "question": "Compare two runners.",
+      "steps": [
+        "Use faster than."
+      ],
+      "answer": "Ali is faster than Ben."
+    },
+    {
+      "question": "Read: The team practises together every Friday. What quality does this show?",
+      "steps": [
+        "The players work together."
+      ],
+      "answer": "teamwork"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which sport uses a shuttlecock?",
+      "answer": "badminton",
+      "solution": "Badminton uses a shuttlecock."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which sport uses a hoop?",
+      "answer": "basketball",
+      "solution": "Players score through a hoop."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which sport uses a table and small ball?",
+      "answer": "table tennis",
+      "solution": "Table tennis uses a table."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which person trains players?",
+      "answer": "coach",
+      "solution": "A coach teaches players."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which person applies rules?",
+      "answer": "referee",
+      "solution": "A referee checks rules."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which person leads a team?",
+      "answer": "captain",
+      "solution": "A captain leads."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Where do people swim?",
+      "answer": "pool",
+      "solution": "A pool is used for swimming."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which protects the head when cycling?",
+      "answer": "helmet",
+      "solution": "A helmet protects the head."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "I ___ football. (play or go)",
+      "answer": "play",
+      "solution": "Use play with football."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "She goes ___. (swimming or swim)",
+      "answer": "swimming",
+      "solution": "Use go swimming."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "We ___ gymnastics. (do or play)",
+      "answer": "do",
+      "solution": "Use do gymnastics."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What means working together?",
+      "answer": "teamwork",
+      "solution": "Teamwork means cooperation."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Players must ___ the rules. (follow or follows)",
+      "answer": "follow",
+      "solution": "Must takes base verb."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "question": "Write a sentence about a sport you enjoy.",
+      "answer": "I enjoy badminton because it is fun.",
+      "solution": "Name a sport and a reason."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write a rule for fair play.",
+      "answer": "Players must respect each other.",
+      "solution": "Use must and a base verb."
+    }
+  ],
+  "summary": "Use play with sports such as football and badminton. Use go with swimming, skating and cycling. Use do with gymnastics and martial arts.",
+  "relatedTopics": []
+}
