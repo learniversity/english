@@ -7,7 +7,14 @@
   "definition": "Blend adjacent consonant sounds and recognise word endings.",
   "rules": [
     "In a blend, each consonant keeps a sound.",
-    "Read the word slowly, then blend the sounds."
+    "Read the word slowly, then blend the sounds.",
+    "A consonant blend has two or more consonant sounds that can still be heard.",
+    "Initial blends include bl, cl, fl, gl, pl, sl, br, cr, dr, fr, gr, pr, tr, sk, sm, sn, sp, st and sw.",
+    "Final blends include nd, nt, mp, lk, lt, st and sk.",
+    "Say each sound slowly and blend without adding extra vowel sounds.",
+    "Contrast a blend with a digraph: st has two consonant sounds, sh usually represents one.",
+    "Read blends in short phrases and sentences.",
+    "Try changing the first blend to form a new word: clap, flap, slap."
   ],
   "grammar": [],
   "vocabulary": [
@@ -26,6 +33,102 @@
     {
       "expression": "nd",
       "description": "as in hand"
+    },
+    {
+      "expression": "bl",
+      "description": "black, blue, blow"
+    },
+    {
+      "expression": "cl",
+      "description": "clap, clock, clean"
+    },
+    {
+      "expression": "fl",
+      "description": "flag, flap, flat"
+    },
+    {
+      "expression": "gl",
+      "description": "glad, glow, glass"
+    },
+    {
+      "expression": "sl",
+      "description": "slide, slip, slow"
+    },
+    {
+      "expression": "br",
+      "description": "bread, brush, brown"
+    },
+    {
+      "expression": "cr",
+      "description": "crab, crop, cry"
+    },
+    {
+      "expression": "dr",
+      "description": "drum, drop, dress"
+    },
+    {
+      "expression": "fr",
+      "description": "frog, fruit, fresh"
+    },
+    {
+      "expression": "gr",
+      "description": "green, grass, grape"
+    },
+    {
+      "expression": "pr",
+      "description": "pram, press, print"
+    },
+    {
+      "expression": "sk",
+      "description": "skip, skin, sky"
+    },
+    {
+      "expression": "sm",
+      "description": "small, smile, smoke"
+    },
+    {
+      "expression": "sn",
+      "description": "snail, snow, snack"
+    },
+    {
+      "expression": "sp",
+      "description": "spin, spot, spoon"
+    },
+    {
+      "expression": "sw",
+      "description": "swim, swing, sweet"
+    },
+    {
+      "expression": "nt",
+      "description": "tent, plant, ant"
+    },
+    {
+      "expression": "mp",
+      "description": "lamp, jump, camp"
+    },
+    {
+      "expression": "lk",
+      "description": "milk, silk"
+    },
+    {
+      "expression": "lt",
+      "description": "salt, belt, felt"
+    },
+    {
+      "expression": "st ending",
+      "description": "nest, best, last"
+    },
+    {
+      "expression": "sk ending",
+      "description": "desk, mask, task"
+    },
+    {
+      "expression": "str",
+      "description": "street, string, strong"
+    },
+    {
+      "expression": "spl",
+      "description": "splash, split"
     }
   ],
   "examples": [
@@ -42,6 +145,62 @@
         "Train starts with t and r."
       ],
       "answer": "tr"
+    },
+    {
+      "question": "Complete: __ock (cl or br), something showing time.",
+      "answer": "clock",
+      "steps": [
+        "Clock begins with cl."
+      ]
+    },
+    {
+      "question": "Complete: __og (fr or sl), an animal.",
+      "answer": "frog",
+      "steps": [
+        "Frog begins with fr."
+      ]
+    },
+    {
+      "question": "Complete: ju__ (mp or nt), move into the air.",
+      "answer": "jump",
+      "steps": [
+        "Jump ends in mp."
+      ]
+    },
+    {
+      "question": "Complete: mi__ (lk or nd), a drink.",
+      "answer": "milk",
+      "steps": [
+        "Milk ends in lk."
+      ]
+    },
+    {
+      "question": "Which starts with three consonant sounds: street or ship?",
+      "answer": "street",
+      "steps": [
+        "Street begins with str."
+      ]
+    },
+    {
+      "question": "Which begins with the same blend as green: grape or plane?",
+      "answer": "grape",
+      "steps": [
+        "Both begin with gr."
+      ]
+    },
+    {
+      "question": "Which ends like desk: mask or hand?",
+      "answer": "mask",
+      "steps": [
+        "Both end in sk."
+      ]
+    },
+    {
+      "question": "Read: The frog jumps into the pond. Which word begins fr?",
+      "answer": "frog",
+      "steps": [
+        "Listen to f and r."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +245,85 @@
       "question": "Which ends like best: nest or bell?",
       "answer": "nest",
       "solution": "Both words finish with the st blend."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: __ue (bl or cr), a colour.",
+      "answer": "blue",
+      "solution": "Blue begins with bl."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: __ag (fl or gr), a piece of cloth on a pole.",
+      "answer": "flag",
+      "solution": "Flag begins with fl."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: __um (dr or pr), a musical instrument.",
+      "answer": "drum",
+      "solution": "Drum begins with dr."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: __ail (sn or sw), an animal with a shell.",
+      "answer": "snail",
+      "solution": "Snail begins with sn."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: __oon (sp or cl), an eating tool.",
+      "answer": "spoon",
+      "solution": "Spoon begins with sp."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: __ing (sw or br), playground equipment.",
+      "answer": "swing",
+      "solution": "Swing begins with sw."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: la__ (mp or nd), something giving light.",
+      "answer": "lamp",
+      "solution": "Lamp ends in mp."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: te__ (nt or sk), shelter made of fabric.",
+      "answer": "tent",
+      "solution": "Tent ends in nt."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: de__ (sk or lt), a school table.",
+      "answer": "desk",
+      "solution": "Desk ends in sk."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which starts like brush: bread or clock?",
+      "answer": "bread",
+      "solution": "Both begin with br."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which ends like belt: felt or milk?",
+      "answer": "felt",
+      "solution": "Both end in lt."
     }
   ],
-  "summary": "Blend adjacent consonant sounds and recognise word endings. In a blend, each consonant keeps a sound.",
+  "summary": "A consonant blend has two or more consonant sounds that can still be heard. Initial blends include bl, cl, fl, gl, pl, sl, br, cr, dr, fr, gr, pr, tr, sk, sm, sn, sp, st and sw. Final blends include nd, nt, mp, lk, lt, st and sk.",
   "relatedTopics": []
 }
