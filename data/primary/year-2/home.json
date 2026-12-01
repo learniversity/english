@@ -7,9 +7,34 @@
   "definition": "Describe rooms and the things found in a home.",
   "rules": [
     "Name rooms by their purpose.",
-    "Use furniture words in short descriptions."
+    "Use furniture words in short descriptions.",
+    "Furniture includes movable items such as desks and sofas.",
+    "Fittings are attached to rooms: taps, switches and handles.",
+    "Appliances help with household tasks: a washing machine cleans clothes.",
+    "A study may contain a desk and bookshelves.",
+    "Use there is or there are to describe a room.",
+    "Describe locations using next to, behind and between.",
+    "Describe colour, size and purpose: a small wooden table.",
+    "Different homes have different rooms and objects."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "There is a desk in the study.",
+      "description": "Describe one object"
+    },
+    {
+      "expression": "There are two cushions on the sofa.",
+      "description": "Describe plural objects"
+    },
+    {
+      "expression": "The kettle is next to the rice cooker.",
+      "description": "Describe location"
+    },
+    {
+      "expression": "We use a washing machine to wash clothes.",
+      "description": "Describe purpose"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "wardrobe",
@@ -26,6 +51,158 @@
     {
       "expression": "stairs",
       "description": "steps between floors"
+    },
+    {
+      "expression": "bedside table",
+      "description": "small table next to a bed"
+    },
+    {
+      "expression": "chest of drawers",
+      "description": "furniture with drawers"
+    },
+    {
+      "expression": "bookshelf",
+      "description": "shelf for books"
+    },
+    {
+      "expression": "desk",
+      "description": "table for work or study"
+    },
+    {
+      "expression": "dressing table",
+      "description": "table for getting ready"
+    },
+    {
+      "expression": "stool",
+      "description": "seat without a back"
+    },
+    {
+      "expression": "coffee table",
+      "description": "low table near a sofa"
+    },
+    {
+      "expression": "dining table",
+      "description": "table for meals"
+    },
+    {
+      "expression": "cabinet",
+      "description": "storage furniture"
+    },
+    {
+      "expression": "drawer",
+      "description": "sliding storage compartment"
+    },
+    {
+      "expression": "curtain",
+      "description": "cloth covering a window"
+    },
+    {
+      "expression": "blinds",
+      "description": "adjustable window coverings"
+    },
+    {
+      "expression": "carpet",
+      "description": "floor covering"
+    },
+    {
+      "expression": "rug",
+      "description": "small movable floor covering"
+    },
+    {
+      "expression": "cushion",
+      "description": "soft pad for a seat"
+    },
+    {
+      "expression": "doormat",
+      "description": "mat at an entrance"
+    },
+    {
+      "expression": "light switch",
+      "description": "control for a light"
+    },
+    {
+      "expression": "door handle",
+      "description": "part used to open a door"
+    },
+    {
+      "expression": "tap",
+      "description": "control for running water"
+    },
+    {
+      "expression": "basin",
+      "description": "bowl-shaped fitting for washing"
+    },
+    {
+      "expression": "toilet",
+      "description": "bathroom fixture"
+    },
+    {
+      "expression": "bathtub",
+      "description": "large container for bathing"
+    },
+    {
+      "expression": "shower",
+      "description": "device for washing with falling water"
+    },
+    {
+      "expression": "washing machine",
+      "description": "appliance for washing clothes"
+    },
+    {
+      "expression": "vacuum cleaner",
+      "description": "appliance removing dust"
+    },
+    {
+      "expression": "microwave",
+      "description": "appliance heating food"
+    },
+    {
+      "expression": "kettle",
+      "description": "container or appliance heating water"
+    },
+    {
+      "expression": "rice cooker",
+      "description": "appliance cooking rice"
+    },
+    {
+      "expression": "oven",
+      "description": "appliance for baking"
+    },
+    {
+      "expression": "freezer",
+      "description": "appliance keeping food frozen"
+    },
+    {
+      "expression": "ceiling fan",
+      "description": "fan attached to ceiling"
+    },
+    {
+      "expression": "air conditioner",
+      "description": "device cooling indoor air"
+    },
+    {
+      "expression": "balcony",
+      "description": "outdoor platform attached to building"
+    },
+    {
+      "expression": "hallway",
+      "description": "passage between rooms"
+    },
+    {
+      "expression": "study",
+      "description": "room for reading or work"
+    },
+    {
+      "expression": "laundry area",
+      "description": "place for washing clothes"
+    },
+    {
+      "expression": "storeroom",
+      "description": "room for storing things"
+    },
+    {
+      "expression": "porch",
+      "description": "covered entrance area"
     }
   ],
   "examples": [
@@ -42,6 +219,62 @@
         "A mirror reflects light to form an image."
       ],
       "answer": "mirror"
+    },
+    {
+      "question": "What furniture has several sliding drawers?",
+      "answer": "chest of drawers",
+      "steps": [
+        "It provides storage."
+      ]
+    },
+    {
+      "question": "What appliance heats water for tea?",
+      "answer": "kettle",
+      "steps": [
+        "A kettle heats water."
+      ]
+    },
+    {
+      "question": "What small movable covering goes on a floor?",
+      "answer": "rug",
+      "steps": [
+        "A rug can be moved."
+      ]
+    },
+    {
+      "question": "Describe a sofa with two cushions.",
+      "answer": "There are two cushions on the sofa.",
+      "steps": [
+        "Use there are for two objects."
+      ]
+    },
+    {
+      "question": "What does a freezer do?",
+      "answer": "It keeps food frozen.",
+      "steps": [
+        "A freezer preserves frozen food."
+      ]
+    },
+    {
+      "question": "The desk is in the study next to a bookshelf. Where is the desk?",
+      "answer": "in the study",
+      "steps": [
+        "Find the room."
+      ]
+    },
+    {
+      "question": "What appliance removes dust from carpets?",
+      "answer": "vacuum cleaner",
+      "steps": [
+        "It removes dust."
+      ]
+    },
+    {
+      "question": "Describe a kitchen with a fridge and two chairs.",
+      "answer": "There is a fridge and there are two chairs.",
+      "steps": [
+        "Use there is and there are."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +319,85 @@
       "question": "What covers a window: curtain or pillow?",
       "answer": "curtain",
       "solution": "A curtain hangs across a window."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which appliance washes clothes?",
+      "answer": "washing machine",
+      "solution": "It cleans clothes."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which appliance cooks rice?",
+      "answer": "rice cooker",
+      "solution": "It cooks rice."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which appliance heats water?",
+      "answer": "kettle",
+      "solution": "It heats water."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which is a low table near a sofa?",
+      "answer": "coffee table",
+      "solution": "A coffee table is usually low."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which stores books?",
+      "answer": "bookshelf",
+      "solution": "A bookshelf holds books."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which covers a window: curtain or rug?",
+      "answer": "curtain",
+      "solution": "A curtain hangs at a window."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which is a soft pad on a sofa?",
+      "answer": "cushion",
+      "solution": "Cushions make seats comfortable."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which is an outdoor platform attached to a flat?",
+      "answer": "balcony",
+      "solution": "A balcony extends outside."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which connects rooms inside a house?",
+      "answer": "hallway",
+      "solution": "A hallway is a passage."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "There ___ two drawers. (is or are)",
+      "answer": "are",
+      "solution": "Drawers is plural."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Describe your living room in two sentences.",
+      "answer": "There is a sofa. There are two cushions.",
+      "solution": "Name furniture using there is or there are."
     }
   ],
-  "summary": "Describe rooms and the things found in a home. Name rooms by their purpose.",
+  "summary": "Furniture includes movable items such as desks and sofas. Fittings are attached to rooms: taps, switches and handles. Appliances help with household tasks: a washing machine cleans clothes.",
   "relatedTopics": []
 }
