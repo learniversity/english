@@ -7,10 +7,100 @@
   "definition": "Write simple messages using a greeting, purpose and closing.",
   "rules": [
     "Include who the message is for and what you want to say.",
-    "Check the date, time or place when giving an invitation."
+    "Check the date, time or place when giving an invitation.",
+    "A note can give a reminder, request, apology or thank-you message.",
+    "Begin with the recipient's name when appropriate: Dear Sara.",
+    "Include the purpose in one or two clear sentences.",
+    "An invitation should state what, when and where.",
+    "Use polite words such as please, thank you and would you like.",
+    "End a note with the sender's name if needed.",
+    "Check date, time, place and spelling before sending.",
+    "Reply to invitations politely, whether accepting or declining."
   ],
-  "grammar": [],
-  "vocabulary": [],
+  "grammar": [
+    {
+      "expression": "Dear Ben,",
+      "description": "Begin a note"
+    },
+    {
+      "expression": "Please bring your book.",
+      "description": "Polite reminder"
+    },
+    {
+      "expression": "Would you like to join us?",
+      "description": "Invitation question"
+    },
+    {
+      "expression": "Thank you for inviting me.",
+      "description": "Polite reply"
+    },
+    {
+      "expression": "From Aina",
+      "description": "Identify the sender"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "recipient",
+      "description": "person receiving a message"
+    },
+    {
+      "expression": "sender",
+      "description": "person sending a message"
+    },
+    {
+      "expression": "greeting",
+      "description": "opening words of a message"
+    },
+    {
+      "expression": "reminder",
+      "description": "message helping someone remember"
+    },
+    {
+      "expression": "invitation",
+      "description": "request to attend an event"
+    },
+    {
+      "expression": "accept",
+      "description": "agree to an invitation"
+    },
+    {
+      "expression": "decline",
+      "description": "politely refuse an invitation"
+    },
+    {
+      "expression": "occasion",
+      "description": "special event"
+    },
+    {
+      "expression": "venue",
+      "description": "place where an event happens"
+    },
+    {
+      "expression": "date",
+      "description": "day of an event"
+    },
+    {
+      "expression": "time",
+      "description": "hour of an event"
+    },
+    {
+      "expression": "reply",
+      "description": "answer to a message"
+    },
+    {
+      "expression": "thank-you note",
+      "description": "message showing gratitude"
+    },
+    {
+      "expression": "apology",
+      "description": "message expressing regret"
+    },
+    {
+      "expression": "please",
+      "description": "polite request word"
+    }
+  ],
   "examples": [
     {
       "question": "Complete an invitation: Please come ___ my party.",
@@ -25,6 +115,62 @@
         "Thank you expresses gratitude."
       ],
       "answer": "you"
+    },
+    {
+      "question": "Write a reminder to bring a pencil.",
+      "answer": "Dear Ben, please bring a pencil tomorrow. From Aina",
+      "steps": [
+        "Give the item and time."
+      ]
+    },
+    {
+      "question": "Invite Sara to a picnic on Sunday at 10 am in the park.",
+      "answer": "Dear Sara, would you like to join our picnic on Sunday at 10 am in the park? From Mei",
+      "steps": [
+        "Include event, day, time and place."
+      ]
+    },
+    {
+      "question": "Accept the picnic invitation.",
+      "answer": "Thank you for inviting me. I would love to come.",
+      "steps": [
+        "Reply politely."
+      ]
+    },
+    {
+      "question": "Decline an invitation politely.",
+      "answer": "Thank you for inviting me. Sorry, I cannot come.",
+      "steps": [
+        "Thank the sender and decline."
+      ]
+    },
+    {
+      "question": "Thank a teacher for help.",
+      "answer": "Dear Teacher, thank you for helping me with my reading.",
+      "steps": [
+        "Mention the reason."
+      ]
+    },
+    {
+      "question": "Apologise for returning a book late.",
+      "answer": "I am sorry I returned your book late.",
+      "steps": [
+        "Say what happened."
+      ]
+    },
+    {
+      "question": "Read: Meet me at the gate at 3 pm. Where is the meeting?",
+      "answer": "at the gate",
+      "steps": [
+        "Find the location."
+      ]
+    },
+    {
+      "question": "Notice: Art club on Friday. What detail is missing if pupils need to know when to arrive?",
+      "answer": "time",
+      "steps": [
+        "The day is given but not the time."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +215,85 @@
       "question": "Complete: Please ___ your towel. (bring or brings)",
       "answer": "bring",
       "solution": "A request uses the base verb after please."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: Dear Mei, thank you ___ your help.",
+      "answer": "for",
+      "solution": "Thank you for introduces the reason."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: Would you like ___ join us?",
+      "answer": "to",
+      "solution": "Use would you like to."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Please ___ your notebook. (bring or brings)",
+      "answer": "bring",
+      "solution": "Use base verb in a request."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which word identifies the sender: From or Dear?",
+      "answer": "From",
+      "solution": "From names the sender."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Invitation: Saturday, 2 pm, school hall. Where?",
+      "answer": "school hall",
+      "solution": "The hall is the venue."
+    },
+    {
+      "id": "q12",
+      "type": "open",
+      "question": "Invitation: Saturday, 2 pm, school hall. When?",
+      "answer": "Saturday at 2 pm",
+      "solution": "The day and time are both given."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which is a polite acceptance: Yes, thank you! or Go away!",
+      "answer": "Yes, thank you!",
+      "solution": "It accepts politely."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which is a polite refusal: Sorry, I cannot come. or Be quiet!",
+      "answer": "Sorry, I cannot come.",
+      "solution": "It declines respectfully."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write a reminder to bring a hat on Friday.",
+      "answer": "Please bring your hat on Friday.",
+      "solution": "Include the item and day."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a birthday invitation with a place and time.",
+      "answer": "Please come to my birthday party on Saturday at 3 pm at my home.",
+      "solution": "State event, day, time and place using fictional details."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a reply accepting a friend's invitation.",
+      "answer": "Thank you for inviting me. I would love to come.",
+      "solution": "Accept politely."
     }
   ],
-  "summary": "Write simple messages using a greeting, purpose and closing. Include who the message is for and what you want to say.",
+  "summary": "A note can give a reminder, request, apology or thank-you message. Begin with the recipient's name when appropriate: Dear Sara. Include the purpose in one or two clear sentences.",
   "relatedTopics": []
 }
