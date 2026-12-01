@@ -7,10 +7,91 @@
   "definition": "Understand and carry out short sequences of instructions.",
   "rules": [
     "Listen to the order of the actions.",
-    "First, next and then help show the sequence."
+    "First, next and then help show the sequence.",
+    "A two-step instruction contains two actions to complete.",
+    "Listen to the whole instruction before starting.",
+    "Identify action verbs such as open, close, pick up, put, draw and point.",
+    "First, next, then and finally signal sequence.",
+    "And can connect two actions: Pick up the book and close it.",
+    "Before and after change the order you should follow.",
+    "Listen for colour, number, position and object details.",
+    "Ask for clarification if you do not understand."
   ],
   "grammar": [],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "first",
+      "description": "before the other actions"
+    },
+    {
+      "expression": "next",
+      "description": "following the first action"
+    },
+    {
+      "expression": "then",
+      "description": "after that"
+    },
+    {
+      "expression": "finally",
+      "description": "last"
+    },
+    {
+      "expression": "before",
+      "description": "earlier than"
+    },
+    {
+      "expression": "after",
+      "description": "later than"
+    },
+    {
+      "expression": "pick up",
+      "description": "lift something"
+    },
+    {
+      "expression": "put down",
+      "description": "place something on a surface"
+    },
+    {
+      "expression": "point to",
+      "description": "indicate something"
+    },
+    {
+      "expression": "circle",
+      "description": "draw a round mark around"
+    },
+    {
+      "expression": "underline",
+      "description": "draw a line beneath"
+    },
+    {
+      "expression": "fold",
+      "description": "bend paper over itself"
+    },
+    {
+      "expression": "turn over",
+      "description": "move something to its other side"
+    },
+    {
+      "expression": "cross out",
+      "description": "draw a line through"
+    },
+    {
+      "expression": "match",
+      "description": "pair things that belong together"
+    },
+    {
+      "expression": "tick",
+      "description": "mark with a check"
+    },
+    {
+      "expression": "repeat",
+      "description": "say or do again"
+    },
+    {
+      "expression": "follow",
+      "description": "do what is instructed"
+    }
+  ],
   "examples": [
     {
       "question": "Partner reads: Stand up, then clap. What comes first?",
@@ -25,6 +106,62 @@
         "The second instruction follows and."
       ],
       "answer": "point to the title"
+    },
+    {
+      "question": "Partner reads: Pick up your pencil, then write your name. What happens first?",
+      "answer": "pick up your pencil",
+      "steps": [
+        "Then introduces the second action."
+      ]
+    },
+    {
+      "question": "Partner reads: Draw a square and colour it green. What colour?",
+      "answer": "green",
+      "steps": [
+        "Listen to the colour detail."
+      ]
+    },
+    {
+      "question": "Partner reads: Close the door before you sit down. Which comes first?",
+      "answer": "close the door",
+      "steps": [
+        "Before tells the order."
+      ]
+    },
+    {
+      "question": "Partner reads: After you open your book, point to the picture. What comes second?",
+      "answer": "point to the picture",
+      "steps": [
+        "After the first action comes pointing."
+      ]
+    },
+    {
+      "question": "Partner reads: Put two books on the table, then count them. How many books?",
+      "answer": "two",
+      "steps": [
+        "Listen for the number."
+      ]
+    },
+    {
+      "question": "Partner reads: Fold the paper, then draw a star. What shape?",
+      "answer": "star",
+      "steps": [
+        "The second step names the shape."
+      ]
+    },
+    {
+      "question": "Partner reads: Underline the word dog, then circle cat. Which word is circled?",
+      "answer": "cat",
+      "steps": [
+        "Match the verb and object."
+      ]
+    },
+    {
+      "question": "Give a partner a safe two-step instruction.",
+      "answer": "Open your book, then point to the title.",
+      "steps": [
+        "Give two clear actions in order."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +206,78 @@
       "question": "What do you say if you need to hear an instruction again? (Please repeat or Goodbye)",
       "answer": "Please repeat",
       "solution": "A polite request to repeat helps you understand."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Partner reads: Sit down, then open your book. What comes first?",
+      "answer": "sit down",
+      "solution": "The first action precedes then."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Partner reads: Draw a triangle and colour it red. What colour?",
+      "answer": "red",
+      "solution": "Red is the specified colour."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Partner reads: Wash your hands before you eat. What comes first?",
+      "answer": "wash your hands",
+      "solution": "Before gives the sequence."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Partner reads: Pick up a pencil and put it beside the book. Where does it go?",
+      "answer": "beside the book",
+      "solution": "The position is beside the book."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Partner reads: Draw two circles and one square. How many circles?",
+      "answer": "two",
+      "solution": "Two is the number for circles."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Partner reads: Circle the word sun and underline moon. Which word is underlined?",
+      "answer": "moon",
+      "solution": "Underline is linked to moon."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Partner reads: Turn over the paper, then write A. What letter?",
+      "answer": "A",
+      "solution": "The letter is A."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Partner reads: After you read the title, close the book. What comes last?",
+      "answer": "close the book",
+      "solution": "Closing follows reading."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which word signals the last action: finally or first?",
+      "answer": "finally",
+      "solution": "Finally means last."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a two-step instruction using first and then.",
+      "answer": "First draw a circle. Then colour it blue.",
+      "solution": "Give two actions in sequence."
     }
   ],
-  "summary": "Understand and carry out short sequences of instructions. Listen to the order of the actions.",
+  "summary": "A two-step instruction contains two actions to complete. Listen to the whole instruction before starting. Identify action verbs such as open, close, pick up, put, draw and point.",
   "relatedTopics": []
 }
