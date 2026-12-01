@@ -1,0 +1,235 @@
+{
+  "id": "primary-3-have-got",
+  "title": "Have Got and Has Got",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Describe possession, features and belongings with have got and has got.",
+  "definition": "Describe possession, features and belongings with have got and has got.",
+  "rules": [
+    "Use have got with I, you, we and they.",
+    "Use has got with he, she, it and singular names.",
+    "Use haven't got and hasn't got for negatives.",
+    "Move have or has to the front for questions.",
+    "Use short replies: Yes, I have. No, she hasn't.",
+    "Have and has can also express possession without got."
+  ],
+  "grammar": [
+    {
+      "expression": "I have got a bicycle.",
+      "description": "Possession with I"
+    },
+    {
+      "expression": "She has got a ruler.",
+      "description": "Possession with she"
+    },
+    {
+      "expression": "They haven't got a ball.",
+      "description": "Plural negative"
+    },
+    {
+      "expression": "He hasn't got a cap.",
+      "description": "Singular negative"
+    },
+    {
+      "expression": "Have you got a pen?",
+      "description": "Question with have"
+    },
+    {
+      "expression": "Has she got glasses?",
+      "description": "Question with has"
+    },
+    {
+      "expression": "Yes, he has.",
+      "description": "Positive short reply"
+    },
+    {
+      "expression": "No, we haven't.",
+      "description": "Negative short reply"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "belongings",
+      "description": "things someone owns"
+    },
+    {
+      "expression": "possession",
+      "description": "something belonging to someone"
+    },
+    {
+      "expression": "feature",
+      "description": "part or characteristic"
+    },
+    {
+      "expression": "owner",
+      "description": "person something belongs to"
+    }
+  ],
+  "examples": [
+    {
+      "question": "I ___ got a pencil.",
+      "steps": [
+        "I takes have."
+      ],
+      "answer": "have"
+    },
+    {
+      "question": "Mei ___ got a new bag.",
+      "steps": [
+        "One person takes has."
+      ],
+      "answer": "has"
+    },
+    {
+      "question": "Make He has got a kite negative.",
+      "steps": [
+        "Use hasn't."
+      ],
+      "answer": "He hasn't got a kite."
+    },
+    {
+      "question": "Ask about a pencil.",
+      "steps": [
+        "Move have before you."
+      ],
+      "answer": "Have you got a pencil?"
+    },
+    {
+      "question": "Ask about Sara's bike.",
+      "steps": [
+        "Use has for Sara."
+      ],
+      "answer": "Has Sara got a bike?"
+    },
+    {
+      "question": "Reply to Has he got a hat? (yes)",
+      "steps": [
+        "Repeat has."
+      ],
+      "answer": "Yes, he has."
+    },
+    {
+      "question": "Correct: They has got books.",
+      "steps": [
+        "They takes have."
+      ],
+      "answer": "They have got books."
+    },
+    {
+      "question": "Describe a fictional pet.",
+      "steps": [
+        "Use has got for it."
+      ],
+      "answer": "It has got a long tail."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "We ___ got a garden.",
+      "answer": "have",
+      "solution": "We takes have."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Ali ___ got two sisters.",
+      "answer": "has",
+      "solution": "Ali takes has."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "The dog ___ got four paws.",
+      "answer": "has",
+      "solution": "One dog takes has."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "You ___ got a red pen.",
+      "answer": "have",
+      "solution": "You takes have."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "___ she got a bicycle?",
+      "answer": "Has",
+      "solution": "She takes has."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "___ they got a ruler?",
+      "answer": "Have",
+      "solution": "They takes have."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "He ___ got a ball. (hasn't or haven't)",
+      "answer": "hasn't",
+      "solution": "He takes hasn't."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "I ___ got a scarf. (hasn't or haven't)",
+      "answer": "haven't",
+      "solution": "I takes haven't."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Has she got a book? Yes, she ___.",
+      "answer": "has",
+      "solution": "Repeat has."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Have they got a kite? No, they ___.",
+      "answer": "haven't",
+      "solution": "Use haven't with they."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Correct: We has got a desk.",
+      "answer": "We have got a desk.",
+      "solution": "We takes have."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Correct: Has you got a hat?",
+      "answer": "Have you got a hat?",
+      "solution": "You takes have."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "question": "Write a question about a friend's belongings.",
+      "answer": "Have you got a pencil?",
+      "solution": "Use have before you."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "question": "Describe two belongings.",
+      "answer": "I have got a book and a ruler.",
+      "solution": "Use have got."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Describe an imaginary animal's features.",
+      "answer": "It has got two wings.",
+      "solution": "Use has got."
+    }
+  ],
+  "summary": "Use have got with I, you, we and they. Use has got with he, she, it and singular names. Use haven't got and hasn't got for negatives.",
+  "relatedTopics": []
+}
