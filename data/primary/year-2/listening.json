@@ -7,10 +7,67 @@
   "definition": "Understand short spoken messages with support from a partner.",
   "rules": [
     "Ask a partner to read the text aloud while you look away.",
-    "Listen for the main idea first, then the needed detail; ask for repetition if needed."
+    "Listen for the main idea first, then the needed detail; ask for repetition if needed.",
+    "Ask a partner or teacher to read a passage aloud while you look away.",
+    "Listen once for the general idea and again for important details.",
+    "Listen for names, places, times, numbers and colours.",
+    "Notice sequence words such as first, then and finally.",
+    "Pay attention to because when listening for reasons.",
+    "Ask politely for repetition: Could you say that again, please?",
+    "Repeat the main idea in your own words after listening.",
+    "These activities use a partner-read script, not a built-in audio recording."
   ],
   "grammar": [],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "main idea",
+      "description": "most important idea"
+    },
+    {
+      "expression": "detail",
+      "description": "a smaller piece of information"
+    },
+    {
+      "expression": "speaker",
+      "description": "person talking"
+    },
+    {
+      "expression": "listener",
+      "description": "person hearing"
+    },
+    {
+      "expression": "repeat",
+      "description": "say something again"
+    },
+    {
+      "expression": "reason",
+      "description": "why something happens"
+    },
+    {
+      "expression": "sequence",
+      "description": "order of events"
+    },
+    {
+      "expression": "announcement",
+      "description": "spoken information for a group"
+    },
+    {
+      "expression": "conversation",
+      "description": "talk between people"
+    },
+    {
+      "expression": "instruction",
+      "description": "words explaining what to do"
+    },
+    {
+      "expression": "carefully",
+      "description": "with attention"
+    },
+    {
+      "expression": "clearly",
+      "description": "in a way easy to understand"
+    }
+  ],
   "examples": [
     {
       "question": "Listen: On Saturday, Aina reads comics at home. Which day?",
@@ -25,6 +82,62 @@
         "Listen for the colour before hat."
       ],
       "answer": "blue"
+    },
+    {
+      "question": "Partner reads: Sara takes an umbrella because it is raining. Why does she take it?",
+      "answer": "because it is raining",
+      "steps": [
+        "Listen for because."
+      ]
+    },
+    {
+      "question": "Partner reads: Tom buys two apples and three pears. How many pears?",
+      "answer": "three",
+      "steps": [
+        "Listen for the number before pears."
+      ]
+    },
+    {
+      "question": "Partner reads: The art club meets at four in Room 5. Where?",
+      "answer": "Room 5",
+      "steps": [
+        "Listen for the place."
+      ]
+    },
+    {
+      "question": "Partner reads: Aina wakes up, eats breakfast and walks to school. What happens last?",
+      "answer": "walks to school",
+      "steps": [
+        "Listen for the final action."
+      ]
+    },
+    {
+      "question": "Partner reads: Mei tells Ben about her new kitten, its food and its bed. What is the main idea?",
+      "answer": "Mei's new kitten",
+      "steps": [
+        "Choose the topic covering all details."
+      ]
+    },
+    {
+      "question": "Partner reads: Ali wears a red cap and blue shoes. What colour is his cap?",
+      "answer": "red",
+      "steps": [
+        "Match the colour to cap."
+      ]
+    },
+    {
+      "question": "Partner reads: The bus is late because of heavy rain. What is the reason?",
+      "answer": "heavy rain",
+      "steps": [
+        "Because introduces the reason."
+      ]
+    },
+    {
+      "question": "Ask your partner to repeat the message.",
+      "answer": "Could you say that again, please?",
+      "steps": [
+        "Use a polite request."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +182,78 @@
       "question": "Listen: The library closes at four. When does it close? (write the number in words)",
       "answer": "four",
       "solution": "Listen for the number after at."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Partner reads: The library opens at ten. What time?",
+      "answer": "ten",
+      "solution": "Listen for the opening time."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Partner reads: Ravi plays chess with his uncle. Who plays with Ravi?",
+      "answer": "his uncle",
+      "solution": "Listen for the person."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Partner reads: Hana has three yellow pencils. How many?",
+      "answer": "three",
+      "solution": "Listen for the number."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Partner reads: Hana has three yellow pencils. What colour?",
+      "answer": "yellow",
+      "solution": "Listen for the colour."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Partner reads: Ben visits the zoo on Friday. Which day?",
+      "answer": "Friday",
+      "solution": "Listen for the day."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Partner reads: Mei first packs her bag, then puts on her shoes. What is first?",
+      "answer": "packs her bag",
+      "solution": "First introduces the initial action."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Partner reads: A boy takes a raincoat because it is wet outside. Why?",
+      "answer": "it is wet outside",
+      "solution": "Because introduces the reason."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Partner reads: The dog runs, jumps and rests. What happens last?",
+      "answer": "rests",
+      "solution": "The final action is rests."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Partner reads: Ali reads about trains, buses and ferries. What is the topic?",
+      "answer": "transport",
+      "solution": "All the vehicles are transport."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a polite request to hear a message again.",
+      "answer": "Could you repeat that, please?",
+      "solution": "Ask politely."
     }
   ],
-  "summary": "Understand short spoken messages with support from a partner. Ask a partner to read the text aloud while you look away.",
+  "summary": "Ask a partner or teacher to read a passage aloud while you look away. Listen once for the general idea and again for important details. Listen for names, places, times, numbers and colours.",
   "relatedTopics": []
 }
