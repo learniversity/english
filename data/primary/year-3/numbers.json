@@ -1,0 +1,327 @@
+{
+  "id": "primary-3-numbers",
+  "title": "Numbers, Ages and Prices",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Read and use numbers up to one hundred in everyday English.",
+  "definition": "Read and use numbers up to one hundred in everyday English.",
+  "rules": [
+    "Learn tens from twenty to one hundred.",
+    "Use a hyphen for written numbers such as twenty-one and ninety-nine.",
+    "Ask How old for age, How many for number and How much for price.",
+    "Use ringgit and sen for Malaysian prices.",
+    "Read numbers in context: a score, a price, an age or a quantity.",
+    "Distinguish teen numbers from tens: thirteen and thirty, fifteen and fifty."
+  ],
+  "grammar": [
+    {
+      "expression": "How many books are there?",
+      "description": "Ask for a count"
+    },
+    {
+      "expression": "How much is the bag?",
+      "description": "Ask for a price"
+    },
+    {
+      "expression": "I am nine years old.",
+      "description": "Express age"
+    },
+    {
+      "expression": "It costs twenty ringgit.",
+      "description": "State a price"
+    },
+    {
+      "expression": "There are forty pupils.",
+      "description": "State a count"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "twenty",
+      "description": "20"
+    },
+    {
+      "expression": "thirty",
+      "description": "30"
+    },
+    {
+      "expression": "forty",
+      "description": "40"
+    },
+    {
+      "expression": "fifty",
+      "description": "50"
+    },
+    {
+      "expression": "sixty",
+      "description": "60"
+    },
+    {
+      "expression": "seventy",
+      "description": "70"
+    },
+    {
+      "expression": "eighty",
+      "description": "80"
+    },
+    {
+      "expression": "ninety",
+      "description": "90"
+    },
+    {
+      "expression": "one hundred",
+      "description": "100"
+    },
+    {
+      "expression": "twenty-one",
+      "description": "21"
+    },
+    {
+      "expression": "thirty-two",
+      "description": "32"
+    },
+    {
+      "expression": "forty-three",
+      "description": "43"
+    },
+    {
+      "expression": "fifty-four",
+      "description": "54"
+    },
+    {
+      "expression": "sixty-five",
+      "description": "65"
+    },
+    {
+      "expression": "seventy-six",
+      "description": "76"
+    },
+    {
+      "expression": "eighty-seven",
+      "description": "87"
+    },
+    {
+      "expression": "ninety-eight",
+      "description": "98"
+    },
+    {
+      "expression": "thirteen",
+      "description": "13"
+    },
+    {
+      "expression": "fourteen",
+      "description": "14"
+    },
+    {
+      "expression": "fifteen",
+      "description": "15"
+    },
+    {
+      "expression": "sixteen",
+      "description": "16"
+    },
+    {
+      "expression": "seventeen",
+      "description": "17"
+    },
+    {
+      "expression": "eighteen",
+      "description": "18"
+    },
+    {
+      "expression": "nineteen",
+      "description": "19"
+    },
+    {
+      "expression": "price",
+      "description": "amount something costs"
+    },
+    {
+      "expression": "ringgit",
+      "description": "Malaysian currency unit"
+    },
+    {
+      "expression": "sen",
+      "description": "one hundredth of a ringgit"
+    },
+    {
+      "expression": "score",
+      "description": "points in a game"
+    },
+    {
+      "expression": "age",
+      "description": "number of years lived"
+    },
+    {
+      "expression": "quantity",
+      "description": "amount or number of things"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Write 30 in words.",
+      "steps": [
+        "Thirty is three tens."
+      ],
+      "answer": "thirty"
+    },
+    {
+      "question": "Write 40 in words.",
+      "steps": [
+        "Forty has no u."
+      ],
+      "answer": "forty"
+    },
+    {
+      "question": "Write 57 in words.",
+      "steps": [
+        "Join tens and units with a hyphen."
+      ],
+      "answer": "fifty-seven"
+    },
+    {
+      "question": "Which is larger: fourteen or forty?",
+      "steps": [
+        "40 is greater than 14."
+      ],
+      "answer": "forty"
+    },
+    {
+      "question": "Ask about a price.",
+      "steps": [
+        "Use How much."
+      ],
+      "answer": "How much is it?"
+    },
+    {
+      "question": "A book costs RM25. Say its price.",
+      "steps": [
+        "Read 25 as twenty-five."
+      ],
+      "answer": "twenty-five ringgit"
+    },
+    {
+      "question": "A team scores 60 points. Say the score.",
+      "steps": [
+        "Sixty is six tens."
+      ],
+      "answer": "sixty points"
+    },
+    {
+      "question": "Ask how many pupils are in a class.",
+      "steps": [
+        "Use How many for countable nouns."
+      ],
+      "answer": "How many pupils are there?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Write 20 in words.",
+      "answer": "twenty",
+      "solution": "Twenty is two tens."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Write 40 in words.",
+      "answer": "forty",
+      "solution": "Forty is spelled without u."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Write 50 in words.",
+      "answer": "fifty",
+      "solution": "Fifty is five tens."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Write 80 in words.",
+      "answer": "eighty",
+      "solution": "Eighty is eight tens."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Write 100 in words.",
+      "answer": "one hundred",
+      "solution": "One hundred is ten tens."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Write 23 in words.",
+      "answer": "twenty-three",
+      "solution": "Combine twenty and three."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Write 46 in words.",
+      "answer": "forty-six",
+      "solution": "Combine forty and six."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Write 72 in words.",
+      "answer": "seventy-two",
+      "solution": "Combine seventy and two."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Write 99 in words.",
+      "answer": "ninety-nine",
+      "solution": "Combine ninety and nine."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which is larger: sixty or sixteen?",
+      "answer": "sixty",
+      "solution": "60 is larger than 16."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "How ___ books are there? (many or much)",
+      "answer": "many",
+      "solution": "Books are countable."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "How ___ is this shirt? (many or much)",
+      "answer": "much",
+      "solution": "Ask about price with much."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "RM35 is ___ ringgit.",
+      "answer": "thirty-five",
+      "solution": "Read 35 in words."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "question": "Ask about the age of a fictional pupil.",
+      "answer": "How old are you?",
+      "solution": "Use How old."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write a sentence stating a price.",
+      "answer": "The bag costs fifty ringgit.",
+      "solution": "Use a number and currency."
+    }
+  ],
+  "summary": "Learn tens from twenty to one hundred. Use a hyphen for written numbers such as twenty-one and ninety-nine. Ask How old for age, How many for number and How much for price.",
+  "relatedTopics": []
+}
