@@ -7,9 +7,34 @@
   "definition": "Invite others to join a simple activity.",
   "rules": [
     "Use Let's followed by a base verb.",
-    "Reply politely to suggestions."
+    "Reply politely to suggestions.",
+    "Use Let's plus a base verb to suggest something together.",
+    "Use Shall we...? to ask about a possible shared activity.",
+    "Use How about + noun or -ing form for an alternative.",
+    "Accept suggestions with Good idea, Sure or That sounds fun.",
+    "Decline politely using Sorry, not now or I'd rather do something else.",
+    "Give a simple reason for a refusal if helpful.",
+    "Offer an alternative when someone cannot join.",
+    "Use friendly language and respect someone else's choice."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "Let's play chess.",
+      "description": "Let's plus base verb"
+    },
+    {
+      "expression": "Shall we go outside?",
+      "description": "Shall we plus base verb"
+    },
+    {
+      "expression": "How about drawing?",
+      "description": "How about plus ing"
+    },
+    {
+      "expression": "I'd rather read.",
+      "description": "Rather plus base verb"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "Let's swim.",
@@ -22,6 +47,50 @@
     {
       "expression": "Sorry, not now.",
       "description": "decline politely"
+    },
+    {
+      "expression": "Shall we play?",
+      "description": "ask about a shared activity"
+    },
+    {
+      "expression": "How about swimming?",
+      "description": "offer an alternative"
+    },
+    {
+      "expression": "That sounds fun.",
+      "description": "accept enthusiastically"
+    },
+    {
+      "expression": "Sure!",
+      "description": "agree"
+    },
+    {
+      "expression": "Maybe later.",
+      "description": "suggest another time"
+    },
+    {
+      "expression": "I'd rather read.",
+      "description": "express another preference"
+    },
+    {
+      "expression": "That's a good idea.",
+      "description": "accept a suggestion"
+    },
+    {
+      "expression": "What about a picnic?",
+      "description": "suggest a possibility"
+    },
+    {
+      "expression": "Sorry, I can't.",
+      "description": "decline politely"
+    },
+    {
+      "expression": "Let's try again.",
+      "description": "suggest another attempt"
+    },
+    {
+      "expression": "Why don't we draw?",
+      "description": "suggest a shared activity"
     }
   ],
   "examples": [
@@ -38,6 +107,62 @@
         "Let's is followed by the base verb."
       ],
       "answer": "go"
+    },
+    {
+      "question": "Suggest going cycling.",
+      "answer": "Let's go cycling.",
+      "steps": [
+        "Use Let's plus go."
+      ]
+    },
+    {
+      "question": "Ask whether to play chess.",
+      "answer": "Shall we play chess?",
+      "steps": [
+        "Use Shall we."
+      ]
+    },
+    {
+      "question": "Offer drawing as an alternative.",
+      "answer": "How about drawing?",
+      "steps": [
+        "Use ing after How about."
+      ]
+    },
+    {
+      "question": "Accept a suggestion to swim.",
+      "answer": "That sounds fun!",
+      "steps": [
+        "Use a positive reply."
+      ]
+    },
+    {
+      "question": "Decline a suggestion politely.",
+      "answer": "Sorry, not now.",
+      "steps": [
+        "Be respectful."
+      ]
+    },
+    {
+      "question": "Suggest a different time.",
+      "answer": "Maybe later.",
+      "steps": [
+        "Offer another time."
+      ]
+    },
+    {
+      "question": "Correct: Let's plays football.",
+      "answer": "Let's play football.",
+      "steps": [
+        "Use base verb."
+      ]
+    },
+    {
+      "question": "Make a suggestion about lunch.",
+      "answer": "Shall we have lunch?",
+      "steps": [
+        "Use Shall we plus base verb."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +207,78 @@
       "question": "Let's ___ a game. (play or playing)",
       "answer": "play",
       "solution": "Use the base verb, not -ing, after Let's."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Let's ___ a picture. (draw or draws)",
+      "answer": "draw",
+      "solution": "Let's takes base verb."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Shall we ___ outside? (go or goes)",
+      "answer": "go",
+      "solution": "Shall we takes base verb."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "How about ___ chess? (playing or plays)",
+      "answer": "playing",
+      "solution": "How about can take an ing form."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: That sounds ___! (fun or from)",
+      "answer": "fun",
+      "solution": "That sounds fun accepts an idea."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: Maybe ___. (later or yesterday)",
+      "answer": "later",
+      "solution": "Later suggests another time."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Choose the polite reply: Sorry, I can't. or Go away!",
+      "answer": "Sorry, I can't.",
+      "solution": "It declines respectfully."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Correct: Let's going home.",
+      "answer": "Let's go home.",
+      "solution": "Use base verb."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: I'd rather ___. (read or reads)",
+      "answer": "read",
+      "solution": "Rather takes base verb here."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Suggest an activity for a rainy day.",
+      "answer": "Let's play a board game.",
+      "solution": "Choose a suitable activity."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Decline a suggestion and offer an alternative.",
+      "answer": "Sorry, I can't swim today. How about reading?",
+      "solution": "Be polite and offer another idea."
     }
   ],
-  "summary": "Invite others to join a simple activity. Use Let's followed by a base verb.",
+  "summary": "Use Let's plus a base verb to suggest something together. Use Shall we...? to ask about a possible shared activity. Use How about + noun or -ing form for an alternative.",
   "relatedTopics": []
 }
