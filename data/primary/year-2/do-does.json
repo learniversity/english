@@ -7,7 +7,15 @@
   "definition": "Ask about habits and say what people do not do.",
   "rules": [
     "Use do with I, you, we and they; use does with he, she and it.",
-    "After do or does, use the base verb."
+    "After do or does, use the base verb.",
+    "Use Do with I, you, we and they in questions.",
+    "Use Does with he, she, it and singular names.",
+    "Use a base verb after do, does, don't and doesn't.",
+    "Use do not or don't for I, you, we and they.",
+    "Use does not or doesn't for he, she and it.",
+    "Short replies repeat do or does.",
+    "Do not use do or does with ordinary am/is/are questions: Is she happy?",
+    "End direct questions with a question mark."
   ],
   "grammar": [
     {
@@ -21,6 +29,34 @@
     {
       "expression": "does not play",
       "description": "negative habit for he or she"
+    },
+    {
+      "expression": "Do they swim?",
+      "description": "Do with they"
+    },
+    {
+      "expression": "Does he swim?",
+      "description": "Does with he"
+    },
+    {
+      "expression": "I don't swim.",
+      "description": "Do not with I"
+    },
+    {
+      "expression": "She doesn't swim.",
+      "description": "Does not with she"
+    },
+    {
+      "expression": "Yes, he does.",
+      "description": "Positive short reply"
+    },
+    {
+      "expression": "No, they don't.",
+      "description": "Negative short reply"
+    },
+    {
+      "expression": "Does she read?",
+      "description": "Base verb after does"
     }
   ],
   "vocabulary": [],
@@ -38,6 +74,62 @@
         "Amir is one person, so use does."
       ],
       "answer": "Does"
+    },
+    {
+      "question": "Change She plays tennis into a question.",
+      "answer": "Does she play tennis?",
+      "steps": [
+        "Use Does and base verb."
+      ]
+    },
+    {
+      "question": "Make They swim negative.",
+      "answer": "They do not swim.",
+      "steps": [
+        "Use do not and base verb."
+      ]
+    },
+    {
+      "question": "Correct: Does he plays?",
+      "answer": "Does he play?",
+      "steps": [
+        "After does use play."
+      ]
+    },
+    {
+      "question": "Reply: Does Aina read? (yes)",
+      "answer": "Yes, she does.",
+      "steps": [
+        "Aina takes does."
+      ]
+    },
+    {
+      "question": "Reply: Do they walk? (no)",
+      "answer": "No, they don't.",
+      "steps": [
+        "They takes don't."
+      ]
+    },
+    {
+      "question": "He ___ not cook. (do or does)",
+      "answer": "does",
+      "steps": [
+        "He takes does."
+      ]
+    },
+    {
+      "question": "Make I like football negative.",
+      "answer": "I don't like football.",
+      "steps": [
+        "Use don't and base verb."
+      ]
+    },
+    {
+      "question": "Choose: Do she sing? or Does she sing?",
+      "answer": "Does she sing?",
+      "steps": [
+        "She takes does."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +174,78 @@
       "question": "Do you draw? Yes, I ___.",
       "answer": "do",
       "solution": "Repeat do in a positive short answer."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "___ they play chess?",
+      "answer": "Do",
+      "solution": "They takes do."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "___ your sister read books?",
+      "answer": "Does",
+      "solution": "One sister takes does."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "She does not ___ TV. (watch or watches)",
+      "answer": "watch",
+      "solution": "Use base verb."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "I ___ not like tea. (do or does)",
+      "answer": "do",
+      "solution": "I takes do."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Does he ___ English? (study or studies)",
+      "answer": "study",
+      "solution": "Does takes base verb."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Does she swim? No, she ___. (doesn't or don't)",
+      "answer": "doesn't",
+      "solution": "She takes doesn't."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "They ___ play on Mondays. (don't or doesn't)",
+      "answer": "don't",
+      "solution": "They takes don't."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Correct: Does he goes to school?",
+      "answer": "Does he go to school?",
+      "solution": "Use go after does."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: She don't sing.",
+      "answer": "She doesn't sing.",
+      "solution": "Use doesn't with she."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a question about a friend's hobby.",
+      "answer": "Do you play football?",
+      "solution": "Use Do you plus base verb."
     }
   ],
-  "summary": "Ask about habits and say what people do not do. Use do with I, you, we and they; use does with he, she and it.",
+  "summary": "Use Do with I, you, we and they in questions. Use Does with he, she, it and singular names. Use a base verb after do, does, don't and doesn't.",
   "relatedTopics": []
 }
