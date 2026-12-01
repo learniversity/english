@@ -699,6 +699,48 @@
       "title": "Rhymes, Chants and Story Responses",
       "path": "data/primary/year-2/creative-language.json",
       "category": "Language Arts"
+    },
+    {
+      "id": "primary-3-people",
+      "level": "primary-3",
+      "title": "Describing People and Personal Qualities",
+      "path": "data/primary/year-3/people.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-have-got",
+      "level": "primary-3",
+      "title": "Have Got and Has Got",
+      "path": "data/primary/year-3/have-got.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-3-numbers",
+      "level": "primary-3",
+      "title": "Numbers, Ages and Prices",
+      "path": "data/primary/year-3/numbers.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-routines",
+      "level": "primary-3",
+      "title": "Daily Routines and Frequency",
+      "path": "data/primary/year-3/routines.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-3-sports",
+      "level": "primary-3",
+      "title": "Sports, Games and Teamwork",
+      "path": "data/primary/year-3/sports.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-comparatives",
+      "level": "primary-3",
+      "title": "Comparing People, Animals and Objects",
+      "path": "data/primary/year-3/comparatives.json",
+      "category": "Grammar"
     }
   ]
 }
