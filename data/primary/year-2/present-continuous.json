@@ -7,7 +7,15 @@
   "definition": "Describe what someone is doing right now.",
   "rules": [
     "Use am, is or are followed by a verb ending in -ing.",
-    "Some verbs change spelling before -ing: run becomes running."
+    "Some verbs change spelling before -ing: run becomes running.",
+    "Use present continuous for actions happening now.",
+    "Use am with I, is with he/she/it and are with you/we/they.",
+    "Add -ing to most verbs: read becomes reading.",
+    "Drop final silent e: make becomes making, write becomes writing.",
+    "Double the final consonant in short stressed words such as run, sit, swim and hop.",
+    "Use am not, isn't or aren't to describe actions not happening now.",
+    "Move am, is or are to the start of a question.",
+    "Compare habits with current actions: I walk to school every day. I am walking now."
   ],
   "grammar": [
     {
@@ -21,9 +29,90 @@
     {
       "expression": "They are playing",
       "description": "several people doing an action"
+    },
+    {
+      "expression": "I am reading.",
+      "description": "I takes am"
+    },
+    {
+      "expression": "He is running.",
+      "description": "Double n before ing"
+    },
+    {
+      "expression": "We are writing.",
+      "description": "Drop final e"
+    },
+    {
+      "expression": "They aren't playing.",
+      "description": "Plural negative"
+    },
+    {
+      "expression": "Is she singing?",
+      "description": "Move is before subject"
+    },
+    {
+      "expression": "Are you listening?",
+      "description": "Move are before subject"
+    },
+    {
+      "expression": "Yes, I am.",
+      "description": "Positive short reply"
+    },
+    {
+      "expression": "No, she isn't.",
+      "description": "Negative short reply"
     }
   ],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "now",
+      "description": "at this moment"
+    },
+    {
+      "expression": "at the moment",
+      "description": "right now"
+    },
+    {
+      "expression": "reading",
+      "description": "looking at written words"
+    },
+    {
+      "expression": "writing",
+      "description": "forming letters or words"
+    },
+    {
+      "expression": "running",
+      "description": "moving quickly on foot"
+    },
+    {
+      "expression": "swimming",
+      "description": "moving through water"
+    },
+    {
+      "expression": "making",
+      "description": "creating something"
+    },
+    {
+      "expression": "carrying",
+      "description": "holding and moving something"
+    },
+    {
+      "expression": "waiting",
+      "description": "staying until something happens"
+    },
+    {
+      "expression": "talking",
+      "description": "speaking to someone"
+    },
+    {
+      "expression": "working",
+      "description": "doing a task"
+    },
+    {
+      "expression": "playing",
+      "description": "taking part in a game"
+    }
+  ],
   "examples": [
     {
       "question": "I ___ drawing now.",
@@ -38,6 +127,62 @@
         "Use is with she."
       ],
       "answer": "is"
+    },
+    {
+      "question": "The baby ___ sleeping. (is or are)",
+      "answer": "is",
+      "steps": [
+        "The baby is one person."
+      ]
+    },
+    {
+      "question": "They ___ playing outside.",
+      "answer": "are",
+      "steps": [
+        "They takes are."
+      ]
+    },
+    {
+      "question": "She is ___ a letter. (write or writing)",
+      "answer": "writing",
+      "steps": [
+        "Drop final e and add ing."
+      ]
+    },
+    {
+      "question": "He is ___ across the field. (run or running)",
+      "answer": "running",
+      "steps": [
+        "Double n and add ing."
+      ]
+    },
+    {
+      "question": "We are ___ lunch. (have or having)",
+      "answer": "having",
+      "steps": [
+        "Drop final e."
+      ]
+    },
+    {
+      "question": "Make She is dancing into a question.",
+      "answer": "Is she dancing?",
+      "steps": [
+        "Move is before she."
+      ]
+    },
+    {
+      "question": "Make They are singing negative.",
+      "answer": "They aren't singing.",
+      "steps": [
+        "Use aren't with they."
+      ]
+    },
+    {
+      "question": "Compare I read every night and I am reading now.",
+      "answer": "The first is a habit. The second is happening now.",
+      "steps": [
+        "Look at every night and now."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +227,78 @@
       "question": "Complete: ___ you listening?",
       "answer": "Are",
       "solution": "Move are before you to form a question."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "I ___ listening to music.",
+      "answer": "am",
+      "solution": "I takes am."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Ben ___ drawing a picture. (is or are)",
+      "answer": "is",
+      "solution": "Ben is one person."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "We ___ watching a film. (is or are)",
+      "answer": "are",
+      "solution": "We takes are."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "She is ___ on a chair. (sit or sitting)",
+      "answer": "sitting",
+      "solution": "Double t."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "They are ___ in the pool. (swim or swimming)",
+      "answer": "swimming",
+      "solution": "Double m."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "He is ___ a sandwich. (make or making)",
+      "answer": "making",
+      "solution": "Drop final e."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "___ she reading? (Is or Are)",
+      "answer": "Is",
+      "solution": "She takes is."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Are they playing? No, they ___. (aren't or isn't)",
+      "answer": "aren't",
+      "solution": "They takes aren't."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: She are eating.",
+      "answer": "She is eating.",
+      "solution": "Use is with she."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Describe what you are doing now.",
+      "answer": "I am reading English.",
+      "solution": "Use am and an ing verb."
     }
   ],
-  "summary": "Describe what someone is doing right now. Use am, is or are followed by a verb ending in -ing.",
+  "summary": "Use present continuous for actions happening now. Use am with I, is with he/she/it and are with you/we/they. Add -ing to most verbs: read becomes reading.",
   "relatedTopics": []
 }
