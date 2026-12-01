@@ -1,0 +1,502 @@
+{
+  "id": "primary-3-meals",
+  "title": "Meals, Ingredients and Healthy Food Choices",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Build food vocabulary through meals, ingredients, preparation and descriptions of taste and texture.",
+  "definition": "Build food vocabulary through meals, ingredients, preparation and descriptions of taste and texture.",
+  "rules": [
+    "Breakfast, lunch and dinner are common names for meals. Meal times vary between families.",
+    "An ingredient is something used to prepare a dish.",
+    "Describe preparation using wash, peel, chop, mix, boil, steam, bake and grill.",
+    "Use adjectives to describe taste and texture: sour, crunchy, creamy and soft.",
+    "Use countable nouns for individual items and uncountable nouns for substances.",
+    "Use a little or a lot of to describe quantities in everyday speech.",
+    "Talk about a variety of foods and drinks without labelling people or their bodies.",
+    "Ask an adult for help with hot equipment and sharp tools."
+  ],
+  "grammar": [
+    {
+      "expression": "I eat oats for breakfast.",
+      "description": "Name a meal"
+    },
+    {
+      "expression": "There are two eggs.",
+      "description": "Countable items"
+    },
+    {
+      "expression": "There is some flour.",
+      "description": "Uncountable substance"
+    },
+    {
+      "expression": "First wash the fruit.",
+      "description": "Preparation instruction"
+    },
+    {
+      "expression": "The cucumber is crunchy.",
+      "description": "Describe texture"
+    },
+    {
+      "expression": "We need a little water.",
+      "description": "Describe quantity"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "breakfast",
+      "description": "morning meal"
+    },
+    {
+      "expression": "lunch",
+      "description": "midday meal"
+    },
+    {
+      "expression": "dinner",
+      "description": "main evening meal in many homes"
+    },
+    {
+      "expression": "snack",
+      "description": "small amount of food between meals"
+    },
+    {
+      "expression": "ingredient",
+      "description": "something used to make a dish"
+    },
+    {
+      "expression": "recipe",
+      "description": "instructions for preparing food"
+    },
+    {
+      "expression": "meal",
+      "description": "food eaten on an occasion"
+    },
+    {
+      "expression": "rice",
+      "description": "grain used as a staple food"
+    },
+    {
+      "expression": "noodles",
+      "description": "long thin strips of dough"
+    },
+    {
+      "expression": "pasta",
+      "description": "food made from dough"
+    },
+    {
+      "expression": "bread",
+      "description": "baked food made from dough"
+    },
+    {
+      "expression": "wholemeal bread",
+      "description": "bread made using whole grain flour"
+    },
+    {
+      "expression": "oats",
+      "description": "grain used in porridge"
+    },
+    {
+      "expression": "flour",
+      "description": "powder made by grinding grain"
+    },
+    {
+      "expression": "egg",
+      "description": "food laid by a bird"
+    },
+    {
+      "expression": "tofu",
+      "description": "food made from soybeans"
+    },
+    {
+      "expression": "tempeh",
+      "description": "fermented soybean food"
+    },
+    {
+      "expression": "lentils",
+      "description": "small edible seeds"
+    },
+    {
+      "expression": "chickpeas",
+      "description": "round edible seeds"
+    },
+    {
+      "expression": "chicken",
+      "description": "meat from a chicken"
+    },
+    {
+      "expression": "fish",
+      "description": "aquatic animal eaten as food"
+    },
+    {
+      "expression": "yoghurt",
+      "description": "cultured milk food"
+    },
+    {
+      "expression": "cheese",
+      "description": "food made from milk"
+    },
+    {
+      "expression": "milk",
+      "description": "nutritious liquid from animals or named plant alternatives"
+    },
+    {
+      "expression": "papaya",
+      "description": "soft tropical fruit"
+    },
+    {
+      "expression": "guava",
+      "description": "fruit with many seeds"
+    },
+    {
+      "expression": "mango",
+      "description": "sweet tropical fruit"
+    },
+    {
+      "expression": "pineapple",
+      "description": "tropical fruit with rough skin"
+    },
+    {
+      "expression": "spinach",
+      "description": "leafy vegetable"
+    },
+    {
+      "expression": "carrot",
+      "description": "root vegetable"
+    },
+    {
+      "expression": "pumpkin",
+      "description": "large squash"
+    },
+    {
+      "expression": "cucumber",
+      "description": "long vegetable often eaten raw"
+    },
+    {
+      "expression": "nasi lemak",
+      "description": "Malaysian rice dish cooked with coconut milk"
+    },
+    {
+      "expression": "roti canai",
+      "description": "flatbread served with accompaniments"
+    },
+    {
+      "expression": "soup",
+      "description": "liquid dish"
+    },
+    {
+      "expression": "salad",
+      "description": "dish of mixed ingredients"
+    },
+    {
+      "expression": "porridge",
+      "description": "soft cooked grain dish"
+    },
+    {
+      "expression": "stew",
+      "description": "dish cooked slowly in liquid"
+    },
+    {
+      "expression": "omelette",
+      "description": "dish made from beaten eggs"
+    },
+    {
+      "expression": "plain water",
+      "description": "water without added flavour"
+    },
+    {
+      "expression": "wash",
+      "description": "clean using water"
+    },
+    {
+      "expression": "peel",
+      "description": "remove outer skin"
+    },
+    {
+      "expression": "chop",
+      "description": "cut into pieces"
+    },
+    {
+      "expression": "mix",
+      "description": "combine ingredients"
+    },
+    {
+      "expression": "boil",
+      "description": "cook in boiling liquid"
+    },
+    {
+      "expression": "steam",
+      "description": "cook using steam"
+    },
+    {
+      "expression": "bake",
+      "description": "cook in an oven"
+    },
+    {
+      "expression": "grill",
+      "description": "cook using direct heat"
+    },
+    {
+      "expression": "sweet",
+      "description": "tasting like sugar"
+    },
+    {
+      "expression": "sour",
+      "description": "tasting like lemon"
+    },
+    {
+      "expression": "salty",
+      "description": "tasting of salt"
+    },
+    {
+      "expression": "bitter",
+      "description": "taste like unsweetened cocoa"
+    },
+    {
+      "expression": "spicy",
+      "description": "having strong spice or heat"
+    },
+    {
+      "expression": "crunchy",
+      "description": "making a crisp sound when bitten"
+    },
+    {
+      "expression": "creamy",
+      "description": "smooth and rich in texture"
+    },
+    {
+      "expression": "juicy",
+      "description": "containing much juice"
+    },
+    {
+      "expression": "fresh",
+      "description": "recently prepared or harvested"
+    },
+    {
+      "expression": "soft",
+      "description": "easy to press or bite"
+    },
+    {
+      "expression": "crisp",
+      "description": "firm and easily broken"
+    },
+    {
+      "expression": "variety",
+      "description": "range of different things"
+    }
+  ],
+  "examples": [
+    {
+      "question": "What meal is usually eaten in the morning?",
+      "steps": [
+        "Breakfast is the morning meal."
+      ],
+      "answer": "breakfast"
+    },
+    {
+      "question": "What ingredient is made by grinding grain?",
+      "steps": [
+        "Flour is ground grain."
+      ],
+      "answer": "flour"
+    },
+    {
+      "question": "What action removes the skin of a fruit?",
+      "steps": [
+        "Peel means remove the outer skin."
+      ],
+      "answer": "peel"
+    },
+    {
+      "question": "What cooking method uses steam?",
+      "steps": [
+        "Steam is hot water vapour."
+      ],
+      "answer": "steam"
+    },
+    {
+      "question": "Describe the taste of a lemon.",
+      "steps": [
+        "Sour describes lemon's taste."
+      ],
+      "answer": "It is sour."
+    },
+    {
+      "question": "Describe a crisp apple.",
+      "steps": [
+        "Use texture and juice adjectives."
+      ],
+      "answer": "The apple is crunchy and juicy."
+    },
+    {
+      "question": "Read: First wash the cucumber. Then slice it. What is the first step?",
+      "steps": [
+        "First gives the order."
+      ],
+      "answer": "wash the cucumber"
+    },
+    {
+      "question": "Complete: There ___ some flour. (is or are)",
+      "steps": [
+        "Flour is uncountable here."
+      ],
+      "answer": "is"
+    },
+    {
+      "question": "Name a meal with different types of food.",
+      "steps": [
+        "Choose several food groups."
+      ],
+      "answer": "Rice, tofu and vegetables."
+    },
+    {
+      "question": "Describe two ingredients for a fictional salad.",
+      "steps": [
+        "Use a and some."
+      ],
+      "answer": "We need a cucumber and some lettuce."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which meal is the morning meal?",
+      "answer": "breakfast",
+      "solution": "Breakfast is eaten in the morning."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which is a small meal between main meals?",
+      "answer": "snack",
+      "solution": "Snacks are smaller eating occasions."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is an item used to make a dish called?",
+      "answer": "ingredient",
+      "solution": "Ingredients are combined to make food."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is a set of cooking instructions called?",
+      "answer": "recipe",
+      "solution": "Recipes explain preparation."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which food is made from soybeans: tofu or cheese?",
+      "answer": "tofu",
+      "solution": "Tofu is made from soybeans."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which is a root vegetable: carrot or mango?",
+      "answer": "carrot",
+      "solution": "Carrots are edible roots."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which is a tropical fruit: papaya or spinach?",
+      "answer": "papaya",
+      "solution": "Papaya is a fruit."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which action means remove outer skin?",
+      "answer": "peel",
+      "solution": "Peeling removes skin."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which means combine ingredients?",
+      "answer": "mix",
+      "solution": "Mix means combine."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which cooking method uses an oven?",
+      "answer": "bake",
+      "solution": "Baking uses an oven."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which cooking method uses water vapour?",
+      "answer": "steam",
+      "solution": "Steam cooks food."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which taste is like lemon?",
+      "answer": "sour",
+      "solution": "Lemon tastes sour."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which texture describes food that makes a crisp sound when bitten?",
+      "answer": "crunchy",
+      "solution": "Crunchy foods make a sound."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: We need some ___. (flour or egg, for an uncountable ingredient)",
+      "answer": "flour",
+      "solution": "Flour is uncountable here."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: There ___ three eggs. (is or are)",
+      "answer": "are",
+      "solution": "Eggs is plural."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Read: First wash the apple, then peel it. What comes second?",
+      "answer": "peel it",
+      "solution": "Peeling follows washing."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Describe a favourite meal using two ingredients.",
+      "answer": "I like rice with tofu and spinach.",
+      "solution": "Name a meal and ingredients."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two safe preparation instructions for a fruit snack.",
+      "answer": "Wash the fruit. Ask an adult to help cut it.",
+      "solution": "Use clear action verbs."
+    },
+    {
+      "id": "q19",
+      "type": "open",
+      "question": "Describe the taste or texture of a food.",
+      "answer": "A pear is juicy and sweet.",
+      "solution": "Use descriptive adjectives."
+    },
+    {
+      "id": "q20",
+      "type": "open",
+      "question": "Write a sentence about drinking water with a meal.",
+      "answer": "I drink plain water with lunch.",
+      "solution": "Use a meal name."
+    }
+  ],
+  "summary": "Breakfast, lunch and dinner are common names for meals. Meal times vary between families. An ingredient is something used to prepare a dish. Describe preparation using wash, peel, chop, mix, boil, steam, bake and grill.",
+  "relatedTopics": []
+}
