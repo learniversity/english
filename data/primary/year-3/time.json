@@ -1,0 +1,376 @@
+{
+  "id": "primary-3-time",
+  "title": "Telling the Time and Planning the Day",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Learn to read clock times, describe daily schedules and discuss when activities begin and end.",
+  "definition": "Learn to read clock times, describe daily schedules and discuss when activities begin and end.",
+  "rules": [
+    "An analogue clock has an hour hand and a minute hand.",
+    "Use o'clock when the minute hand points to twelve.",
+    "Use past for minutes after the hour and to for minutes before the next hour.",
+    "A quarter of an hour is fifteen minutes and half an hour is thirty minutes.",
+    "Use a.m. for times from midnight until before noon and p.m. for noon until before midnight.",
+    "Use at before a clock time, from and to for a time range, and until for an ending time.",
+    "Ask What time...? to find out when an event happens.",
+    "Use before and after to describe the order of a schedule."
+  ],
+  "grammar": [
+    {
+      "expression": "It is seven o'clock.",
+      "description": "Exact hour"
+    },
+    {
+      "expression": "It is quarter past eight.",
+      "description": "15 minutes after eight"
+    },
+    {
+      "expression": "It is half past nine.",
+      "description": "30 minutes after nine"
+    },
+    {
+      "expression": "It is quarter to ten.",
+      "description": "15 minutes before ten"
+    },
+    {
+      "expression": "School starts at eight.",
+      "description": "Use at for clock times"
+    },
+    {
+      "expression": "The lesson lasts from nine to ten.",
+      "description": "Time range"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "clock",
+      "description": "device showing time"
+    },
+    {
+      "expression": "watch",
+      "description": "small clock worn on the wrist"
+    },
+    {
+      "expression": "hour hand",
+      "description": "hand showing the hour"
+    },
+    {
+      "expression": "minute hand",
+      "description": "hand showing minutes"
+    },
+    {
+      "expression": "hour",
+      "description": "sixty minutes"
+    },
+    {
+      "expression": "minute",
+      "description": "sixty seconds"
+    },
+    {
+      "expression": "second",
+      "description": "small unit of time"
+    },
+    {
+      "expression": "o'clock",
+      "description": "exact hour"
+    },
+    {
+      "expression": "quarter past",
+      "description": "fifteen minutes after an hour"
+    },
+    {
+      "expression": "half past",
+      "description": "thirty minutes after an hour"
+    },
+    {
+      "expression": "quarter to",
+      "description": "fifteen minutes before an hour"
+    },
+    {
+      "expression": "five past",
+      "description": "five minutes after an hour"
+    },
+    {
+      "expression": "ten past",
+      "description": "ten minutes after an hour"
+    },
+    {
+      "expression": "twenty past",
+      "description": "twenty minutes after an hour"
+    },
+    {
+      "expression": "twenty to",
+      "description": "twenty minutes before an hour"
+    },
+    {
+      "expression": "ten to",
+      "description": "ten minutes before an hour"
+    },
+    {
+      "expression": "five to",
+      "description": "five minutes before an hour"
+    },
+    {
+      "expression": "noon",
+      "description": "twelve in the daytime"
+    },
+    {
+      "expression": "midnight",
+      "description": "twelve at night"
+    },
+    {
+      "expression": "morning",
+      "description": "early part of the day"
+    },
+    {
+      "expression": "afternoon",
+      "description": "part of the day after noon"
+    },
+    {
+      "expression": "evening",
+      "description": "later part of the day"
+    },
+    {
+      "expression": "a.m.",
+      "description": "time before noon"
+    },
+    {
+      "expression": "p.m.",
+      "description": "time from noon onwards"
+    },
+    {
+      "expression": "schedule",
+      "description": "plan of activities and times"
+    },
+    {
+      "expression": "duration",
+      "description": "length of time an activity takes"
+    },
+    {
+      "expression": "start",
+      "description": "begin"
+    },
+    {
+      "expression": "finish",
+      "description": "end"
+    },
+    {
+      "expression": "early",
+      "description": "before expected time"
+    },
+    {
+      "expression": "late",
+      "description": "after expected time"
+    },
+    {
+      "expression": "punctual",
+      "description": "arriving at the agreed time"
+    },
+    {
+      "expression": "appointment",
+      "description": "arranged meeting"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Read 7:00 in words.",
+      "steps": [
+        "The minutes are zero."
+      ],
+      "answer": "seven o'clock"
+    },
+    {
+      "question": "Read 8:15 in words.",
+      "steps": [
+        "Fifteen minutes have passed."
+      ],
+      "answer": "quarter past eight"
+    },
+    {
+      "question": "Read 9:30 in words.",
+      "steps": [
+        "Thirty minutes have passed."
+      ],
+      "answer": "half past nine"
+    },
+    {
+      "question": "Read 10:45 in words.",
+      "steps": [
+        "Fifteen minutes remain until eleven."
+      ],
+      "answer": "quarter to eleven"
+    },
+    {
+      "question": "Read 6:50 in words.",
+      "steps": [
+        "Ten minutes remain until seven."
+      ],
+      "answer": "ten to seven"
+    },
+    {
+      "question": "A lesson begins at 9 a.m. and ends at 10 a.m. How long is it?",
+      "steps": [
+        "The difference is sixty minutes."
+      ],
+      "answer": "one hour"
+    },
+    {
+      "question": "Ask when the bus leaves.",
+      "steps": [
+        "Use What time and does."
+      ],
+      "answer": "What time does the bus leave?"
+    },
+    {
+      "question": "Timetable: Reading 8:30 a.m., art 10:00 a.m. Which comes first?",
+      "steps": [
+        "Eight thirty is earlier than ten."
+      ],
+      "answer": "reading"
+    },
+    {
+      "question": "Describe 3 p.m. using part of day.",
+      "steps": [
+        "Three p.m. is afternoon."
+      ],
+      "answer": "three in the afternoon"
+    },
+    {
+      "question": "Write a daily routine with a time.",
+      "steps": [
+        "Use at before the time."
+      ],
+      "answer": "I eat breakfast at seven o'clock."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Read 5:00 in words.",
+      "answer": "five o'clock",
+      "solution": "Zero minutes means o'clock."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Read 2:15 in words.",
+      "answer": "quarter past two",
+      "solution": "Fifteen minutes past two."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Read 4:30 in words.",
+      "answer": "half past four",
+      "solution": "Thirty minutes past four."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Read 6:45 in words.",
+      "answer": "quarter to seven",
+      "solution": "Fifteen minutes before seven."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Read 8:10 in words.",
+      "answer": "ten past eight",
+      "solution": "Ten minutes after eight."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Read 9:50 in words.",
+      "answer": "ten to ten",
+      "solution": "Ten minutes before ten."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "How many minutes are in an hour?",
+      "answer": "sixty",
+      "solution": "An hour has sixty minutes."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which hand shows minutes?",
+      "answer": "minute hand",
+      "solution": "The minute hand shows minutes."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which is noon: 12 a.m. or 12 p.m.?",
+      "answer": "12 p.m.",
+      "solution": "Noon starts the p.m. period."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which is midnight: 12 a.m. or 12 p.m.?",
+      "answer": "12 a.m.",
+      "solution": "Midnight starts the a.m. period."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: School begins ___ eight. (at or on)",
+      "answer": "at",
+      "solution": "At precedes a time."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: We play from three ___ four.",
+      "answer": "to",
+      "solution": "From and to describe a range."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "A club begins at 2 p.m. and ends at 3 p.m. How long does it last?",
+      "answer": "one hour",
+      "solution": "One hour passes."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Timetable: English at 9 a.m., PE at 11 a.m. Which subject comes later?",
+      "answer": "PE",
+      "solution": "Eleven follows nine."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "A bus leaves at 7:30 a.m. What time is this in words?",
+      "answer": "half past seven",
+      "solution": "Thirty minutes past seven."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Ask about the time of a lesson.",
+      "answer": "What time does the lesson start?",
+      "solution": "Use What time."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences about a fictional schedule.",
+      "answer": "I wake up at six. I go to school at seven.",
+      "solution": "Use clock times."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Describe a time range for a hobby.",
+      "answer": "I play chess from four to five.",
+      "solution": "Use from and to."
+    }
+  ],
+  "summary": "An analogue clock has an hour hand and a minute hand. Use o'clock when the minute hand points to twelve. Use past for minutes after the hour and to for minutes before the next hour.",
+  "relatedTopics": []
+}
