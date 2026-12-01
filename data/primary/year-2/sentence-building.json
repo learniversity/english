@@ -7,10 +7,76 @@
   "definition": "Arrange words into clear sentences and link related ideas.",
   "rules": [
     "Choose a subject and a verb; add details when needed.",
-    "Read your sentence again to check word order, capitals and punctuation."
+    "Read your sentence again to check word order, capitals and punctuation.",
+    "A complete sentence usually contains a subject and a verb.",
+    "The subject tells who or what the sentence is about.",
+    "Add an object when the verb needs one: Mei reads a book.",
+    "Add details about place, time or manner: Mei reads a book at home.",
+    "Adjectives usually appear before nouns: a small red bag.",
+    "Use and to add ideas, but to contrast, and because to give a reason.",
+    "Keep subject and verb in agreement: He plays, they play.",
+    "Check word order, capital letters, spacing and punctuation."
   ],
-  "grammar": [],
-  "vocabulary": [],
+  "grammar": [
+    {
+      "expression": "Mei reads.",
+      "description": "Subject plus verb"
+    },
+    {
+      "expression": "Mei reads a book.",
+      "description": "Subject, verb and object"
+    },
+    {
+      "expression": "Mei reads a book at home.",
+      "description": "Add place"
+    },
+    {
+      "expression": "I like apples and pears.",
+      "description": "Join two items"
+    },
+    {
+      "expression": "I like art but not maths.",
+      "description": "Contrast ideas"
+    },
+    {
+      "expression": "I wear a coat because it is cold.",
+      "description": "Give a reason"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "subject",
+      "description": "who or what a sentence is about"
+    },
+    {
+      "expression": "verb",
+      "description": "word expressing an action or state"
+    },
+    {
+      "expression": "object",
+      "description": "thing receiving an action"
+    },
+    {
+      "expression": "adjective",
+      "description": "word describing a noun"
+    },
+    {
+      "expression": "phrase",
+      "description": "group of related words"
+    },
+    {
+      "expression": "sentence",
+      "description": "words expressing a complete idea"
+    },
+    {
+      "expression": "detail",
+      "description": "extra information"
+    },
+    {
+      "expression": "connector",
+      "description": "word joining ideas"
+    }
+  ],
   "examples": [
     {
       "question": "Put in order: on Sundays / play / We",
@@ -25,6 +91,62 @@
         "Put the subject before the verb and object."
       ],
       "answer": "She wears a red hat."
+    },
+    {
+      "question": "Arrange: reads / Mei / comics.",
+      "answer": "Mei reads comics.",
+      "steps": [
+        "Subject comes before verb and object."
+      ]
+    },
+    {
+      "question": "Expand The dog runs with a place.",
+      "answer": "The dog runs in the garden.",
+      "steps": [
+        "Add where it runs."
+      ]
+    },
+    {
+      "question": "Expand I read with a time.",
+      "answer": "I read every evening.",
+      "steps": [
+        "Add when."
+      ]
+    },
+    {
+      "question": "Join I like apples. I like pears.",
+      "answer": "I like apples and pears.",
+      "steps": [
+        "Use and for addition."
+      ]
+    },
+    {
+      "question": "Join I like tea. I do not like coffee.",
+      "answer": "I like tea but I do not like coffee.",
+      "steps": [
+        "Use but for contrast."
+      ]
+    },
+    {
+      "question": "Explain why you wear a coat.",
+      "answer": "I wear a coat because it is cold.",
+      "steps": [
+        "Use because."
+      ]
+    },
+    {
+      "question": "Correct: They plays football.",
+      "answer": "They play football.",
+      "steps": [
+        "Use base verb with they."
+      ]
+    },
+    {
+      "question": "Describe a bag with size and colour.",
+      "answer": "It is a small blue bag.",
+      "steps": [
+        "Place adjectives before noun."
+      ]
     }
   ],
   "exercises": [
@@ -73,8 +195,85 @@
       "answer": "Ben is swimming.",
       "solution": "Use subject, be and the -ing verb.",
       "caseSensitive": true
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Arrange: a book / reads / Ben.",
+      "answer": "Ben reads a book.",
+      "solution": "Subject, verb and object."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Arrange: at home / studies / She.",
+      "answer": "She studies at home.",
+      "solution": "Subject then verb and place."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Arrange: a green dress / wears / Mei.",
+      "answer": "Mei wears a green dress.",
+      "solution": "Place adjectives before noun."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: I like rice ___ noodles. (and or is)",
+      "answer": "and",
+      "solution": "And joins items."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: I like swimming ___ not running. (but or on)",
+      "answer": "but",
+      "solution": "But contrasts ideas."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: I take an umbrella ___ it is raining. (because or are)",
+      "answer": "because",
+      "solution": "Because gives a reason."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Correct: We plays chess.",
+      "answer": "We play chess.",
+      "solution": "Use play with we."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which is the subject in Ravi reads a book?",
+      "answer": "Ravi",
+      "solution": "Ravi performs the action."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which is the verb in Sara draws a picture?",
+      "answer": "draws",
+      "solution": "Draws names the action."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a sentence with an action and a place.",
+      "answer": "I play football in the park.",
+      "solution": "Include where the action happens."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two ideas joined with because.",
+      "answer": "I drink water because I am thirsty.",
+      "solution": "Give a reason."
     }
   ],
-  "summary": "Arrange words into clear sentences and link related ideas. Choose a subject and a verb; add details when needed.",
+  "summary": "A complete sentence usually contains a subject and a verb. The subject tells who or what the sentence is about. Add an object when the verb needs one: Mei reads a book.",
   "relatedTopics": []
 }
