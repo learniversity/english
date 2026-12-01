@@ -1,0 +1,273 @@
+{
+  "id": "primary-3-comparatives",
+  "title": "Comparing People, Animals and Objects",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Compare two things using short comparative adjectives and than.",
+  "definition": "Compare two things using short comparative adjectives and than.",
+  "rules": [
+    "Add -er to many short adjectives: tall becomes taller.",
+    "If an adjective ends in e, add r: large becomes larger.",
+    "Double the last consonant in words such as big and hot before adding er.",
+    "Change final consonant+y to ier: happy becomes happier.",
+    "Use than after the comparative when naming the second thing.",
+    "Use more with many longer adjectives: more colourful.",
+    "Remember irregular comparisons: good/better, bad/worse.",
+    "Compare features fairly and avoid unkind comparisons about people."
+  ],
+  "grammar": [
+    {
+      "expression": "A giraffe is taller than a goat.",
+      "description": "Comparative plus than"
+    },
+    {
+      "expression": "This bag is heavier than that bag.",
+      "description": "Change y to ier"
+    },
+    {
+      "expression": "The red ball is bigger.",
+      "description": "Double g"
+    },
+    {
+      "expression": "This road is more dangerous.",
+      "description": "More with longer adjective"
+    },
+    {
+      "expression": "This book is better.",
+      "description": "Irregular comparative"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "tall/taller",
+      "description": "greater height"
+    },
+    {
+      "expression": "short/shorter",
+      "description": "less height or length"
+    },
+    {
+      "expression": "long/longer",
+      "description": "greater length"
+    },
+    {
+      "expression": "small/smaller",
+      "description": "less size"
+    },
+    {
+      "expression": "big/bigger",
+      "description": "greater size"
+    },
+    {
+      "expression": "fast/faster",
+      "description": "greater speed"
+    },
+    {
+      "expression": "slow/slower",
+      "description": "less speed"
+    },
+    {
+      "expression": "heavy/heavier",
+      "description": "greater weight"
+    },
+    {
+      "expression": "light/lighter",
+      "description": "less weight"
+    },
+    {
+      "expression": "hot/hotter",
+      "description": "higher temperature"
+    },
+    {
+      "expression": "cold/colder",
+      "description": "lower temperature"
+    },
+    {
+      "expression": "happy/happier",
+      "description": "more pleased"
+    },
+    {
+      "expression": "easy/easier",
+      "description": "less difficult"
+    },
+    {
+      "expression": "good/better",
+      "description": "higher quality"
+    },
+    {
+      "expression": "bad/worse",
+      "description": "lower quality"
+    },
+    {
+      "expression": "more colourful",
+      "description": "having more colours"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Compare a giraffe and a goat by height.",
+      "steps": [
+        "Use taller than."
+      ],
+      "answer": "A giraffe is taller than a goat."
+    },
+    {
+      "question": "Change big to its comparative.",
+      "steps": [
+        "Double g."
+      ],
+      "answer": "bigger"
+    },
+    {
+      "question": "Change heavy to its comparative.",
+      "steps": [
+        "Change y to ier."
+      ],
+      "answer": "heavier"
+    },
+    {
+      "question": "Change large to its comparative.",
+      "steps": [
+        "Add r."
+      ],
+      "answer": "larger"
+    },
+    {
+      "question": "Compare a bicycle and an aeroplane by usual speed.",
+      "steps": [
+        "Use faster than."
+      ],
+      "answer": "An aeroplane is faster than a bicycle."
+    },
+    {
+      "question": "Compare two bags by weight.",
+      "steps": [
+        "Use lighter than."
+      ],
+      "answer": "This bag is lighter than that bag."
+    },
+    {
+      "question": "Change good to its comparative.",
+      "steps": [
+        "Good has an irregular form."
+      ],
+      "answer": "better"
+    },
+    {
+      "question": "Correct: This box is more big.",
+      "steps": [
+        "Use bigger for big."
+      ],
+      "answer": "This box is bigger."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Comparative of tall?",
+      "answer": "taller",
+      "solution": "Add er."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Comparative of big?",
+      "answer": "bigger",
+      "solution": "Double g."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Comparative of hot?",
+      "answer": "hotter",
+      "solution": "Double t."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Comparative of happy?",
+      "answer": "happier",
+      "solution": "Change y to ier."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Comparative of large?",
+      "answer": "larger",
+      "solution": "Add r."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Comparative of easy?",
+      "answer": "easier",
+      "solution": "Change y to ier."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Comparative of good?",
+      "answer": "better",
+      "solution": "Irregular form."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Comparative of bad?",
+      "answer": "worse",
+      "solution": "Irregular form."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A car is usually ___ than a bicycle. (faster or fast)",
+      "answer": "faster",
+      "solution": "Use comparative."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "This box is smaller ___ that box.",
+      "answer": "than",
+      "solution": "Than introduces the comparison."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Choose: more colourful or colourfuller.",
+      "answer": "more colourful",
+      "solution": "Use more with colourful."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Correct: The bag is heavyer.",
+      "answer": "The bag is heavier.",
+      "solution": "Change y to ier."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "A feather is usually ___ than a brick. (lighter or heavier)",
+      "answer": "lighter",
+      "solution": "A feather weighs less."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "question": "Compare two fictional objects by size.",
+      "answer": "The blue box is bigger than the red box.",
+      "solution": "Use comparative and than."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write a comparison using better.",
+      "answer": "This drawing is better than my first drawing.",
+      "solution": "Use better for quality."
+    }
+  ],
+  "summary": "Add -er to many short adjectives: tall becomes taller. If an adjective ends in e, add r: large becomes larger. Double the last consonant in words such as big and hot before adding er.",
+  "relatedTopics": []
+}
