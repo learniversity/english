@@ -3,27 +3,158 @@
   "title": "Writing Short Messages",
   "level": "primary-1",
   "category": "Writing",
-  "introduction": "Write a short greeting, thank-you note or message using a model. Begin with a capital letter and use clear spacing.",
-  "definition": "Write a short greeting, thank-you note or message using a model. Begin with a capital letter and use clear spacing.",
+  "introduction": "Short messages help us greet, thank, invite, remind or care for someone. Learn to write clear, friendly messages.",
+  "definition": "Short messages help us greet, thank, invite, remind or care for someone. Learn to write clear, friendly messages.",
   "rules": [
-    "Write a short greeting, thank-you note or message using a model. Begin with a capital letter and use clear spacing."
+    "Choose a greeting that suits the person and occasion.",
+    "Begin a sentence with a capital letter and leave spaces between words.",
+    "Use Dear followed by a name when writing a note.",
+    "Say what you mean in one or two short sentences.",
+    "Use please for a polite request and thank you to show gratitude.",
+    "Use a full stop for a statement or an exclamation mark for a cheerful greeting.",
+    "Sign your name when the reader needs to know who wrote the message."
   ],
   "grammar": [],
-  "vocabulary": [],
-  "examples": [
+  "vocabulary": [
     {
-      "question": "Complete a birthday greeting: Happy ___!",
-      "steps": [
-        "Read the prompt and choose the word that fits."
-      ],
-      "answer": "Birthday"
+      "expression": "hello",
+      "description": "a friendly greeting"
     },
     {
-      "question": "Complete a thank-you note: Thank ___, Mum.",
+      "expression": "good morning",
+      "description": "a greeting early in the day"
+    },
+    {
+      "expression": "good afternoon",
+      "description": "a greeting after midday"
+    },
+    {
+      "expression": "good night",
+      "description": "a farewell at bedtime"
+    },
+    {
+      "expression": "goodbye",
+      "description": "a farewell"
+    },
+    {
+      "expression": "please",
+      "description": "a polite request word"
+    },
+    {
+      "expression": "thank you",
+      "description": "words showing gratitude"
+    },
+    {
+      "expression": "sorry",
+      "description": "words showing regret"
+    },
+    {
+      "expression": "happy birthday",
+      "description": "a birthday wish"
+    },
+    {
+      "expression": "get well soon",
+      "description": "a wish for recovery"
+    },
+    {
+      "expression": "well done",
+      "description": "praise for good work"
+    },
+    {
+      "expression": "see you tomorrow",
+      "description": "a farewell until the next day"
+    },
+    {
+      "expression": "dear",
+      "description": "a greeting in a note"
+    },
+    {
+      "expression": "from",
+      "description": "a word introducing the sender"
+    },
+    {
+      "expression": "reminder",
+      "description": "a message to help someone remember"
+    },
+    {
+      "expression": "invitation",
+      "description": "a message asking someone to join"
+    },
+    {
+      "expression": "message",
+      "description": "short written or spoken information"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Write a greeting to your teacher in the morning.",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "Use a polite morning greeting."
       ],
-      "answer": "you"
+      "answer": "Good morning, Teacher."
+    },
+    {
+      "question": "Write a birthday wish to Ali.",
+      "steps": [
+        "Name the occasion and person."
+      ],
+      "answer": "Happy birthday, Ali!"
+    },
+    {
+      "question": "Thank a friend for a gift.",
+      "steps": [
+        "Say what you are grateful for."
+      ],
+      "answer": "Thank you for the gift, Mei."
+    },
+    {
+      "question": "Apologise for being late.",
+      "steps": [
+        "Say sorry and state the reason."
+      ],
+      "answer": "I am sorry I am late."
+    },
+    {
+      "question": "Write to a sick friend.",
+      "steps": [
+        "Use a kind wish."
+      ],
+      "answer": "Get well soon, Ravi!"
+    },
+    {
+      "question": "Remind your brother to bring a bag.",
+      "steps": [
+        "Make the request polite."
+      ],
+      "answer": "Dear Ben, please bring your bag. From Sam"
+    },
+    {
+      "question": "Invite a friend to play.",
+      "steps": [
+        "Use a short friendly question."
+      ],
+      "answer": "Would you like to play with me?"
+    },
+    {
+      "question": "Praise someone who finished a drawing.",
+      "steps": [
+        "Use a positive expression."
+      ],
+      "answer": "Well done! Your drawing is lovely."
+    },
+    {
+      "question": "Write a bedtime farewell.",
+      "steps": [
+        "Use the appropriate time greeting."
+      ],
+      "answer": "Good night, Mum."
+    },
+    {
+      "question": "Tell a friend you will meet tomorrow.",
+      "steps": [
+        "Use the correct future time word."
+      ],
+      "answer": "See you tomorrow!"
     }
   ],
   "exercises": [
@@ -61,8 +192,85 @@
       "question": "Complete a greeting: Good ___! (early in the day)",
       "answer": "morning",
       "solution": "Use the greeting for the early part of the day."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: Get well ___.",
+      "answer": "soon",
+      "solution": "Get well soon is a wish for recovery."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: I am ___ I broke your pencil.",
+      "answer": "sorry",
+      "solution": "Sorry expresses regret."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: ___ done! You finished your work.",
+      "answer": "Well",
+      "solution": "Well done praises an achievement."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Good ___! (at bedtime)",
+      "answer": "night",
+      "solution": "Good night is used at bedtime."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: ___ bring your book. (polite request)",
+      "answer": "Please",
+      "solution": "Please makes a request polite."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word begins a note to Mum: Dear or From?",
+      "answer": "Dear",
+      "solution": "Dear introduces the person receiving the note."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which word introduces the sender: Dear or From?",
+      "answer": "From",
+      "solution": "From identifies who sent the message."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Thank you ___ your help.",
+      "answer": "for",
+      "solution": "Use thank you for followed by the thing or action."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write a short thank-you note to a friend who lent you a book.",
+      "answer": "Thank you for lending me your book.",
+      "solution": "Mention the kind action and express thanks."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a short reminder to bring a water bottle.",
+      "answer": "Please bring your water bottle.",
+      "solution": "Use a polite request and name the item."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a birthday greeting to a friend called Sara.",
+      "answer": "Happy birthday, Sara!",
+      "solution": "Include the occasion and the friend's name."
     }
   ],
-  "summary": "Write a short greeting, thank-you note or message using a model. Begin with a capital letter and use clear spacing.",
+  "summary": "Choose a greeting that suits the person and occasion. Begin a sentence with a capital letter and leave spaces between words. Use Dear followed by a name when writing a note.",
   "relatedTopics": []
 }
