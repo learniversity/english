@@ -7,9 +7,33 @@
   "definition": "Talk about activities you enjoy outside school.",
   "rules": [
     "Use play with many games and sports.",
-    "Use activity phrases such as ride a bike, read a book and go swimming."
+    "Use activity phrases such as ride a bike, read a book and go swimming.",
+    "Use play with sports and games: football, chess, badminton.",
+    "Use go with many activities ending in -ing: swimming, cycling, hiking.",
+    "Use do with puzzles, gymnastics and karate.",
+    "Use play the with musical instruments.",
+    "Describe when you do an activity: after school, at weekends, in the evening.",
+    "Ask What do you do in your free time? and answer in a complete sentence.",
+    "Explain a preference using because."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "I go cycling at weekends.",
+      "description": "Use go with cycling"
+    },
+    {
+      "expression": "I listen to music.",
+      "description": "Use to after listen"
+    },
+    {
+      "expression": "What do you do after school?",
+      "description": "Ask about a routine"
+    },
+    {
+      "expression": "My favourite hobby is painting.",
+      "description": "Name an activity you enjoy"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "play badminton",
@@ -26,6 +50,134 @@
     {
       "expression": "go swimming",
       "description": "move through water for fun"
+    },
+    {
+      "expression": "play football",
+      "description": "kick a ball in a team game"
+    },
+    {
+      "expression": "play basketball",
+      "description": "throw a ball through a hoop"
+    },
+    {
+      "expression": "play tennis",
+      "description": "hit a ball with a racket"
+    },
+    {
+      "expression": "play table tennis",
+      "description": "hit a small ball across a table"
+    },
+    {
+      "expression": "play chess",
+      "description": "play a board game with kings and queens"
+    },
+    {
+      "expression": "play hide-and-seek",
+      "description": "hide while others look for you"
+    },
+    {
+      "expression": "go cycling",
+      "description": "ride a bicycle"
+    },
+    {
+      "expression": "go jogging",
+      "description": "run slowly for exercise"
+    },
+    {
+      "expression": "go hiking",
+      "description": "walk in nature"
+    },
+    {
+      "expression": "go fishing",
+      "description": "try to catch fish"
+    },
+    {
+      "expression": "go skating",
+      "description": "move on skates"
+    },
+    {
+      "expression": "draw pictures",
+      "description": "make pictures with a pencil"
+    },
+    {
+      "expression": "paint pictures",
+      "description": "make pictures with paint"
+    },
+    {
+      "expression": "make crafts",
+      "description": "create objects by hand"
+    },
+    {
+      "expression": "fold paper",
+      "description": "make shapes by folding paper"
+    },
+    {
+      "expression": "collect stamps",
+      "description": "keep stamps as a hobby"
+    },
+    {
+      "expression": "read storybooks",
+      "description": "read written stories"
+    },
+    {
+      "expression": "listen to music",
+      "description": "enjoy songs"
+    },
+    {
+      "expression": "sing songs",
+      "description": "make music with your voice"
+    },
+    {
+      "expression": "dance",
+      "description": "move to music"
+    },
+    {
+      "expression": "play the piano",
+      "description": "make music on a piano"
+    },
+    {
+      "expression": "play the guitar",
+      "description": "make music on a guitar"
+    },
+    {
+      "expression": "take photographs",
+      "description": "use a camera to make pictures"
+    },
+    {
+      "expression": "do puzzles",
+      "description": "solve games or problems"
+    },
+    {
+      "expression": "do karate",
+      "description": "practise a martial art"
+    },
+    {
+      "expression": "gardening",
+      "description": "growing plants"
+    },
+    {
+      "expression": "watch cartoons",
+      "description": "watch animated programmes"
+    },
+    {
+      "expression": "build models",
+      "description": "make small copies of objects"
+    },
+    {
+      "expression": "skipping rope",
+      "description": "rope used for jumping"
+    },
+    {
+      "expression": "racket",
+      "description": "equipment for hitting a ball or shuttlecock"
+    },
+    {
+      "expression": "helmet",
+      "description": "protective head covering"
+    },
+    {
+      "expression": "swimming goggles",
+      "description": "protective glasses for swimming"
     }
   ],
   "examples": [
@@ -42,6 +194,62 @@
         "A bicycle is a vehicle you ride."
       ],
       "answer": "ride"
+    },
+    {
+      "question": "Complete: I go ___ at weekends. (cycling or cycle)",
+      "answer": "cycling",
+      "steps": [
+        "Go cycling names the activity."
+      ]
+    },
+    {
+      "question": "What equipment protects your eyes in water?",
+      "answer": "swimming goggles",
+      "steps": [
+        "Goggles protect the eyes."
+      ]
+    },
+    {
+      "question": "What do you play on a chessboard?",
+      "answer": "chess",
+      "steps": [
+        "Chess uses a chessboard."
+      ]
+    },
+    {
+      "question": "Complete: I play ___ guitar. (the or a, for the usual expression)",
+      "answer": "the",
+      "steps": [
+        "Use play the with musical instruments."
+      ]
+    },
+    {
+      "question": "Complete: I listen ___ songs.",
+      "answer": "to",
+      "steps": [
+        "Listen takes to before the object."
+      ]
+    },
+    {
+      "question": "Read: Aina paints on Saturday and reads on Sunday. What does she do on Sunday?",
+      "answer": "reads",
+      "steps": [
+        "Sunday is linked to reading."
+      ]
+    },
+    {
+      "question": "Ask a friend about free time.",
+      "answer": "What do you do in your free time?",
+      "steps": [
+        "Use What do you do to ask about activities."
+      ]
+    },
+    {
+      "question": "Describe your favourite hobby and why you like it.",
+      "answer": "My favourite hobby is gardening because I like plants.",
+      "steps": [
+        "Name an activity and give a reason."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +294,78 @@
       "question": "Complete: I listen ___ music.",
       "answer": "to",
       "solution": "Use listen to before naming the sound or music."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: I ___ photographs. (take or play)",
+      "answer": "take",
+      "solution": "Take photographs is the usual phrase."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: I ___ puzzles. (do or go)",
+      "answer": "do",
+      "solution": "Do puzzles is the usual phrase."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which protects your head when cycling?",
+      "answer": "helmet",
+      "solution": "A helmet protects the head."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which hobby involves growing plants?",
+      "answer": "gardening",
+      "solution": "Gardening means growing and caring for plants."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: I go ___. (hiking or hike)",
+      "answer": "hiking",
+      "solution": "Use go with hiking."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which instrument has keys: piano or guitar?",
+      "answer": "piano",
+      "solution": "A piano has keys."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: I play ___ piano. (the or on)",
+      "answer": "the",
+      "solution": "Use play the with piano."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which activity uses a shuttlecock?",
+      "answer": "badminton",
+      "solution": "Badminton uses a shuttlecock."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Read: Ben plays chess on Friday and swims on Sunday. What does he do on Friday?",
+      "answer": "plays chess",
+      "solution": "Friday is linked to chess."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write two sentences about your hobbies.",
+      "answer": "I read comics after school. I go cycling at weekends.",
+      "solution": "Name activities and when you do them."
     }
   ],
-  "summary": "Talk about activities you enjoy outside school. Use play with many games and sports.",
+  "summary": "Use play with sports and games: football, chess, badminton. Use go with many activities ending in -ing: swimming, cycling, hiking. Use do with puzzles, gymnastics and karate.",
   "relatedTopics": []
 }
