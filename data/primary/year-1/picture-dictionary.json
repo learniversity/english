@@ -3,27 +3,175 @@
   "title": "Using a Picture Dictionary",
   "level": "primary-1",
   "category": "Reading",
-  "introduction": "Match familiar words to pictures. A picture dictionary helps you find a word and its meaning. Look at the first letter and the picture.",
-  "definition": "Match familiar words to pictures. A picture dictionary helps you find a word and its meaning. Look at the first letter and the picture.",
+  "introduction": "A picture dictionary helps you find, read and understand unfamiliar words. Practise matching pictures, reading labels and using alphabetical order.",
+  "definition": "A picture dictionary helps you find, read and understand unfamiliar words. Practise matching pictures, reading labels and using alphabetical order.",
   "rules": [
-    "Match familiar words to pictures. A picture dictionary helps you find a word and its meaning. Look at the first letter and the picture."
+    "The alphabet runs from A to Z. Capital A and small a represent the same letter.",
+    "Look at a picture and say its name before reading its label.",
+    "Find the first letter of a word. Look in that letter section of the dictionary.",
+    "Words beginning with the same letter can be ordered by their second letter: bag, bed, bus.",
+    "Read the meaning next to a word. A picture gives a clue, but the meaning tells you more.",
+    "Use a new word in a short sentence: A bird has wings."
   ],
   "grammar": [],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "alphabet",
+      "description": "the letters A to Z"
+    },
+    {
+      "expression": "dictionary",
+      "description": "a book or resource explaining words"
+    },
+    {
+      "expression": "picture",
+      "description": "an image of something"
+    },
+    {
+      "expression": "label",
+      "description": "a word naming a picture or object"
+    },
+    {
+      "expression": "meaning",
+      "description": "what a word tells us"
+    },
+    {
+      "expression": "letter",
+      "description": "a written symbol such as A"
+    },
+    {
+      "expression": "word",
+      "description": "letters or sounds with meaning"
+    },
+    {
+      "expression": "page",
+      "description": "one side of a sheet in a book"
+    },
+    {
+      "expression": "apple",
+      "description": "a round fruit"
+    },
+    {
+      "expression": "ant",
+      "description": "a small insect"
+    },
+    {
+      "expression": "bag",
+      "description": "something used to carry things"
+    },
+    {
+      "expression": "ball",
+      "description": "a round object used in games"
+    },
+    {
+      "expression": "bed",
+      "description": "a place to sleep"
+    },
+    {
+      "expression": "bird",
+      "description": "an animal with feathers"
+    },
+    {
+      "expression": "book",
+      "description": "pages of writing or pictures"
+    },
+    {
+      "expression": "bus",
+      "description": "a vehicle carrying passengers"
+    },
+    {
+      "expression": "cat",
+      "description": "a pet with whiskers"
+    },
+    {
+      "expression": "cup",
+      "description": "a small container for drinking"
+    },
+    {
+      "expression": "dog",
+      "description": "a common pet"
+    },
+    {
+      "expression": "fish",
+      "description": "an animal that lives in water"
+    },
+    {
+      "expression": "hat",
+      "description": "something worn on the head"
+    },
+    {
+      "expression": "leaf",
+      "description": "a part of a plant"
+    },
+    {
+      "expression": "moon",
+      "description": "the object seen in the night sky"
+    },
+    {
+      "expression": "sun",
+      "description": "the star that gives us daylight"
+    },
+    {
+      "expression": "tree",
+      "description": "a tall plant with a trunk"
+    }
+  ],
   "examples": [
     {
-      "question": "Which word matches 🐱: cat or cup?",
+      "question": "Find the letter section for fish.",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "Fish begins with f."
+      ],
+      "answer": "F"
+    },
+    {
+      "question": "Which comes first: dog or cat?",
+      "steps": [
+        "C comes before D."
       ],
       "answer": "cat"
     },
     {
-      "question": "Which word matches 🍎: apple or ant?",
+      "question": "Arrange bag, bus and bed.",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "All begin with b. Compare a, u and e."
       ],
-      "answer": "apple"
+      "answer": "bag, bed, bus"
+    },
+    {
+      "question": "Which label fits 🐦?",
+      "steps": [
+        "Look at the feathers and wings."
+      ],
+      "answer": "bird"
+    },
+    {
+      "question": "Read: A cup holds a drink. What does cup mean?",
+      "steps": [
+        "The sentence explains its purpose."
+      ],
+      "answer": "a container for drinking"
+    },
+    {
+      "question": "Which section contains Moon?",
+      "steps": [
+        "Capital and small letters belong in the same section."
+      ],
+      "answer": "M"
+    },
+    {
+      "question": "Use tree in a sentence.",
+      "steps": [
+        "Name the object and describe it."
+      ],
+      "answer": "The tree is tall."
+    },
+    {
+      "question": "Which word names a picture: label or page?",
+      "steps": [
+        "A label names an object."
+      ],
+      "answer": "label"
     }
   ],
   "exercises": [
@@ -61,8 +209,400 @@
       "question": "Which word matches ☀️: sun or sock?",
       "answer": "sun",
       "solution": "The picture shows the bright object seen in the daytime sky."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which letter section contains hat?",
+      "answer": "h",
+      "solution": "Hat begins with h."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which comes first: fish or dog?",
+      "answer": "dog",
+      "solution": "D comes before F."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which comes first: bed or bus?",
+      "answer": "bed",
+      "solution": "Both start with b; e comes before u."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which comes last: ant, cat or dog?",
+      "answer": "dog",
+      "solution": "D follows A and C."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which word matches 🌙: moon or sun?",
+      "answer": "moon",
+      "solution": "The picture shows the moon."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word matches 🐟: fish or bird?",
+      "answer": "fish",
+      "solution": "The picture shows a fish."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which word matches 📖: book or bag?",
+      "answer": "book",
+      "solution": "The picture shows an open book."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What tells you what a word means: definition or page?",
+      "answer": "definition",
+      "solution": "A definition explains a word."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which lower-case letter matches T?",
+      "answer": "t",
+      "solution": "T and t are forms of the same letter."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which word comes first: cat or cup?",
+      "answer": "cat",
+      "solution": "Compare the second letters a and u."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What do we call a word naming a picture?",
+      "answer": "label",
+      "solution": "A label identifies the picture."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which letter section contains leaf?",
+      "answer": "l",
+      "solution": "Leaf starts with l."
     }
   ],
-  "summary": "Match familiar words to pictures. A picture dictionary helps you find a word and its meaning. Look at the first letter and the picture.",
-  "relatedTopics": []
+  "summary": "The alphabet runs from A to Z. Capital A and small a represent the same letter. Look at a picture and say its name before reading its label. Find the first letter of a word. Look in that letter section of the dictionary.",
+  "relatedTopics": [],
+  "visuals": [
+    {
+      "label": "apple",
+      "description": "",
+      "alt": "apple",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🍎"
+        }
+      ]
+    },
+    {
+      "label": "ant",
+      "description": "",
+      "alt": "ant",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐜"
+        }
+      ]
+    },
+    {
+      "label": "bag",
+      "description": "",
+      "alt": "bag",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🎒"
+        }
+      ]
+    },
+    {
+      "label": "ball",
+      "description": "",
+      "alt": "ball",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "⚽"
+        }
+      ]
+    },
+    {
+      "label": "bed",
+      "description": "",
+      "alt": "bed",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🛏️"
+        }
+      ]
+    },
+    {
+      "label": "bird",
+      "description": "",
+      "alt": "bird",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐦"
+        }
+      ]
+    },
+    {
+      "label": "book",
+      "description": "",
+      "alt": "book",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "📖"
+        }
+      ]
+    },
+    {
+      "label": "bus",
+      "description": "",
+      "alt": "bus",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚌"
+        }
+      ]
+    },
+    {
+      "label": "cat",
+      "description": "",
+      "alt": "cat",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐱"
+        }
+      ]
+    },
+    {
+      "label": "cup",
+      "description": "",
+      "alt": "cup",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "☕"
+        }
+      ]
+    },
+    {
+      "label": "dog",
+      "description": "",
+      "alt": "dog",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐶"
+        }
+      ]
+    },
+    {
+      "label": "fish",
+      "description": "",
+      "alt": "fish",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐟"
+        }
+      ]
+    },
+    {
+      "label": "hat",
+      "description": "",
+      "alt": "hat",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🎩"
+        }
+      ]
+    },
+    {
+      "label": "leaf",
+      "description": "",
+      "alt": "leaf",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🍃"
+        }
+      ]
+    },
+    {
+      "label": "moon",
+      "description": "",
+      "alt": "moon",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🌙"
+        }
+      ]
+    },
+    {
+      "label": "sun",
+      "description": "",
+      "alt": "sun",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "☀️"
+        }
+      ]
+    },
+    {
+      "label": "tree",
+      "description": "",
+      "alt": "tree",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🌳"
+        }
+      ]
+    }
+  ]
 }
