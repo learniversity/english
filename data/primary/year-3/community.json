@@ -1,0 +1,436 @@
+{
+  "id": "primary-3-community",
+  "title": "Places in Town and Community Services",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Discover common places in a town, their services and how people use them.",
+  "definition": "Discover common places in a town, their services and how people use them.",
+  "rules": [
+    "Group places by purpose: education, health, shopping, recreation and travel.",
+    "Use go to followed by a place: go to the library.",
+    "Use at for a location or service point: at the bus stop.",
+    "Use in for being inside a place: in the museum.",
+    "Ask Where can I...? to find a suitable place or service.",
+    "Use you can followed by a base verb to explain a service.",
+    "Use opening hours and signs to plan a visit.",
+    "Different towns have different facilities and communities."
+  ],
+  "grammar": [
+    {
+      "expression": "Where can I borrow a book?",
+      "description": "Ask for a service"
+    },
+    {
+      "expression": "You can borrow books at the library.",
+      "description": "Explain purpose"
+    },
+    {
+      "expression": "There is a clinic near the market.",
+      "description": "Describe location"
+    },
+    {
+      "expression": "I am in the museum.",
+      "description": "Inside a building"
+    },
+    {
+      "expression": "We go to the park.",
+      "description": "Movement to a place"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "school",
+      "description": "place for education"
+    },
+    {
+      "expression": "library",
+      "description": "place to read or borrow books"
+    },
+    {
+      "expression": "bookshop",
+      "description": "shop selling books"
+    },
+    {
+      "expression": "stationery shop",
+      "description": "shop selling writing and school supplies"
+    },
+    {
+      "expression": "market",
+      "description": "place with sellers of goods"
+    },
+    {
+      "expression": "supermarket",
+      "description": "large self-service food and household shop"
+    },
+    {
+      "expression": "grocery shop",
+      "description": "shop selling food and essentials"
+    },
+    {
+      "expression": "bakery",
+      "description": "shop selling bread and cakes"
+    },
+    {
+      "expression": "restaurant",
+      "description": "place serving meals"
+    },
+    {
+      "expression": "cafe",
+      "description": "place serving drinks and light meals"
+    },
+    {
+      "expression": "food court",
+      "description": "area with several food sellers"
+    },
+    {
+      "expression": "clinic",
+      "description": "place providing health services"
+    },
+    {
+      "expression": "hospital",
+      "description": "place providing medical care"
+    },
+    {
+      "expression": "pharmacy",
+      "description": "place supplying medicines"
+    },
+    {
+      "expression": "dentist's clinic",
+      "description": "place providing dental care"
+    },
+    {
+      "expression": "veterinary clinic",
+      "description": "place treating animals"
+    },
+    {
+      "expression": "police station",
+      "description": "base for police officers"
+    },
+    {
+      "expression": "fire station",
+      "description": "base for firefighters"
+    },
+    {
+      "expression": "post office",
+      "description": "place offering postal services"
+    },
+    {
+      "expression": "bank",
+      "description": "place providing financial services"
+    },
+    {
+      "expression": "community centre",
+      "description": "place for local activities"
+    },
+    {
+      "expression": "town hall",
+      "description": "building used for local government"
+    },
+    {
+      "expression": "museum",
+      "description": "place displaying objects of interest"
+    },
+    {
+      "expression": "art gallery",
+      "description": "place displaying art"
+    },
+    {
+      "expression": "cinema",
+      "description": "place showing films"
+    },
+    {
+      "expression": "theatre",
+      "description": "place showing live performances"
+    },
+    {
+      "expression": "park",
+      "description": "public outdoor recreation area"
+    },
+    {
+      "expression": "playground",
+      "description": "place with equipment for play"
+    },
+    {
+      "expression": "sports centre",
+      "description": "facility for sports"
+    },
+    {
+      "expression": "swimming pool",
+      "description": "place for swimming"
+    },
+    {
+      "expression": "stadium",
+      "description": "large venue for sports or events"
+    },
+    {
+      "expression": "zoo",
+      "description": "place where animals are cared for and displayed"
+    },
+    {
+      "expression": "aquarium",
+      "description": "place displaying aquatic animals"
+    },
+    {
+      "expression": "bus stop",
+      "description": "place where passengers wait for buses"
+    },
+    {
+      "expression": "bus terminal",
+      "description": "place where bus routes begin or end"
+    },
+    {
+      "expression": "railway station",
+      "description": "place where trains stop"
+    },
+    {
+      "expression": "airport",
+      "description": "place where aircraft arrive and depart"
+    },
+    {
+      "expression": "petrol station",
+      "description": "place selling fuel"
+    },
+    {
+      "expression": "car park",
+      "description": "place for parking vehicles"
+    },
+    {
+      "expression": "pedestrian crossing",
+      "description": "marked place for people to cross a road"
+    },
+    {
+      "expression": "mosque",
+      "description": "place of Muslim worship"
+    },
+    {
+      "expression": "temple",
+      "description": "place of worship in several religions"
+    },
+    {
+      "expression": "church",
+      "description": "place of Christian worship"
+    },
+    {
+      "expression": "public toilet",
+      "description": "toilet available for public use"
+    },
+    {
+      "expression": "entrance",
+      "description": "way into a place"
+    },
+    {
+      "expression": "exit",
+      "description": "way out"
+    },
+    {
+      "expression": "opening hours",
+      "description": "times a place is open"
+    },
+    {
+      "expression": "counter",
+      "description": "desk where customers receive service"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Where can you buy bread?",
+      "steps": [
+        "Bakeries sell baked goods."
+      ],
+      "answer": "bakery"
+    },
+    {
+      "question": "Where can you borrow books?",
+      "steps": [
+        "Libraries lend books."
+      ],
+      "answer": "library"
+    },
+    {
+      "question": "Where can you post a parcel?",
+      "steps": [
+        "Post offices provide postal services."
+      ],
+      "answer": "post office"
+    },
+    {
+      "question": "Where can you see historical objects?",
+      "steps": [
+        "Museums display objects of interest."
+      ],
+      "answer": "museum"
+    },
+    {
+      "question": "Where do people wait for a bus?",
+      "steps": [
+        "Buses pick up passengers at stops."
+      ],
+      "answer": "bus stop"
+    },
+    {
+      "question": "Ask where to buy a pencil.",
+      "steps": [
+        "Use Where can I."
+      ],
+      "answer": "Where can I buy a pencil?"
+    },
+    {
+      "question": "Notice: The library opens at 9 a.m. and closes at 5 p.m. Can you enter at 6 p.m.?",
+      "steps": [
+        "Six is after closing."
+      ],
+      "answer": "no"
+    },
+    {
+      "question": "Read: Ravi needs medicine prescribed by a doctor. Which place should he visit to obtain it?",
+      "steps": [
+        "Pharmacies supply medicines."
+      ],
+      "answer": "pharmacy"
+    },
+    {
+      "question": "Describe what people do at a sports centre.",
+      "steps": [
+        "Use can plus action verbs."
+      ],
+      "answer": "People can exercise and play sports."
+    },
+    {
+      "question": "Name a place for local group activities.",
+      "steps": [
+        "Community centres host local activities."
+      ],
+      "answer": "community centre"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Where can you buy books?",
+      "answer": "bookshop",
+      "solution": "Bookshops sell books."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Where can you buy pencils and notebooks?",
+      "answer": "stationery shop",
+      "solution": "Stationery shops sell school supplies."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Where can you watch a film?",
+      "answer": "cinema",
+      "solution": "Cinemas show films."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Where can you see paintings on display?",
+      "answer": "art gallery",
+      "solution": "Galleries display art."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Where can you get dental care?",
+      "answer": "dentist's clinic",
+      "solution": "Dentists treat teeth."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Where can you take a sick pet?",
+      "answer": "veterinary clinic",
+      "solution": "Veterinary clinics treat animals."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Where do firefighters work from?",
+      "answer": "fire station",
+      "solution": "Fire stations are their bases."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Where can you send a letter?",
+      "answer": "post office",
+      "solution": "Post offices offer mail services."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Where can you park a car?",
+      "answer": "car park",
+      "solution": "Car parks provide parking."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Where can you buy fuel?",
+      "answer": "petrol station",
+      "solution": "Petrol stations sell fuel."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Where do trains pick up passengers?",
+      "answer": "railway station",
+      "solution": "Trains stop at stations."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Where can you swim in a sports facility?",
+      "answer": "swimming pool",
+      "solution": "Pools are for swimming."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which means a way out: entrance or exit?",
+      "answer": "exit",
+      "solution": "Exit means way out."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: I go ___ the library. (to or in)",
+      "answer": "to",
+      "solution": "Go to indicates movement."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: I am ___ the museum. (in or to)",
+      "answer": "in",
+      "solution": "In indicates being inside."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Ask where to find a pharmacy.",
+      "answer": "Where can I find a pharmacy?",
+      "solution": "Use Where can I."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Describe a place in your fictional town and its purpose.",
+      "answer": "There is a park. People can relax there.",
+      "solution": "Name a place and explain its use."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two sentences about visiting a community facility.",
+      "answer": "I go to the library on Saturdays. I borrow books there.",
+      "solution": "Describe a place and activity."
+    }
+  ],
+  "summary": "Group places by purpose: education, health, shopping, recreation and travel. Use go to followed by a place: go to the library. Use at for a location or service point: at the bus stop.",
+  "relatedTopics": []
+}
