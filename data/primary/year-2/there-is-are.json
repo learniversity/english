@@ -7,7 +7,15 @@
   "definition": "Describe what can be found in a place.",
   "rules": [
     "Use there is for one thing and there are for more than one.",
-    "Use Is there ...? or Are there ...? to ask about things."
+    "Use Is there ...? or Are there ...? to ask about things.",
+    "Use there is with one countable thing.",
+    "Use there are with plural things.",
+    "Use there is with uncountable things: some water.",
+    "Use there isn't for singular or uncountable negatives.",
+    "Use there aren't for plural negatives.",
+    "Move is or are to the beginning of a question.",
+    "Use some in positive statements and any in many negatives and questions.",
+    "Reply Yes, there is or No, there isn't to singular questions."
   ],
   "grammar": [
     {
@@ -21,6 +29,34 @@
     {
       "expression": "Are there any books?",
       "description": "question about plural objects"
+    },
+    {
+      "expression": "There is an apple.",
+      "description": "One item"
+    },
+    {
+      "expression": "There are three apples.",
+      "description": "More than one"
+    },
+    {
+      "expression": "There is some milk.",
+      "description": "Uncountable noun"
+    },
+    {
+      "expression": "There isn't a sofa.",
+      "description": "Singular negative"
+    },
+    {
+      "expression": "There aren't any chairs.",
+      "description": "Plural negative"
+    },
+    {
+      "expression": "Is there a window?",
+      "description": "Singular question"
+    },
+    {
+      "expression": "Yes, there are.",
+      "description": "Plural reply"
     }
   ],
   "vocabulary": [],
@@ -38,6 +74,62 @@
         "Three windows is plural."
       ],
       "answer": "are"
+    },
+    {
+      "question": "There ___ an umbrella.",
+      "answer": "is",
+      "steps": [
+        "One item takes is."
+      ]
+    },
+    {
+      "question": "There ___ some juice.",
+      "answer": "is",
+      "steps": [
+        "Juice is uncountable."
+      ]
+    },
+    {
+      "question": "There ___ five books.",
+      "answer": "are",
+      "steps": [
+        "Books is plural."
+      ]
+    },
+    {
+      "question": "Change There is a rug into a question.",
+      "answer": "Is there a rug?",
+      "steps": [
+        "Move is to front."
+      ]
+    },
+    {
+      "question": "Make There are two chairs negative.",
+      "answer": "There are not two chairs.",
+      "steps": [
+        "Use are not."
+      ]
+    },
+    {
+      "question": "Are there any pencils? (yes)",
+      "answer": "Yes, there are.",
+      "steps": [
+        "Repeat there are."
+      ]
+    },
+    {
+      "question": "Correct: There is three windows.",
+      "answer": "There are three windows.",
+      "steps": [
+        "Windows is plural."
+      ]
+    },
+    {
+      "question": "Describe a bag with two pens.",
+      "answer": "There are two pens in the bag.",
+      "steps": [
+        "Use there are."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +174,78 @@
       "question": "There ___ not a table. (is or are)",
       "answer": "is",
       "solution": "A table is singular, even in a negative sentence."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "There ___ a mirror. (is or are)",
+      "answer": "is",
+      "solution": "One mirror takes is."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "There ___ four lamps. (is or are)",
+      "answer": "are",
+      "solution": "Lamps is plural."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "There ___ some water. (is or are)",
+      "answer": "is",
+      "solution": "Water is uncountable."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "___ there a fridge?",
+      "answer": "Is",
+      "solution": "A fridge is singular."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "___ there any plates?",
+      "answer": "Are",
+      "solution": "Plates is plural."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "There ___ not any books. (is or are)",
+      "answer": "are",
+      "solution": "Books is plural."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "There ___ not a desk. (is or are)",
+      "answer": "is",
+      "solution": "One desk takes is."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Is there a door? Yes, there ___.",
+      "answer": "is",
+      "solution": "Repeat is."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Are there any windows? No, there ___. (aren't or isn't)",
+      "answer": "aren't",
+      "solution": "Plural uses aren't."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a sentence describing two objects in a room.",
+      "answer": "There are two chairs in the room.",
+      "solution": "Use there are."
     }
   ],
-  "summary": "Describe what can be found in a place. Use there is for one thing and there are for more than one.",
+  "summary": "Use there is with one countable thing. Use there are with plural things. Use there is with uncountable things: some water.",
   "relatedTopics": []
 }
