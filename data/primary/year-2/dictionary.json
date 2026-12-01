@@ -7,7 +7,15 @@
   "definition": "Find and organise words using alphabetical order and meaning.",
   "rules": [
     "Look at the first letter; compare the next letters if needed.",
-    "Group words that describe similar things."
+    "Group words that describe similar things.",
+    "Alphabetical order means arranging words from A to Z.",
+    "When two words start with the same letter, compare the next letter.",
+    "Keep comparing letters until the words differ: cap, car, cat.",
+    "If one word is the beginning of another, put the shorter word first: car before carpet.",
+    "An entry contains a headword and its meaning; some entries include examples and pictures.",
+    "Use context to choose the right meaning when a word has more than one meaning.",
+    "Group vocabulary into categories such as food, transport, clothes and furniture.",
+    "Add unfamiliar words and a short example sentence to your own word list."
   ],
   "grammar": [],
   "vocabulary": [
@@ -18,6 +26,74 @@
     {
       "expression": "category",
       "description": "a group of related items"
+    },
+    {
+      "expression": "headword",
+      "description": "word at the start of a dictionary entry"
+    },
+    {
+      "expression": "entry",
+      "description": "information about a word"
+    },
+    {
+      "expression": "definition",
+      "description": "explanation of a word"
+    },
+    {
+      "expression": "example sentence",
+      "description": "sentence showing how a word is used"
+    },
+    {
+      "expression": "guide word",
+      "description": "word showing the range on a dictionary page"
+    },
+    {
+      "expression": "plural",
+      "description": "form referring to more than one"
+    },
+    {
+      "expression": "singular",
+      "description": "form referring to one"
+    },
+    {
+      "expression": "verb",
+      "description": "word expressing an action or state"
+    },
+    {
+      "expression": "noun",
+      "description": "word naming a person, place, animal or thing"
+    },
+    {
+      "expression": "adjective",
+      "description": "word describing a noun"
+    },
+    {
+      "expression": "word group",
+      "description": "set of related words"
+    },
+    {
+      "expression": "furniture",
+      "description": "movable objects in rooms"
+    },
+    {
+      "expression": "transport",
+      "description": "ways of travelling"
+    },
+    {
+      "expression": "clothing",
+      "description": "things people wear"
+    },
+    {
+      "expression": "occupation",
+      "description": "a person's job"
+    },
+    {
+      "expression": "fruit",
+      "description": "edible produce such as apples"
+    },
+    {
+      "expression": "context",
+      "description": "words around a word that help explain it"
     }
   ],
   "examples": [
@@ -34,6 +110,62 @@
         "The first two letters match; p comes before t."
       ],
       "answer": "cap"
+    },
+    {
+      "question": "Order bus, bed, bag.",
+      "answer": "bag, bed, bus",
+      "steps": [
+        "Compare a, e and u."
+      ]
+    },
+    {
+      "question": "Which comes first: car or carpet?",
+      "answer": "car",
+      "steps": [
+        "The shorter matching word comes first."
+      ]
+    },
+    {
+      "question": "Which comes first: clap or clock?",
+      "answer": "clap",
+      "steps": [
+        "Compare a and o."
+      ]
+    },
+    {
+      "question": "Which group contains kettle and rice cooker?",
+      "answer": "appliances",
+      "steps": [
+        "Both help with household tasks."
+      ]
+    },
+    {
+      "question": "Which group contains ferry and train?",
+      "answer": "transport",
+      "steps": [
+        "Both carry people."
+      ]
+    },
+    {
+      "question": "A dictionary says bat can mean an animal or sports equipment. In He hits the ball with a bat, which meaning fits?",
+      "answer": "sports equipment",
+      "steps": [
+        "Hits the ball gives a clue."
+      ]
+    },
+    {
+      "question": "Find the headword in: cushion — a soft pad for a seat.",
+      "answer": "cushion",
+      "steps": [
+        "The entry begins with the headword."
+      ]
+    },
+    {
+      "question": "Add an example sentence for cushion.",
+      "answer": "There is a cushion on the sofa.",
+      "steps": [
+        "Use the word in context."
+      ]
     }
   ],
   "exercises": [
@@ -78,8 +210,85 @@
       "question": "Which belongs with sports: badminton or cupboard?",
       "answer": "badminton",
       "solution": "Badminton is a sport played with a racket."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which comes first: boat or bus?",
+      "answer": "boat",
+      "solution": "O comes before u."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which comes first: desk or dress?",
+      "answer": "desk",
+      "solution": "Compare e and r."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which comes first: book or bookshelf?",
+      "answer": "book",
+      "solution": "The shorter matching word comes first."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which comes first: plane or plant?",
+      "answer": "plane",
+      "solution": "E comes before t."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which belongs with appliances: microwave or scarf?",
+      "answer": "microwave",
+      "solution": "A microwave heats food."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which belongs with fruit: guava or carrot?",
+      "answer": "guava",
+      "solution": "Guava is a fruit."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which belongs with transport: ferry or wardrobe?",
+      "answer": "ferry",
+      "solution": "Ferries carry passengers."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What explains a word's meaning: definition or headword?",
+      "answer": "definition",
+      "solution": "The definition explains meaning."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What names a person, place, animal or thing?",
+      "answer": "noun",
+      "solution": "A noun names these."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "In I sit by the river bank, does bank mean money building or land beside a river?",
+      "answer": "land beside a river",
+      "solution": "River gives the context."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a dictionary-style meaning for pencil.",
+      "answer": "A tool used for writing or drawing.",
+      "solution": "Explain the object clearly."
     }
   ],
-  "summary": "Find and organise words using alphabetical order and meaning. Look at the first letter; compare the next letters if needed.",
+  "summary": "Alphabetical order means arranging words from A to Z. When two words start with the same letter, compare the next letter. Keep comparing letters until the words differ: cap, car, cat.",
   "relatedTopics": []
 }
