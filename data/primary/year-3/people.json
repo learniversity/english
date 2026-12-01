@@ -1,0 +1,326 @@
+{
+  "id": "primary-3-people",
+  "title": "Describing People and Personal Qualities",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Describe people respectfully using appearance, personality and abilities.",
+  "definition": "Describe people respectfully using appearance, personality and abilities.",
+  "rules": [
+    "Use has got for features and is for descriptions: She has got curly hair. She is friendly.",
+    "Place adjectives before nouns or after be: a helpful friend, my friend is helpful.",
+    "Use and to join similar qualities and but to contrast them.",
+    "Describe people with respectful language rather than judging their bodies.",
+    "Ask What is he like? for personality and What does he look like? for appearance."
+  ],
+  "grammar": [
+    {
+      "expression": "She has got curly hair.",
+      "description": "Describe a feature"
+    },
+    {
+      "expression": "He is patient.",
+      "description": "Describe personality"
+    },
+    {
+      "expression": "They are friendly and helpful.",
+      "description": "Join qualities"
+    },
+    {
+      "expression": "What is she like?",
+      "description": "Ask about personality"
+    },
+    {
+      "expression": "What does he look like?",
+      "description": "Ask about appearance"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "curly hair",
+      "description": "hair forming curls"
+    },
+    {
+      "expression": "straight hair",
+      "description": "hair without curls"
+    },
+    {
+      "expression": "wavy hair",
+      "description": "hair with gentle waves"
+    },
+    {
+      "expression": "short hair",
+      "description": "hair cut close to the head"
+    },
+    {
+      "expression": "long hair",
+      "description": "hair extending further down"
+    },
+    {
+      "expression": "glasses",
+      "description": "lenses worn to help sight"
+    },
+    {
+      "expression": "freckles",
+      "description": "small spots on the skin"
+    },
+    {
+      "expression": "smile",
+      "description": "happy facial expression"
+    },
+    {
+      "expression": "friendly",
+      "description": "kind and welcoming"
+    },
+    {
+      "expression": "helpful",
+      "description": "ready to assist"
+    },
+    {
+      "expression": "polite",
+      "description": "showing good manners"
+    },
+    {
+      "expression": "patient",
+      "description": "able to wait calmly"
+    },
+    {
+      "expression": "honest",
+      "description": "telling the truth"
+    },
+    {
+      "expression": "brave",
+      "description": "showing courage"
+    },
+    {
+      "expression": "careful",
+      "description": "paying attention"
+    },
+    {
+      "expression": "creative",
+      "description": "using imagination"
+    },
+    {
+      "expression": "cheerful",
+      "description": "usually happy"
+    },
+    {
+      "expression": "quiet",
+      "description": "not making much noise"
+    },
+    {
+      "expression": "curious",
+      "description": "wanting to know more"
+    },
+    {
+      "expression": "hard-working",
+      "description": "making a strong effort"
+    },
+    {
+      "expression": "generous",
+      "description": "willing to share"
+    },
+    {
+      "expression": "responsible",
+      "description": "taking care of duties"
+    },
+    {
+      "expression": "gentle",
+      "description": "kind and careful"
+    },
+    {
+      "expression": "confident",
+      "description": "feeling able to do something"
+    },
+    {
+      "expression": "thoughtful",
+      "description": "considering others"
+    },
+    {
+      "expression": "neat",
+      "description": "tidy in appearance"
+    },
+    {
+      "expression": "active",
+      "description": "often moving or doing things"
+    },
+    {
+      "expression": "talkative",
+      "description": "liking to talk"
+    },
+    {
+      "expression": "calm",
+      "description": "not upset or excited"
+    },
+    {
+      "expression": "kind",
+      "description": "caring about others"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Describe a person who likes helping.",
+      "steps": [
+        "Helpful describes someone ready to assist."
+      ],
+      "answer": "She is helpful."
+    },
+    {
+      "question": "Describe someone who waits calmly.",
+      "steps": [
+        "Patient means able to wait."
+      ],
+      "answer": "He is patient."
+    },
+    {
+      "question": "Complete: Sara ___ got glasses.",
+      "steps": [
+        "Sara takes has."
+      ],
+      "answer": "has"
+    },
+    {
+      "question": "Describe two qualities together.",
+      "steps": [
+        "Use and."
+      ],
+      "answer": "My friend is honest and kind."
+    },
+    {
+      "question": "Describe hair with gentle waves.",
+      "steps": [
+        "Wavy means gently curved."
+      ],
+      "answer": "wavy hair"
+    },
+    {
+      "question": "Ask about personality.",
+      "steps": [
+        "This asks about qualities."
+      ],
+      "answer": "What is he like?"
+    },
+    {
+      "question": "Read: Ravi shares his pencils and helps others. Describe him.",
+      "steps": [
+        "His actions show these qualities."
+      ],
+      "answer": "He is generous and helpful."
+    },
+    {
+      "question": "Describe a fictional friend in two sentences.",
+      "steps": [
+        "Use has got and is."
+      ],
+      "answer": "Ben has got short hair. He is cheerful."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which word means telling the truth?",
+      "answer": "honest",
+      "solution": "Honest means truthful."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which word means ready to help?",
+      "answer": "helpful",
+      "solution": "Helpful describes assistance."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which word means able to wait calmly?",
+      "answer": "patient",
+      "solution": "Patient describes calm waiting."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which word means wanting to know more?",
+      "answer": "curious",
+      "solution": "Curious people ask questions."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Hair forming curls is called ___ hair.",
+      "answer": "curly",
+      "solution": "Curly describes curls."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Hair without curls is ___ hair.",
+      "answer": "straight",
+      "solution": "Straight hair has no curls."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "She ___ got long hair. (has or have)",
+      "answer": "has",
+      "solution": "She takes has."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "They ___ cheerful. (is or are)",
+      "answer": "are",
+      "solution": "They takes are."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Join: kind ___ polite. (and or at)",
+      "answer": "and",
+      "solution": "And joins qualities."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which word describes someone willing to share?",
+      "answer": "generous",
+      "solution": "Generous people share."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word describes someone using imagination?",
+      "answer": "creative",
+      "solution": "Creative means imaginative."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Read: Mei waits quietly for her turn. What quality does she show?",
+      "answer": "patience",
+      "solution": "Waiting calmly shows patience."
+    },
+    {
+      "id": "q13",
+      "type": "open",
+      "question": "Ask a question about someone's personality.",
+      "answer": "What is she like?",
+      "solution": "Ask about qualities."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "question": "Describe a fictional person using two adjectives.",
+      "answer": "Aina is friendly and careful.",
+      "solution": "Use respectful adjectives."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write a sentence about a friend's hair or glasses.",
+      "answer": "My friend has got wavy hair.",
+      "solution": "Use has got."
+    }
+  ],
+  "summary": "Use has got for features and is for descriptions: She has got curly hair. She is friendly. Place adjectives before nouns or after be: a helpful friend, my friend is helpful. Use and to join similar qualities and but to contrast them.",
+  "relatedTopics": []
+}
