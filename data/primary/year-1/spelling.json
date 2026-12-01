@@ -3,27 +3,235 @@
   "title": "Spelling Familiar Words",
   "level": "primary-1",
   "category": "Writing",
-  "introduction": "Say a word slowly, listen for sounds, write the letters and check your spelling. Practise common words that do not follow regular sound patterns too.",
-  "definition": "Say a word slowly, listen for sounds, write the letters and check your spelling. Practise common words that do not follow regular sound patterns too.",
+  "introduction": "Learn to spell familiar words by listening to sounds, recognising letter patterns and remembering common words.",
+  "definition": "Learn to spell familiar words by listening to sounds, recognising letter patterns and remembering common words.",
   "rules": [
-    "Say a word slowly, listen for sounds, write the letters and check your spelling. Practise common words that do not follow regular sound patterns too."
+    "Say the word slowly, then listen for each sound: c-a-t.",
+    "Write the letters in order and read the whole word again.",
+    "Short vowel groups: cat, bag; bed, hen; pig, sit; dog, pot; cup, sun.",
+    "Some words end in double letters: bell, ball, egg, duck (ck is a letter pattern, not a double letter).",
+    "Two letters can work together: sh in ship, ch in chair, oo in book and ee in tree.",
+    "Some common words have spellings you need to remember: said, one, two, have, come.",
+    "Try look, say, cover, write and check. Correct mistakes and practise again."
   ],
   "grammar": [],
-  "vocabulary": [],
-  "examples": [
+  "vocabulary": [
     {
-      "question": "Complete the word for a pet: c_t.",
-      "steps": [
-        "Read the prompt and choose the word that fits."
-      ],
-      "answer": "cat"
+      "expression": "cat",
+      "description": "short a"
     },
     {
-      "question": "Complete: b_ok (something to read).",
+      "expression": "bag",
+      "description": "short a"
+    },
+    {
+      "expression": "map",
+      "description": "short a"
+    },
+    {
+      "expression": "bed",
+      "description": "short e"
+    },
+    {
+      "expression": "hen",
+      "description": "short e"
+    },
+    {
+      "expression": "pen",
+      "description": "short e"
+    },
+    {
+      "expression": "pig",
+      "description": "short i"
+    },
+    {
+      "expression": "sit",
+      "description": "short i"
+    },
+    {
+      "expression": "fish",
+      "description": "short i"
+    },
+    {
+      "expression": "dog",
+      "description": "short o"
+    },
+    {
+      "expression": "pot",
+      "description": "short o"
+    },
+    {
+      "expression": "box",
+      "description": "short o"
+    },
+    {
+      "expression": "cup",
+      "description": "short u"
+    },
+    {
+      "expression": "sun",
+      "description": "short u"
+    },
+    {
+      "expression": "bus",
+      "description": "short u"
+    },
+    {
+      "expression": "bell",
+      "description": "double l"
+    },
+    {
+      "expression": "ball",
+      "description": "double l"
+    },
+    {
+      "expression": "egg",
+      "description": "double g"
+    },
+    {
+      "expression": "book",
+      "description": "oo pattern"
+    },
+    {
+      "expression": "foot",
+      "description": "oo pattern"
+    },
+    {
+      "expression": "tree",
+      "description": "ee pattern"
+    },
+    {
+      "expression": "green",
+      "description": "ee pattern"
+    },
+    {
+      "expression": "ship",
+      "description": "sh pattern"
+    },
+    {
+      "expression": "shoe",
+      "description": "sh pattern"
+    },
+    {
+      "expression": "chair",
+      "description": "ch pattern"
+    },
+    {
+      "expression": "duck",
+      "description": "ck pattern"
+    },
+    {
+      "expression": "school",
+      "description": "remember sch"
+    },
+    {
+      "expression": "friend",
+      "description": "remember ie"
+    },
+    {
+      "expression": "house",
+      "description": "remember ou"
+    },
+    {
+      "expression": "water",
+      "description": "remember the whole word"
+    },
+    {
+      "expression": "have",
+      "description": "remember final e"
+    },
+    {
+      "expression": "come",
+      "description": "remember final e"
+    },
+    {
+      "expression": "said",
+      "description": "remember ai"
+    },
+    {
+      "expression": "one",
+      "description": "remember the whole word"
+    },
+    {
+      "expression": "two",
+      "description": "remember w"
+    },
+    {
+      "expression": "the",
+      "description": "common word"
+    },
+    {
+      "expression": "you",
+      "description": "common word"
+    },
+    {
+      "expression": "are",
+      "description": "common word"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Spell the word for 🐶.",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "Listen for d, o and g."
       ],
-      "answer": "book"
+      "answer": "dog"
+    },
+    {
+      "question": "Complete b_ll (a round toy).",
+      "steps": [
+        "The word ball has a and ends in ll."
+      ],
+      "answer": "ball"
+    },
+    {
+      "question": "Complete tr__ (a tall plant).",
+      "steps": [
+        "Tree uses ee."
+      ],
+      "answer": "tree"
+    },
+    {
+      "question": "Choose: ship or sip, for a large boat.",
+      "steps": [
+        "The first sound is sh."
+      ],
+      "answer": "ship"
+    },
+    {
+      "question": "Choose: chair or cair.",
+      "steps": [
+        "Chair begins with ch."
+      ],
+      "answer": "chair"
+    },
+    {
+      "question": "Choose: sed or said.",
+      "steps": [
+        "Remember the unusual ai spelling."
+      ],
+      "answer": "said"
+    },
+    {
+      "question": "Choose: two or tow, for the number 2.",
+      "steps": [
+        "Two is the number word."
+      ],
+      "answer": "two"
+    },
+    {
+      "question": "Check the spelling: frend.",
+      "steps": [
+        "Friend includes ie."
+      ],
+      "answer": "friend"
+    },
+    {
+      "question": "Spell the word for 🥚.",
+      "steps": [
+        "Egg ends with two g letters."
+      ],
+      "answer": "egg"
     }
   ],
   "exercises": [
@@ -61,8 +269,113 @@
       "question": "Complete: I ___ a pencil. (have or hav)",
       "answer": "have",
       "solution": "The verb have ends with a silent e."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: d_g (🐶).",
+      "answer": "dog",
+      "solution": "The middle vowel is o."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: p_n (a writing tool).",
+      "answer": "pen",
+      "solution": "Pen uses e."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: s_n (☀️).",
+      "answer": "sun",
+      "solution": "Sun uses u."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: p_g (🐷).",
+      "answer": "pig",
+      "solution": "Pig uses i."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: b_ll (a round toy).",
+      "answer": "ball",
+      "solution": "Ball uses a and double l."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: e__ (🥚).",
+      "answer": "egg",
+      "solution": "Egg ends in gg."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: tr__ (🌳).",
+      "answer": "tree",
+      "solution": "Tree ends with ee."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: __ip (a large boat).",
+      "answer": "ship",
+      "solution": "Ship begins with sh."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: __air (a seat).",
+      "answer": "chair",
+      "solution": "Chair begins with ch."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Choose: sed or said.",
+      "answer": "said",
+      "solution": "Said uses ai."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Choose: wun or one.",
+      "answer": "one",
+      "solution": "One is the correct number spelling."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Choose: too or two, for the number 2.",
+      "answer": "two",
+      "solution": "Two is the number word."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Choose: come or cum, in Come here.",
+      "answer": "come",
+      "solution": "Come ends in e."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Choose: hous or house.",
+      "answer": "house",
+      "solution": "House ends in e."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Choose: watar or water.",
+      "answer": "water",
+      "solution": "Water uses er at the end."
     }
   ],
-  "summary": "Say a word slowly, listen for sounds, write the letters and check your spelling. Practise common words that do not follow regular sound patterns too.",
+  "summary": "Say the word slowly, then listen for each sound: c-a-t. Write the letters in order and read the whole word again. Short vowel groups: cat, bag; bed, hen; pig, sit; dog, pot; cup, sun.",
   "relatedTopics": []
 }
