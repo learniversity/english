@@ -7,7 +7,15 @@
   "definition": "Read familiar words with long vowel spelling patterns.",
   "rules": [
     "Letter groups can represent a single vowel sound.",
-    "Practise ai, ay, ee, oa and silent-e words."
+    "Practise ai, ay, ee, oa and silent-e words.",
+    "Long vowel sounds often sound like the name of a vowel letter.",
+    "Long a can be written ai, ay or a-e: rain, day, cake.",
+    "Long e can be written ee or ea: feet, leaf.",
+    "Long i can be written igh, i-e or y: night, kite, fly.",
+    "Long o can be written oa, ow or o-e: boat, snow, home.",
+    "Long u can be written u-e or ue: cube, blue. Pronunciation may vary between words.",
+    "Final silent e often changes the previous vowel: cap/cape, kit/kite, hop/hope.",
+    "Not all words follow one rule: read and bread have different vowel sounds."
   ],
   "grammar": [],
   "vocabulary": [
@@ -26,6 +34,58 @@
     {
       "expression": "oa",
       "description": "boat"
+    },
+    {
+      "expression": "a-e",
+      "description": "cake, gate, name"
+    },
+    {
+      "expression": "ea",
+      "description": "leaf, sea, team"
+    },
+    {
+      "expression": "igh",
+      "description": "night, light, high"
+    },
+    {
+      "expression": "i-e",
+      "description": "kite, bike, time"
+    },
+    {
+      "expression": "y long i",
+      "description": "fly, sky, cry"
+    },
+    {
+      "expression": "ow",
+      "description": "snow, grow, yellow"
+    },
+    {
+      "expression": "o-e",
+      "description": "home, rope, note"
+    },
+    {
+      "expression": "u-e",
+      "description": "cube, tube, tune"
+    },
+    {
+      "expression": "ue",
+      "description": "blue, glue, clue"
+    },
+    {
+      "expression": "ai words",
+      "description": "rain, train, paint"
+    },
+    {
+      "expression": "ay words",
+      "description": "day, play, stay"
+    },
+    {
+      "expression": "ee words",
+      "description": "feet, tree, green"
+    },
+    {
+      "expression": "oa words",
+      "description": "boat, coat, road"
     }
   ],
   "examples": [
@@ -42,6 +102,62 @@
         "The ay pattern represents long a at the end of day."
       ],
       "answer": "ay"
+    },
+    {
+      "question": "Complete: tr__n (ai or ee), a rail vehicle.",
+      "answer": "train",
+      "steps": [
+        "Train uses ai."
+      ]
+    },
+    {
+      "question": "Complete: pl__ (ay or oa), have fun.",
+      "answer": "play",
+      "steps": [
+        "Play uses ay."
+      ]
+    },
+    {
+      "question": "Complete: l__f (ea or oa), part of a plant.",
+      "answer": "leaf",
+      "steps": [
+        "Leaf uses ea."
+      ]
+    },
+    {
+      "question": "Complete: l__t (igh or ee), opposite of dark.",
+      "answer": "light",
+      "steps": [
+        "Light uses igh."
+      ]
+    },
+    {
+      "question": "Change cap to a long a word by adding e.",
+      "answer": "cape",
+      "steps": [
+        "Silent e changes the vowel."
+      ]
+    },
+    {
+      "question": "Change kit to a long i word.",
+      "answer": "kite",
+      "steps": [
+        "Silent e changes the vowel."
+      ]
+    },
+    {
+      "question": "Which rhymes with home: rope or dome?",
+      "answer": "dome",
+      "steps": [
+        "Home and dome share the final sound."
+      ]
+    },
+    {
+      "question": "Which word uses long o: snow or now?",
+      "answer": "snow",
+      "steps": [
+        "Snow has long o."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +202,85 @@
       "question": "Which rhymes with kite: night or kit?",
       "answer": "night",
       "solution": "Kite and night share the long i sound and final t."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: p__nt (ai or ee), use colour.",
+      "answer": "paint",
+      "solution": "Paint uses ai."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: st__ (ay or oa), remain.",
+      "answer": "stay",
+      "solution": "Stay uses ay."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: gr__n (ee or ai), a colour.",
+      "answer": "green",
+      "solution": "Green uses ee."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: s__ (ea or oa), large body of salt water.",
+      "answer": "sea",
+      "solution": "Sea uses ea."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: n__t (igh or ee), dark part of day.",
+      "answer": "night",
+      "solution": "Night uses igh."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: c__t (oa or ai), outer clothing.",
+      "answer": "coat",
+      "solution": "Coat uses oa."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: gl__ (ue or ay), sticky substance.",
+      "answer": "glue",
+      "solution": "Glue uses ue."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Add e to hop to make a word meaning wish for something.",
+      "answer": "hope",
+      "solution": "Silent e changes short o to long o."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which rhymes with bike: like or bit?",
+      "answer": "like",
+      "solution": "Bike and like share long i and k."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which has the same vowel sound as boat: road or bread?",
+      "answer": "road",
+      "solution": "Road has long o."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which has the same vowel sound as tree: leaf or rain?",
+      "answer": "leaf",
+      "solution": "Leaf has long e."
     }
   ],
-  "summary": "Read familiar words with long vowel spelling patterns. Letter groups can represent a single vowel sound.",
+  "summary": "Long vowel sounds often sound like the name of a vowel letter. Long a can be written ai, ay or a-e: rain, day, cake. Long e can be written ee or ea: feet, leaf.",
   "relatedTopics": []
 }
