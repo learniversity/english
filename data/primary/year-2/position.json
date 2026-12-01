@@ -7,7 +7,15 @@
   "definition": "Explain where objects are using position words.",
   "rules": [
     "Use between for a position separating two things.",
-    "Use next to, opposite, behind and in front of to describe positions."
+    "Use next to, opposite, behind and in front of to describe positions.",
+    "In means inside, on means resting on a surface, and under means below.",
+    "Above means higher than without necessarily touching.",
+    "Next to and beside mean immediately near.",
+    "Between describes the space separating two things.",
+    "Behind means at the back and in front of means ahead of.",
+    "Opposite means across from or facing.",
+    "Near means a short distance away and far from means a long distance away.",
+    "Use a reference object: The bag is under the desk."
   ],
   "grammar": [
     {
@@ -25,9 +33,74 @@
     {
       "expression": "above",
       "description": "higher than"
+    },
+    {
+      "expression": "in",
+      "description": "inside"
+    },
+    {
+      "expression": "on",
+      "description": "resting on a surface"
+    },
+    {
+      "expression": "under",
+      "description": "below"
+    },
+    {
+      "expression": "below",
+      "description": "lower than"
+    },
+    {
+      "expression": "behind",
+      "description": "at the back"
+    },
+    {
+      "expression": "in front of",
+      "description": "ahead of"
+    },
+    {
+      "expression": "near",
+      "description": "close to"
+    },
+    {
+      "expression": "far from",
+      "description": "a long distance away"
+    },
+    {
+      "expression": "beside",
+      "description": "next to"
+    },
+    {
+      "expression": "inside",
+      "description": "within"
+    },
+    {
+      "expression": "outside",
+      "description": "not within"
     }
   ],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "corner",
+      "description": "where two edges meet"
+    },
+    {
+      "expression": "centre",
+      "description": "middle of an area"
+    },
+    {
+      "expression": "left",
+      "description": "direction opposite right"
+    },
+    {
+      "expression": "right",
+      "description": "direction opposite left"
+    },
+    {
+      "expression": "nearby",
+      "description": "close to a place"
+    }
+  ],
   "examples": [
     {
       "question": "The lamp is in the space separating two chairs. It is ___ them.",
@@ -42,6 +115,62 @@
         "Opposite means across from."
       ],
       "answer": "opposite"
+    },
+    {
+      "question": "A ball is inside a box. Where is it?",
+      "answer": "in the box",
+      "steps": [
+        "Use in for inside."
+      ]
+    },
+    {
+      "question": "A picture hangs higher than a sofa.",
+      "answer": "above the sofa",
+      "steps": [
+        "Above means higher."
+      ]
+    },
+    {
+      "question": "A chair is directly beside a desk.",
+      "answer": "next to the desk",
+      "steps": [
+        "Next to means beside."
+      ]
+    },
+    {
+      "question": "A tree stands at the back of a house.",
+      "answer": "behind the house",
+      "steps": [
+        "Behind means at the back."
+      ]
+    },
+    {
+      "question": "A bus stop is close to school.",
+      "answer": "near the school",
+      "steps": [
+        "Near means close."
+      ]
+    },
+    {
+      "question": "The pen is between the book and ruler. What is on either side?",
+      "answer": "the book and ruler",
+      "steps": [
+        "They surround the pen."
+      ]
+    },
+    {
+      "question": "Ask where a bag is.",
+      "answer": "Where is the bag?",
+      "steps": [
+        "Use Where is."
+      ]
+    },
+    {
+      "question": "A pupil stands ahead of the teacher.",
+      "answer": "in front of the teacher",
+      "steps": [
+        "In front of means ahead."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +215,71 @@
       "question": "The rug is below the table. It is ___ the table.",
       "answer": "under",
       "solution": "Under describes a lower position."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "The apple is inside a bag. It is ___ the bag.",
+      "answer": "in",
+      "solution": "In means inside."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "The book rests ___ the desk.",
+      "answer": "on",
+      "solution": "On means resting on a surface."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "The shoes are below the bed. They are ___ the bed.",
+      "answer": "under",
+      "solution": "Under means below."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "The shop faces the school across a road. It is ___ the school.",
+      "answer": "opposite",
+      "solution": "Opposite means across from."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "The dog is outside the house, not ___.",
+      "answer": "inside",
+      "solution": "Inside is the opposite of outside."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "The boy stands ahead of his sister. He is ___ her.",
+      "answer": "in front of",
+      "solution": "In front of means ahead."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "The school is a short distance from home. It is ___ home.",
+      "answer": "near",
+      "solution": "Near means close."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What is the opposite of left?",
+      "answer": "right",
+      "solution": "Left and right are opposite directions."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Describe where a book is.",
+      "answer": "The book is on the table.",
+      "solution": "Use a location phrase."
     }
   ],
-  "summary": "Explain where objects are using position words. Use between for a position separating two things.",
+  "summary": "In means inside, on means resting on a surface, and under means below. Above means higher than without necessarily touching. Next to and beside mean immediately near.",
   "relatedTopics": []
 }
