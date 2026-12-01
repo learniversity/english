@@ -7,7 +7,14 @@
   "definition": "Show who something belongs to.",
   "rules": [
     "Use my for the speaker and your for the listener.",
-    "Use his, her, our and their before a noun."
+    "Use his, her, our and their before a noun.",
+    "Use his for a male person and her for a female person.",
+    "Use its for an animal or thing when appropriate.",
+    "Use our for a group including the speaker and their for another group.",
+    "A possessive adjective comes before a noun: her blue bag.",
+    "The possessive describes the owner, not the number of objects.",
+    "Do not confuse its (ownership) with it's (it is).",
+    "Use whose to ask about ownership."
   ],
   "grammar": [
     {
@@ -21,6 +28,38 @@
     {
       "expression": "their shoes",
       "description": "belong to them"
+    },
+    {
+      "expression": "my",
+      "description": "belonging to me"
+    },
+    {
+      "expression": "your",
+      "description": "belonging to you"
+    },
+    {
+      "expression": "his",
+      "description": "belonging to him"
+    },
+    {
+      "expression": "her",
+      "description": "belonging to her"
+    },
+    {
+      "expression": "its",
+      "description": "belonging to it"
+    },
+    {
+      "expression": "our",
+      "description": "belonging to us"
+    },
+    {
+      "expression": "their",
+      "description": "belonging to them"
+    },
+    {
+      "expression": "Whose bag is this?",
+      "description": "Ask about ownership"
     }
   ],
   "vocabulary": [],
@@ -38,6 +77,62 @@
         "Use your for the person you are speaking to."
       ],
       "answer": "your"
+    },
+    {
+      "question": "The cat has a tail. Complete: ___ tail is long.",
+      "answer": "Its",
+      "steps": [
+        "Use its for the cat."
+      ]
+    },
+    {
+      "question": "We have a classroom. It is ___ classroom.",
+      "answer": "our",
+      "steps": [
+        "Our includes the speaker."
+      ]
+    },
+    {
+      "question": "They have two books. These are ___ books.",
+      "answer": "their",
+      "steps": [
+        "Their refers to the owners."
+      ]
+    },
+    {
+      "question": "Ben has two shoes. These are ___ shoes.",
+      "answer": "his",
+      "steps": [
+        "His refers to Ben, not the shoes."
+      ]
+    },
+    {
+      "question": "Aina has a bicycle. This is ___ bicycle.",
+      "answer": "her",
+      "steps": [
+        "Her refers to Aina."
+      ]
+    },
+    {
+      "question": "Ask who owns a pencil.",
+      "answer": "Whose pencil is this?",
+      "steps": [
+        "Whose asks about ownership."
+      ]
+    },
+    {
+      "question": "Correct: This is me bag.",
+      "answer": "This is my bag.",
+      "steps": [
+        "Use my before bag."
+      ]
+    },
+    {
+      "question": "Choose: The dog wags its or it's tail.",
+      "answer": "its",
+      "steps": [
+        "Its shows ownership."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +177,78 @@
       "question": "They own the books. These are ___ books.",
       "answer": "their",
       "solution": "Their shows that something belongs to them."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "I have a hat. It is ___ hat.",
+      "answer": "my",
+      "solution": "My refers to me."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "You have a bag. It is ___ bag.",
+      "answer": "your",
+      "solution": "Your refers to you."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "The bird has wings. These are ___ wings.",
+      "answer": "its",
+      "solution": "Its refers to the bird."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "We have a teacher. She is ___ teacher.",
+      "answer": "our",
+      "solution": "Our includes us."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "The girls own a ball. It is ___ ball.",
+      "answer": "their",
+      "solution": "Their refers to the girls."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Ben owns a cap. It is ___ cap.",
+      "answer": "his",
+      "solution": "His refers to Ben."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Mei owns two books. These are ___ books.",
+      "answer": "her",
+      "solution": "Her refers to Mei."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Choose: its or it's, in The cat cleans ___ paws.",
+      "answer": "its",
+      "solution": "Its shows ownership."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "___ bag is this? (Whose or Where)",
+      "answer": "Whose",
+      "solution": "Whose asks about ownership."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a sentence about something belonging to your family.",
+      "answer": "This is our car.",
+      "solution": "Use our for a group including yourself."
     }
   ],
-  "summary": "Show who something belongs to. Use my for the speaker and your for the listener.",
+  "summary": "Use my for the speaker and your for the listener. Use his for a male person and her for a female person. Use its for an animal or thing when appropriate.",
   "relatedTopics": []
 }
