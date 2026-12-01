@@ -7,9 +7,42 @@
   "definition": "Describe abilities and ask what others can do.",
   "rules": [
     "Can expresses ability; cannot expresses lack of ability.",
-    "Use the base verb after can or cannot."
+    "Use the base verb after can or cannot.",
+    "Can expresses ability and cannot expresses lack of ability.",
+    "Use can plus a base verb for all subjects.",
+    "Do not add s after can: She can swim, not She can swims.",
+    "Cannot is one word and can't is its contraction.",
+    "Ask Can you...? to find out about ability.",
+    "Use Yes, I can or No, I can't in short replies.",
+    "Use but to contrast two abilities: I can read but I cannot swim.",
+    "Can also expresses possibility or permission in appropriate contexts."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "I can swim.",
+      "description": "Positive ability"
+    },
+    {
+      "expression": "She cannot fly.",
+      "description": "Negative ability"
+    },
+    {
+      "expression": "Can they sing?",
+      "description": "Question about ability"
+    },
+    {
+      "expression": "Yes, they can.",
+      "description": "Positive short reply"
+    },
+    {
+      "expression": "No, he can't.",
+      "description": "Negative short reply"
+    },
+    {
+      "expression": "I can read but I can't whistle.",
+      "description": "Contrast abilities"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "Can you swim?",
@@ -22,6 +55,54 @@
     {
       "expression": "No, I can't.",
       "description": "negative reply"
+    },
+    {
+      "expression": "ability",
+      "description": "something someone is able to do"
+    },
+    {
+      "expression": "skill",
+      "description": "ability developed through practice"
+    },
+    {
+      "expression": "practise",
+      "description": "repeat an activity to improve"
+    },
+    {
+      "expression": "learn",
+      "description": "gain knowledge or skill"
+    },
+    {
+      "expression": "try",
+      "description": "make an effort"
+    },
+    {
+      "expression": "help",
+      "description": "give assistance"
+    },
+    {
+      "expression": "ride a bicycle",
+      "description": "travel on a bicycle"
+    },
+    {
+      "expression": "solve a puzzle",
+      "description": "find the answer"
+    },
+    {
+      "expression": "play an instrument",
+      "description": "make music with an instrument"
+    },
+    {
+      "expression": "climb",
+      "description": "move upwards"
+    },
+    {
+      "expression": "whistle",
+      "description": "make a sound using lips"
+    },
+    {
+      "expression": "float",
+      "description": "stay on the surface of water"
     }
   ],
   "examples": [
@@ -38,6 +119,62 @@
         "Use a base verb that describes moving on land."
       ],
       "answer": "walk"
+    },
+    {
+      "question": "She can ___ a song. (sing or sings)",
+      "answer": "sing",
+      "steps": [
+        "Use the base verb."
+      ]
+    },
+    {
+      "question": "A penguin cannot ___ like an eagle. (fly or flies)",
+      "answer": "fly",
+      "steps": [
+        "Cannot takes a base verb."
+      ]
+    },
+    {
+      "question": "Ask about someone's ability to ride.",
+      "answer": "Can you ride a bicycle?",
+      "steps": [
+        "Start with Can you."
+      ]
+    },
+    {
+      "question": "Reply: Can Mei draw? (yes)",
+      "answer": "Yes, she can.",
+      "steps": [
+        "Repeat can."
+      ]
+    },
+    {
+      "question": "Reply: Can they swim? (no)",
+      "answer": "No, they can't.",
+      "steps": [
+        "Use they can't."
+      ]
+    },
+    {
+      "question": "Correct: He cans jump.",
+      "answer": "He can jump.",
+      "steps": [
+        "Can never takes s."
+      ]
+    },
+    {
+      "question": "Contrast two abilities.",
+      "answer": "I can draw but I cannot sing.",
+      "steps": [
+        "Use but to contrast."
+      ]
+    },
+    {
+      "question": "Ask permission to open a window.",
+      "answer": "Can I open the window?",
+      "steps": [
+        "Can may ask permission."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +219,78 @@
       "question": "They can ___ a ball. (catch or catches)",
       "answer": "catch",
       "solution": "Do not add -es to a verb after can."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "She can ___ a picture. (draw or draws)",
+      "answer": "draw",
+      "solution": "Can takes the base verb."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "He ___ play chess. (can or cans)",
+      "answer": "can",
+      "solution": "Can has the same form for all subjects."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "___ they ride bicycles? (Can or Are)",
+      "answer": "Can",
+      "solution": "Use Can to ask about ability."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Can we sing? Yes, we ___.",
+      "answer": "can",
+      "solution": "Repeat can."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Can a cat read a book? No, it ___. (can't or isn't)",
+      "answer": "can't",
+      "solution": "Use can't for lack of ability."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Write cannot as a contraction.",
+      "answer": "can't",
+      "solution": "Can't is short for cannot."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Correct: I can swimming.",
+      "answer": "I can swim.",
+      "solution": "Use base verb after can."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: I can read ___ I cannot whistle. (but or on)",
+      "answer": "but",
+      "solution": "But contrasts two ideas."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Ask a friend about dancing.",
+      "answer": "Can you dance?",
+      "solution": "Use Can you plus base verb."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Describe one ability and one skill you want to learn.",
+      "answer": "I can draw. I want to learn to swim.",
+      "solution": "Use complete sentences."
     }
   ],
-  "summary": "Describe abilities and ask what others can do. Can expresses ability; cannot expresses lack of ability.",
+  "summary": "Can expresses ability and cannot expresses lack of ability. Use can plus a base verb for all subjects. Do not add s after can: She can swim, not She can swims.",
   "relatedTopics": []
 }
