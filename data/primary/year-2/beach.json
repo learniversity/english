@@ -7,9 +7,34 @@
   "definition": "Use words for the beach, sea and outdoor activities.",
   "rules": [
     "Describe beach objects and activities in short sentences.",
-    "Use safe, familiar examples."
+    "Use safe, familiar examples.",
+    "Learn beach geography: shore, coastline, sand, rocks and sea.",
+    "Learn beach equipment: bucket, spade, beach mat and umbrella.",
+    "Describe beach activities: collect shells, build sandcastles, paddle and swim.",
+    "Use action and location phrases: walk along the shore, sit under an umbrella.",
+    "Describe weather and water: sunny, windy, calm, rough.",
+    "Use Let's to suggest a shared activity.",
+    "Read safety signs and follow lifeguard instructions.",
+    "Swim only in safe permitted areas with suitable adult supervision."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "We walk along the shore.",
+      "description": "Along means following the edge"
+    },
+    {
+      "expression": "She sits under an umbrella.",
+      "description": "Under means below"
+    },
+    {
+      "expression": "Let's build a sandcastle.",
+      "description": "Suggest an activity"
+    },
+    {
+      "expression": "The sea is rough.",
+      "description": "Describe water conditions"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "sandcastle",
@@ -26,6 +51,130 @@
     {
       "expression": "bucket",
       "description": "container with a handle"
+    },
+    {
+      "expression": "beach",
+      "description": "sandy or stony land beside water"
+    },
+    {
+      "expression": "shore",
+      "description": "land along the edge of water"
+    },
+    {
+      "expression": "coast",
+      "description": "land near sea"
+    },
+    {
+      "expression": "sand",
+      "description": "tiny grains of rock"
+    },
+    {
+      "expression": "pebble",
+      "description": "small smooth stone"
+    },
+    {
+      "expression": "rock pool",
+      "description": "pool of seawater among rocks"
+    },
+    {
+      "expression": "tide",
+      "description": "regular rise and fall of sea level"
+    },
+    {
+      "expression": "seaweed",
+      "description": "plant-like growth in seawater"
+    },
+    {
+      "expression": "seashell",
+      "description": "hard covering of a sea animal"
+    },
+    {
+      "expression": "starfish",
+      "description": "sea animal usually shaped like a star"
+    },
+    {
+      "expression": "crab",
+      "description": "sea or land animal with claws"
+    },
+    {
+      "expression": "jellyfish",
+      "description": "soft sea animal with tentacles"
+    },
+    {
+      "expression": "spade",
+      "description": "tool for digging sand"
+    },
+    {
+      "expression": "beach mat",
+      "description": "mat for sitting on sand"
+    },
+    {
+      "expression": "beach umbrella",
+      "description": "large umbrella providing shade"
+    },
+    {
+      "expression": "towel",
+      "description": "cloth for drying"
+    },
+    {
+      "expression": "sunscreen",
+      "description": "product protecting skin from sunlight"
+    },
+    {
+      "expression": "sunglasses",
+      "description": "glasses protecting eyes from bright light"
+    },
+    {
+      "expression": "swimsuit",
+      "description": "clothing for swimming"
+    },
+    {
+      "expression": "goggles",
+      "description": "protective glasses"
+    },
+    {
+      "expression": "lifeguard",
+      "description": "person trained to help keep swimmers safe"
+    },
+    {
+      "expression": "flag",
+      "description": "coloured cloth used as a signal"
+    },
+    {
+      "expression": "picnic",
+      "description": "meal eaten outdoors"
+    },
+    {
+      "expression": "paddle",
+      "description": "walk or move in shallow water"
+    },
+    {
+      "expression": "surf",
+      "description": "ride waves"
+    },
+    {
+      "expression": "float",
+      "description": "stay on the surface"
+    },
+    {
+      "expression": "collect",
+      "description": "gather things"
+    },
+    {
+      "expression": "calm",
+      "description": "not rough or disturbed"
+    },
+    {
+      "expression": "rough",
+      "description": "having large or strong waves"
+    },
+    {
+      "expression": "windy",
+      "description": "with strong moving air"
+    },
+    {
+      "expression": "shade",
+      "description": "place sheltered from sunlight"
     }
   ],
   "examples": [
@@ -42,6 +191,62 @@
         "A bucket is a container with a handle."
       ],
       "answer": "bucket"
+    },
+    {
+      "question": "What is a small smooth stone?",
+      "answer": "pebble",
+      "steps": [
+        "Pebbles are small rounded stones."
+      ]
+    },
+    {
+      "question": "What tool digs sand?",
+      "answer": "spade",
+      "steps": [
+        "A spade digs."
+      ]
+    },
+    {
+      "question": "Who watches for swimmers in danger?",
+      "answer": "lifeguard",
+      "steps": [
+        "A lifeguard is trained to help swimmers."
+      ]
+    },
+    {
+      "question": "What protects skin from sunlight?",
+      "answer": "sunscreen",
+      "steps": [
+        "Sunscreen helps protect skin."
+      ]
+    },
+    {
+      "question": "Describe waves that are not strong.",
+      "answer": "The sea is calm.",
+      "steps": [
+        "Calm means not rough."
+      ]
+    },
+    {
+      "question": "Suggest building a sandcastle.",
+      "answer": "Let's build a sandcastle.",
+      "steps": [
+        "Use Let's plus base verb."
+      ]
+    },
+    {
+      "question": "Read: Mei sits under an umbrella because the sun is bright. Why is she there?",
+      "answer": "for shade",
+      "steps": [
+        "The umbrella gives shade."
+      ]
+    },
+    {
+      "question": "Describe a beach activity.",
+      "answer": "We collect shells along the shore.",
+      "steps": [
+        "Use an action and location."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +291,78 @@
       "question": "Complete: We walk ___ the beach. (along or inside)",
       "answer": "along",
       "solution": "Along describes movement following the length of a place."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which tool digs sand: spade or towel?",
+      "answer": "spade",
+      "solution": "A spade digs."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which gives shade at a beach?",
+      "answer": "beach umbrella",
+      "solution": "It blocks direct sunlight."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Who is trained to help keep swimmers safe?",
+      "answer": "lifeguard",
+      "solution": "A lifeguard watches swimmers."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What is a small smooth stone called?",
+      "answer": "pebble",
+      "solution": "A pebble is a small rounded stone."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which animal has claws: crab or jellyfish?",
+      "answer": "crab",
+      "solution": "Crabs have claws."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which is the regular rise and fall of the sea?",
+      "answer": "tide",
+      "solution": "Tides change water level."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: We sit ___ an umbrella. (under or into)",
+      "answer": "under",
+      "solution": "The umbrella is above us."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "The waves are strong. Is the sea calm or rough?",
+      "answer": "rough",
+      "solution": "Strong waves describe rough water."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Read: A sign says No swimming. Should you enter the water? (yes or no)",
+      "answer": "no",
+      "solution": "Follow the safety sign."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write two sentences about a beach visit.",
+      "answer": "I walk along the shore. I build a sandcastle.",
+      "solution": "Name safe activities."
     }
   ],
-  "summary": "Use words for the beach, sea and outdoor activities. Describe beach objects and activities in short sentences.",
+  "summary": "Learn beach geography: shore, coastline, sand, rocks and sea. Learn beach equipment: bucket, spade, beach mat and umbrella. Describe beach activities: collect shells, build sandcastles, paddle and swim.",
   "relatedTopics": []
 }
