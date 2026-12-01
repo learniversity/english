@@ -7,7 +7,16 @@
   "definition": "Recognise letter pairs that work together to make sounds.",
   "rules": [
     "Practise sh, ch, th, ng and wh in familiar words.",
-    "Say the sound before blending the whole word."
+    "Say the sound before blending the whole word.",
+    "A digraph is two letters representing one sound in a word.",
+    "Sh represents the sound in ship, shop and fish.",
+    "Ch commonly represents the sound in chair, cheese and lunch.",
+    "Th can be voiceless as in thin or voiced as in this.",
+    "Ng represents the final sound in ring, sing and long.",
+    "Wh commonly represents the w sound in what and whale, depending on accent.",
+    "Ph often represents f as in phone and photo.",
+    "Ck represents k after a short vowel: duck, sock, back.",
+    "Some letter pairs have different pronunciations in different words."
   ],
   "grammar": [],
   "vocabulary": [
@@ -26,6 +35,46 @@
     {
       "expression": "ng",
       "description": "ring"
+    },
+    {
+      "expression": "wh",
+      "description": "whale, wheel, when"
+    },
+    {
+      "expression": "ph",
+      "description": "phone, photo, elephant"
+    },
+    {
+      "expression": "ck",
+      "description": "duck, sock, back"
+    },
+    {
+      "expression": "sh beginning",
+      "description": "shop, shell, sheep"
+    },
+    {
+      "expression": "sh ending",
+      "description": "fish, dish, brush"
+    },
+    {
+      "expression": "ch beginning",
+      "description": "cheese, cherry, chicken"
+    },
+    {
+      "expression": "ch ending",
+      "description": "lunch, bench, much"
+    },
+    {
+      "expression": "th voiceless",
+      "description": "thin, think, bath"
+    },
+    {
+      "expression": "th voiced",
+      "description": "this, that, mother"
+    },
+    {
+      "expression": "ng ending",
+      "description": "sing, long, song"
     }
   ],
   "examples": [
@@ -42,6 +91,62 @@
         "Chair starts with the ch sound."
       ],
       "answer": "ch"
+    },
+    {
+      "question": "Complete: __op (sh or ch), a place to buy things.",
+      "answer": "shop",
+      "steps": [
+        "Shop begins with sh."
+      ]
+    },
+    {
+      "question": "Complete: lun__ (ch or sh), midday meal.",
+      "answer": "lunch",
+      "steps": [
+        "Lunch ends in ch."
+      ]
+    },
+    {
+      "question": "Complete: __in (th or ph), opposite of thick.",
+      "answer": "thin",
+      "steps": [
+        "Thin begins with th."
+      ]
+    },
+    {
+      "question": "Complete: so__ (ng or ck), a tune.",
+      "answer": "song",
+      "steps": [
+        "Song ends in ng."
+      ]
+    },
+    {
+      "question": "Complete: __one (ph or wh), device for calling.",
+      "answer": "phone",
+      "steps": [
+        "Ph represents f."
+      ]
+    },
+    {
+      "question": "Complete: du__ (ck or ng), a bird.",
+      "answer": "duck",
+      "steps": [
+        "Ck represents k."
+      ]
+    },
+    {
+      "question": "Which begins like this: that or thin?",
+      "answer": "that",
+      "steps": [
+        "This and that have voiced th."
+      ]
+    },
+    {
+      "question": "Which ends like brush: dish or bench?",
+      "answer": "dish",
+      "steps": [
+        "Both end in sh."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +191,85 @@
       "question": "Which ends like fish: dish or ring?",
       "answer": "dish",
       "solution": "Fish and dish end in the sh sound."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: __eep (sh or ch), farm animal.",
+      "answer": "sheep",
+      "solution": "Sheep begins with sh."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: __eese (ch or th), dairy food.",
+      "answer": "cheese",
+      "solution": "Cheese begins with ch."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: ba__ (th or ng), washing in a tub.",
+      "answer": "bath",
+      "solution": "Bath ends with th."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: lo__ (ng or ck), opposite of short.",
+      "answer": "long",
+      "solution": "Long ends with ng."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: __eel (wh or ph), round vehicle part.",
+      "answer": "wheel",
+      "solution": "Wheel begins with wh."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: __oto (ph or sh), picture taken by camera.",
+      "answer": "photo",
+      "solution": "Ph represents f."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: so__ (ck or ng), foot covering.",
+      "answer": "sock",
+      "solution": "Sock ends in ck."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which ends like lunch: bench or fish?",
+      "answer": "bench",
+      "solution": "Both end in ch."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which begins like ship: shell or chair?",
+      "answer": "shell",
+      "solution": "Both begin in sh."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which begins with the voiced th sound: mother or that?",
+      "answer": "that",
+      "solution": "That begins with voiced th."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which ends with the ng sound: sing or sit?",
+      "answer": "sing",
+      "solution": "Sing ends with ng."
     }
   ],
-  "summary": "Recognise letter pairs that work together to make sounds. Practise sh, ch, th, ng and wh in familiar words.",
+  "summary": "A digraph is two letters representing one sound in a word. Sh represents the sound in ship, shop and fish. Ch commonly represents the sound in chair, cheese and lunch.",
   "relatedTopics": []
 }
