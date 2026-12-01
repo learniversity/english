@@ -7,9 +7,38 @@
   "definition": "Ask and answer about preferences in everyday conversations.",
   "rules": [
     "Use like or don't like with I.",
-    "Ask Do you like ...? and answer Yes, I do or No, I don't."
+    "Ask Do you like ...? and answer Yes, I do or No, I don't.",
+    "Use I like + noun for things you enjoy.",
+    "Use I like + -ing for activities.",
+    "Use don't like to describe a dislike politely.",
+    "Use likes with he or she and doesn't like in negatives.",
+    "Ask Do you like...? or Does she like...?",
+    "Use Yes, I do or No, I don't in replies.",
+    "Use favourite for the thing you like most.",
+    "Give a reason using because."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "I like swimming.",
+      "description": "Activity with ing"
+    },
+    {
+      "expression": "She likes music.",
+      "description": "Add s with she"
+    },
+    {
+      "expression": "He doesn't like onions.",
+      "description": "Base verb after doesn't"
+    },
+    {
+      "expression": "Do you like art?",
+      "description": "Ask a preference"
+    },
+    {
+      "expression": "I like maths because it is fun.",
+      "description": "Give a reason"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "I like apples.",
@@ -22,6 +51,66 @@
     {
       "expression": "Do you like swimming?",
       "description": "ask about an activity"
+    },
+    {
+      "expression": "favourite",
+      "description": "liked most"
+    },
+    {
+      "expression": "enjoy",
+      "description": "get pleasure from"
+    },
+    {
+      "expression": "prefer",
+      "description": "like one thing more than another"
+    },
+    {
+      "expression": "delicious",
+      "description": "tasting very good"
+    },
+    {
+      "expression": "sweet",
+      "description": "tasting like sugar"
+    },
+    {
+      "expression": "sour",
+      "description": "tasting like lemon"
+    },
+    {
+      "expression": "spicy",
+      "description": "having a hot or strong spice taste"
+    },
+    {
+      "expression": "fun",
+      "description": "enjoyable"
+    },
+    {
+      "expression": "interesting",
+      "description": "making you want to learn more"
+    },
+    {
+      "expression": "boring",
+      "description": "not interesting"
+    },
+    {
+      "expression": "I love drawing.",
+      "description": "strong preference"
+    },
+    {
+      "expression": "I prefer apples.",
+      "description": "choice between things"
+    },
+    {
+      "expression": "Not really.",
+      "description": "gentle negative answer"
+    },
+    {
+      "expression": "Me too.",
+      "description": "same preference"
+    },
+    {
+      "expression": "What is your favourite food?",
+      "description": "ask about food"
     }
   ],
   "examples": [
@@ -38,6 +127,62 @@
         "A positive short reply repeats do."
       ],
       "answer": "do"
+    },
+    {
+      "question": "She ___ drawing. (like or likes)",
+      "answer": "likes",
+      "steps": [
+        "She takes likes."
+      ]
+    },
+    {
+      "question": "I like ___ (swim or swimming).",
+      "answer": "swimming",
+      "steps": [
+        "Use an ing activity."
+      ]
+    },
+    {
+      "question": "Ask a friend about mangoes.",
+      "answer": "Do you like mangoes?",
+      "steps": [
+        "Use Do you like."
+      ]
+    },
+    {
+      "question": "Reply: Do you like maths? (no)",
+      "answer": "No, I don't.",
+      "steps": [
+        "Use a negative short reply."
+      ]
+    },
+    {
+      "question": "Say you like art most.",
+      "answer": "My favourite subject is art.",
+      "steps": [
+        "Use favourite."
+      ]
+    },
+    {
+      "question": "Explain why you like a hobby.",
+      "answer": "I like cycling because it is fun.",
+      "steps": [
+        "Use because."
+      ]
+    },
+    {
+      "question": "Ben likes milk but not tea. Which drink does he dislike?",
+      "answer": "tea",
+      "steps": [
+        "Not tea indicates dislike."
+      ]
+    },
+    {
+      "question": "Correct: He doesn't likes fish.",
+      "answer": "He doesn't like fish.",
+      "steps": [
+        "Use like after doesn't."
+      ]
     }
   ],
   "exercises": [
@@ -82,8 +227,78 @@
       "question": "He does not ___ fish. (like or likes)",
       "answer": "like",
       "solution": "Use the base verb after does not."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "He ___ music. (like or likes)",
+      "answer": "likes",
+      "solution": "He takes likes."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "She does not ___ tea. (like or likes)",
+      "answer": "like",
+      "solution": "Use base verb."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "I like ___ pictures. (paint or painting)",
+      "answer": "painting",
+      "solution": "Painting names the activity."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Does Ali like chess? Yes, he ___.",
+      "answer": "does",
+      "solution": "Repeat does."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word means liked most?",
+      "answer": "favourite",
+      "solution": "Favourite means liked most."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "I like art ___ it is fun.",
+      "answer": "because",
+      "solution": "Because gives a reason."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Mei likes sweet food but not spicy food. What does she dislike?",
+      "answer": "spicy food",
+      "solution": "The sentence tells us."
+    },
+    {
+      "id": "q14",
+      "type": "open",
+      "question": "Ask a friend about their favourite sport.",
+      "answer": "What is your favourite sport?",
+      "solution": "Ask about a preference."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write one sentence about a food you dislike.",
+      "answer": "I don't like onions.",
+      "solution": "Use a negative preference."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a reason you like an activity.",
+      "answer": "I like reading because stories are interesting.",
+      "solution": "Use because."
     }
   ],
-  "summary": "Ask and answer about preferences in everyday conversations. Use like or don't like with I.",
+  "summary": "Use I like + noun for things you enjoy. Use I like + -ing for activities. Use don't like to describe a dislike politely.",
   "relatedTopics": []
 }
