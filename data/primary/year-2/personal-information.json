@@ -7,10 +7,104 @@
   "definition": "Use basic questions and statements about yourself and others.",
   "rules": [
     "Use What, Where, How old and When to ask for different information.",
-    "Practise with fictional details or information you are comfortable sharing."
+    "Practise with fictional details or information you are comfortable sharing.",
+    "Use What to ask for a name, hobby or favourite thing.",
+    "Use Where to ask about a place.",
+    "Use How old to ask about age and When to ask about time or dates.",
+    "Use Who to ask about a person and Which to ask for a choice.",
+    "Answer in complete sentences: My favourite subject is English.",
+    "Use I am for age and I live in for a general place.",
+    "Take turns in a conversation and ask follow-up questions politely.",
+    "Practise with fictional information. Do not share addresses, phone numbers or other private details with strangers online."
   ],
-  "grammar": [],
-  "vocabulary": [],
+  "grammar": [
+    {
+      "expression": "What is your name?",
+      "description": "Ask for a name"
+    },
+    {
+      "expression": "How old are you?",
+      "description": "Ask about age"
+    },
+    {
+      "expression": "Where do you live?",
+      "description": "Ask about a general place"
+    },
+    {
+      "expression": "When is your birthday?",
+      "description": "Ask about a date"
+    },
+    {
+      "expression": "Who is your teacher?",
+      "description": "Ask about a person"
+    },
+    {
+      "expression": "Which sport do you prefer?",
+      "description": "Ask for a choice"
+    },
+    {
+      "expression": "My favourite subject is art.",
+      "description": "Express preference"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "first name",
+      "description": "personal given name"
+    },
+    {
+      "expression": "surname",
+      "description": "family name"
+    },
+    {
+      "expression": "age",
+      "description": "number of years a person has lived"
+    },
+    {
+      "expression": "birthday",
+      "description": "date celebrating birth"
+    },
+    {
+      "expression": "hometown",
+      "description": "town a person comes from"
+    },
+    {
+      "expression": "country",
+      "description": "nation where people live"
+    },
+    {
+      "expression": "language",
+      "description": "system of words used to communicate"
+    },
+    {
+      "expression": "hobby",
+      "description": "activity enjoyed in free time"
+    },
+    {
+      "expression": "favourite subject",
+      "description": "school subject liked most"
+    },
+    {
+      "expression": "classmate",
+      "description": "pupil in the same class"
+    },
+    {
+      "expression": "introduce",
+      "description": "tell someone who you are"
+    },
+    {
+      "expression": "nice to meet you",
+      "description": "polite greeting when first meeting"
+    },
+    {
+      "expression": "interests",
+      "description": "things you enjoy"
+    },
+    {
+      "expression": "fictional",
+      "description": "made up rather than real"
+    }
+  ],
   "examples": [
     {
       "question": "___ is your favourite game?",
@@ -25,6 +119,62 @@
         "Where asks about a place."
       ],
       "answer": "Where"
+    },
+    {
+      "question": "Ask a fictional pupil about age.",
+      "answer": "How old are you?",
+      "steps": [
+        "Use How old."
+      ]
+    },
+    {
+      "question": "Reply as a fictional eight-year-old.",
+      "answer": "I am eight years old.",
+      "steps": [
+        "Use I am with age."
+      ]
+    },
+    {
+      "question": "Ask about someone's favourite subject.",
+      "answer": "What is your favourite subject?",
+      "steps": [
+        "Use What."
+      ]
+    },
+    {
+      "question": "Ask about a country of residence.",
+      "answer": "Where do you live?",
+      "steps": [
+        "Use Where for place."
+      ]
+    },
+    {
+      "question": "Ask about a birthday.",
+      "answer": "When is your birthday?",
+      "steps": [
+        "Use When for time."
+      ]
+    },
+    {
+      "question": "Read: Sara is eight and likes art. How old is she?",
+      "answer": "eight",
+      "steps": [
+        "The passage gives her age."
+      ]
+    },
+    {
+      "question": "Read: Ben lives in Malaysia and enjoys chess. What is his hobby?",
+      "answer": "chess",
+      "steps": [
+        "Chess is the activity he enjoys."
+      ]
+    },
+    {
+      "question": "Introduce a fictional friend named Mei.",
+      "answer": "This is Mei. She likes reading.",
+      "steps": [
+        "Give a name and one safe detail."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +219,71 @@
       "question": "Complete: I live ___ Malaysia.",
       "answer": "in",
       "solution": "Use in before a country name."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "___ is your name? (What or Where)",
+      "answer": "What",
+      "solution": "What asks for a name."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "___ old are you?",
+      "answer": "How",
+      "solution": "How old asks about age."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "___ is your classmate? (Who or When)",
+      "answer": "Who",
+      "solution": "Who asks about people."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "___ sport do you prefer: tennis or chess? (Which or Where)",
+      "answer": "Which",
+      "solution": "Which asks for a choice."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: I ___ eight years old. (am or have)",
+      "answer": "am",
+      "solution": "Use am with age."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: My favourite subject ___ art.",
+      "answer": "is",
+      "solution": "One subject takes is."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Read: Fictional pupil Ravi enjoys swimming. What is his hobby?",
+      "answer": "swimming",
+      "solution": "The sentence names his activity."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Should you share your home address with a stranger online? (yes or no)",
+      "answer": "no",
+      "solution": "Keep private details safe."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write two sentences introducing a fictional pupil.",
+      "answer": "My name is Hana. I like music.",
+      "solution": "Use safe invented information."
     }
   ],
-  "summary": "Use basic questions and statements about yourself and others. Use What, Where, How old and When to ask for different information.",
+  "summary": "Use What to ask for a name, hobby or favourite thing. Use Where to ask about a place. Use How old to ask about age and When to ask about time or dates.",
   "relatedTopics": []
 }
