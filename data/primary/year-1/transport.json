@@ -3,27 +3,261 @@
   "title": "Transport and Getting Around",
   "level": "primary-1",
   "category": "Vocabulary",
-  "introduction": "Name familiar forms of transport and say how people travel.",
-  "definition": "Name familiar forms of transport and say how people travel.",
+  "introduction": "Learn the names of common vehicles and ways of travelling by road, rail, water and air. Describe how you get to places.",
+  "definition": "Learn the names of common vehicles and ways of travelling by road, rail, water and air. Describe how you get to places.",
   "rules": [
-    "Name familiar forms of transport and say how people travel."
+    "Road transport includes cars, buses, taxis, motorcycles, bicycles and lorries.",
+    "Rail transport includes trains, MRT trains, LRT trains and monorails.",
+    "Water transport includes boats, ships, ferries and canoes.",
+    "Air transport includes aeroplanes, helicopters and hot-air balloons.",
+    "People can also travel on foot. Walking does not need a vehicle.",
+    "Use by with a means of transport: by bus, by car, by train. Say on foot when walking.",
+    "Use take for a service: take a bus, take a train. Use ride for a bicycle.",
+    "Drivers drive road vehicles; pilots fly aircraft; passengers travel in vehicles.",
+    "Travel safely: wear a seat belt in a car and a helmet when cycling. Follow crossing rules."
   ],
-  "grammar": [],
-  "vocabulary": [],
-  "examples": [
+  "grammar": [
     {
-      "question": "Which travels on water: boat or bus?",
-      "steps": [
-        "Read the prompt and choose the word that fits."
-      ],
-      "answer": "boat"
+      "expression": "I go to school by bus.",
+      "description": "Use by with transport"
     },
     {
-      "question": "Which has two wheels and pedals: bicycle or train?",
+      "expression": "I walk to school.",
+      "description": "Walking means travelling on foot"
+    },
+    {
+      "expression": "I ride a bicycle.",
+      "description": "Use ride with a bicycle"
+    },
+    {
+      "expression": "She takes the train.",
+      "description": "Use take for a transport service"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "transport",
+      "description": "ways of moving people or goods"
+    },
+    {
+      "expression": "vehicle",
+      "description": "something used to carry people or goods"
+    },
+    {
+      "expression": "car",
+      "description": "a road vehicle for a few people"
+    },
+    {
+      "expression": "bus",
+      "description": "a road vehicle for many passengers"
+    },
+    {
+      "expression": "school bus",
+      "description": "a bus carrying pupils"
+    },
+    {
+      "expression": "taxi",
+      "description": "a car hired for a journey"
+    },
+    {
+      "expression": "van",
+      "description": "a vehicle carrying people or goods"
+    },
+    {
+      "expression": "lorry",
+      "description": "a large road vehicle carrying goods"
+    },
+    {
+      "expression": "motorcycle",
+      "description": "a two-wheeled motor vehicle"
+    },
+    {
+      "expression": "bicycle",
+      "description": "a two-wheeled vehicle with pedals"
+    },
+    {
+      "expression": "scooter",
+      "description": "a small vehicle or foot-powered ride"
+    },
+    {
+      "expression": "ambulance",
+      "description": "a vehicle carrying sick or injured people"
+    },
+    {
+      "expression": "fire engine",
+      "description": "a vehicle used by firefighters"
+    },
+    {
+      "expression": "train",
+      "description": "a vehicle travelling on rails"
+    },
+    {
+      "expression": "MRT",
+      "description": "mass rapid transit railway"
+    },
+    {
+      "expression": "LRT",
+      "description": "light rail transit railway"
+    },
+    {
+      "expression": "monorail",
+      "description": "a train running on one rail"
+    },
+    {
+      "expression": "boat",
+      "description": "a vehicle travelling on water"
+    },
+    {
+      "expression": "ship",
+      "description": "a large water vehicle"
+    },
+    {
+      "expression": "ferry",
+      "description": "a boat or ship carrying people across water"
+    },
+    {
+      "expression": "canoe",
+      "description": "a narrow boat moved using a paddle"
+    },
+    {
+      "expression": "sailboat",
+      "description": "a boat using sails"
+    },
+    {
+      "expression": "aeroplane",
+      "description": "a powered aircraft with wings"
+    },
+    {
+      "expression": "helicopter",
+      "description": "an aircraft with spinning rotor blades"
+    },
+    {
+      "expression": "hot-air balloon",
+      "description": "a balloon carrying people using heated air"
+    },
+    {
+      "expression": "road",
+      "description": "a surface for vehicles"
+    },
+    {
+      "expression": "railway",
+      "description": "tracks for trains"
+    },
+    {
+      "expression": "bus stop",
+      "description": "a place to wait for a bus"
+    },
+    {
+      "expression": "station",
+      "description": "a place where trains or buses stop"
+    },
+    {
+      "expression": "airport",
+      "description": "a place where aircraft arrive and leave"
+    },
+    {
+      "expression": "port",
+      "description": "a place where ships arrive and leave"
+    },
+    {
+      "expression": "driver",
+      "description": "a person driving a vehicle"
+    },
+    {
+      "expression": "pilot",
+      "description": "a person flying an aircraft"
+    },
+    {
+      "expression": "passenger",
+      "description": "a person travelling in a vehicle"
+    },
+    {
+      "expression": "ticket",
+      "description": "something showing permission to travel"
+    },
+    {
+      "expression": "helmet",
+      "description": "a hard protective head covering"
+    },
+    {
+      "expression": "seat belt",
+      "description": "a strap keeping a passenger secure"
+    },
+    {
+      "expression": "on foot",
+      "description": "travelling by walking"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Name the vehicle 🚗.",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "It travels on roads."
       ],
-      "answer": "bicycle"
+      "answer": "car"
+    },
+    {
+      "question": "Name the vehicle 🚁.",
+      "steps": [
+        "It has spinning rotor blades."
+      ],
+      "answer": "helicopter"
+    },
+    {
+      "question": "What travels along rails?",
+      "steps": [
+        "Rail vehicles use tracks."
+      ],
+      "answer": "train"
+    },
+    {
+      "question": "Which carries many passengers across water?",
+      "steps": [
+        "A ferry can carry passengers across water."
+      ],
+      "answer": "ferry"
+    },
+    {
+      "question": "How do you travel to school using a bus?",
+      "steps": [
+        "Use by + transport."
+      ],
+      "answer": "I go to school by bus."
+    },
+    {
+      "question": "How do you say you travel by walking?",
+      "steps": [
+        "Use on foot."
+      ],
+      "answer": "I go on foot."
+    },
+    {
+      "question": "Where do you wait for a bus?",
+      "steps": [
+        "Use the name of the waiting place."
+      ],
+      "answer": "bus stop"
+    },
+    {
+      "question": "Who flies an aeroplane?",
+      "steps": [
+        "The person controlling it is a pilot."
+      ],
+      "answer": "pilot"
+    },
+    {
+      "question": "Read: Ravi rides his bicycle to the park. How does he travel?",
+      "steps": [
+        "Find the vehicle in the sentence."
+      ],
+      "answer": "by bicycle"
+    },
+    {
+      "question": "What should you wear when cycling?",
+      "steps": [
+        "A helmet protects the head."
+      ],
+      "answer": "a helmet"
     }
   ],
   "exercises": [
@@ -61,8 +295,475 @@
       "question": "Which flies in the sky: aeroplane or bicycle?",
       "answer": "aeroplane",
       "solution": "An aeroplane flies through the air; a bicycle travels on land."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which travels on rails: train or taxi?",
+      "answer": "train",
+      "solution": "Trains use rails."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which flies using rotor blades?",
+      "answer": "helicopter",
+      "solution": "A helicopter has rotor blades."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which carries people across water: ferry or lorry?",
+      "answer": "ferry",
+      "solution": "Ferries travel across water."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which carries goods on roads: lorry or canoe?",
+      "answer": "lorry",
+      "solution": "Lorries carry road freight."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which carries injured people to hospital?",
+      "answer": "ambulance",
+      "solution": "An ambulance carries patients."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which vehicle is used by firefighters?",
+      "answer": "fire engine",
+      "solution": "Firefighters use fire engines."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Where do aeroplanes arrive and leave?",
+      "answer": "airport",
+      "solution": "Aircraft use airports."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Who flies an aircraft?",
+      "answer": "pilot",
+      "solution": "A pilot controls an aircraft."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What is a person travelling in a vehicle called?",
+      "answer": "passenger",
+      "solution": "Passengers travel in vehicles."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: I travel ___ train. (by or at)",
+      "answer": "by",
+      "solution": "Use by before the means of transport."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: I travel on ___. (walking)",
+      "answer": "foot",
+      "solution": "On foot means walking."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: I ___ a bicycle. (ride or fly)",
+      "answer": "ride",
+      "solution": "Ride is used for bicycles."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Which protects your head when cycling?",
+      "answer": "helmet",
+      "solution": "A helmet protects the head."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Read: Aina takes a taxi to the station. What vehicle does she use?",
+      "answer": "taxi",
+      "solution": "The sentence says she takes a taxi."
+    },
+    {
+      "id": "q20",
+      "type": "open",
+      "question": "Write a sentence about how you travel to school.",
+      "answer": "I go to school by bus.",
+      "solution": "Use by with a vehicle or on foot for walking."
     }
   ],
-  "summary": "Name familiar forms of transport and say how people travel.",
-  "relatedTopics": []
+  "summary": "Road transport includes cars, buses, taxis, motorcycles, bicycles and lorries. Rail transport includes trains, MRT trains, LRT trains and monorails. Water transport includes boats, ships, ferries and canoes.",
+  "relatedTopics": [],
+  "visuals": [
+    {
+      "label": "car",
+      "description": "",
+      "alt": "car",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚗"
+        }
+      ]
+    },
+    {
+      "label": "bus",
+      "description": "",
+      "alt": "bus",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚌"
+        }
+      ]
+    },
+    {
+      "label": "taxi",
+      "description": "",
+      "alt": "taxi",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚕"
+        }
+      ]
+    },
+    {
+      "label": "van",
+      "description": "",
+      "alt": "van",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚐"
+        }
+      ]
+    },
+    {
+      "label": "lorry",
+      "description": "",
+      "alt": "lorry",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚚"
+        }
+      ]
+    },
+    {
+      "label": "motorcycle",
+      "description": "",
+      "alt": "motorcycle",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🏍️"
+        }
+      ]
+    },
+    {
+      "label": "bicycle",
+      "description": "",
+      "alt": "bicycle",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚲"
+        }
+      ]
+    },
+    {
+      "label": "ambulance",
+      "description": "",
+      "alt": "ambulance",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚑"
+        }
+      ]
+    },
+    {
+      "label": "fire engine",
+      "description": "",
+      "alt": "fire engine",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚒"
+        }
+      ]
+    },
+    {
+      "label": "train",
+      "description": "",
+      "alt": "train",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚆"
+        }
+      ]
+    },
+    {
+      "label": "monorail",
+      "description": "",
+      "alt": "monorail",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚝"
+        }
+      ]
+    },
+    {
+      "label": "boat",
+      "description": "",
+      "alt": "boat",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚤"
+        }
+      ]
+    },
+    {
+      "label": "ship",
+      "description": "",
+      "alt": "ship",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚢"
+        }
+      ]
+    },
+    {
+      "label": "ferry",
+      "description": "",
+      "alt": "ferry",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "⛴️"
+        }
+      ]
+    },
+    {
+      "label": "canoe",
+      "description": "",
+      "alt": "canoe",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🛶"
+        }
+      ]
+    },
+    {
+      "label": "sailboat",
+      "description": "",
+      "alt": "sailboat",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "⛵"
+        }
+      ]
+    },
+    {
+      "label": "aeroplane",
+      "description": "",
+      "alt": "aeroplane",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "✈️"
+        }
+      ]
+    },
+    {
+      "label": "helicopter",
+      "description": "",
+      "alt": "helicopter",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚁"
+        }
+      ]
+    },
+    {
+      "label": "ticket",
+      "description": "",
+      "alt": "ticket",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🎫"
+        }
+      ]
+    },
+    {
+      "label": "on foot",
+      "description": "",
+      "alt": "on foot",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚶"
+        }
+      ]
+    }
+  ]
 }
