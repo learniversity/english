@@ -7,9 +7,34 @@
   "definition": "Name the days of the week and talk about weekly activities.",
   "rules": [
     "Days are written with capital letters.",
-    "Use on before a day of the week."
+    "Use on before a day of the week.",
+    "A week has seven days in order: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+    "After Sunday, Monday begins another week.",
+    "Day names always begin with capital letters.",
+    "Use on before a day: on Tuesday.",
+    "Use every Monday or on Mondays for a weekly routine.",
+    "Today means the present day, yesterday the previous day, tomorrow the next day.",
+    "A timetable tells us when an activity happens.",
+    "Weekends and school days can differ according to local arrangements."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "on Tuesday",
+      "description": "Use on with days"
+    },
+    {
+      "expression": "every Friday",
+      "description": "A repeated weekly activity"
+    },
+    {
+      "expression": "Today is Monday.",
+      "description": "Use is to name the day"
+    },
+    {
+      "expression": "I swim on Saturdays.",
+      "description": "Plural day names show routines"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "Monday",
@@ -22,6 +47,82 @@
     {
       "expression": "weekend",
       "description": "Saturday and Sunday in many places"
+    },
+    {
+      "expression": "Tuesday",
+      "description": "day after Monday"
+    },
+    {
+      "expression": "Wednesday",
+      "description": "day after Tuesday"
+    },
+    {
+      "expression": "Thursday",
+      "description": "day after Wednesday"
+    },
+    {
+      "expression": "Saturday",
+      "description": "day after Friday"
+    },
+    {
+      "expression": "Sunday",
+      "description": "day after Saturday"
+    },
+    {
+      "expression": "week",
+      "description": "seven days"
+    },
+    {
+      "expression": "weekday",
+      "description": "day normally used for school or work"
+    },
+    {
+      "expression": "today",
+      "description": "present day"
+    },
+    {
+      "expression": "yesterday",
+      "description": "day before today"
+    },
+    {
+      "expression": "tomorrow",
+      "description": "day after today"
+    },
+    {
+      "expression": "daily",
+      "description": "every day"
+    },
+    {
+      "expression": "weekly",
+      "description": "every week"
+    },
+    {
+      "expression": "routine",
+      "description": "regular activity"
+    },
+    {
+      "expression": "timetable",
+      "description": "plan showing activities and times"
+    },
+    {
+      "expression": "next week",
+      "description": "week after this one"
+    },
+    {
+      "expression": "last week",
+      "description": "week before this one"
+    },
+    {
+      "expression": "before",
+      "description": "earlier than"
+    },
+    {
+      "expression": "after",
+      "description": "later than"
+    },
+    {
+      "expression": "between",
+      "description": "in the middle of two things"
     }
   ],
   "examples": [
@@ -38,6 +139,62 @@
         "Say Wednesday, Thursday, Friday in order."
       ],
       "answer": "Thursday"
+    },
+    {
+      "question": "Which day follows Sunday?",
+      "answer": "Monday",
+      "steps": [
+        "The week repeats."
+      ]
+    },
+    {
+      "question": "Today is Thursday. What was yesterday?",
+      "answer": "Wednesday",
+      "steps": [
+        "Move one day back."
+      ]
+    },
+    {
+      "question": "Today is Saturday. What is tomorrow?",
+      "answer": "Sunday",
+      "steps": [
+        "Move one day forward."
+      ]
+    },
+    {
+      "question": "Correct: i play on monday.",
+      "answer": "I play on Monday.",
+      "steps": [
+        "Capitalise I and Monday."
+      ]
+    },
+    {
+      "question": "Timetable: Monday maths, Tuesday art, Friday music. When is art?",
+      "answer": "Tuesday",
+      "steps": [
+        "Find art in the timetable."
+      ]
+    },
+    {
+      "question": "Complete: I read ___ Sundays.",
+      "answer": "on",
+      "steps": [
+        "Use on before days."
+      ]
+    },
+    {
+      "question": "Which day is between Friday and Sunday?",
+      "answer": "Saturday",
+      "steps": [
+        "Saturday comes after Friday and before Sunday."
+      ]
+    },
+    {
+      "question": "Describe a weekly activity.",
+      "answer": "I swim every Saturday.",
+      "steps": [
+        "Use every plus a day."
+      ]
     }
   ],
   "exercises": [
@@ -83,8 +240,78 @@
       "question": "Which day comes between Tuesday and Thursday?",
       "answer": "Wednesday",
       "solution": "Wednesday is the middle day in that sequence."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which day follows Thursday?",
+      "answer": "Friday",
+      "solution": "Friday follows Thursday."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which day comes before Monday?",
+      "answer": "Sunday",
+      "solution": "Sunday precedes Monday."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Today is Tuesday. What is tomorrow?",
+      "answer": "Wednesday",
+      "solution": "Move forward one day."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Today is Friday. What was yesterday?",
+      "answer": "Thursday",
+      "solution": "Move back one day."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which day is between Sunday and Tuesday?",
+      "answer": "Monday",
+      "solution": "Monday is between them."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: We sing ___ Thursday.",
+      "answer": "on",
+      "solution": "Use on with days."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Correct the spelling and capitalisation: wensday",
+      "answer": "Wednesday",
+      "solution": "Wednesday is the correct spelling."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "How many days are in a week?",
+      "answer": "7",
+      "solution": "A week has seven days."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Timetable: Art on Monday, PE on Wednesday. When is PE?",
+      "answer": "Wednesday",
+      "solution": "PE is listed on Wednesday."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a sentence about a weekly activity.",
+      "answer": "I play badminton every Sunday.",
+      "solution": "Use a day and routine."
     }
   ],
-  "summary": "Name the days of the week and talk about weekly activities. Days are written with capital letters.",
+  "summary": "A week has seven days in order: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. After Sunday, Monday begins another week. Day names always begin with capital letters.",
   "relatedTopics": []
 }
