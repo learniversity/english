@@ -7,10 +7,91 @@
   "definition": "Find information in short everyday texts and simple schedules.",
   "rules": [
     "Read headings, labels and times carefully.",
-    "Choose the detail that matches the question."
+    "Choose the detail that matches the question.",
+    "A sign gives a short instruction, warning or direction.",
+    "A notice provides information such as an event, place, date or time.",
+    "A timetable shows activities in time order.",
+    "A menu lists food, drinks and prices.",
+    "Look for headings, numbers, symbols and important words.",
+    "Read the question before searching for the exact detail.",
+    "Compare opening and closing times carefully.",
+    "Follow safety instructions on signs."
   ],
   "grammar": [],
-  "vocabulary": [],
+  "vocabulary": [
+    {
+      "expression": "entrance",
+      "description": "way into a place"
+    },
+    {
+      "expression": "exit",
+      "description": "way out"
+    },
+    {
+      "expression": "open",
+      "description": "available for entry"
+    },
+    {
+      "expression": "closed",
+      "description": "not available for entry"
+    },
+    {
+      "expression": "notice",
+      "description": "written information for readers"
+    },
+    {
+      "expression": "warning",
+      "description": "information about possible danger"
+    },
+    {
+      "expression": "queue",
+      "description": "line of people waiting"
+    },
+    {
+      "expression": "quiet",
+      "description": "making little noise"
+    },
+    {
+      "expression": "no entry",
+      "description": "entry is not allowed"
+    },
+    {
+      "expression": "keep clear",
+      "description": "leave an area free"
+    },
+    {
+      "expression": "opening hours",
+      "description": "times a place is open"
+    },
+    {
+      "expression": "appointment",
+      "description": "arranged meeting"
+    },
+    {
+      "expression": "programme",
+      "description": "list of planned events"
+    },
+    {
+      "expression": "departure",
+      "description": "time of leaving"
+    },
+    {
+      "expression": "arrival",
+      "description": "time of reaching a place"
+    },
+    {
+      "expression": "menu",
+      "description": "list of food and drinks"
+    },
+    {
+      "expression": "price",
+      "description": "amount something costs"
+    },
+    {
+      "expression": "admission",
+      "description": "permission or fee to enter"
+    }
+  ],
   "examples": [
     {
       "question": "Notice: Library opens at 9 am. When does it open?",
@@ -25,6 +106,62 @@
         "Keep off means do not step onto the grass."
       ],
       "answer": "no"
+    },
+    {
+      "question": "Sign: No running. What should you do?",
+      "answer": "walk",
+      "steps": [
+        "The sign forbids running."
+      ]
+    },
+    {
+      "question": "Notice: Art club, Friday, 3 pm, Room 4. Where is it?",
+      "answer": "Room 4",
+      "steps": [
+        "Find the location."
+      ]
+    },
+    {
+      "question": "Notice: Art club, Friday, 3 pm, Room 4. When does it begin?",
+      "answer": "3 pm",
+      "steps": [
+        "Find the time."
+      ]
+    },
+    {
+      "question": "Timetable: Bus A leaves 8 am and Bus B leaves 10 am. Which leaves earlier?",
+      "answer": "Bus A",
+      "steps": [
+        "Eight is earlier than ten."
+      ]
+    },
+    {
+      "question": "Menu: Juice RM2, noodles RM5. Which costs more?",
+      "answer": "noodles",
+      "steps": [
+        "Five ringgit is more than two."
+      ]
+    },
+    {
+      "question": "Sign: Quiet please. What should you do?",
+      "answer": "speak softly",
+      "steps": [
+        "The sign asks for little noise."
+      ]
+    },
+    {
+      "question": "Library: Open 9 am to 5 pm. Is it open at 6 pm?",
+      "answer": "no",
+      "steps": [
+        "It closes at five."
+      ]
+    },
+    {
+      "question": "Notice: Bring a pencil and an eraser. What two things are needed?",
+      "answer": "a pencil and an eraser",
+      "steps": [
+        "Read both items."
+      ]
     }
   ],
   "exercises": [
@@ -69,8 +206,85 @@
       "question": "Menu: Soup RM3; rice RM4. Which costs RM4?",
       "answer": "rice",
       "solution": "Match the price to the food in the menu."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Sign: Entrance. Is this a way in or out?",
+      "answer": "in",
+      "solution": "Entrance means way in."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Sign: No cycling. May you ride a bicycle here? (yes or no)",
+      "answer": "no",
+      "solution": "Cycling is not allowed."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Notice: Music club, Tuesday, Hall 2. Which day?",
+      "answer": "Tuesday",
+      "solution": "Tuesday is the day."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Notice: Sports day starts at 8 am. When does it start?",
+      "answer": "8 am",
+      "solution": "The notice states the time."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Timetable: Train A leaves at 9 am, Train B at 11 am. Which is later?",
+      "answer": "Train B",
+      "solution": "Eleven is later than nine."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Menu: Milk RM3, toast RM2. Which costs less?",
+      "answer": "toast",
+      "solution": "Two is less than three."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Notice: Please return books by Thursday. Which day is the deadline?",
+      "answer": "Thursday",
+      "solution": "By Thursday sets the deadline."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Sign: Wet floor. Should you walk carefully? (yes or no)",
+      "answer": "yes",
+      "solution": "A wet floor may be slippery."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Library opens at 10 am. Is it open at 8 am? (yes or no)",
+      "answer": "no",
+      "solution": "Eight is before opening."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Notice: Meet at the gate at 2 pm. Where is the meeting?",
+      "answer": "gate",
+      "solution": "The gate is the place."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a notice reminding pupils to bring water.",
+      "answer": "Please bring a water bottle tomorrow.",
+      "solution": "Give clear information."
     }
   ],
-  "summary": "Find information in short everyday texts and simple schedules. Read headings, labels and times carefully.",
+  "summary": "A sign gives a short instruction, warning or direction. A notice provides information such as an event, place, date or time. A timetable shows activities in time order.",
   "relatedTopics": []
 }
