@@ -3,27 +3,276 @@
   "title": "My Home and Rooms",
   "level": "primary-1",
   "category": "Vocabulary",
-  "introduction": "Name familiar rooms and objects in a home. Say where things are using simple phrases.",
-  "definition": "Name familiar rooms and objects in a home. Say where things are using simple phrases.",
+  "introduction": "Explore the rooms, furniture and familiar objects in a home. Learn what each room is used for and where things are.",
+  "definition": "Explore the rooms, furniture and familiar objects in a home. Learn what each room is used for and where things are.",
   "rules": [
-    "Name familiar rooms and objects in a home. Say where things are using simple phrases."
+    "A home may be a house, flat or apartment. Homes can have different rooms.",
+    "A bedroom is for sleeping; a kitchen is for cooking; a bathroom is for washing.",
+    "The living room is a place to relax together. A dining room is a place to eat.",
+    "Furniture includes beds, chairs, tables, sofas and cupboards.",
+    "Household objects include plates, towels, lamps and clocks.",
+    "Use in for inside, on for resting on top, and under for below: The book is on the table.",
+    "Use This is for one room or object and These are for more than one.",
+    "Keep rooms tidy and put objects in their usual places."
   ],
-  "grammar": [],
-  "vocabulary": [],
+  "grammar": [
+    {
+      "expression": "This is my home.",
+      "description": "Introduce one home"
+    },
+    {
+      "expression": "The book is on the table.",
+      "description": "On means resting on top"
+    },
+    {
+      "expression": "The shoes are under the bed.",
+      "description": "Under means below"
+    },
+    {
+      "expression": "The milk is in the fridge.",
+      "description": "In means inside"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "home",
+      "description": "a place where someone lives"
+    },
+    {
+      "expression": "house",
+      "description": "a building people live in"
+    },
+    {
+      "expression": "flat",
+      "description": "a home within a larger building"
+    },
+    {
+      "expression": "bedroom",
+      "description": "a room for sleeping"
+    },
+    {
+      "expression": "kitchen",
+      "description": "a room for preparing food"
+    },
+    {
+      "expression": "bathroom",
+      "description": "a room for washing"
+    },
+    {
+      "expression": "living room",
+      "description": "a room for relaxing"
+    },
+    {
+      "expression": "dining room",
+      "description": "a room for eating meals"
+    },
+    {
+      "expression": "garden",
+      "description": "an outdoor place with plants"
+    },
+    {
+      "expression": "garage",
+      "description": "a place to keep a vehicle"
+    },
+    {
+      "expression": "door",
+      "description": "an opening that can be closed"
+    },
+    {
+      "expression": "window",
+      "description": "an opening letting in light"
+    },
+    {
+      "expression": "wall",
+      "description": "a side of a room"
+    },
+    {
+      "expression": "floor",
+      "description": "the surface we walk on"
+    },
+    {
+      "expression": "roof",
+      "description": "the top covering of a building"
+    },
+    {
+      "expression": "bed",
+      "description": "furniture for sleeping"
+    },
+    {
+      "expression": "pillow",
+      "description": "a soft support for the head"
+    },
+    {
+      "expression": "blanket",
+      "description": "a warm covering"
+    },
+    {
+      "expression": "wardrobe",
+      "description": "a cupboard for clothes"
+    },
+    {
+      "expression": "sofa",
+      "description": "a soft seat for several people"
+    },
+    {
+      "expression": "chair",
+      "description": "a seat for one person"
+    },
+    {
+      "expression": "table",
+      "description": "furniture with a flat top"
+    },
+    {
+      "expression": "cupboard",
+      "description": "furniture for storing things"
+    },
+    {
+      "expression": "shelf",
+      "description": "a flat surface for storage"
+    },
+    {
+      "expression": "lamp",
+      "description": "an object giving light"
+    },
+    {
+      "expression": "fan",
+      "description": "a device moving air"
+    },
+    {
+      "expression": "television",
+      "description": "a device showing programmes"
+    },
+    {
+      "expression": "fridge",
+      "description": "a device keeping food cold"
+    },
+    {
+      "expression": "stove",
+      "description": "a device for cooking"
+    },
+    {
+      "expression": "sink",
+      "description": "a basin for washing"
+    },
+    {
+      "expression": "plate",
+      "description": "a flat dish for food"
+    },
+    {
+      "expression": "cup",
+      "description": "a small drinking container"
+    },
+    {
+      "expression": "spoon",
+      "description": "a tool for eating"
+    },
+    {
+      "expression": "shower",
+      "description": "a place or device for washing with water"
+    },
+    {
+      "expression": "towel",
+      "description": "cloth for drying"
+    },
+    {
+      "expression": "soap",
+      "description": "something used for washing"
+    },
+    {
+      "expression": "toothbrush",
+      "description": "a brush for cleaning teeth"
+    },
+    {
+      "expression": "mirror",
+      "description": "a surface showing a reflection"
+    },
+    {
+      "expression": "clock",
+      "description": "an object showing time"
+    },
+    {
+      "expression": "gate",
+      "description": "an entrance in a fence"
+    },
+    {
+      "expression": "fence",
+      "description": "a barrier around an area"
+    },
+    {
+      "expression": "stairs",
+      "description": "steps between levels"
+    }
+  ],
   "examples": [
     {
-      "question": "Where do you usually sleep: bedroom or kitchen?",
+      "question": "Where do we sleep?",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "Think of a room with a bed."
       ],
       "answer": "bedroom"
     },
     {
-      "question": "Where do you usually cook: kitchen or bedroom?",
+      "question": "Where do we wash our hands?",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "A sink is used for washing; a bathroom is one possible place."
       ],
-      "answer": "kitchen"
+      "answer": "in the bathroom"
+    },
+    {
+      "question": "What keeps milk cold?",
+      "steps": [
+        "It is a kitchen appliance."
+      ],
+      "answer": "fridge"
+    },
+    {
+      "question": "What do we use to dry our hands?",
+      "steps": [
+        "It is a piece of cloth."
+      ],
+      "answer": "towel"
+    },
+    {
+      "question": "Describe a book resting on a table.",
+      "steps": [
+        "Use on."
+      ],
+      "answer": "The book is on the table."
+    },
+    {
+      "question": "Describe shoes below a bed.",
+      "steps": [
+        "Use under."
+      ],
+      "answer": "The shoes are under the bed."
+    },
+    {
+      "question": "Where do you keep clothes?",
+      "steps": [
+        "A wardrobe stores clothes."
+      ],
+      "answer": "in a wardrobe"
+    },
+    {
+      "question": "Read: Amir sits on the sofa and watches television. Which room is he probably in?",
+      "steps": [
+        "A sofa and television are commonly in a living room."
+      ],
+      "answer": "living room"
+    },
+    {
+      "question": "Introduce your kitchen.",
+      "steps": [
+        "Use This is."
+      ],
+      "answer": "This is my kitchen."
+    },
+    {
+      "question": "Read: The clock is on the wall. Where is the clock?",
+      "steps": [
+        "Find the location phrase."
+      ],
+      "answer": "on the wall"
     }
   ],
   "exercises": [
@@ -61,8 +310,360 @@
       "question": "Complete: This ___ my home.",
       "answer": "is",
       "solution": "Use is with this to identify one thing."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which room is used for cooking?",
+      "answer": "kitchen",
+      "solution": "A kitchen is where meals are prepared."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which room is used for bathing?",
+      "answer": "bathroom",
+      "solution": "A bathroom is used for washing."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which stores clothes: wardrobe or stove?",
+      "answer": "wardrobe",
+      "solution": "A wardrobe stores clothes."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which keeps food cold: fridge or fan?",
+      "answer": "fridge",
+      "solution": "A fridge cools food."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which is used to dry yourself: towel or soap?",
+      "answer": "towel",
+      "solution": "A towel absorbs water."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which shows time: clock or mirror?",
+      "answer": "clock",
+      "solution": "A clock shows time."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which shows your reflection?",
+      "answer": "mirror",
+      "solution": "A mirror reflects your image."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which covers the top of a house: roof or floor?",
+      "answer": "roof",
+      "solution": "A roof covers the building."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which lets you enter a room: door or wall?",
+      "answer": "door",
+      "solution": "A door opens to allow entry."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: The milk is ___ the fridge. (in or under)",
+      "answer": "in",
+      "solution": "The milk is inside."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: The cup rests ___ the table.",
+      "answer": "on",
+      "solution": "On describes contact with the top."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: The shoes are below the bed. They are ___ the bed.",
+      "answer": "under",
+      "solution": "Under means below."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Complete: These ___ my chairs.",
+      "answer": "are",
+      "solution": "Chairs is plural."
+    },
+    {
+      "id": "q19",
+      "type": "open",
+      "question": "Write one sentence about your bedroom.",
+      "answer": "There is a bed in my bedroom.",
+      "solution": "Name a room and an object in it."
     }
   ],
-  "summary": "Name familiar rooms and objects in a home. Say where things are using simple phrases.",
-  "relatedTopics": []
+  "summary": "A home may be a house, flat or apartment. Homes can have different rooms. A bedroom is for sleeping; a kitchen is for cooking; a bathroom is for washing. The living room is a place to relax together. A dining room is a place to eat.",
+  "relatedTopics": [],
+  "visuals": [
+    {
+      "label": "house",
+      "description": "",
+      "alt": "house",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🏠"
+        }
+      ]
+    },
+    {
+      "label": "door",
+      "description": "",
+      "alt": "door",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚪"
+        }
+      ]
+    },
+    {
+      "label": "window",
+      "description": "",
+      "alt": "window",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🪟"
+        }
+      ]
+    },
+    {
+      "label": "bed",
+      "description": "",
+      "alt": "bed",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🛏️"
+        }
+      ]
+    },
+    {
+      "label": "sofa",
+      "description": "",
+      "alt": "sofa",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🛋️"
+        }
+      ]
+    },
+    {
+      "label": "chair",
+      "description": "",
+      "alt": "chair",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🪑"
+        }
+      ]
+    },
+    {
+      "label": "television",
+      "description": "",
+      "alt": "television",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "📺"
+        }
+      ]
+    },
+    {
+      "label": "cup",
+      "description": "",
+      "alt": "cup",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "☕"
+        }
+      ]
+    },
+    {
+      "label": "spoon",
+      "description": "",
+      "alt": "spoon",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🥄"
+        }
+      ]
+    },
+    {
+      "label": "shower",
+      "description": "",
+      "alt": "shower",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚿"
+        }
+      ]
+    },
+    {
+      "label": "soap",
+      "description": "",
+      "alt": "soap",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🧼"
+        }
+      ]
+    },
+    {
+      "label": "toothbrush",
+      "description": "",
+      "alt": "toothbrush",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🪥"
+        }
+      ]
+    },
+    {
+      "label": "mirror",
+      "description": "",
+      "alt": "mirror",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🪞"
+        }
+      ]
+    },
+    {
+      "label": "clock",
+      "description": "",
+      "alt": "clock",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🕒"
+        }
+      ]
+    }
+  ]
 }
