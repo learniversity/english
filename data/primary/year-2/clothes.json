@@ -7,9 +7,33 @@
   "definition": "Name and describe clothing for different activities and weather.",
   "rules": [
     "Use plural words such as trousers and shorts.",
-    "Describe clothing with colour or size before the noun."
+    "Describe clothing with colour or size before the noun.",
+    "Review familiar clothes and learn more detailed clothing names.",
+    "Describe material, colour and size before the noun: a small blue cotton shirt.",
+    "Use a pair of with trousers, shorts, socks and shoes.",
+    "Use wear for regular clothing and am/is/are wearing for clothing now.",
+    "Choose suitable clothes for school, sport, rain, celebrations and sleep.",
+    "Ask What size is it? or What colour are they?",
+    "Use too big, too small and just right to describe fit."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "a pair of trousers",
+      "description": "One plural clothing item"
+    },
+    {
+      "expression": "She is wearing a jacket.",
+      "description": "Action now"
+    },
+    {
+      "expression": "He wears a uniform to school.",
+      "description": "Regular action"
+    },
+    {
+      "expression": "These shoes are too small.",
+      "description": "Describe fit"
+    }
+  ],
   "vocabulary": [
     {
       "expression": "jacket",
@@ -26,6 +50,162 @@
     {
       "expression": "belt",
       "description": "a strip worn around the waist"
+    },
+    {
+      "expression": "blouse",
+      "description": "light top"
+    },
+    {
+      "expression": "cardigan",
+      "description": "knitted top opening at front"
+    },
+    {
+      "expression": "hoodie",
+      "description": "top with a hood"
+    },
+    {
+      "expression": "waistcoat",
+      "description": "sleeveless garment worn over shirt"
+    },
+    {
+      "expression": "jeans",
+      "description": "denim trousers"
+    },
+    {
+      "expression": "leggings",
+      "description": "close-fitting trousers"
+    },
+    {
+      "expression": "tracksuit",
+      "description": "matching sports top and trousers"
+    },
+    {
+      "expression": "swimsuit",
+      "description": "clothing for swimming"
+    },
+    {
+      "expression": "raincoat",
+      "description": "coat protecting against rain"
+    },
+    {
+      "expression": "uniform",
+      "description": "clothes worn by a group"
+    },
+    {
+      "expression": "pyjamas",
+      "description": "clothes for sleeping"
+    },
+    {
+      "expression": "apron",
+      "description": "cover protecting clothing"
+    },
+    {
+      "expression": "batik shirt",
+      "description": "shirt made using batik-patterned fabric"
+    },
+    {
+      "expression": "baju kurung",
+      "description": "traditional Malay outfit"
+    },
+    {
+      "expression": "baju Melayu",
+      "description": "traditional Malay men's outfit"
+    },
+    {
+      "expression": "cheongsam",
+      "description": "traditional Chinese-style dress"
+    },
+    {
+      "expression": "kurta",
+      "description": "long loose top"
+    },
+    {
+      "expression": "boots",
+      "description": "footwear covering ankle"
+    },
+    {
+      "expression": "sandals",
+      "description": "open footwear"
+    },
+    {
+      "expression": "slippers",
+      "description": "soft indoor footwear"
+    },
+    {
+      "expression": "gloves",
+      "description": "hand coverings"
+    },
+    {
+      "expression": "mittens",
+      "description": "hand coverings with fingers together"
+    },
+    {
+      "expression": "headscarf",
+      "description": "cloth covering the head"
+    },
+    {
+      "expression": "cap",
+      "description": "hat with a peak"
+    },
+    {
+      "expression": "helmet",
+      "description": "protective head covering"
+    },
+    {
+      "expression": "tie",
+      "description": "cloth worn around neck"
+    },
+    {
+      "expression": "sunglasses",
+      "description": "glasses protecting eyes from bright sunlight"
+    },
+    {
+      "expression": "watch",
+      "description": "device worn to tell time"
+    },
+    {
+      "expression": "handbag",
+      "description": "small bag carried by hand"
+    },
+    {
+      "expression": "pocket",
+      "description": "small storage part of garment"
+    },
+    {
+      "expression": "sleeve",
+      "description": "part covering arm"
+    },
+    {
+      "expression": "collar",
+      "description": "part around neck"
+    },
+    {
+      "expression": "zip",
+      "description": "fastener"
+    },
+    {
+      "expression": "button",
+      "description": "small fastener"
+    },
+    {
+      "expression": "cotton",
+      "description": "soft plant fibre"
+    },
+    {
+      "expression": "wool",
+      "description": "fibre from sheep"
+    },
+    {
+      "expression": "denim",
+      "description": "strong fabric used for jeans"
+    },
+    {
+      "expression": "loose",
+      "description": "not tight"
+    },
+    {
+      "expression": "tight",
+      "description": "fitting closely"
     }
   ],
   "examples": [
@@ -42,6 +222,62 @@
         "A belt goes around the waist."
       ],
       "answer": "belt"
+    },
+    {
+      "question": "What clothing has a hood?",
+      "answer": "hoodie",
+      "steps": [
+        "A hoodie has a hood."
+      ]
+    },
+    {
+      "question": "What material is used in jeans?",
+      "answer": "denim",
+      "steps": [
+        "Jeans are made from denim."
+      ]
+    },
+    {
+      "question": "What do you wear to protect clothes while cooking?",
+      "answer": "apron",
+      "steps": [
+        "An apron covers clothes."
+      ]
+    },
+    {
+      "question": "Describe a blue cotton shirt.",
+      "answer": "a blue cotton shirt",
+      "steps": [
+        "Colour usually precedes material."
+      ]
+    },
+    {
+      "question": "Complete: a pair of ___. (trouser or trousers)",
+      "answer": "trousers",
+      "steps": [
+        "Trousers is plural."
+      ]
+    },
+    {
+      "question": "Describe what Mei is wearing now.",
+      "answer": "Mei is wearing a green dress.",
+      "steps": [
+        "Use is wearing for now."
+      ]
+    },
+    {
+      "question": "The shoes squeeze your feet. Describe their fit.",
+      "answer": "They are too small.",
+      "steps": [
+        "Too small means not large enough."
+      ]
+    },
+    {
+      "question": "Ask about the size of a jacket.",
+      "answer": "What size is the jacket?",
+      "steps": [
+        "Ask What size."
+      ]
     }
   ],
   "exercises": [
@@ -86,8 +322,78 @@
       "question": "Put in order: shoes / red",
       "answer": "red shoes",
       "solution": "A colour adjective normally comes before the noun."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which top has a hood?",
+      "answer": "hoodie",
+      "solution": "A hoodie has a hood."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which fabric is used for jeans?",
+      "answer": "denim",
+      "solution": "Denim is a strong fabric."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which clothing protects your clothes when cooking?",
+      "answer": "apron",
+      "solution": "An apron covers other clothes."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which part of a shirt covers an arm?",
+      "answer": "sleeve",
+      "solution": "A sleeve covers an arm."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which part goes around the neck of a shirt?",
+      "answer": "collar",
+      "solution": "A collar surrounds the neck."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which protects eyes from bright sunlight?",
+      "answer": "sunglasses",
+      "solution": "Sunglasses reduce bright light."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: a pair of ___. (sock or socks)",
+      "answer": "socks",
+      "solution": "Use plural socks."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "She ___ wearing a dress. (is or are)",
+      "answer": "is",
+      "solution": "She takes is."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "These trousers ___ too long. (is or are)",
+      "answer": "are",
+      "solution": "Trousers is plural."
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write a sentence about your school clothes.",
+      "answer": "I wear a uniform to school.",
+      "solution": "Use wear for regular clothing."
     }
   ],
-  "summary": "Name and describe clothing for different activities and weather. Use plural words such as trousers and shorts.",
+  "summary": "Review familiar clothes and learn more detailed clothing names. Describe material, colour and size before the noun: a small blue cotton shirt. Use a pair of with trousers, shorts, socks and shoes.",
   "relatedTopics": []
 }
