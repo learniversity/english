@@ -3,27 +3,244 @@
   "title": "Daily Activities and Hobbies",
   "level": "primary-1",
   "category": "Vocabulary",
-  "introduction": "Talk about familiar routines and activities using short present-tense sentences.",
-  "definition": "Talk about familiar routines and activities using short present-tense sentences.",
+  "introduction": "Learn the words for everyday routines and enjoyable activities. Talk about what you do in the morning, afternoon, evening and at night.",
+  "definition": "Learn the words for everyday routines and enjoyable activities. Talk about what you do in the morning, afternoon, evening and at night.",
   "rules": [
-    "Talk about familiar routines and activities using short present-tense sentences."
+    "Morning routines may include waking up, washing, brushing teeth and eating breakfast.",
+    "At school we read, write, listen and learn.",
+    "Afternoon activities may include eating lunch, playing and doing homework.",
+    "Evening routines may include eating dinner, helping at home and reading.",
+    "At night we get ready for bed and sleep.",
+    "Use I followed by a verb: I read, I play, I walk.",
+    "Use I like followed by an activity ending in -ing: I like swimming.",
+    "Use time phrases to order your day: in the morning, after school, at night."
   ],
-  "grammar": [],
-  "vocabulary": [],
-  "examples": [
+  "grammar": [
     {
-      "question": "Complete: I ___ my teeth in the morning.",
-      "steps": [
-        "Read the prompt and choose the word that fits."
-      ],
-      "answer": "brush"
+      "expression": "I read books.",
+      "description": "Use the base verb with I"
     },
     {
-      "question": "Complete: I ___ breakfast before school. (eat or eats)",
+      "expression": "I like reading.",
+      "description": "Use an -ing activity after like"
+    },
+    {
+      "expression": "I go to bed at night.",
+      "description": "Use at night"
+    },
+    {
+      "expression": "I play after school.",
+      "description": "After school describes when"
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "wake up",
+      "description": "stop sleeping"
+    },
+    {
+      "expression": "get up",
+      "description": "leave your bed"
+    },
+    {
+      "expression": "brush my teeth",
+      "description": "clean my teeth with a brush"
+    },
+    {
+      "expression": "wash my face",
+      "description": "clean my face"
+    },
+    {
+      "expression": "take a shower",
+      "description": "wash under flowing water"
+    },
+    {
+      "expression": "get dressed",
+      "description": "put on clothes"
+    },
+    {
+      "expression": "eat breakfast",
+      "description": "have the morning meal"
+    },
+    {
+      "expression": "go to school",
+      "description": "travel to school"
+    },
+    {
+      "expression": "read",
+      "description": "look at and understand written words"
+    },
+    {
+      "expression": "write",
+      "description": "make letters or words"
+    },
+    {
+      "expression": "listen",
+      "description": "pay attention to sounds"
+    },
+    {
+      "expression": "study",
+      "description": "learn or practise"
+    },
+    {
+      "expression": "eat lunch",
+      "description": "have the midday meal"
+    },
+    {
+      "expression": "go home",
+      "description": "return home"
+    },
+    {
+      "expression": "do homework",
+      "description": "complete schoolwork at home"
+    },
+    {
+      "expression": "play",
+      "description": "take part in a game"
+    },
+    {
+      "expression": "help at home",
+      "description": "do useful tasks at home"
+    },
+    {
+      "expression": "tidy my room",
+      "description": "put things in their places"
+    },
+    {
+      "expression": "eat dinner",
+      "description": "have the evening meal"
+    },
+    {
+      "expression": "watch television",
+      "description": "look at TV programmes"
+    },
+    {
+      "expression": "change clothes",
+      "description": "put on different clothes"
+    },
+    {
+      "expression": "go to bed",
+      "description": "get ready to sleep"
+    },
+    {
+      "expression": "sleep",
+      "description": "rest with eyes closed"
+    },
+    {
+      "expression": "drawing",
+      "description": "making pictures"
+    },
+    {
+      "expression": "colouring",
+      "description": "adding colour to pictures"
+    },
+    {
+      "expression": "singing",
+      "description": "making music with the voice"
+    },
+    {
+      "expression": "dancing",
+      "description": "moving to music"
+    },
+    {
+      "expression": "swimming",
+      "description": "moving through water"
+    },
+    {
+      "expression": "cycling",
+      "description": "riding a bicycle"
+    },
+    {
+      "expression": "reading",
+      "description": "enjoying books"
+    },
+    {
+      "expression": "gardening",
+      "description": "growing and caring for plants"
+    },
+    {
+      "expression": "playing football",
+      "description": "playing a game with a ball"
+    },
+    {
+      "expression": "playing badminton",
+      "description": "playing with a racket and shuttlecock"
+    },
+    {
+      "expression": "playing chess",
+      "description": "playing a board game with pieces"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Describe a morning routine.",
       "steps": [
-        "Read the prompt and choose the word that fits."
+        "Use I plus an action."
       ],
-      "answer": "eat"
+      "answer": "I brush my teeth in the morning."
+    },
+    {
+      "question": "What meal do you eat in the morning?",
+      "steps": [
+        "Breakfast is the morning meal."
+      ],
+      "answer": "breakfast"
+    },
+    {
+      "question": "Name a school activity.",
+      "steps": [
+        "Use a simple verb."
+      ],
+      "answer": "I read at school."
+    },
+    {
+      "question": "Describe an after-school activity.",
+      "steps": [
+        "Use after school."
+      ],
+      "answer": "I do my homework after school."
+    },
+    {
+      "question": "Describe a hobby.",
+      "steps": [
+        "Use I like + -ing."
+      ],
+      "answer": "I like drawing."
+    },
+    {
+      "question": "Which hobby uses a bicycle?",
+      "steps": [
+        "Cycling means riding a bicycle."
+      ],
+      "answer": "cycling"
+    },
+    {
+      "question": "Describe bedtime.",
+      "steps": [
+        "Use at night."
+      ],
+      "answer": "I go to bed at night."
+    },
+    {
+      "question": "Read: Mei eats lunch and then plays football. What does she do after lunch?",
+      "steps": [
+        "Then tells what happens next."
+      ],
+      "answer": "plays football"
+    },
+    {
+      "question": "Ask a friend about a hobby.",
+      "steps": [
+        "Use Do you like...?"
+      ],
+      "answer": "Do you like swimming?"
+    },
+    {
+      "question": "Read: I wake up, get dressed and eat breakfast. What happens first?",
+      "steps": [
+        "The first action is listed first."
+      ],
+      "answer": "wake up"
     }
   ],
   "exercises": [
@@ -61,8 +278,439 @@
       "question": "Complete: I go to ___ at night. (bed or school)",
       "answer": "bed",
       "solution": "Going to bed is the usual activity before sleeping at night."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which meal is eaten in the morning?",
+      "answer": "breakfast",
+      "solution": "Breakfast is the morning meal."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which meal is usually eaten around midday?",
+      "answer": "lunch",
+      "solution": "Lunch is the midday meal."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: I ___ my room. (tidy or swim)",
+      "answer": "tidy",
+      "solution": "Tidying means putting things in order."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: I ___ to school. (go or goes)",
+      "answer": "go",
+      "solution": "Use go with I."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which hobby uses a bicycle?",
+      "answer": "cycling",
+      "solution": "Cycling means riding a bicycle."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which hobby uses a racket and shuttlecock?",
+      "answer": "badminton",
+      "solution": "Badminton uses a racket and shuttlecock."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which hobby means moving through water?",
+      "answer": "swimming",
+      "solution": "Swimming takes place in water."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which hobby means making pictures?",
+      "answer": "drawing",
+      "solution": "Drawing creates pictures."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: I like ___ books. (reading or reads)",
+      "answer": "reading",
+      "solution": "Reading names the activity."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: I go to bed ___ night. (at or on)",
+      "answer": "at",
+      "solution": "The usual expression is at night."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Read: Sam reads and then eats dinner. What does he do first?",
+      "answer": "reads",
+      "solution": "The first action comes before then."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Read: Ana gets dressed before school. When does she get dressed?",
+      "answer": "before school",
+      "solution": "The sentence gives the time."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Which helps keep teeth clean: brushing or drawing?",
+      "answer": "brushing",
+      "solution": "Brushing removes food and plaque."
+    },
+    {
+      "id": "q19",
+      "type": "open",
+      "question": "Write a sentence about a hobby you enjoy.",
+      "answer": "I like swimming.",
+      "solution": "Use I like and an activity."
+    },
+    {
+      "id": "q20",
+      "type": "open",
+      "question": "Write one sentence about your morning routine.",
+      "answer": "I eat breakfast in the morning.",
+      "solution": "Use I and a daily action."
     }
   ],
-  "summary": "Talk about familiar routines and activities using short present-tense sentences.",
-  "relatedTopics": []
+  "summary": "Morning routines may include waking up, washing, brushing teeth and eating breakfast. At school we read, write, listen and learn. Afternoon activities may include eating lunch, playing and doing homework.",
+  "relatedTopics": [],
+  "visuals": [
+    {
+      "label": "brush my teeth",
+      "description": "",
+      "alt": "brush my teeth",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🪥"
+        }
+      ]
+    },
+    {
+      "label": "take a shower",
+      "description": "",
+      "alt": "take a shower",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚿"
+        }
+      ]
+    },
+    {
+      "label": "eat breakfast",
+      "description": "",
+      "alt": "eat breakfast",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🍳"
+        }
+      ]
+    },
+    {
+      "label": "read",
+      "description": "",
+      "alt": "read",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "📖"
+        }
+      ]
+    },
+    {
+      "label": "write",
+      "description": "",
+      "alt": "write",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "✏️"
+        }
+      ]
+    },
+    {
+      "label": "eat lunch",
+      "description": "",
+      "alt": "eat lunch",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🍱"
+        }
+      ]
+    },
+    {
+      "label": "do homework",
+      "description": "",
+      "alt": "do homework",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "📚"
+        }
+      ]
+    },
+    {
+      "label": "watch television",
+      "description": "",
+      "alt": "watch television",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "📺"
+        }
+      ]
+    },
+    {
+      "label": "sleep",
+      "description": "",
+      "alt": "sleep",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "😴"
+        }
+      ]
+    },
+    {
+      "label": "drawing",
+      "description": "",
+      "alt": "drawing",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🎨"
+        }
+      ]
+    },
+    {
+      "label": "singing",
+      "description": "",
+      "alt": "singing",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🎤"
+        }
+      ]
+    },
+    {
+      "label": "dancing",
+      "description": "",
+      "alt": "dancing",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "💃"
+        }
+      ]
+    },
+    {
+      "label": "swimming",
+      "description": "",
+      "alt": "swimming",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🏊"
+        }
+      ]
+    },
+    {
+      "label": "cycling",
+      "description": "",
+      "alt": "cycling",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚴"
+        }
+      ]
+    },
+    {
+      "label": "gardening",
+      "description": "",
+      "alt": "gardening",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🪴"
+        }
+      ]
+    },
+    {
+      "label": "playing football",
+      "description": "",
+      "alt": "playing football",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "⚽"
+        }
+      ]
+    },
+    {
+      "label": "playing badminton",
+      "description": "",
+      "alt": "playing badminton",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🏸"
+        }
+      ]
+    },
+    {
+      "label": "playing chess",
+      "description": "",
+      "alt": "playing chess",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 54,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "♟️"
+        }
+      ]
+    }
+  ]
 }
