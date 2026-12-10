@@ -10,7 +10,10 @@
     "Use This is or That is to name familiar things.",
     "Try describing people, objects, food, clothes and feelings, not just one topic.",
     "Use I am to introduce yourself.",
-    "Use I like to talk about things you enjoy."
+    "Use I like to talk about things you enjoy.",
+    "Practise short two-turn conversations with a teacher or partner. Ask and answer: What is your name? My name is Aina. How old are you? I am five. What do you like? I like apples.",
+    "Use I want, I need, I can and I don't like in familiar situations. Let children give their own truthful answers.",
+    "Describe familiar people and objects using colour, size or location: My bag is blue. The cup is on the table."
   ],
   "grammar": [
     {
@@ -62,6 +65,27 @@
         "Use is to link the thing and its colour."
       ],
       "answer": "The bag is red."
+    },
+    {
+      "question": "A teacher asks, 'What is your name?'",
+      "steps": [
+        "Use My name is and your own name."
+      ],
+      "answer": "My name is Aina."
+    },
+    {
+      "question": "A friend asks, 'What would you like to drink?'",
+      "steps": [
+        "Name a drink politely."
+      ],
+      "answer": "Water, please."
+    },
+    {
+      "question": "Ask where a book is.",
+      "steps": [
+        "Use Where is ...?"
+      ],
+      "answer": "Where is the book?"
     }
   ],
   "exercises": [
@@ -120,6 +144,34 @@
       "question": "Complete: I can ___. (jump or jumps)",
       "answer": "jump",
       "solution": "After can, use the base form of the verb without s."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: My ___ is Ben.",
+      "answer": "name",
+      "solution": "My name is introduces yourself."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: How ___ are you?",
+      "answer": "old",
+      "solution": "How old asks someone's age."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: ___ is the book? (Where or Who)",
+      "answer": "Where",
+      "solution": "Where asks about location."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: I ___ help, please. (need or needs)",
+      "answer": "need",
+      "solution": "I need help expresses a need."
     }
   ],
   "summary": "A sentence can express a complete idea. Say short sentences about yourself and the world around you.",
