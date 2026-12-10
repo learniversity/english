@@ -6,11 +6,12 @@
   "introduction": "Practise beginning, middle and ending sounds with familiar words and short sentences.",
   "definition": "Words are made of sounds. Listen for the first, middle and last sounds in short words.",
   "rules": [
-    "Listen to words containing different middle vowel sounds: bag, bed, big, bog, bug.",
-    "A word can have several letters representing a single sound. Listen rather than simply count letters.",
-    "Say cat slowly: /k/ /a/ /t/.",
-    "Change one sound to make a new word: cat, cap, map.",
-    "Recognise and name upper-case and lower-case letters. Say their common sounds separately from their letter names."
+    "Recognise the shapes and names of uppercase and lowercase letters. A letter name is different from its sound.",
+    "Practise these sound groups in order with a teacher: s, a, t, p; i, n, m, d; g, o, c, k; ck, e, u, r; h, b, f, ff, l, ll; j, v, w, x; y, z, zz, qu; ch, sh, th, ng. Learn further patterns in Common Letter Patterns.",
+    "Use familiar words to hear common sounds: sun, ant, tap, pin, ink, net, man, dog, goat, pot, cat, kit, egg, cup, red, hat, bat, fan, leg, jam, van, wet, box, yes and zip. The letter x in box represents two sounds, /k/ and /s/.",
+    "Ask a teacher to say a word while you look away. Say its beginning, middle and ending sounds. Use short vowels as in bag, bed, big, bog, bug.",
+    "A sound can be represented by more than one letter. In ship, sh represents one sound. In cat, the three sounds are /k/, short a and /t/.",
+    "Change one sound to make a new word: cat, cap, map."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -49,50 +50,64 @@
         "Replace n with g."
       ],
       "answer": "pig"
+    },
+    {
+      "question": "Which letter represents the middle sound in sun?",
+      "steps": [
+        "Listen to /s/, short u, /n/."
+      ],
+      "answer": "u"
+    },
+    {
+      "question": "Which sound do fish and fan begin with?",
+      "steps": [
+        "Listen to the first sound, not the entire word."
+      ],
+      "answer": "/f/"
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "text",
-      "question": "First letter of goat?",
+      "question": "Ask a partner to say 'goat'. Which letter represents the first sound?",
       "answer": "g",
-      "solution": "Look at the letter before oa in goat."
+      "solution": "The first sound in goat is /g/, written g."
     },
     {
       "id": "q2",
       "type": "text",
-      "question": "Middle letter in hen?",
+      "question": "Ask a partner to say 'hen'. Which letter represents the middle sound?",
       "answer": "e",
-      "solution": "Hen has three letters; identify the second letter."
+      "solution": "The middle sound is short e, written e."
     },
     {
       "id": "q3",
       "type": "text",
-      "question": "Last letter of lamp?",
+      "question": "Ask a partner to say 'lamp'. Which letter represents the last sound?",
       "answer": "p",
-      "solution": "Look at the letter after m in lamp."
+      "solution": "Lamp ends with /p/, written p."
     },
     {
       "id": "q4",
       "type": "text",
-      "question": "Middle letter in pig?",
+      "question": "Ask a partner to say 'pig'. Which letter represents the middle sound?",
       "answer": "i",
-      "solution": "Pig has three letters; identify the vowel between p and g."
+      "solution": "The middle sound is short i, written i."
     },
     {
       "id": "q5",
       "type": "text",
-      "question": "Last letter in van?",
+      "question": "Ask a partner to say 'van'. Which letter represents the last sound?",
       "answer": "n",
-      "solution": "Look at the letter after a in van."
+      "solution": "Van ends with /n/, written n."
     },
     {
       "id": "q6",
       "type": "text",
-      "question": "First letter in leaf?",
+      "question": "Ask a partner to say 'leaf'. Which letter represents the first sound?",
       "answer": "l",
-      "solution": "Look at the letter before ea in leaf."
+      "solution": "Leaf begins with /l/, written l."
     },
     {
       "id": "q7",
@@ -113,7 +128,7 @@
       "type": "text",
       "question": "Which ends like dog: frog or fish?",
       "answer": "frog",
-      "solution": "Dog and frog share the same final -og sound."
+      "solution": "Both words end in /g/."
     },
     {
       "id": "q10",
@@ -127,14 +142,16 @@
       "type": "text",
       "question": "Which lower-case letter matches B?",
       "answer": "b",
-      "solution": "Change the capital letter B to its small form."
+      "solution": "Change the capital letter B to its small form.",
+      "caseSensitive": true
     },
     {
       "id": "q12",
       "type": "text",
       "question": "Which capital letter matches m?",
       "answer": "M",
-      "solution": "Change the small letter m to its capital form."
+      "solution": "Change the small letter m to its capital form.",
+      "caseSensitive": true
     },
     {
       "id": "q13",
@@ -142,8 +159,80 @@
       "question": "Which letter begins sun?",
       "answer": "s",
       "solution": "Listen for the /s/ sound at the beginning of sun."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which word begins with the same sound as kite: cat or goat?",
+      "answer": "cat",
+      "solution": "Kite and cat both begin with /k/."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which word has the same middle sound as map: tap or top?",
+      "answer": "tap",
+      "solution": "Map and tap have the short a sound."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which ends with the same sound as fish: dish or dog?",
+      "answer": "dish",
+      "solution": "Fish and dish end in the sh sound."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which small letter matches R?",
+      "answer": "r",
+      "solution": "Lowercase r matches uppercase R.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Which capital letter matches q?",
+      "answer": "Q",
+      "solution": "Uppercase Q matches lowercase q.",
+      "caseSensitive": true
     }
   ],
   "summary": "Words are made of sounds. Listen for the first, middle and last sounds in short words.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "visuals": [
+    {
+      "label": "A a · B b · C c",
+      "alt": "Capital and small forms of A, B and C",
+      "words": [
+        {
+          "word": "A a · ant",
+          "emoji": "🐜"
+        },
+        {
+          "word": "B b · bat",
+          "emoji": "🦇"
+        },
+        {
+          "word": "C c · cat",
+          "emoji": "🐱"
+        }
+      ]
+    },
+    {
+      "label": "Beginning · Middle · Ending",
+      "alt": "cat: c, a, t",
+      "words": [
+        {
+          "word": "c — /k/"
+        },
+        {
+          "word": "a — short a"
+        },
+        {
+          "word": "t — /t/"
+        }
+      ]
+    }
+  ]
 }
