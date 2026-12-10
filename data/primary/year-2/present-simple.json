@@ -261,10 +261,11 @@
     },
     {
       "id": "q15",
-      "type": "open",
-      "question": "Rewrite: I swim. Begin with She.",
+      "type": "text",
+      "question": "Rewrite with a capital letter and full stop: I swim. Begin with She.",
       "answer": "She swims.",
-      "solution": "Add s after she."
+      "solution": "Add s after she.",
+      "caseSensitive": true
     },
     {
       "id": "q16",
