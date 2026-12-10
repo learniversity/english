@@ -10,7 +10,9 @@
     "Use polite words when asking for help, thanking someone or apologising.",
     "Practise short conversations with a parent, teacher or friend.",
     "Say hello when meeting someone.",
-    "Say thank you when someone helps you."
+    "Say thank you when someone helps you.",
+    "Practise greetings appropriate to familiar celebrations: Happy Chinese New Year, Selamat Hari Raya, Happy Deepavali, Merry Christmas and Happy Birthday. Respect the celebrations of different families.",
+    "Role-play a greeting and a reply with a partner. Use a friendly voice and listen to the reply."
   ],
   "grammar": [],
   "vocabulary": [
@@ -106,6 +108,20 @@
         "Acknowledge their thanks."
       ],
       "answer": "You are welcome."
+    },
+    {
+      "question": "A friend is celebrating a birthday. What can you say?",
+      "steps": [
+        "Choose a greeting for the occasion."
+      ],
+      "answer": "Happy birthday!"
+    },
+    {
+      "question": "A friend celebrates Hari Raya. What greeting could you use?",
+      "steps": [
+        "Offer a respectful festive greeting."
+      ],
+      "answer": "Selamat Hari Raya!"
     }
   ],
   "exercises": [
@@ -164,6 +180,27 @@
       "question": "Complete: You are ___.",
       "answer": "welcome",
       "solution": "This polite reply is used after someone thanks you."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Happy ___. (on a friend's birthday)",
+      "answer": "birthday",
+      "solution": "Happy birthday is a greeting for that occasion."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: Merry ___.",
+      "answer": "Christmas",
+      "solution": "Merry Christmas is a familiar festive greeting."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: Happy Chinese New ___.",
+      "answer": "Year",
+      "solution": "Happy Chinese New Year is a festive greeting."
     }
   ],
   "summary": "Greetings help us start conversations. Polite words help us show kindness.",
