@@ -259,6 +259,38 @@
     {
       "expression": "spicy",
       "description": "having strong spice or heat"
+    },
+    {
+      "expression": "rice",
+      "description": "small grains cooked as food"
+    },
+    {
+      "expression": "bread",
+      "description": "food made from baked dough"
+    },
+    {
+      "expression": "milk",
+      "description": "a drink often obtained from cows"
+    },
+    {
+      "expression": "egg",
+      "description": "food with a shell and yolk"
+    },
+    {
+      "expression": "apple",
+      "description": "round fruit"
+    },
+    {
+      "expression": "cucumber",
+      "description": "long green fruit commonly eaten as a vegetable"
+    },
+    {
+      "expression": "a bowl of soup",
+      "description": "one serving of soup in a bowl"
+    },
+    {
+      "expression": "menu",
+      "description": "list of food and drinks available to order"
     }
   ],
   "examples": [
@@ -459,6 +491,13 @@
       "question": "Write a polite order for food and a drink.",
       "answer": "I would like a sandwich and a glass of water, please.",
       "solution": "Use a polite request and quantities."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "A menu shows soup RM4 and juice RM2. Which drink costs RM2?",
+      "answer": "juice",
+      "solution": "The price beside juice is RM2."
     }
   ],
   "summary": "Group foods into fruit, vegetables, grains, protein foods, dairy and drinks. Countable foods can be counted: an apple, two apples, three eggs. Uncountable foods include rice, water, milk, bread and flour when referring to a substance.",
