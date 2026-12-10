@@ -15,7 +15,10 @@
     "Use descriptive words to make a story interesting.",
     "A story has characters, a setting and events.",
     "Change a character or ending to create a new version.",
-    "Use imagination to write original lines, and respect different creative answers."
+    "Use imagination to write original lines, and respect different creative answers.",
+    "Perform this original action chant with a partner: Tap your feet, clap your hands. Turn around and take a stand. Wave hello, count to three. Come and chant along with me.",
+    "Create a simple chant or rap with a partner. Choose a familiar theme, repeat a line, and perform it to a steady beat. Rhyming is optional.",
+    "Read or listen to an illustrated story. Say which character or event you like or dislike and give a simple reason. Draw, act out or make a simple model of a favourite scene."
   ],
   "grammar": [],
   "vocabulary": [
@@ -142,6 +145,20 @@
       "steps": [
         "Lane and windowpane rhyme."
       ]
+    },
+    {
+      "question": "Create a short chant about a robot using repeated action words.",
+      "answer": "Step, step, robot go! Clap, clap, nice and slow!",
+      "steps": [
+        "Repeat action words and tap a steady beat."
+      ]
+    },
+    {
+      "question": "A story shows a robot helping a friend find a lost toy. Say what you like about it.",
+      "answer": "I like the robot because it helps its friend.",
+      "steps": [
+        "Name a character or event and give a reason."
+      ]
     }
   ],
   "exercises": [
@@ -263,6 +280,20 @@
       "question": "Describe an imaginary animal in one sentence.",
       "answer": "The tiny blue dragon has silver wings.",
       "solution": "Use descriptive words."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Create two short lines for an action chant about a robot.",
+      "answer": "Turn, turn, robot round. Tap, tap, touch the ground.",
+      "solution": "Accept original lines that can be performed to a steady beat."
+    },
+    {
+      "id": "q19",
+      "type": "open",
+      "question": "Say or write why you like a character from a familiar story.",
+      "answer": "I like the robot because it is helpful.",
+      "solution": "Accept a personal response with a simple reason."
     }
   ],
   "summary": "Rhyming words share a similar ending sound: light and night. Rhyming depends on sound, not only spelling: blue and shoe rhyme. A chant uses repeated words and a steady rhythm.",
