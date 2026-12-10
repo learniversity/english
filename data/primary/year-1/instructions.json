@@ -8,9 +8,21 @@
   "rules": [
     "Ask a partner to read these classroom instructions aloud. Listen and act before reading the words.",
     "Practise sequences of two or three instructions, such as 'Take your ruler. Draw a line. Put the ruler down.'",
-    "Request repetition politely: Please say it again."
+    "Request repetition politely: Please say it again.",
+    "An imperative tells someone what to do. Begin with the base action word: Open your book. Stand up. Draw a circle.",
+    "Use please to make a request polite: Please sit down. Pass the ruler, please.",
+    "Listen to a partner give a positive instruction, then do the action. Swap roles."
   ],
-  "grammar": [],
+  "grammar": [
+    {
+      "expression": "Imperative",
+      "description": "Open your book. Start with the action word."
+    },
+    {
+      "expression": "Polite imperative",
+      "description": "Please close the door."
+    }
+  ],
   "vocabulary": [
     {
       "expression": "underline",
@@ -88,6 +100,13 @@
         "The second instruction comes last."
       ],
       "answer": "Sit down."
+    },
+    {
+      "question": "Ask a friend to open a book politely.",
+      "steps": [
+        "Begin with the action word or please."
+      ],
+      "answer": "Please open your book."
     }
   ],
   "exercises": [
@@ -160,6 +179,27 @@
       "question": "Which means say something again: repeat or match?",
       "answer": "repeat",
       "solution": "To repeat means to say or do something again."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete the instruction: ___ your hands. (Wash or Washes)",
+      "answer": "Wash",
+      "solution": "An imperative starts with the base verb."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: Please ___ down. (sit or sits)",
+      "answer": "sit",
+      "solution": "Use the base verb in an instruction."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: ___ the door, please. (Close or Closes)",
+      "answer": "Close",
+      "solution": "Use the base verb close."
     }
   ],
   "summary": "Listen to short instructions and questions about familiar things.",
