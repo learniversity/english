@@ -211,6 +211,50 @@
     {
       "expression": "backwards",
       "description": "towards the back"
+    },
+    {
+      "expression": "head",
+      "description": "upper part of the body containing the face"
+    },
+    {
+      "expression": "arm",
+      "description": "upper limb used for reaching and lifting"
+    },
+    {
+      "expression": "hand",
+      "description": "body part used to hold things"
+    },
+    {
+      "expression": "leg",
+      "description": "body part used for standing and walking"
+    },
+    {
+      "expression": "foot",
+      "description": "part at the end of a leg"
+    },
+    {
+      "expression": "feet",
+      "description": "plural of foot"
+    },
+    {
+      "expression": "eye",
+      "description": "organ used for seeing"
+    },
+    {
+      "expression": "ear",
+      "description": "organ used for hearing"
+    },
+    {
+      "expression": "mouth",
+      "description": "opening used for eating and speaking"
+    },
+    {
+      "expression": "nose",
+      "description": "part of the face used for smelling"
+    },
+    {
+      "expression": "robot",
+      "description": "machine that can perform programmed actions"
     }
   ],
   "examples": [
@@ -404,6 +448,20 @@
       "question": "Write a movement instruction.",
       "answer": "Raise your left hand.",
       "solution": "Use an action and body part."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "One foot, two ___. (foots or feet)",
+      "answer": "feet",
+      "solution": "Feet is the irregular plural of foot."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Complete: A robot has two arms and two ___. (legs or leg)",
+      "answer": "legs",
+      "solution": "Use the plural after two."
     }
   ],
   "summary": "Name body parts precisely: elbow, wrist, knee and ankle are joints. A joint is where bones meet and helps the body move. Use bend, stretch, turn, lift and lower to describe movements.",
