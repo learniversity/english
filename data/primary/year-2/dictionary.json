@@ -15,7 +15,8 @@
     "An entry contains a headword and its meaning; some entries include examples and pictures.",
     "Use context to choose the right meaning when a word has more than one meaning.",
     "Group vocabulary into categories such as food, transport, clothes and furniture.",
-    "Add unfamiliar words and a short example sentence to your own word list."
+    "Add unfamiliar words and a short example sentence to your own word list.",
+    "Use a picture dictionary to identify an unfamiliar word. Find its first letter, locate the entry, read its meaning and check whether it fits the sentence."
   ],
   "grammar": [],
   "vocabulary": [
@@ -277,7 +278,7 @@
     {
       "id": "q16",
       "type": "text",
-      "question": "In I sit by the river bank, does bank mean money building or land beside a river?",
+      "question": "In 'I sit by the river bank', does bank mean a place for money or land beside a river?",
       "answer": "land beside a river",
       "solution": "River gives the context."
     },
