@@ -12,7 +12,10 @@
     "Story 3: Mei draws a flower. She colours it pink. She gives the picture to her grandmother.",
     "Talk about who, what and where. Draw one thing from each story.",
     "Read with an adult: A cat sees a ball. The cat pushes the ball. The ball rolls away.",
-    "Talk about who is in the story and what happens."
+    "Talk about who is in the story and what happens.",
+    "Choose a real picture book with an adult. Find its front cover, back cover, title and pages. Hold it the right way up, turn one page at a time and follow English print from left to right and top to bottom.",
+    "Look at the pictures before reading. Predict what might happen, listen to the story, then retell what happened first, next and last in your own words.",
+    "Act out a favourite part with a partner or draw a scene and explain it. There can be more than one good response."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -37,6 +40,20 @@
         "Mei gives the picture to her grandmother."
       ],
       "answer": "Her grandmother."
+    },
+    {
+      "question": "Where do you usually find a book's title?",
+      "steps": [
+        "Look at the front cover of a picture book."
+      ],
+      "answer": "Front cover."
+    },
+    {
+      "question": "Retell Story 1 in order.",
+      "steps": [
+        "Aina finds a kite, goes to the field with her brother, then they fly it."
+      ],
+      "answer": "Find the kite, go to the field, fly the kite."
     }
   ],
   "exercises": [
@@ -95,6 +112,27 @@
       "question": "Who gets Mei's picture?",
       "answer": "grandmother",
       "solution": "In Story 3, find the family member who receives Mei's drawing."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which way do we read English words: left to right or right to left?",
+      "answer": "left to right",
+      "solution": "Start at the left of each line."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which part usually shows a book's title: front cover or back page?",
+      "answer": "front cover",
+      "solution": "Look at the front cover."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "In Story 2, what does Ben do before giving water to the dog? (fills the cup or draws a flower)",
+      "answer": "fills the cup",
+      "solution": "Ben fills the cup before giving the water."
     }
   ],
   "summary": "Stories tell us about people, animals or events. Listen, look at pictures and talk about what happens.",
