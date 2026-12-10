@@ -15,7 +15,10 @@
     "Adjectives usually appear before nouns: a small red bag.",
     "Use and to add ideas, but to contrast, and because to give a reason.",
     "Keep subject and verb in agreement: He plays, they play.",
-    "Check word order, capital letters, spacing and punctuation."
+    "Check word order, capital letters, spacing and punctuation.",
+    "Use and or but to join familiar words, phrases and simple sentences. Practise describing a familiar object with two or three sentences using a picture or real object.",
+    "Plan a short description using a few key words. Write a first version, reread it, and improve the wording or correct a mistake with a teacher's guidance.",
+    "Write simple instructions using a base verb. Use first and then to show the order: First fold the paper. Then draw a face."
   ],
   "grammar": [
     {
@@ -147,6 +150,20 @@
       "steps": [
         "Place adjectives before noun."
       ]
+    },
+    {
+      "question": "Plan and write about a robot using the notes: small, blue, two arms, can wave.",
+      "answer": "It is a small blue robot. It has two arms. It can wave.",
+      "steps": [
+        "Turn each note into a complete sentence, then reread."
+      ]
+    },
+    {
+      "question": "Write two instructions for drawing a robot.",
+      "answer": "First draw a square. Then draw two arms.",
+      "steps": [
+        "Use action verbs and order words."
+      ]
     }
   ],
   "exercises": [
@@ -176,7 +193,7 @@
     {
       "id": "q4",
       "type": "text",
-      "question": "Complete: I am tired ___ I ran. (because or and)",
+      "question": "Choose the word that gives a reason: I am tired ___ I ran. (because or and)",
       "answer": "because",
       "solution": "Because introduces the reason."
     },
@@ -272,6 +289,27 @@
       "question": "Write two ideas joined with because.",
       "answer": "I drink water because I am thirsty.",
       "solution": "Give a reason."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Complete: I have a red pen ___ a blue ruler. (and or but)",
+      "answer": "and",
+      "solution": "And joins two items."
+    },
+    {
+      "id": "q19",
+      "type": "open",
+      "question": "Describe a familiar toy in two or three sentences. Include its colour and one feature.",
+      "answer": "My robot is blue. It has two arms.",
+      "solution": "Accept any clear description containing the requested details."
+    },
+    {
+      "id": "q20",
+      "type": "open",
+      "question": "Write two instructions for making a paper picture. Use first and then.",
+      "answer": "First draw a circle. Then colour it.",
+      "solution": "Accept two safe, clear instructions in sequence."
     }
   ],
   "summary": "A complete sentence usually contains a subject and a verb. The subject tells who or what the sentence is about. Add an object when the verb needs one: Mei reads a book.",
