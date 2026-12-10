@@ -15,7 +15,8 @@
     "Ask Can you...? to find out about ability.",
     "Use Yes, I can or No, I can't in short replies.",
     "Use but to contrast two abilities: I can read but I cannot swim.",
-    "Can also expresses possibility or permission in appropriate contexts."
+    "Can also expresses possibility or permission in appropriate contexts.",
+    "Use Can you help me, please? to ask for help. Use Sorry, I don't understand or Can you say that again, please? when a message is unclear. Practise with a partner."
   ],
   "grammar": [
     {
@@ -114,11 +115,11 @@
       "answer": "fly"
     },
     {
-      "question": "A fish cannot ___ on land. (walk or swims)",
+      "question": "A toy robot has no legs. It cannot ___ on land. (walk or walks)",
+      "answer": "walk",
       "steps": [
-        "Use a base verb that describes moving on land."
-      ],
-      "answer": "walk"
+        "Use the base verb after cannot."
+      ]
     },
     {
       "question": "She can ___ a song. (sing or sings)",
@@ -175,6 +176,13 @@
       "steps": [
         "Can may ask permission."
       ]
+    },
+    {
+      "question": "You cannot find your pencil and need help. Ask a partner politely.",
+      "answer": "Can you help me, please?",
+      "steps": [
+        "Use Can you to ask for help."
+      ]
     }
   ],
   "exercises": [
@@ -188,9 +196,9 @@
     {
       "id": "q2",
       "type": "text",
-      "question": "A fish cannot ___ on land. (walk or swims)",
+      "question": "A toy robot has no legs. It cannot ___ on land. (walk or walks)",
       "answer": "walk",
-      "solution": "Use a base verb that describes moving on land."
+      "solution": "A robot without legs cannot walk. Use the base verb after cannot."
     },
     {
       "id": "q3",
@@ -289,6 +297,13 @@
       "question": "Describe one ability and one skill you want to learn.",
       "answer": "I can draw. I want to learn to swim.",
       "solution": "Use complete sentences."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: Can you ___ me, please? (help or helps)",
+      "answer": "help",
+      "solution": "Use the base verb after can."
     }
   ],
   "summary": "Can expresses ability and cannot expresses lack of ability. Use can plus a base verb for all subjects. Do not add s after can: She can swim, not She can swims.",
