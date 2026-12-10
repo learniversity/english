@@ -15,7 +15,8 @@
     "Double the final consonant in short stressed words such as run, sit, swim and hop.",
     "Use am not, isn't or aren't to describe actions not happening now.",
     "Move am, is or are to the start of a question.",
-    "Compare habits with current actions: I walk to school every day. I am walking now."
+    "Compare habits with current actions: I walk to school every day. I am walking now.",
+    "Ask What are you doing? or What is she wearing? to find out about an action happening now. Answer with am, is or are and the -ing verb."
   ],
   "grammar": [
     {
@@ -61,6 +62,14 @@
     {
       "expression": "No, she isn't.",
       "description": "Negative short reply"
+    },
+    {
+      "expression": "What are you doing?",
+      "description": "I am drawing."
+    },
+    {
+      "expression": "What is she wearing?",
+      "description": "She is wearing a blue dress."
     }
   ],
   "vocabulary": [
@@ -183,6 +192,13 @@
       "steps": [
         "Look at every night and now."
       ]
+    },
+    {
+      "question": "Ask about the clothes someone is wearing now.",
+      "answer": "What is she wearing?",
+      "steps": [
+        "Use What + is + she + wearing."
+      ]
     }
   ],
   "exercises": [
@@ -297,6 +313,27 @@
       "question": "Describe what you are doing now.",
       "answer": "I am reading English.",
       "solution": "Use am and an ing verb."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "What ___ they doing now? (is or are)",
+      "answer": "are",
+      "solution": "Use are with they."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "She ___ wearing a red hat now. (is or does)",
+      "answer": "is",
+      "solution": "Use is before wearing."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Every day, I walk. Right now, I am ___. (walking or walk)",
+      "answer": "walking",
+      "solution": "Use the -ing form for the action happening now."
     }
   ],
   "summary": "Use present continuous for actions happening now. Use am with I, is with he/she/it and are with you/we/they. Add -ing to most verbs: read becomes reading.",
