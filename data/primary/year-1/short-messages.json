@@ -12,7 +12,10 @@
     "Say what you mean in one or two short sentences.",
     "Use please for a polite request and thank you to show gratitude.",
     "Use a full stop for a statement or an exclamation mark for a cheerful greeting.",
-    "Sign your name when the reader needs to know who wrote the message."
+    "Sign your name when the reader needs to know who wrote the message.",
+    "A short invitation can tell a friend what the event is, where it is and when it happens. Use a simple model: Dear Mei, come to my party on Sunday at 3 p.m. From Ben.",
+    "Practise filling in a simple form with fictional details such as name and age. Do not enter private personal information online.",
+    "Check that the message includes the information the reader needs."
   ],
   "grammar": [],
   "vocabulary": [
@@ -155,6 +158,20 @@
         "Use the correct future time word."
       ],
       "answer": "See you tomorrow!"
+    },
+    {
+      "question": "Invite Sara to a picnic at the park on Saturday.",
+      "steps": [
+        "Include the person, event, place and day."
+      ],
+      "answer": "Dear Sara, come to our picnic at the park on Saturday. From Mei"
+    },
+    {
+      "question": "Fill in a practice form for a fictional pupil called Ravi, aged seven.",
+      "steps": [
+        "Write the name and age in the matching spaces."
+      ],
+      "answer": "Name: Ravi. Age: 7."
     }
   ],
   "exercises": [
@@ -162,7 +179,7 @@
       "id": "q1",
       "type": "text",
       "question": "Complete a birthday greeting: Happy ___!",
-      "answer": "Birthday",
+      "answer": "birthday",
       "solution": "Use the greeting that celebrates someone's birthday."
     },
     {
@@ -269,6 +286,27 @@
       "question": "Write a birthday greeting to a friend called Sara.",
       "answer": "Happy birthday, Sara!",
       "solution": "Include the occasion and the friend's name."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Complete the invitation: Come to my party ___ Sunday. (on or in)",
+      "answer": "on",
+      "solution": "Use on before a day of the week."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Complete: The party starts ___ 3 p.m. (at or on)",
+      "answer": "at",
+      "solution": "Use at before a clock time."
+    },
+    {
+      "id": "q20",
+      "type": "open",
+      "question": "Write a short invitation to a friend for a birthday party on Friday at school.",
+      "answer": "Dear Ali, come to my birthday party at school on Friday.",
+      "solution": "Accept any clear invitation containing the event, place and day."
     }
   ],
   "summary": "Choose a greeting that suits the person and occasion. Begin a sentence with a capital letter and leave spaces between words. Use Dear followed by a name when writing a note.",
