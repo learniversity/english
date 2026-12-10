@@ -297,14 +297,14 @@
     {
       "id": "primary-1-naming-words",
       "level": "primary-1",
-      "title": "Naming Words (Nouns)",
+      "title": "Naming Words (Countable and Uncountable Nouns)",
       "path": "data/primary/year-1/naming-words.json",
       "category": "Grammar"
     },
     {
       "id": "primary-1-articles",
       "level": "primary-1",
-      "title": "A and An",
+      "title": "Articles: A, An and The",
       "path": "data/primary/year-1/articles.json",
       "category": "Grammar"
     },
@@ -318,7 +318,7 @@
     {
       "id": "primary-1-pronouns",
       "level": "primary-1",
-      "title": "Personal Pronouns",
+      "title": "Personal Pronouns and Possessive Adjectives",
       "path": "data/primary/year-1/pronouns.json",
       "category": "Grammar"
     },
