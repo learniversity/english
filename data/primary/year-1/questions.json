@@ -9,7 +9,8 @@
     "Use what to ask about things, who for people, where for places, when for time and how for ways or feelings.",
     "Use how many to ask about numbers and how old for age.",
     "Questions beginning with is, are, can or do can often be answered with yes or no.",
-    "Ask for help or repetition politely. Ask and answer questions about familiar people and objects."
+    "Ask for help or repetition politely. Ask and answer questions about familiar people and objects.",
+    "Use why to ask for a reason. Give a simple answer using because: Why are you wet? Because it is raining."
   ],
   "grammar": [
     {
@@ -43,6 +44,10 @@
     {
       "expression": "Yes/no questions",
       "description": "Is it blue? Can you swim?"
+    },
+    {
+      "expression": "Why?",
+      "description": "Why are you happy? Because it is my birthday."
     }
   ],
   "vocabulary": [],
@@ -81,6 +86,13 @@
         "Use a short affirmative answer."
       ],
       "answer": "Yes, it is."
+    },
+    {
+      "question": "Ask the reason someone is wearing a raincoat.",
+      "steps": [
+        "Use why when asking for a reason."
+      ],
+      "answer": "Why are you wearing a raincoat?"
     }
   ],
   "exercises": [
@@ -188,6 +200,27 @@
       "question": "Complete: What is ___? (pointing to a nearby object)",
       "answer": "this",
       "solution": "Use this to refer to a nearby singular object."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "___ are you wearing a coat? Because it is cold. (Why or Who)",
+      "answer": "Why",
+      "solution": "Why asks for a reason."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Why is the floor wet? ___ water spilled. (Because or Where)",
+      "answer": "Because",
+      "solution": "Because introduces a reason."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "___ are you smiling? Because I am happy. (Why or When)",
+      "answer": "Why",
+      "solution": "Why asks for the reason."
     }
   ],
   "summary": "Questions help us find out information. Answer using a short phrase or sentence.",
