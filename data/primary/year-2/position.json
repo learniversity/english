@@ -198,7 +198,7 @@
     {
       "id": "q4",
       "type": "text",
-      "question": "The clock is higher than the door. It is ___ the door.",
+      "question": "The clock is higher than the door. It is ___ the door. (above or inside)",
       "answer": "above",
       "solution": "Above describes a higher position."
     },
@@ -212,28 +212,28 @@
     {
       "id": "q6",
       "type": "text",
-      "question": "The rug is below the table. It is ___ the table.",
+      "question": "The rug is below the table. It is ___ the table. (under or on)",
       "answer": "under",
       "solution": "Under describes a lower position."
     },
     {
       "id": "q7",
       "type": "text",
-      "question": "The apple is inside a bag. It is ___ the bag.",
+      "question": "The apple is inside a bag. It is ___ the bag. (in or above)",
       "answer": "in",
       "solution": "In means inside."
     },
     {
       "id": "q8",
       "type": "text",
-      "question": "The book rests ___ the desk.",
+      "question": "The book rests ___ the desk. (on or behind)",
       "answer": "on",
       "solution": "On means resting on a surface."
     },
     {
       "id": "q9",
       "type": "text",
-      "question": "The shoes are below the bed. They are ___ the bed.",
+      "question": "The shoes are below the bed. They are ___ the bed. (under or on)",
       "answer": "under",
       "solution": "Under means below."
     },
@@ -261,7 +261,7 @@
     {
       "id": "q13",
       "type": "text",
-      "question": "The school is a short distance from home. It is ___ home.",
+      "question": "The school is a short distance from home. It is ___ home. (near or far from)",
       "answer": "near",
       "solution": "Near means close."
     },
@@ -281,5 +281,157 @@
     }
   ],
   "summary": "In means inside, on means resting on a surface, and under means below. Above means higher than without necessarily touching. Next to and beside mean immediately near.",
-  "relatedTopics": []
+  "relatedTopics": [],
+  "visuals": [
+    {
+      "label": "in",
+      "description": "The ball is in the box.",
+      "alt": "The ball is in the box.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 38,
+            "width": 70,
+            "height": 34,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "rx": 3
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 80,
+            "cy": 60,
+            "r": 8,
+            "fill": "#e4a23a",
+            "stroke": "currentColor"
+          }
+        }
+      ]
+    },
+    {
+      "label": "on",
+      "description": "The ball is on the box.",
+      "alt": "The ball is on the box.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 38,
+            "width": 70,
+            "height": 34,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "rx": 3
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 80,
+            "cy": 29,
+            "r": 8,
+            "fill": "#e4a23a",
+            "stroke": "currentColor"
+          }
+        }
+      ]
+    },
+    {
+      "label": "under",
+      "description": "The ball is under the box.",
+      "alt": "The ball is under the box.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 38,
+            "width": 70,
+            "height": 34,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "rx": 3
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 80,
+            "cy": 88,
+            "r": 8,
+            "fill": "#e4a23a",
+            "stroke": "currentColor"
+          }
+        }
+      ]
+    },
+    {
+      "label": "next to",
+      "description": "The ball is next to the box.",
+      "alt": "The ball is next to the box.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 38,
+            "width": 70,
+            "height": 34,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "rx": 3
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 132,
+            "cy": 60,
+            "r": 8,
+            "fill": "#e4a23a",
+            "stroke": "currentColor"
+          }
+        }
+      ]
+    },
+    {
+      "label": "above",
+      "description": "The ball is above the box.",
+      "alt": "The ball is above the box.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 45,
+            "y": 38,
+            "width": 70,
+            "height": 34,
+            "fill": "none",
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "rx": 3
+          }
+        },
+        {
+          "tag": "circle",
+          "attrs": {
+            "cx": 80,
+            "cy": 12,
+            "r": 8,
+            "fill": "#e4a23a",
+            "stroke": "currentColor"
+          }
+        }
+      ]
+    }
+  ]
 }
