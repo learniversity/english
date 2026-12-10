@@ -8,13 +8,14 @@
   "rules": [
     "Use my for the speaker and your for the listener.",
     "Use his, her, our and their before a noun.",
-    "Use his for a male person and her for a female person.",
     "Use its for an animal or thing when appropriate.",
     "Use our for a group including the speaker and their for another group.",
     "A possessive adjective comes before a noun: her blue bag.",
     "The possessive describes the owner, not the number of objects.",
     "Do not confuse its (ownership) with it's (it is).",
-    "Use whose to ask about ownership."
+    "Use whose to ask about ownership.",
+    "Use his for an owner referred to as he, and her for an owner referred to as she. Ask Whose ...? and answer with a name plus 's: Ben's cap, Mei's shoes.",
+    "Use mine, yours, his, hers, ours and theirs without a following noun: This is my cap. It is mine. These are her shoes. They are hers."
   ],
   "grammar": [
     {
@@ -60,6 +61,18 @@
     {
       "expression": "Whose bag is this?",
       "description": "Ask about ownership"
+    },
+    {
+      "expression": "Ben's cap / Mei's shoes",
+      "description": "Add apostrophe + s to a singular name to show ownership."
+    },
+    {
+      "expression": "my cap → mine; your bag → yours",
+      "description": "Possessive pronouns stand without a noun."
+    },
+    {
+      "expression": "his / hers / ours / theirs",
+      "description": "The cap is his. The shoes are hers. The room is ours. The books are theirs."
     }
   ],
   "vocabulary": [],
@@ -133,6 +146,13 @@
       "steps": [
         "Its shows ownership."
       ]
+    },
+    {
+      "question": "Whose hat is it? The hat belongs to Ben.",
+      "answer": "It is Ben's hat.",
+      "steps": [
+        "Add apostrophe + s to Ben."
+      ]
     }
   ],
   "exercises": [
@@ -153,14 +173,14 @@
     {
       "id": "q3",
       "type": "text",
-      "question": "Ben uses he. This is ___ shirt.",
+      "question": "Ben uses he and owns the shirt. This is ___ shirt.",
       "answer": "his",
       "solution": "His shows possession for someone using he."
     },
     {
       "id": "q4",
       "type": "text",
-      "question": "Aina uses she. This is ___ dress.",
+      "question": "Aina uses she and owns the dress. This is ___ dress.",
       "answer": "her",
       "solution": "Her shows possession for someone using she."
     },
@@ -216,14 +236,14 @@
     {
       "id": "q12",
       "type": "text",
-      "question": "Ben owns a cap. It is ___ cap.",
+      "question": "Ben uses he and owns a cap. It is ___ cap.",
       "answer": "his",
       "solution": "His refers to Ben."
     },
     {
       "id": "q13",
       "type": "text",
-      "question": "Mei owns two books. These are ___ books.",
+      "question": "Mei uses she and owns two books. These are ___ books.",
       "answer": "her",
       "solution": "Her refers to Mei."
     },
@@ -247,6 +267,27 @@
       "question": "Write a sentence about something belonging to your family.",
       "answer": "This is our car.",
       "solution": "Use our for a group including yourself."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "The bag belongs to Mei. It is ___ bag. (Mei's or Meis)",
+      "answer": "Mei's",
+      "solution": "Use apostrophe + s to show ownership."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "This is my pencil. It is ___. (mine or my)",
+      "answer": "mine",
+      "solution": "Mine stands without a following noun."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "These are her shoes. They are ___. (hers or her)",
+      "answer": "hers",
+      "solution": "Hers stands without a following noun."
     }
   ],
   "summary": "Use my for the speaker and your for the listener. Use his for a male person and her for a female person. Use its for an animal or thing when appropriate.",
