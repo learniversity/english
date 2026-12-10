@@ -6,10 +6,11 @@
   "introduction": "Practise listening for meaning with familiar words and short sentences.",
   "definition": "Listen for who, what and where. A short spoken message may contain several details.",
   "rules": [
-    "Have an adult or partner read each example aloud while the learner looks away. Then answer aloud or in writing.",
     "Listen for the person, place, time, colour, number and action.",
     "For independent reading practice, read the same messages and answer the questions.",
-    "Ask a partner or teacher to read each message aloud while you look away. Listen first for the main idea, then for details. Ask to hear it again if needed."
+    "Ask a partner or teacher to read each message aloud while you look away. Listen first for the main idea, then for details. Ask to hear it again if needed.",
+    "Listen to a short spoken description and choose the matching picture. A partner can show the picture choices but keep the spoken description hidden.",
+    "Listen to a short announcement or dialogue for its main idea and details, such as a day, time, place or price."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -48,6 +49,20 @@
         "Listen for the time."
       ],
       "answer": "At eight."
+    },
+    {
+      "question": "Listen to a partner describe one picture: It has four legs and says moo. Choose 🐄 or 🦆.",
+      "steps": [
+        "Listen for the animal's features and sound."
+      ],
+      "answer": "🐄 Cow."
+    },
+    {
+      "question": "Listen: The school concert is on Friday at ten. What is the announcement about?",
+      "steps": [
+        "Listen for the event rather than only its time."
+      ],
+      "answer": "The school concert."
     }
   ],
   "exercises": [
@@ -141,6 +156,34 @@
       "question": "Partner reads: The little cat is lost. Mei finds it and takes it home. What animal is the story about?",
       "answer": "cat",
       "solution": "The story describes the animal Mei finds and takes home."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Partner reads: It is yellow and has a long curved shape. Choose 🍌 banana or 🍎 apple.",
+      "answer": "banana",
+      "solution": "A banana is commonly yellow and curved."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Partner reads: The red ball is under the chair. Where is it? (on or under the chair)",
+      "answer": "under the chair",
+      "solution": "Listen for the position word under."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Partner reads: The book fair is on Tuesday at nine. Which day?",
+      "answer": "Tuesday",
+      "solution": "The announcement names Tuesday."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Partner reads: A pencil costs two ringgit. What is the price? Write in words.",
+      "answer": "two ringgit",
+      "solution": "Listen for the amount after costs."
     }
   ],
   "summary": "Listen for who, what and where. A short spoken message may contain several details.",
