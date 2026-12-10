@@ -11,7 +11,10 @@
     "Story 2: Ravi plants a bean in a pot. He waters it each day. A little green shoot appears.",
     "Story 3: Mei makes a paper boat. She places it on a puddle. The wind gently moves the boat.",
     "Draw a favourite scene, describe the picture or act out one event with a partner.",
-    "After a story, draw a favourite character, make a simple paper model or act out an event. Say one sentence about your work. Creative responses may differ from the model."
+    "After a story, draw a favourite character, make a simple paper model or act out an event. Say one sentence about your work. Creative responses may differ from the model.",
+    "Look at pictures showing three events in a story. Put them in order and retell them using first, then and finally.",
+    "Give a simple personal response to a story: name a favourite character or event and explain why you like it. Different responses are acceptable.",
+    "Work with a partner to perform a short scene, make a puppet or draw a new ending. Say a sentence about what you created."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -43,6 +46,20 @@
         "Draw the important event or a favourite scene."
       ],
       "answer": "A pot with a green shoot."
+    },
+    {
+      "question": "Look at the three pictures of Ravi's plant: 🌰 → 🪴 → 🌱. Retell what happens.",
+      "steps": [
+        "Use the story to name the actions in order."
+      ],
+      "answer": "First, Ravi plants a bean. Then he waters it. Finally, a shoot appears."
+    },
+    {
+      "question": "Which character in Story 1 do you like, and why?",
+      "steps": [
+        "Choose a character and explain your reason in a simple sentence."
+      ],
+      "answer": "I like Sara because she helps the kitten."
     }
   ],
   "exercises": [
@@ -129,10 +146,52 @@
       "question": "A character plants a seed. What could you draw: a plant or a bus?",
       "answer": "a plant",
       "solution": "A seed grows into a plant, which matches the story."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "In Story 2, what does Ravi do first: plant a bean or see a shoot?",
+      "answer": "plant a bean",
+      "solution": "Planting the bean comes before it grows."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "In Story 1, what happens after Sara asks an adult for help? (They find the owner or Sara makes a boat.)",
+      "answer": "They find the owner",
+      "solution": "Sara and the adult find the kitten's owner."
+    },
+    {
+      "id": "q15",
+      "type": "open",
+      "question": "Write one sentence about your favourite part of any story in this lesson.",
+      "answer": "I like the part when Sara helps the kitten.",
+      "solution": "Accept a meaningful personal response about one of the stories."
     }
   ],
   "summary": "Stories can inspire us to draw, talk and make things. Think about the people, places and events in a story.",
   "relatedTopics": [
     "primary-1-rhymes"
+  ],
+  "visuals": [
+    {
+      "label": "Story 2 — Ravi's plant",
+      "alt": "Ravi plants a bean, waters the pot and sees a green shoot.",
+      "description": "First, then, finally: retell the three events.",
+      "words": [
+        {
+          "word": "First: plant",
+          "emoji": "🌱"
+        },
+        {
+          "word": "Then: water",
+          "emoji": "💧"
+        },
+        {
+          "word": "Finally: grow",
+          "emoji": "🪴"
+        }
+      ]
+    }
   ]
 }
