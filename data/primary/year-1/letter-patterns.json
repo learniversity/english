@@ -4,13 +4,14 @@
   "level": "primary-1",
   "category": "Phonics",
   "introduction": "Practise common letter patterns with familiar words and short sentences.",
-  "definition": "Two letters can work together to represent one sound, such as sh in ship.",
+  "definition": "A letter pattern is a group of letters that helps us read a sound or sound sequence. A digraph has two letters, and a trigraph has three letters, representing one sound in examples such as sh in ship and igh in light.",
   "rules": [
-    "A digraph is two letters working together to represent a sound, such as sh in shell.",
-    "Learn patterns in context: sh, ch, th, ng, ck, ee, oo and ai. The same spelling may have different sounds in different words.",
-    "Listen to the voiced th in this and the unvoiced th in thin.",
-    "Read ship, shop, chin, chat and thin aloud.",
-    "Do not pronounce the two letters separately when they represent one sound."
+    "Learn consonant patterns first, then common vowel patterns. Say each sample word aloud and listen to the sound represented by the pattern.",
+    "Double consonants ff, ll, ss and zz usually represent one consonant sound: puff, bell, kiss, buzz.",
+    "The qu spelling commonly represents two sounds, /k/ and /w/, as in quit. The letters ch, sh, th, ng and ck commonly represent a single sound each in chin, ship, thin, ring and duck.",
+    "The th pattern can represent two different sounds, as in thin and this. The oo pattern also has different sounds, as in moon and book.",
+    "Learn vowel patterns in familiar words: ai, ee, igh, oa, oo, ar, or, ur, ow and oi. The ow spelling can represent different vowel sounds in cow and snow.",
+    "Practise blending and segmenting using the sound spelling as a group when it represents one sound. Pronunciation of some vowels varies with accent."
   ],
   "grammar": [
     {
@@ -39,11 +40,59 @@
     },
     {
       "expression": "oo",
-      "description": "moon, spoon, room"
+      "description": "moon, spoon, room; book, look, foot"
     },
     {
       "expression": "ai",
       "description": "rain, train, tail"
+    },
+    {
+      "expression": "ff",
+      "description": "puff, cuff, off"
+    },
+    {
+      "expression": "ll",
+      "description": "bell, hill, doll"
+    },
+    {
+      "expression": "ss",
+      "description": "kiss, miss, mess"
+    },
+    {
+      "expression": "zz",
+      "description": "buzz, fizz, jazz"
+    },
+    {
+      "expression": "qu",
+      "description": "quit, quiz, quick"
+    },
+    {
+      "expression": "igh",
+      "description": "light, night, bright"
+    },
+    {
+      "expression": "oa",
+      "description": "boat, coat, goat"
+    },
+    {
+      "expression": "ar",
+      "description": "car, park, farm"
+    },
+    {
+      "expression": "or",
+      "description": "fork, corn, storm"
+    },
+    {
+      "expression": "ur",
+      "description": "turn, burn, hurt"
+    },
+    {
+      "expression": "ow",
+      "description": "cow, now, town; snow, grow"
+    },
+    {
+      "expression": "oi",
+      "description": "coin, boil, soil"
     }
   ],
   "vocabulary": [],
@@ -82,6 +131,27 @@
         "Ai represents the vowel sound."
       ],
       "answer": "rain"
+    },
+    {
+      "question": "Complete: l__t (igh or oa), something that helps us see.",
+      "steps": [
+        "The igh spelling represents the long i sound."
+      ],
+      "answer": "light"
+    },
+    {
+      "question": "Complete: b__t (oa or ar), something that travels on water.",
+      "steps": [
+        "The oa spelling represents the long o sound."
+      ],
+      "answer": "boat"
+    },
+    {
+      "question": "Compare quit and ship.",
+      "steps": [
+        "Qu commonly represents two sounds /k/ and /w/, whereas sh represents one sound."
+      ],
+      "answer": "qu: two sounds; sh: one sound"
     }
   ],
   "exercises": [
@@ -154,9 +224,100 @@
       "question": "Which ends like sing: king or sock?",
       "answer": "king",
       "solution": "Sing and king end with the same ng sound."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: pu__ (ff or ll), a short burst of air.",
+      "answer": "ff",
+      "solution": "Puff ends with /f/ written ff."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: be__ (ll or ss), something that rings.",
+      "answer": "ll",
+      "solution": "Bell ends with /l/ written ll."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: ki__ (ss or zz), touching with the lips.",
+      "answer": "ss",
+      "solution": "Kiss ends with /s/ written ss."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: bu__ (zz or ff), a sound made by a bee.",
+      "answer": "zz",
+      "solution": "Buzz ends with /z/ written zz."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: __iz (qu or ch), a short test.",
+      "answer": "qu",
+      "solution": "Quiz begins with /k/ and /w/, written qu."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: n__t (igh or ai), the time after sunset.",
+      "answer": "igh",
+      "solution": "Night uses igh for the long i sound."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: g__t (oa or oo), a farm animal.",
+      "answer": "oa",
+      "solution": "Goat uses oa for the long o sound."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Complete: p__k (ar or oi), a place to play.",
+      "answer": "ar",
+      "solution": "Park uses the ar vowel pattern."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Complete: f__k (or or ur), a tool used for eating.",
+      "answer": "or",
+      "solution": "Fork uses the or vowel pattern."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Complete: t__n (ur or ai), to move in another direction.",
+      "answer": "ur",
+      "solution": "Turn uses the ur vowel pattern."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "Complete: c__ (ow or oi), an animal that gives milk.",
+      "answer": "ow",
+      "solution": "Cow uses ow for its vowel sound."
+    },
+    {
+      "id": "q22",
+      "type": "text",
+      "question": "Complete: c__n (oi or oa), a piece of money.",
+      "answer": "oi",
+      "solution": "Coin uses the oi vowel pattern."
+    },
+    {
+      "id": "q23",
+      "type": "text",
+      "question": "Complete: b__k (oo or ee), something to read.",
+      "answer": "oo",
+      "solution": "Book uses oo, with a different vowel sound from moon."
     }
   ],
-  "summary": "Two letters can work together to represent one sound, such as sh in ship.",
+  "summary": "A letter pattern is a group of letters that helps us read a sound or sound sequence. A digraph has two letters, and a trigraph has three letters, representing one sound in examples such as sh in ship and igh in light.",
   "relatedTopics": [
     "primary-1-blending"
   ]
