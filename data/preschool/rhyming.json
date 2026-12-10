@@ -10,7 +10,11 @@
     "Words that rhyme do not need to begin with the same letter.",
     "Word families: cat, bat, hat; dog, log, fog; bed, red, fed; pin, tin, bin; cake, lake, make.",
     "Say both words aloud.",
-    "Listen to the ending sounds."
+    "Listen to the ending sounds.",
+    "Ask a teacher to read these original action rhymes aloud. Listen, repeat and perform the actions.",
+    "Clap, clap, tap your knee. / Turn around and look at me. / Touch your toes and count to three. / Smile and sing along with me.",
+    "Little cat, on the mat. / Little dog, by the log. / Little bird, in the tree. / Sing a song for you and me.",
+    "Sing or chant the lines slowly to a steady beat. Pause at the end of a line and let the child supply a rhyming word."
   ],
   "grammar": [],
   "vocabulary": [
@@ -91,6 +95,20 @@
         "Chair and bear have matching ending sounds."
       ],
       "answer": "bear"
+    },
+    {
+      "question": "Listen to 'Little cat, on the mat.' Which words rhyme?",
+      "steps": [
+        "Say cat and mat aloud and compare the ending sounds."
+      ],
+      "answer": "cat and mat"
+    },
+    {
+      "question": "Listen to 'Touch your toes and count to three. Smile and sing along with me.' Which words rhyme?",
+      "steps": [
+        "Listen to three and me."
+      ],
+      "answer": "three and me"
     }
   ],
   "exercises": [
@@ -163,6 +181,20 @@
       "question": "Which rhymes with mouse: house or horse?",
       "answer": "house",
       "solution": "Mouse and house share the same final sound."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete the rhyme: Little dog, by the ___. (log or bed)",
+      "answer": "log",
+      "solution": "Dog and log rhyme."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which word rhymes with knee: me or mat?",
+      "answer": "me",
+      "solution": "Knee and me end with the same sound."
     }
   ],
   "summary": "Rhyming words have matching ending sounds, like cat and hat.",
