@@ -206,6 +206,46 @@
     {
       "expression": "tight",
       "description": "fitting closely"
+    },
+    {
+      "expression": "T-shirt",
+      "description": "casual top with short sleeves"
+    },
+    {
+      "expression": "shirt",
+      "description": "top with sleeves, often with a collar"
+    },
+    {
+      "expression": "trousers",
+      "description": "clothing covering both legs separately"
+    },
+    {
+      "expression": "shorts",
+      "description": "short trousers"
+    },
+    {
+      "expression": "skirt",
+      "description": "clothing hanging from the waist"
+    },
+    {
+      "expression": "dress",
+      "description": "one-piece garment"
+    },
+    {
+      "expression": "socks",
+      "description": "coverings worn on the feet"
+    },
+    {
+      "expression": "shoes",
+      "description": "footwear worn outdoors or indoors"
+    },
+    {
+      "expression": "hat",
+      "description": "head covering"
+    },
+    {
+      "expression": "sweater",
+      "description": "warm knitted top"
     }
   ],
   "examples": [
@@ -392,6 +432,20 @@
       "question": "Write a sentence about your school clothes.",
       "answer": "I wear a uniform to school.",
       "solution": "Use wear for regular clothing."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Which garment covers both legs separately? (trousers or scarf)",
+      "answer": "trousers",
+      "solution": "Trousers have two separate legs."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Complete: She is wearing a blue ___. (dress or socks)",
+      "answer": "dress",
+      "solution": "A dress is one garment, so it can follow a."
     }
   ],
   "summary": "Review familiar clothes and learn more detailed clothing names. Describe material, colour and size before the noun: a small blue cotton shirt. Use a pair of with trousers, shorts, socks and shoes.",
