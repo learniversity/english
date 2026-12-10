@@ -1,16 +1,19 @@
 {
   "id": "primary-1-articles",
-  "title": "A and An",
+  "title": "Articles: A, An and The",
   "level": "primary-1",
   "category": "Grammar",
-  "introduction": "Practise a and an with familiar words and short sentences.",
-  "definition": "Use a or an before a single countable thing when it is not already identified. Choose by the next sound.",
+  "introduction": "Learn articles: a, an and the through familiar examples.",
+  "definition": "Use a or an before one countable thing when it is not yet identified. Choose a or an by the next sound. Use the when the listener knows which thing or things you mean.",
   "rules": [
     "Use a before a consonant sound and an before a vowel sound.",
     "Listen to the first sound, not just the first written letter.",
     "For one countable thing: a mango, an egg. Do not normally use a or an before plural nouns.",
     "Use a before a consonant sound: a book.",
-    "Use an before a vowel sound: an apple."
+    "Use an before a vowel sound: an apple.",
+    "Use the for something already mentioned: I see a cat. The cat is black.",
+    "Use the for a particular thing both people know: Close the door, please.",
+    "The can be used with singular nouns, plural nouns and uncountable nouns when the meaning is specific: the book, the books, the milk in this cup."
   ],
   "grammar": [
     {
@@ -20,6 +23,14 @@
     {
       "expression": "an + vowel sound",
       "description": "an umbrella, an insect, an hour"
+    },
+    {
+      "expression": "the + known noun",
+      "description": "I see a dog. The dog is small."
+    },
+    {
+      "expression": "the + particular things",
+      "description": "The pencils on my desk are red."
     }
   ],
   "vocabulary": [],
@@ -58,6 +69,20 @@
         "Insect begins with a vowel sound."
       ],
       "answer": "an insect"
+    },
+    {
+      "question": "I see a bird. ___ bird is blue.",
+      "steps": [
+        "The bird has already been mentioned."
+      ],
+      "answer": "The"
+    },
+    {
+      "question": "Please close ___ classroom door.",
+      "steps": [
+        "The speaker means a particular door."
+      ],
+      "answer": "the"
     }
   ],
   "exercises": [
@@ -144,9 +169,51 @@
       "question": "___ book",
       "answer": "a",
       "solution": "Book begins with the consonant sound /b/."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "I have a ball. ___ ball is red. (A or The)",
+      "answer": "The",
+      "solution": "The refers to the ball already introduced."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "She sees an egg. ___ egg is white. (An or The)",
+      "answer": "The",
+      "solution": "The refers to the known egg."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Please pass me ___ book on this table. (a or the; the specific book)",
+      "answer": "the",
+      "solution": "Use the for the identified book."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "I see ___ orange for the first time. (a or an)",
+      "answer": "an",
+      "solution": "Orange begins with a vowel sound."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "___ shoes under this chair are mine. (A or The)",
+      "answer": "The",
+      "solution": "The can identify particular plural things."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Please drink ___ milk in your cup. (a or the)",
+      "answer": "the",
+      "solution": "The identifies particular milk."
     }
   ],
-  "summary": "Use a or an before a single countable thing when it is not already identified. Choose by the next sound.",
+  "summary": "Use a or an before one countable thing when it is not yet identified. Choose a or an by the next sound. Use the when the listener knows which thing or things you mean.",
   "relatedTopics": [
     "primary-1-naming-words"
   ]
