@@ -15,7 +15,9 @@
     "And can connect two actions: Pick up the book and close it.",
     "Before and after change the order you should follow.",
     "Listen for colour, number, position and object details.",
-    "Ask for clarification if you do not understand."
+    "Ask for clarification if you do not understand.",
+    "Carry out a partner's two-step instruction rather than only naming the actions. Swap roles and check whether both actions were completed in order.",
+    "Listen to simple supported questions and answer by pointing, moving an object or speaking: Which pencil is longer? Where are the two books?"
   ],
   "grammar": [],
   "vocabulary": [
@@ -162,6 +164,13 @@
       "steps": [
         "Give two clear actions in order."
       ]
+    },
+    {
+      "question": "Partner says: Put a pencil under your book, then point to the pencil. Show both actions.",
+      "answer": "Put the pencil under the book, then point to it.",
+      "steps": [
+        "Use a real pencil and book; follow the order."
+      ]
     }
   ],
   "exercises": [
@@ -276,6 +285,13 @@
       "question": "Write a two-step instruction using first and then.",
       "answer": "First draw a circle. Then colour it blue.",
       "solution": "Give two actions in sequence."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Partner reads: Put the ruler next to the pencil, then point to the ruler. Which object do you point to? (ruler or pencil)",
+      "answer": "ruler",
+      "solution": "The second instruction names the ruler."
     }
   ],
   "summary": "A two-step instruction contains two actions to complete. Listen to the whole instruction before starting. Identify action verbs such as open, close, pick up, put, draw and point.",
