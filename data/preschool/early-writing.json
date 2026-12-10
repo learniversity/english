@@ -11,7 +11,11 @@
     "Copy words with different shapes: bag, cup, hen, fish, kite, leaf, moon, ring, tree, van.",
     "Leave a small space between words.",
     "Use a pencil and paper to trace letters.",
-    "Leave a space between words."
+    "Leave a space between words.",
+    "Sit comfortably with feet supported and paper steady. Hold a pencil gently with a comfortable grip, using the other hand to steady the paper. An adult can demonstrate; do not force a particular hand.",
+    "Practise fine motor control with play dough, drawing lines, curves, circles and zigzags, and joining dots.",
+    "Trace and copy uppercase and lowercase letters on paper, using the alphabet cards as models. Form letters with an adult's guidance.",
+    "Draw a picture about your family or day. Add marks, letters, labels or a short sentence to tell your idea. Accept early invented spelling and encourage expression before correcting spelling."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -43,6 +47,20 @@
         "Use a capital I and a full stop."
       ],
       "answer": "I can run."
+    },
+    {
+      "question": "Draw a picture of your favourite food and add a label.",
+      "steps": [
+        "Draw the food and try writing its name. Ask an adult to help if needed."
+      ],
+      "answer": "For example: a picture labelled mango."
+    },
+    {
+      "question": "Practise writing a capital and small letter.",
+      "steps": [
+        "Trace A and a on paper, then try copying them independently."
+      ],
+      "answer": "A a"
     }
   ],
   "exercises": [
@@ -116,6 +134,22 @@
       "question": "Copy exactly: I can run.",
       "answer": "I can run.",
       "solution": "Start with capital I, leave spaces between words and finish with a full stop.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Copy exactly: B b",
+      "answer": "B b",
+      "solution": "Write the uppercase B, a space and lowercase b.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Copy exactly: My cat.",
+      "answer": "My cat.",
+      "solution": "Use a capital M, a space and a full stop.",
       "caseSensitive": true
     }
   ],
