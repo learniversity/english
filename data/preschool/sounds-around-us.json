@@ -1,0 +1,414 @@
+{
+  "id": "preschool-sounds-around-us",
+  "title": "Sounds Around Us",
+  "level": "preschool",
+  "category": "Listening",
+  "introduction": "Listen to sounds at home, at school and outside. Name what makes each sound.",
+  "definition": "We hear sounds from animals, nature and things people use. Listening helps us recognise what is happening around us.",
+  "rules": [
+    "Ask an adult to play or make a familiar sound while you look away. Listen first, then point to the matching picture or say its name.",
+    "Listen to safe everyday sounds or recordings at a comfortable volume. Do not make loud sounds near anyone's ears.",
+    "Take turns copying animal sounds and guessing what makes them.",
+    "Talk about sounds using loud and soft: I hear a bell. The rain sounds soft. Thunder can sound loud.",
+    "Listen to two familiar sounds in order, then tell an adult which came first."
+  ],
+  "grammar": [],
+  "vocabulary": [
+    {
+      "expression": "cat",
+      "description": "Listen for: meow."
+    },
+    {
+      "expression": "dog",
+      "description": "Listen for: woof."
+    },
+    {
+      "expression": "duck",
+      "description": "Listen for: quack."
+    },
+    {
+      "expression": "cow",
+      "description": "Listen for: moo."
+    },
+    {
+      "expression": "bird",
+      "description": "Listen for: chirp."
+    },
+    {
+      "expression": "rain",
+      "description": "Listen for: pitter-patter."
+    },
+    {
+      "expression": "thunder",
+      "description": "Listen for: rumble."
+    },
+    {
+      "expression": "wind",
+      "description": "Listen for: whoosh."
+    },
+    {
+      "expression": "bell",
+      "description": "Listen for: ring."
+    },
+    {
+      "expression": "clock",
+      "description": "Listen for: tick-tock."
+    },
+    {
+      "expression": "door",
+      "description": "Listen for: knock."
+    },
+    {
+      "expression": "car horn",
+      "description": "Listen for: beep."
+    },
+    {
+      "expression": "whistle",
+      "description": "Listen for: whistle."
+    }
+  ],
+  "visuals": [
+    {
+      "label": "cat",
+      "description": "meow",
+      "alt": "cat — meow",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐱"
+        }
+      ]
+    },
+    {
+      "label": "dog",
+      "description": "woof",
+      "alt": "dog — woof",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐶"
+        }
+      ]
+    },
+    {
+      "label": "duck",
+      "description": "quack",
+      "alt": "duck — quack",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🦆"
+        }
+      ]
+    },
+    {
+      "label": "cow",
+      "description": "moo",
+      "alt": "cow — moo",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐄"
+        }
+      ]
+    },
+    {
+      "label": "bird",
+      "description": "chirp",
+      "alt": "bird — chirp",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🐦"
+        }
+      ]
+    },
+    {
+      "label": "rain",
+      "description": "pitter-patter",
+      "alt": "rain — pitter-patter",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🌧️"
+        }
+      ]
+    },
+    {
+      "label": "thunder",
+      "description": "rumble",
+      "alt": "thunder — rumble",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "⛈️"
+        }
+      ]
+    },
+    {
+      "label": "wind",
+      "description": "whoosh",
+      "alt": "wind — whoosh",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🍃"
+        }
+      ]
+    },
+    {
+      "label": "bell",
+      "description": "ring",
+      "alt": "bell — ring",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🔔"
+        }
+      ]
+    },
+    {
+      "label": "clock",
+      "description": "tick-tock",
+      "alt": "clock — tick-tock",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🕰️"
+        }
+      ]
+    },
+    {
+      "label": "door",
+      "description": "knock",
+      "alt": "door — knock",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚪"
+        }
+      ]
+    },
+    {
+      "label": "car horn",
+      "description": "beep",
+      "alt": "car horn — beep",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚗"
+        }
+      ]
+    },
+    {
+      "label": "whistle",
+      "description": "whistle",
+      "alt": "whistle — whistle",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "📣"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question": "An adult makes a meow sound. Which animal might it be?",
+      "steps": [
+        "Listen and match the sound to a familiar animal."
+      ],
+      "answer": "A cat."
+    },
+    {
+      "question": "Listen to a bell ringing. What can you say?",
+      "steps": [
+        "Name the thing making the sound."
+      ],
+      "answer": "I hear a bell."
+    },
+    {
+      "question": "Listen to rain and then a bell. Which sound comes first?",
+      "steps": [
+        "Remember the order in which the sounds were played."
+      ],
+      "answer": "Rain."
+    },
+    {
+      "question": "Which can sound loud during a storm: thunder or a ticking clock?",
+      "steps": [
+        "Compare the familiar sounds."
+      ],
+      "answer": "Thunder."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which animal usually says meow: cat or duck?",
+      "answer": "cat",
+      "solution": "A cat makes a meowing sound."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which animal usually says quack: duck or cow?",
+      "answer": "duck",
+      "solution": "A duck makes a quacking sound."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which animal usually says moo: cow or dog?",
+      "answer": "cow",
+      "solution": "A cow makes a mooing sound."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which makes a tick-tock sound: clock or cup?",
+      "answer": "clock",
+      "solution": "Some clocks make a ticking sound."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which can ring: bell or pencil?",
+      "answer": "bell",
+      "solution": "A bell can make a ringing sound."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which sound may you hear in a storm: thunder or a cat's meow?",
+      "answer": "thunder",
+      "solution": "Thunder is a natural sound associated with storms."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which makes a beep to warn people: car horn or pillow?",
+      "answer": "car horn",
+      "solution": "A car horn can make a beeping sound."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "An adult knocks on a door. Complete: I hear a ___. (knock or moo)",
+      "answer": "knock",
+      "solution": "A knock is the sound made by tapping on a door."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Listen as an adult says 'woof'. Which animal is being imitated?",
+      "answer": "dog",
+      "solution": "Woof imitates a dog's bark."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "An adult says 'quack', then 'moo'. Which sound comes first?",
+      "answer": "quack",
+      "solution": "Quack is the first sound in the sequence."
+    }
+  ],
+  "summary": "We hear sounds from animals, nature and things people use. Listening helps us recognise what is happening around us.",
+  "relatedTopics": [
+    "preschool-animals",
+    "preschool-instructions",
+    "preschool-letter-sounds"
+  ]
+}
