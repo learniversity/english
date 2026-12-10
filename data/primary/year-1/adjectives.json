@@ -11,7 +11,8 @@
     "Describe things with size, colour, texture, temperature and feelings.",
     "Put a describing word before a noun: a small cat.",
     "You can also use it after is: The cat is small.",
-    "Describe shapes with round, square, rectangular and triangular. Use them before a noun or after am, is or are: a round clock; the clock is round."
+    "Describe shapes with round, square, rectangular and triangular. Use them before a noun or after am, is or are: a round clock; the clock is round.",
+    "Name familiar flat shapes: circle, square, triangle and rectangle. Describe nearby objects using round, square, triangular or rectangular."
   ],
   "grammar": [
     {
@@ -91,6 +92,22 @@
     {
       "expression": "dry",
       "description": "Not wet."
+    },
+    {
+      "expression": "circle",
+      "description": "A round flat shape."
+    },
+    {
+      "expression": "square",
+      "description": "A flat shape with four equal sides and four right angles."
+    },
+    {
+      "expression": "triangle",
+      "description": "A flat shape with three sides."
+    },
+    {
+      "expression": "rectangle",
+      "description": "A flat shape with four right angles."
     }
   ],
   "examples": [
