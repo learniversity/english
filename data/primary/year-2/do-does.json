@@ -15,7 +15,8 @@
     "Use does not or doesn't for he, she and it.",
     "Short replies repeat do or does.",
     "Do not use do or does with ordinary am/is/are questions: Is she happy?",
-    "End direct questions with a question mark."
+    "End direct questions with a question mark.",
+    "Use What do you do on Mondays? to ask about routines. Use What does she do on Fridays? to ask about another person's routine."
   ],
   "grammar": [
     {
@@ -57,6 +58,14 @@
     {
       "expression": "Does she read?",
       "description": "Base verb after does"
+    },
+    {
+      "expression": "What do you do on Mondays?",
+      "description": "Ask about a weekly routine."
+    },
+    {
+      "expression": "What does he do on Fridays?",
+      "description": "Use does and the base verb do."
     }
   ],
   "vocabulary": [],
@@ -129,6 +138,13 @@
       "answer": "Does she sing?",
       "steps": [
         "She takes does."
+      ]
+    },
+    {
+      "question": "Ask about Ben's Friday routine.",
+      "answer": "What does Ben do on Fridays?",
+      "steps": [
+        "Use What does + name + do."
       ]
     }
   ],
@@ -244,6 +260,20 @@
       "question": "Write a question about a friend's hobby.",
       "answer": "Do you play football?",
       "solution": "Use Do you plus base verb."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "What ___ you do on Sundays? (do or does)",
+      "answer": "do",
+      "solution": "Use do with you."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "What does she ___ on Tuesdays? (do or does)",
+      "answer": "do",
+      "solution": "Use the base verb after does."
     }
   ],
   "summary": "Use Do with I, you, we and they in questions. Use Does with he, she, it and singular names. Use a base verb after do, does, don't and doesn't.",
