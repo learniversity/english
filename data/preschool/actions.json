@@ -14,7 +14,10 @@
     "Say: I read a story.",
     "Say: I clap my hands.",
     "Say: I dance to music.",
-    "Say: I close the door."
+    "Say: I close the door.",
+    "Ask a teacher to say action words aloud; act without reading the words first.",
+    "Talk about daily routines in order: I wake up. I brush my teeth. I wash my face. I eat breakfast. I go to school. I go to bed.",
+    "Use first, then and last to describe a simple sequence. Routines can differ between families."
   ],
   "grammar": [],
   "vocabulary": [
@@ -85,6 +88,22 @@
     {
       "expression": "close",
       "description": "Shut something."
+    },
+    {
+      "expression": "wake up",
+      "description": "Stop sleeping."
+    },
+    {
+      "expression": "brush",
+      "description": "Clean with a brush."
+    },
+    {
+      "expression": "get dressed",
+      "description": "Put on clothes."
+    },
+    {
+      "expression": "go to bed",
+      "description": "Get ready to sleep."
     }
   ],
   "examples": [
@@ -143,6 +162,20 @@
         "I close the door."
       ],
       "answer": "I close the door."
+    },
+    {
+      "question": "Tell someone what you do after waking up.",
+      "steps": [
+        "Use I and an action phrase."
+      ],
+      "answer": "I brush my teeth."
+    },
+    {
+      "question": "Listen: Clap your hands, then sit down. Show the actions.",
+      "steps": [
+        "Clap first and sit second."
+      ],
+      "answer": "Clap, then sit."
     }
   ],
   "exercises": [
@@ -208,6 +241,27 @@
       "question": "I ___ the door to enter. (open or sleep)",
       "answer": "open",
       "solution": "Opening a door lets you go through it."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: I ___ my teeth. (brush or drink)",
+      "answer": "brush",
+      "solution": "We brush our teeth."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: I eat ___ in the morning. (breakfast or bedtime)",
+      "answer": "breakfast",
+      "solution": "Breakfast is a morning meal."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "In 'Jump, then sit', what comes first?",
+      "answer": "jump",
+      "solution": "Follow the actions in order."
     }
   ],
   "summary": "Action words tell us what someone or something does.",
