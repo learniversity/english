@@ -1,6 +1,6 @@
 {
   "id": "primary-1-naming-words",
-  "title": "Naming Words (Nouns)",
+  "title": "Naming Words (Countable and Uncountable Nouns)",
   "level": "primary-1",
   "category": "Grammar",
   "introduction": "Practise naming words (nouns) with familiar words and short sentences.",
@@ -10,7 +10,10 @@
     "Common nouns name a general kind of thing. Names such as Malaysia and Mei are proper nouns and begin with a capital letter.",
     "Look for nouns in simple sentences.",
     "Find naming words in a simple sentence.",
-    "Use familiar names of things before learning detailed grammar."
+    "Use familiar names of things before learning detailed grammar.",
+    "Countable nouns name things we can count one by one: one apple, two apples, three pencils.",
+    "Uncountable nouns name substances or amounts that we do not normally count as separate items: water, milk, rice and sand.",
+    "Use a or an with one countable thing. Use some with amounts of uncountable things: some rice, some water. Count containers or portions instead: two cups of water."
   ],
   "grammar": [
     {
@@ -32,6 +35,18 @@
     {
       "expression": "Names",
       "description": "Malaysia, Kuching, Aina, Ben"
+    },
+    {
+      "expression": "Countable nouns",
+      "description": "a book, two books, three apples"
+    },
+    {
+      "expression": "Uncountable nouns",
+      "description": "some water, some rice, some milk"
+    },
+    {
+      "expression": "Counting portions",
+      "description": "a glass of milk, two bowls of rice"
     }
   ],
   "vocabulary": [],
@@ -70,6 +85,20 @@
         "Mei is a person's name."
       ],
       "answer": "Mei"
+    },
+    {
+      "question": "Is pencil countable or uncountable?",
+      "steps": [
+        "We can count one pencil, two pencils."
+      ],
+      "answer": "countable"
+    },
+    {
+      "question": "Is water countable or uncountable in 'some water'?",
+      "steps": [
+        "We measure water or count its containers rather than count it directly."
+      ],
+      "answer": "uncountable"
     }
   ],
   "exercises": [
@@ -142,6 +171,48 @@
       "question": "Which is a noun: flower or jump?",
       "answer": "flower",
       "solution": "A flower names a thing; jump can describe an action."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Is apple countable or uncountable?",
+      "answer": "countable",
+      "solution": "We can count individual apples."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Is rice normally countable or uncountable?",
+      "answer": "uncountable",
+      "solution": "We normally say some rice or a bowl of rice."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Is milk normally countable or uncountable?",
+      "answer": "uncountable",
+      "solution": "Milk is normally measured in amounts."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: two ___ (book or books).",
+      "answer": "books",
+      "solution": "Use a plural countable noun after two."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: ___ water (a or some).",
+      "answer": "some",
+      "solution": "Use some with uncountable water."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: two ___ of milk. (cups or cup)",
+      "answer": "cups",
+      "solution": "Count the containers, not milk itself."
     }
   ],
   "summary": "Naming words identify people, animals, places and things.",
