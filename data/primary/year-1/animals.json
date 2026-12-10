@@ -17,7 +17,9 @@
     "Say: A crocodile has sharp teeth.",
     "Say: An octopus has eight arms.",
     "Say: A dolphin lives in the sea.",
-    "Say: An ant is small."
+    "Say: An ant is small.",
+    "Talk about where familiar animals live: fish in water, birds in trees, frogs near ponds. Respect living things and their homes.",
+    "Describe simple nature scenes using tree, leaf, flower, grass, pond and forest."
   ],
   "grammar": [
     {
@@ -149,6 +151,30 @@
     {
       "expression": "claw",
       "description": "A curved nail on an animal's foot."
+    },
+    {
+      "expression": "pond",
+      "description": "A small area of water."
+    },
+    {
+      "expression": "forest",
+      "description": "A large area with many trees."
+    },
+    {
+      "expression": "grass",
+      "description": "A plant with narrow green leaves."
+    },
+    {
+      "expression": "tree",
+      "description": "A tall plant with a trunk."
+    },
+    {
+      "expression": "leaf",
+      "description": "A part of a plant."
+    },
+    {
+      "expression": "flower",
+      "description": "The part of a plant that often has colourful petals."
     }
   ],
   "examples": [
@@ -221,6 +247,13 @@
         "An ant is small."
       ],
       "answer": "An ant is small."
+    },
+    {
+      "question": "Describe a frog near a pond.",
+      "steps": [
+        "Use a simple sentence about its location."
+      ],
+      "answer": "The frog is near the pond."
     }
   ],
   "exercises": [
@@ -307,6 +340,27 @@
       "question": "Which animal is a reptile? (crocodile or horse)",
       "answer": "crocodile",
       "solution": "Crocodiles are reptiles; horses are mammals."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "A fish lives in ___. (water or a cupboard)",
+      "answer": "water",
+      "solution": "Fish live in water."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "A forest has many ___. (trees or desks)",
+      "answer": "trees",
+      "solution": "A forest contains many trees."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: A bird sits in a ___. (tree or spoon)",
+      "answer": "tree",
+      "solution": "Birds often sit in trees."
     }
   ],
   "summary": "Describe animals using names, colours, body parts and simple actions.",
