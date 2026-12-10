@@ -4,7 +4,7 @@
   "level": "primary-2",
   "category": "Phonics",
   "introduction": "Read familiar words with long vowel spelling patterns.",
-  "definition": "Read familiar words with long vowel spelling patterns.",
+  "definition": "Familiar vowel spellings can represent long vowel sounds. Some use adjacent letters, such as ai, and others use a split spelling, such as a-e in cake.",
   "rules": [
     "Letter groups can represent a single vowel sound.",
     "Practise ai, ay, ee, oa and silent-e words.",
@@ -13,9 +13,12 @@
     "Long e can be written ee or ea: feet, leaf.",
     "Long i can be written igh, i-e or y: night, kite, fly.",
     "Long o can be written oa, ow or o-e: boat, snow, home.",
-    "Long u can be written u-e or ue: cube, blue. Pronunciation may vary between words.",
+    "The u-e pattern can represent the vowel sounds in cube and tube; ue can represent the vowel in blue and glue. These sounds and their pronunciation can vary with accent.",
     "Final silent e often changes the previous vowel: cap/cape, kit/kite, hop/hope.",
-    "Not all words follow one rule: read and bread have different vowel sounds."
+    "Not all words follow one rule: bead and bread have different vowel sounds.",
+    "In split vowel spellings such as a-e, i-e, o-e and u-e, the letters work together across a consonant. Do not treat the final e as a separate spoken sound.",
+    "Read two-syllable words such as baby, happy, open and robot. In baby, the first vowel sounds like long a and the final y sounds like ee. A written CVCV pattern does not always contain four separate sounds.",
+    "Review useful vowel patterns with different sounds: oo in moon and book, ow in cow and snow, oi in coin, oy in toy, ou in cloud, ar in farm, or in fork and ur in turn."
   ],
   "grammar": [],
   "vocabulary": [
@@ -86,46 +89,66 @@
     {
       "expression": "oa words",
       "description": "boat, coat, road"
+    },
+    {
+      "expression": "oo",
+      "description": "moon, spoon; book, foot"
+    },
+    {
+      "expression": "oi / oy",
+      "description": "coin, soil; toy, boy"
+    },
+    {
+      "expression": "ou / ow",
+      "description": "cloud, house; cow, town"
+    },
+    {
+      "expression": "ar / or / ur",
+      "description": "farm, fork, turn"
+    },
+    {
+      "expression": "final y",
+      "description": "baby, happy, sunny"
     }
   ],
   "examples": [
     {
-      "question": "Complete: r__n (ai or ee), water falling from clouds.",
+      "question": "Complete the word (type the whole word): r__n (ai or ee), water falling from clouds.",
       "steps": [
         "The ai pattern represents the long a sound in rain."
       ],
-      "answer": "ai"
+      "answer": "rain"
     },
     {
-      "question": "Complete: d__ (ay or oa), a period of daylight.",
+      "question": "Complete the word (type the whole word): d__ (ay or oa), a period of daylight.",
       "steps": [
         "The ay pattern represents long a at the end of day."
       ],
-      "answer": "ay"
+      "answer": "day"
     },
     {
-      "question": "Complete: tr__n (ai or ee), a rail vehicle.",
+      "question": "Complete the word (type the whole word): tr__n (ai or ee), a rail vehicle.",
       "answer": "train",
       "steps": [
         "Train uses ai."
       ]
     },
     {
-      "question": "Complete: pl__ (ay or oa), have fun.",
+      "question": "Complete the word (type the whole word): pl__ (ay or oa), have fun.",
       "answer": "play",
       "steps": [
         "Play uses ay."
       ]
     },
     {
-      "question": "Complete: l__f (ea or oa), part of a plant.",
+      "question": "Complete the word (type the whole word): l__f (ea or oa), part of a plant.",
       "answer": "leaf",
       "steps": [
         "Leaf uses ea."
       ]
     },
     {
-      "question": "Complete: l__t (igh or ee), opposite of dark.",
+      "question": "Complete the word (type the whole word): l__t (igh or ee), opposite of dark.",
       "answer": "light",
       "steps": [
         "Light uses igh."
@@ -158,35 +181,49 @@
       "steps": [
         "Snow has long o."
       ]
+    },
+    {
+      "question": "Read cap and cape aloud. Which has the long a sound?",
+      "answer": "cape",
+      "steps": [
+        "The final e helps mark the long a sound."
+      ]
+    },
+    {
+      "question": "Read baby in two parts.",
+      "answer": "ba-by",
+      "steps": [
+        "The first vowel sounds like long a; final y sounds like ee."
+      ]
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "text",
-      "question": "Complete: r__n (ai or ee), water falling from clouds.",
-      "answer": "ai",
+      "question": "Complete the word (type the whole word): r__n (ai or ee), water falling from clouds.",
+      "answer": "rain",
       "solution": "The ai pattern represents the long a sound in rain."
     },
     {
       "id": "q2",
       "type": "text",
-      "question": "Complete: d__ (ay or oa), a period of daylight.",
-      "answer": "ay",
+      "question": "Complete the word (type the whole word): d__ (ay or oa), a period of daylight.",
+      "answer": "day",
       "solution": "The ay pattern represents long a at the end of day."
     },
     {
       "id": "q3",
       "type": "text",
-      "question": "Complete: f__t (ee or ai), plural of foot.",
-      "answer": "ee",
+      "question": "Complete the word (type the whole word): f__t (ee or ai), plural of foot.",
+      "answer": "feet",
       "solution": "The ee pattern represents the long ee sound."
     },
     {
       "id": "q4",
       "type": "text",
-      "question": "Complete: b__t (oa or ee), a vehicle on water.",
-      "answer": "oa",
+      "question": "Complete the word (type the whole word): b__t (oa or ee), a vehicle on water.",
+      "answer": "boat",
       "solution": "The oa pattern represents the long o sound."
     },
     {
@@ -206,49 +243,49 @@
     {
       "id": "q7",
       "type": "text",
-      "question": "Complete: p__nt (ai or ee), use colour.",
+      "question": "Complete the word (type the whole word): p__nt (ai or ee), use colour.",
       "answer": "paint",
       "solution": "Paint uses ai."
     },
     {
       "id": "q8",
       "type": "text",
-      "question": "Complete: st__ (ay or oa), remain.",
+      "question": "Complete the word (type the whole word): st__ (ay or oa), remain.",
       "answer": "stay",
       "solution": "Stay uses ay."
     },
     {
       "id": "q9",
       "type": "text",
-      "question": "Complete: gr__n (ee or ai), a colour.",
+      "question": "Complete the word (type the whole word): gr__n (ee or ai), a colour.",
       "answer": "green",
       "solution": "Green uses ee."
     },
     {
       "id": "q10",
       "type": "text",
-      "question": "Complete: s__ (ea or oa), large body of salt water.",
+      "question": "Complete the word (type the whole word): s__ (ea or oa), large body of salt water.",
       "answer": "sea",
       "solution": "Sea uses ea."
     },
     {
       "id": "q11",
       "type": "text",
-      "question": "Complete: n__t (igh or ee), dark part of day.",
+      "question": "Complete the word (type the whole word): n__t (igh or ee), dark part of day.",
       "answer": "night",
       "solution": "Night uses igh."
     },
     {
       "id": "q12",
       "type": "text",
-      "question": "Complete: c__t (oa or ai), outer clothing.",
+      "question": "Complete the word (type the whole word): c__t (oa or ai), outer clothing.",
       "answer": "coat",
       "solution": "Coat uses oa."
     },
     {
       "id": "q13",
       "type": "text",
-      "question": "Complete: gl__ (ue or ay), sticky substance.",
+      "question": "Complete the word (type the whole word): gl__ (ue or ay), sticky substance.",
       "answer": "glue",
       "solution": "Glue uses ue."
     },
@@ -279,6 +316,55 @@
       "question": "Which has the same vowel sound as tree: leaf or rain?",
       "answer": "leaf",
       "solution": "Leaf has long e."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Add e to cub to make a word for a solid shape.",
+      "answer": "cube",
+      "solution": "The split u-e spelling marks the vowel pattern."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Which word has the same vowel sound as moon: spoon or book?",
+      "answer": "spoon",
+      "solution": "Moon and spoon have the same vowel sound."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Which word rhymes with cow: now or snow?",
+      "answer": "now",
+      "solution": "Cow and now share the same vowel sound."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "Complete the word (type the whole word): c__n (oi or oa), a piece of money.",
+      "answer": "coin",
+      "solution": "Coin uses oi."
+    },
+    {
+      "id": "q22",
+      "type": "text",
+      "question": "Which word rhymes with toy: boy or day?",
+      "answer": "boy",
+      "solution": "Toy and boy use the oy pattern."
+    },
+    {
+      "id": "q23",
+      "type": "text",
+      "question": "Complete the word (type the whole word): cl__d (ou or ee), seen in the sky.",
+      "answer": "cloud",
+      "solution": "Cloud uses ou."
+    },
+    {
+      "id": "q24",
+      "type": "text",
+      "question": "Which word ends with the same vowel sound as happy: baby or sky?",
+      "answer": "baby",
+      "solution": "The final y in happy and baby sounds like ee."
     }
   ],
   "summary": "Long vowel sounds often sound like the name of a vowel letter. Long a can be written ai, ay or a-e: rain, day, cake. Long e can be written ee or ea: feet, leaf.",
