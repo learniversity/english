@@ -92,6 +92,13 @@
       "category": "Reading"
     },
     {
+      "id": "preschool-signs-labels-symbols",
+      "level": "preschool",
+      "title": "Signs, Labels and Symbols",
+      "path": "data/preschool/signs-labels-symbols.json",
+      "category": "Reading"
+    },
+    {
       "id": "preschool-greetings",
       "level": "preschool",
       "title": "Greetings and Polite Words",
@@ -194,6 +201,13 @@
       "level": "preschool",
       "title": "Listening and Following Instructions",
       "path": "data/preschool/instructions.json",
+      "category": "Listening"
+    },
+    {
+      "id": "preschool-sounds-around-us",
+      "level": "preschool",
+      "title": "Sounds Around Us",
+      "path": "data/preschool/sounds-around-us.json",
       "category": "Listening"
     },
     {
