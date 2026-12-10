@@ -7,7 +7,9 @@
   "definition": "Use words to tell others how you feel.",
   "rules": [
     "Say each word aloud. Look for examples in everyday life.",
-    "Practise the sentences with a partner."
+    "Practise the sentences with a partner.",
+    "Use I feel ... to describe a feeling, I need ... to express a need, and I like ... or I don't like ... to share preferences.",
+    "Ask a partner: How do you feel? Listen to their answer without judging it. Practise asking for help when worried or hurt."
   ],
   "vocabulary": [
     {
@@ -86,6 +88,20 @@
         "I am excited about my trip."
       ],
       "answer": "I am excited about my trip."
+    },
+    {
+      "question": "You are thirsty. What can you say?",
+      "steps": [
+        "Use I need to express a need."
+      ],
+      "answer": "I need some water."
+    },
+    {
+      "question": "You feel worried. How can you ask for help?",
+      "steps": [
+        "Tell a trusted adult how you feel."
+      ],
+      "answer": "I am worried. Can you help me?"
     }
   ],
   "exercises": [
@@ -130,6 +146,27 @@
       "question": "What means feeling something unexpected?",
       "answer": "surprised",
       "solution": "Something unexpected can make you feel surprised."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: I feel ___ when I want to sleep. (tired or excited)",
+      "answer": "tired",
+      "solution": "Tired describes needing rest."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: I ___ some water. (need or needs)",
+      "answer": "need",
+      "solution": "I need expresses a need."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: I don't ___ loud sounds. (like or likes)",
+      "answer": "like",
+      "solution": "I don't like expresses a preference."
     }
   ],
   "summary": "Use words to tell others how you feel.",
