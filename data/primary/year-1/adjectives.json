@@ -10,7 +10,8 @@
     "Learn useful pairs: big/small, tall/short, long/short, hot/cold, clean/dirty, fast/slow, heavy/light, hard/soft, old/new, full/empty.",
     "Describe things with size, colour, texture, temperature and feelings.",
     "Put a describing word before a noun: a small cat.",
-    "You can also use it after is: The cat is small."
+    "You can also use it after is: The cat is small.",
+    "Describe shapes with round, square, rectangular and triangular. Use them before a noun or after am, is or are: a round clock; the clock is round."
   ],
   "grammar": [
     {
@@ -20,6 +21,10 @@
     {
       "expression": "be + adjective",
       "description": "The soup is hot. The shoes are clean."
+    },
+    {
+      "expression": "Shape adjectives",
+      "description": "a round plate, a square tile, a rectangular book, a triangular sign"
     }
   ],
   "vocabulary": [
@@ -123,6 +128,13 @@
         "Hot describes temperature."
       ],
       "answer": "hot soup"
+    },
+    {
+      "question": "Describe a plate shaped like a circle.",
+      "steps": [
+        "Use round to describe its shape."
+      ],
+      "answer": "a round plate"
     }
   ],
   "exercises": [
@@ -209,6 +221,27 @@
       "question": "The bag has nothing inside. It is ___.",
       "answer": "empty",
       "solution": "A bag containing nothing is not full."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "A ball is round or square?",
+      "answer": "round",
+      "solution": "Round describes the shape of a ball."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "A tile shaped like a square is ___. (square or round)",
+      "answer": "square",
+      "solution": "Square describes its shape."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "A sign shaped like a triangle is ___. (triangular or round)",
+      "answer": "triangular",
+      "solution": "Triangular describes a triangle shape."
     }
   ],
   "summary": "Describing words tell us what something is like, for example its colour or size.",
