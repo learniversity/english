@@ -1,41 +1,48 @@
 {
   "id": "primary-1-pronouns",
-  "title": "Personal Pronouns",
+  "title": "Personal Pronouns and Possessive Adjectives",
   "level": "primary-1",
   "category": "Grammar",
-  "introduction": "Practise i, you, he, she and it with familiar words and short sentences.",
-  "definition": "Personal pronouns can replace names and nouns. Subject pronouns include I, you, he, she, it, we and they.",
+  "introduction": "Learn personal pronouns and possessive adjectives through familiar examples.",
+  "definition": "Subject pronouns tell who or what does something: I, you, he, she, it, we, they. Object pronouns receive an action or follow a word such as to or with: me, you, him, her, it, us, them. Possessive adjectives go before a noun to show belonging: my, your, his, her, its, our, their.",
   "rules": [
     "I, you, he, she, it, we and they can replace nouns.",
     "Use we for a group including yourself, and they for people or things you are talking about.",
     "The pronoun I always starts with a capital letter.",
     "Use I for yourself and you for the person you address.",
-    "Use he or she for a person who uses that pronoun; it can refer to a thing."
+    "Use he or she for a person who uses that pronoun; it can refer to a thing.",
+    "Compare I help her and She helps me. I and she are subjects; her and me are objects.",
+    "Use my bag, your book, his kite, her pencil, its tail, our class and their toys. Possessive adjectives come before a naming word.",
+    "His and her depend on the owner, not the object. Its shows belonging; it is means something different."
   ],
   "grammar": [
     {
-      "expression": "I",
-      "description": "The speaker."
+      "expression": "I / me / my",
+      "description": "I read. Help me. My book."
     },
     {
-      "expression": "You",
-      "description": "The person or people addressed."
+      "expression": "You / you / your",
+      "description": "You play. I see you. Your ball."
     },
     {
-      "expression": "He / she",
-      "description": "A person who uses that pronoun."
+      "expression": "He / him / his",
+      "description": "He runs. I help him. His shoes."
     },
     {
-      "expression": "It",
-      "description": "A thing or an animal when appropriate."
+      "expression": "She / her / her",
+      "description": "She sings. I hear her. Her hat."
     },
     {
-      "expression": "We",
-      "description": "A group including the speaker."
+      "expression": "It / it / its",
+      "description": "It runs. I see it. Its tail."
     },
     {
-      "expression": "They",
-      "description": "People or things being discussed; also used for a person who uses that pronoun."
+      "expression": "We / us / our",
+      "description": "We learn. Help us. Our class."
+    },
+    {
+      "expression": "They / them / their",
+      "description": "They play. I see them. Their toys."
     }
   ],
   "vocabulary": [],
@@ -74,6 +81,27 @@
         "Use Maya's pronoun."
       ],
       "answer": "She likes music."
+    },
+    {
+      "question": "Aina uses she. Replace Aina in 'I help Aina.'",
+      "steps": [
+        "Aina receives the action. Use the object form her."
+      ],
+      "answer": "I help her."
+    },
+    {
+      "question": "Ben uses he. Complete: This is ___ bag.",
+      "steps": [
+        "Use his before the noun bag to show belonging."
+      ],
+      "answer": "his"
+    },
+    {
+      "question": "You and I share a classroom. Complete: This is ___ classroom.",
+      "steps": [
+        "Use our for something belonging to a group including the speaker."
+      ],
+      "answer": "our"
     }
   ],
   "exercises": [
@@ -146,9 +174,93 @@
       "question": "The train is fast. ___ is fast.",
       "answer": "It",
       "solution": "Use it for a single thing such as a train."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Mum helps ___. (I or me)",
+      "answer": "me",
+      "solution": "Use me as the object of helps."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Ben uses he. I can see ___. (he or him)",
+      "answer": "him",
+      "solution": "Use him as the object."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Aina uses she. I sit with ___. (she or her)",
+      "answer": "her",
+      "solution": "Use her after with."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "We are lost. Please help ___. (we or us)",
+      "answer": "us",
+      "solution": "Use us as the object of help."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "The pupils are here. I see ___. (they or them)",
+      "answer": "them",
+      "solution": "Use them as the object."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "I have a pencil. This is ___ pencil. (my or me)",
+      "answer": "my",
+      "solution": "My goes before a noun."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "You have a bag. That is ___ bag. (your or you)",
+      "answer": "your",
+      "solution": "Your shows belonging."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Ben uses he. He has a kite. It is ___ kite. (his or him)",
+      "answer": "his",
+      "solution": "His goes before kite."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Aina uses she. She has a hat. It is ___ hat. (her or she)",
+      "answer": "her",
+      "solution": "Her goes before hat."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "The cat has a tail. This is ___ tail. (its or it)",
+      "answer": "its",
+      "solution": "Its shows the tail belongs to the cat."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "We have a class. It is ___ class. (our or us)",
+      "answer": "our",
+      "solution": "Our shows belonging to us."
+    },
+    {
+      "id": "q22",
+      "type": "text",
+      "question": "They have books. These are ___ books. (their or them)",
+      "answer": "their",
+      "solution": "Their comes before the noun books."
     }
   ],
-  "summary": "Use personal pronouns to refer to the speaker, the listener, people or things.",
+  "summary": "Subject pronouns tell who or what does something: I, you, he, she, it, we, they. Object pronouns receive an action or follow a word such as to or with: me, you, him, her, it, us, them. Possessive adjectives go before a noun to show belonging: my, your, his, her, its, our, their.",
   "relatedTopics": [
     "primary-1-plurals"
   ]
