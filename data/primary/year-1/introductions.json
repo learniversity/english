@@ -11,7 +11,9 @@
     "Practise short dialogues with a partner.",
     "Practise asking and answering with a partner.",
     "Use a friendly voice and take turns.",
-    "Practise greeting, thanking, apologising and expressing likes and dislikes with a partner. Take turns speaking."
+    "Practise greeting, thanking, apologising and expressing likes and dislikes with a partner. Take turns speaking.",
+    "Practise friendly greetings for celebrations: Happy birthday! Happy Chinese New Year! Merry Christmas! Happy Deepavali! Selamat Hari Raya!",
+    "Role-play a birthday party: invite a friend, offer a present, say thank you and wish someone well."
   ],
   "grammar": [
     {
@@ -63,6 +65,30 @@
     {
       "expression": "classmate",
       "description": "Someone in your class."
+    },
+    {
+      "expression": "birthday",
+      "description": "The day celebrating someone's birth."
+    },
+    {
+      "expression": "party",
+      "description": "A gathering to celebrate or enjoy time together."
+    },
+    {
+      "expression": "present",
+      "description": "A gift."
+    },
+    {
+      "expression": "cake",
+      "description": "A sweet baked food."
+    },
+    {
+      "expression": "balloon",
+      "description": "A light bag filled with air or gas."
+    },
+    {
+      "expression": "invitation",
+      "description": "A message asking someone to come to an event."
     }
   ],
   "examples": [
@@ -100,6 +126,13 @@
         "Give a friendly short reply."
       ],
       "answer": "I am fine, thank you."
+    },
+    {
+      "question": "Wish a friend a happy birthday.",
+      "steps": [
+        "Use a greeting for the occasion."
+      ],
+      "answer": "Happy birthday!"
     }
   ],
   "exercises": [
@@ -193,6 +226,20 @@
       "question": "Complete: I am ___ for being late.",
       "answer": "sorry",
       "solution": "Sorry expresses an apology for being late."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Happy ___! (birthday or pencil)",
+      "answer": "birthday",
+      "solution": "Happy birthday is a celebration greeting."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "A message asking a friend to come to a party is an ___. (invitation or umbrella)",
+      "answer": "invitation",
+      "solution": "An invitation asks someone to attend."
     }
   ],
   "summary": "Use short sentences to tell someone your name, age and how you feel.",
