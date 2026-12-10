@@ -11,7 +11,9 @@
     "Request repetition politely: Please say it again.",
     "An imperative tells someone what to do. Begin with the base action word: Open your book. Stand up. Draw a circle.",
     "Use please to make a request polite: Please sit down. Pass the ruler, please.",
-    "Listen to a partner give a positive instruction, then do the action. Swap roles."
+    "Listen to a partner give a positive instruction, then do the action. Swap roles.",
+    "Listen to short classroom questions and respond by pointing, acting or answering aloud: Which book is yours? Where is your pencil?",
+    "Follow simple negative instructions as well as positive ones: Do not run in the corridor. Do not touch the wet paint. Stop and listen."
   ],
   "grammar": [
     {
@@ -21,6 +23,10 @@
     {
       "expression": "Polite imperative",
       "description": "Please close the door."
+    },
+    {
+      "expression": "Negative imperative",
+      "description": "Do not run. Don't touch the wet paint."
     }
   ],
   "vocabulary": [
@@ -107,6 +113,13 @@
         "Begin with the action word or please."
       ],
       "answer": "Please open your book."
+    },
+    {
+      "question": "A teacher says: Do not open your book yet. What should you do?",
+      "steps": [
+        "Listen for do not, which tells you to avoid the action."
+      ],
+      "answer": "Keep the book closed."
     }
   ],
   "exercises": [
@@ -200,6 +213,20 @@
       "question": "Complete: ___ the door, please. (Close or Closes)",
       "answer": "Close",
       "solution": "Use the base verb close."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which instruction means keep the door closed: Open the door or Do not open the door?",
+      "answer": "Do not open the door",
+      "solution": "Do not makes the instruction negative."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "A teacher says: Take the pencil, draw a circle, then put the pencil down. What is the second action?",
+      "answer": "draw a circle",
+      "solution": "Drawing comes after taking the pencil."
     }
   ],
   "summary": "Listen to short instructions and questions about familiar things.",
