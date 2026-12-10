@@ -6,7 +6,6 @@
   "introduction": "Understand short spoken messages with support from a partner.",
   "definition": "Understand short spoken messages with support from a partner.",
   "rules": [
-    "Ask a partner to read the text aloud while you look away.",
     "Listen for the main idea first, then the needed detail; ask for repetition if needed.",
     "Ask a partner or teacher to read a passage aloud while you look away.",
     "Listen once for the general idea and again for important details.",
@@ -15,7 +14,9 @@
     "Pay attention to because when listening for reasons.",
     "Ask politely for repetition: Could you say that again, please?",
     "Repeat the main idea in your own words after listening.",
-    "These activities use a partner-read script, not a built-in audio recording."
+    "These activities use a partner-read script, not a built-in audio recording.",
+    "Listen to a short supported story of three or four sentences. Before listening, look at a picture or title; after listening, identify the main event and one or two details.",
+    "When a word is unfamiliar, use the picture, the speaker's gestures and familiar words to help understand the message."
   ],
   "grammar": [],
   "vocabulary": [
@@ -138,6 +139,13 @@
       "steps": [
         "Use a polite request."
       ]
+    },
+    {
+      "question": "Partner reads: On Sunday, Mei goes to the beach with Dad. They build a sandcastle. Then they eat sandwiches in the shade. What do they build?",
+      "answer": "a sandcastle",
+      "steps": [
+        "Listen for the activity after arriving at the beach."
+      ]
     }
   ],
   "exercises": [
@@ -242,7 +250,7 @@
     {
       "id": "q15",
       "type": "text",
-      "question": "Partner reads: Ali reads about trains, buses and ferries. What is the topic?",
+      "question": "Partner reads: Ali reads about trains, buses and ferries. What is the topic? (transport or clothes)",
       "answer": "transport",
       "solution": "All the vehicles are transport."
     },
@@ -252,6 +260,20 @@
       "question": "Write a polite request to hear a message again.",
       "answer": "Could you repeat that, please?",
       "solution": "Ask politely."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Partner reads: Ravi has a red robot. It can walk and clap, but it cannot jump. Ravi plays with it after school. What is the message mainly about? (Ravi's robot or Ravi's school)",
+      "answer": "Ravi's robot",
+      "solution": "The sentences describe his robot and its abilities."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Partner reads: Lina visits her grandmother on Saturday. They make a cake and eat it after lunch. Which day does she visit?",
+      "answer": "Saturday",
+      "solution": "Listen for the day after on."
     }
   ],
   "summary": "Ask a partner or teacher to read a passage aloud while you look away. Listen once for the general idea and again for important details. Listen for names, places, times, numbers and colours.",
