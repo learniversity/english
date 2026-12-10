@@ -15,7 +15,9 @@
     "Answer in complete sentences: My favourite subject is English.",
     "Use I am for age and I live in for a general place.",
     "Take turns in a conversation and ask follow-up questions politely.",
-    "Practise with fictional information. Do not share addresses, phone numbers or other private details with strangers online."
+    "Practise with fictional information. Do not share addresses, phone numbers or other private details with strangers online.",
+    "In a short conversation, respond to a partner and ask a related follow-up question. Use And you? or What about you? to keep the conversation going.",
+    "Describe a familiar object using its colour, size, shape or number. Play a guessing game with a partner using simple questions and answers."
   ],
   "grammar": [
     {
@@ -175,6 +177,20 @@
       "steps": [
         "Give a name and one safe detail."
       ]
+    },
+    {
+      "question": "Partner A: I like drawing. What about you? Partner B likes swimming. Continue the conversation.",
+      "answer": "I like swimming. Where do you draw?",
+      "steps": [
+        "Answer the question and ask a related follow-up."
+      ]
+    },
+    {
+      "question": "Describe a small red ball without naming it. Let your partner guess.",
+      "answer": "It is small and round. It is red.",
+      "steps": [
+        "Use two simple clues about a familiar object."
+      ]
     }
   ],
   "exercises": [
@@ -282,6 +298,13 @@
       "question": "Write two sentences introducing a fictional pupil.",
       "answer": "My name is Hana. I like music.",
       "solution": "Use safe invented information."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete the follow-up question: I like chess. What ___ you? (about or under)",
+      "answer": "about",
+      "solution": "What about you? invites the other person to answer."
     }
   ],
   "summary": "Use What to ask for a name, hobby or favourite thing. Use Where to ask about a place. Use How old to ask about age and When to ask about time or dates.",
