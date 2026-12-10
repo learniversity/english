@@ -12,7 +12,8 @@
     "Ask for help or repetition politely. Ask and answer questions about familiar people and objects.",
     "Use why to ask for a reason. Give a simple answer using because: Why are you wet? Because it is raining.",
     "Practise information-gap conversations: each partner chooses a different picture of a toy or animal. Ask questions to find out its colour, size, number or location without seeing the picture.",
-    "Answer yes/no questions positively or negatively: Is it red? Yes, it is. No, it isn't. Do you like apples? Yes, I do. No, I don't."
+    "Answer yes/no questions positively or negatively: Is it red? Yes, it is. No, it isn't. Do you like apples? Yes, I do. No, I don't.",
+    "If you do not understand, say I don't understand, Sorry? or Please say it again. You can also use a puzzled expression or point to the word you need help with."
   ],
   "grammar": [
     {
@@ -102,6 +103,13 @@
         "Use No, I do not or No, I don't."
       ],
       "answer": "No, I don't."
+    },
+    {
+      "question": "You hear a question but do not understand it. What can you say?",
+      "steps": [
+        "Tell the speaker politely that you need help."
+      ],
+      "answer": "Sorry, I don't understand."
     }
   ],
   "exercises": [
@@ -244,6 +252,13 @@
       "question": "Do you like apples? Yes, I ___. (do or am)",
       "answer": "do",
       "solution": "Use do for a short reply to Do you ...?."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "Complete: I don't ___. (understand or understands)",
+      "answer": "understand",
+      "solution": "I don't understand tells the speaker you need help."
     }
   ],
   "summary": "Questions help us find out information. Answer using a short phrase or sentence.",
