@@ -203,6 +203,54 @@
     {
       "expression": "porch",
       "description": "covered entrance area"
+    },
+    {
+      "expression": "living room",
+      "description": "room where people relax together"
+    },
+    {
+      "expression": "bedroom",
+      "description": "room used for sleeping"
+    },
+    {
+      "expression": "bathroom",
+      "description": "room used for washing"
+    },
+    {
+      "expression": "kitchen",
+      "description": "room used for preparing food"
+    },
+    {
+      "expression": "dining room",
+      "description": "room used for eating meals"
+    },
+    {
+      "expression": "garden",
+      "description": "outdoor area for growing plants"
+    },
+    {
+      "expression": "cellar",
+      "description": "room below ground level"
+    },
+    {
+      "expression": "attic",
+      "description": "space or room below the roof"
+    },
+    {
+      "expression": "sofa",
+      "description": "long comfortable seat"
+    },
+    {
+      "expression": "sink",
+      "description": "basin used for washing dishes or hands"
+    },
+    {
+      "expression": "lamp",
+      "description": "object that provides light"
+    },
+    {
+      "expression": "bed",
+      "description": "furniture used for sleeping"
     }
   ],
   "examples": [
@@ -351,7 +399,7 @@
     {
       "id": "q11",
       "type": "text",
-      "question": "Which stores books?",
+      "question": "Which stores books? (bookshelf or kettle)",
       "answer": "bookshelf",
       "solution": "A bookshelf holds books."
     },
@@ -396,6 +444,27 @@
       "question": "Describe your living room in two sentences.",
       "answer": "There is a sofa. There are two cushions.",
       "solution": "Name furniture using there is or there are."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Which room is below the roof? (attic or kitchen)",
+      "answer": "attic",
+      "solution": "An attic is a space beneath the roof."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Which room may be below ground level? (cellar or bedroom)",
+      "answer": "cellar",
+      "solution": "A cellar is below ground level."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Which room is usually used to prepare meals? (kitchen or bedroom)",
+      "answer": "kitchen",
+      "solution": "A kitchen is used for preparing food."
     }
   ],
   "summary": "Furniture includes movable items such as desks and sofas. Fittings are attached to rooms: taps, switches and handles. Appliances help with household tasks: a washing machine cleans clothes.",
