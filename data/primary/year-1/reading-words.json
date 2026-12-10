@@ -8,7 +8,9 @@
   "rules": [
     "Read familiar signs, labels and short phrases in context.",
     "Look for pictures and known letter patterns when reading an unfamiliar word.",
-    "Practise matching signs to their meanings."
+    "Practise matching signs to their meanings.",
+    "Read short notices and posters to find important information. Look for a title, place, day, time or price.",
+    "Use pictures and printed words together. In a shop, a price label tells the cost; at school, a notice tells pupils what to do."
   ],
   "grammar": [],
   "vocabulary": [
@@ -108,6 +110,20 @@
         "The shop is not open to customers."
       ],
       "answer": "No."
+    },
+    {
+      "question": "Read the label: APPLE — RM2 each. What does one apple cost?",
+      "steps": [
+        "Read the number after RM."
+      ],
+      "answer": "RM2."
+    },
+    {
+      "question": "Read the poster: BOOK FAIR — Friday — School hall. Where is the book fair?",
+      "steps": [
+        "Find the place on the poster."
+      ],
+      "answer": "School hall."
     }
   ],
   "exercises": [
@@ -180,10 +196,178 @@
       "question": "Which word means possible harm?",
       "answer": "danger",
       "solution": "Danger warns that something may cause harm."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Notice: LIBRARY OPEN — Monday, 9 a.m. Which day is shown?",
+      "answer": "Monday",
+      "solution": "The notice names Monday."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Price label: BANANA RM1 EACH. What is the price? Type RM followed by the number.",
+      "answer": "RM1",
+      "solution": "The label gives the price of one banana."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Poster: SPORTS DAY — Saturday — School field. Where is Sports Day?",
+      "answer": "school field",
+      "solution": "The poster gives the place."
     }
   ],
   "summary": "Labels identify things. Common words help us understand short phrases and signs.",
   "relatedTopics": [
     "primary-1-listening-details"
+  ],
+  "visuals": [
+    {
+      "label": "Library notice",
+      "alt": "LIBRARY, Open Monday, 9 a.m.",
+      "description": "Read the information.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 6,
+            "y": 6,
+            "width": 148,
+            "height": 88,
+            "rx": 8,
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 29,
+            "font-size": 13,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "LIBRARY"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 54,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Open Monday"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 79,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "9 a.m."
+        }
+      ]
+    },
+    {
+      "label": "Shop label",
+      "alt": "APPLE, RM2 each",
+      "description": "Read the information.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 6,
+            "y": 6,
+            "width": 148,
+            "height": 88,
+            "rx": 8,
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 29,
+            "font-size": 13,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "APPLE"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 54,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "RM2 each"
+        }
+      ]
+    },
+    {
+      "label": "School poster",
+      "alt": "BOOK FAIR, Friday, School hall",
+      "description": "Read the information.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 6,
+            "y": 6,
+            "width": 148,
+            "height": 88,
+            "rx": 8,
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 29,
+            "font-size": 13,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "BOOK FAIR"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 54,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Friday"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 79,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "School hall"
+        }
+      ]
+    }
   ]
 }
