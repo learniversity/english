@@ -10,7 +10,10 @@
     "Listen to the first sound in words. Say /m/ without adding an extra vowel sound.",
     "Practise hearing the beginning sounds of familiar words: bag, cup, dog, fan, goat, hat, jam, kite, leaf, mouse, nest, pen, rabbit, sock, tap.",
     "Say the first sound in a word, not just the letter name.",
-    "Listen to a grown-up say the words slowly."
+    "Listen to a grown-up say the words slowly.",
+    "Listen to a teacher say a short word without showing its spelling. Identify the first, middle or last sound. Start with short words such as cat, bed, sit, dog and cup.",
+    "Say the sounds in cat separately: /k/, short a, /t/. The middle sound is short a and the final sound is /t/.",
+    "Use objects or pictures to practise: say sun, then find another word beginning with /s/."
   ],
   "grammar": [],
   "vocabulary": [
@@ -99,6 +102,27 @@
         "Both begin with /r/."
       ],
       "answer": "rain"
+    },
+    {
+      "question": "Listen to cat. What is the middle letter sound?",
+      "steps": [
+        "Say /k/ – short a – /t/."
+      ],
+      "answer": "short a"
+    },
+    {
+      "question": "Listen to bed. What is the last sound?",
+      "steps": [
+        "Say /b/ – short e – /d/."
+      ],
+      "answer": "/d/"
+    },
+    {
+      "question": "Which ends like cup: cap or cat?",
+      "steps": [
+        "Both cup and cap end with /p/."
+      ],
+      "answer": "cap"
     }
   ],
   "exercises": [
@@ -171,6 +195,41 @@
       "question": "Which begins like goat: gate or leaf?",
       "answer": "gate",
       "solution": "Goat and gate start with the same /g/ sound."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Ask an adult to say map. Which letter represents its middle sound?",
+      "answer": "a",
+      "solution": "Map has /m/, short a and /p/."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Ask an adult to say sit. Which letter represents its middle sound?",
+      "answer": "i",
+      "solution": "Sit has /s/, short i and /t/."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which letter represents the last sound in dog?",
+      "answer": "g",
+      "solution": "Dog ends with /g/."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which ends with the same sound as sun: pen or cup?",
+      "answer": "pen",
+      "solution": "Sun and pen end with /n/."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which has the same middle sound as bed: hen or hat?",
+      "answer": "hen",
+      "solution": "Bed and hen have the short e sound."
     }
   ],
   "summary": "Letters represent sounds. In simple words, m often represents /m/ and s often represents /s/.",
