@@ -10,7 +10,8 @@
     "For independent reading practice, read the same messages and answer the questions.",
     "Ask a partner or teacher to read each message aloud while you look away. Listen first for the main idea, then for details. Ask to hear it again if needed.",
     "Listen to a short spoken description and choose the matching picture. A partner can show the picture choices but keep the spoken description hidden.",
-    "Listen to a short announcement or dialogue for its main idea and details, such as a day, time, place or price."
+    "Listen to a short announcement or dialogue for its main idea and details, such as a day, time, place or price.",
+    "Ask an adult to read or record a short, slow message using familiar names, words and numbers. Listen without reading the message, then identify the details. Replay or repeat it if needed."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -63,6 +64,13 @@
         "Listen for the event rather than only its time."
       ],
       "answer": "The school concert."
+    },
+    {
+      "question": "Listen: My name is Ravi. I am seven. I have two cats. Who is speaking?",
+      "steps": [
+        "Listen for the name after My name is."
+      ],
+      "answer": "Ravi."
     }
   ],
   "exercises": [
@@ -184,6 +192,20 @@
       "question": "Partner reads: A pencil costs two ringgit. What is the price? Write in words.",
       "answer": "two ringgit",
       "solution": "Listen for the amount after costs."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Partner reads: Hello, I'm Lina. I have three books. What is the speaker's name?",
+      "answer": "Lina",
+      "solution": "Listen for the name after I'm."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Partner reads: Ben has four pencils and two rulers. How many rulers? Write the number in words.",
+      "answer": "two",
+      "solution": "Listen for the number before rulers."
     }
   ],
   "summary": "Listen for who, what and where. A short spoken message may contain several details.",
