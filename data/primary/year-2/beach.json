@@ -10,7 +10,7 @@
     "Use safe, familiar examples.",
     "Learn beach geography: shore, coastline, sand, rocks and sea.",
     "Learn beach equipment: bucket, spade, beach mat and umbrella.",
-    "Describe beach activities: collect shells, build sandcastles, paddle and swim.",
+    "Describe beach activities: look for empty shells without disturbing living animals, build sandcastles, paddle and swim.",
     "Use action and location phrases: walk along the shore, sit under an umbrella.",
     "Describe weather and water: sunny, windy, calm, rough.",
     "Use Let's to suggest a shared activity.",
@@ -175,6 +175,34 @@
     {
       "expression": "shade",
       "description": "place sheltered from sunlight"
+    },
+    {
+      "expression": "sea",
+      "description": "large area of salt water"
+    },
+    {
+      "expression": "swim",
+      "description": "move through water"
+    },
+    {
+      "expression": "build a sandcastle",
+      "description": "make a castle-shaped structure from sand"
+    },
+    {
+      "expression": "play beach volleyball",
+      "description": "play volleyball on sand"
+    },
+    {
+      "expression": "take a photograph",
+      "description": "use a camera to capture a picture"
+    },
+    {
+      "expression": "look for shells",
+      "description": "search for shells on the shore"
+    },
+    {
+      "expression": "hat",
+      "description": "head covering that can provide shade"
     }
   ],
   "examples": [
@@ -361,6 +389,20 @@
       "question": "Write two sentences about a beach visit.",
       "answer": "I walk along the shore. I build a sandcastle.",
       "solution": "Name safe activities."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: Let's ___ a sandcastle. (build or swim)",
+      "answer": "build",
+      "solution": "Build means make a structure."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Which activity uses a ball and a net? (beach volleyball or collecting shells)",
+      "answer": "beach volleyball",
+      "solution": "Volleyball is played with a ball and a net."
     }
   ],
   "summary": "Learn beach geography: shore, coastline, sand, rocks and sea. Learn beach equipment: bucket, spade, beach mat and umbrella. Describe beach activities: collect shells, build sandcastles, paddle and swim.",
