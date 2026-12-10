@@ -178,6 +178,22 @@
     {
       "expression": "swimming goggles",
       "description": "protective glasses for swimming"
+    },
+    {
+      "expression": "play computer games",
+      "description": "play a game on a computer"
+    },
+    {
+      "expression": "play the recorder",
+      "description": "make music with a small wind instrument"
+    },
+    {
+      "expression": "do gymnastics",
+      "description": "practise controlled body movements"
+    },
+    {
+      "expression": "fly a kite",
+      "description": "make a kite rise in the wind"
     }
   ],
   "examples": [
@@ -347,7 +363,7 @@
     {
       "id": "q14",
       "type": "text",
-      "question": "Which activity uses a shuttlecock?",
+      "question": "Which activity uses a shuttlecock? (badminton or tennis)",
       "answer": "badminton",
       "solution": "Badminton uses a shuttlecock."
     },
@@ -364,6 +380,20 @@
       "question": "Write two sentences about your hobbies.",
       "answer": "I read comics after school. I go cycling at weekends.",
       "solution": "Name activities and when you do them."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: I ___ the recorder. (play or do)",
+      "answer": "play",
+      "solution": "Use play with a musical instrument."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Complete: I ___ gymnastics on Saturday. (do or play)",
+      "answer": "do",
+      "solution": "Use do with gymnastics."
     }
   ],
   "summary": "Use play with sports and games: football, chess, badminton. Use go with many activities ending in -ing: swimming, cycling, hiking. Use do with puzzles, gymnastics and karate.",
