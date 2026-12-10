@@ -8,14 +8,14 @@
   "rules": [
     "Say the word, look at its spelling, cover it, write it and check.",
     "Notice repeated letters and familiar letter groups.",
-    "Say a word, look at it, cover it, write it and check.",
     "Learn words in groups with shared patterns: light, night, bright.",
     "Add -ing to most verbs: jump becomes jumping.",
     "Drop final e before -ing: make becomes making.",
     "Double a final consonant in short stressed words: swim becomes swimming.",
     "Learn common irregular spellings: because, friend, people, beautiful.",
     "Learn plural spelling patterns: box/boxes, baby/babies.",
-    "Check capital letters in day names and proper names."
+    "Check capital letters in day names and proper names.",
+    "Practise spelling familiar high-frequency words from memory and from a partner's slow dictation. Listen to a word in a sentence, repeat it, write it, then check the spelling."
   ],
   "grammar": [],
   "vocabulary": [
@@ -164,10 +164,10 @@
       "answer": "friend"
     },
     {
-      "question": "Choose: becaus or because.",
-      "answer": "because",
+      "question": "A partner says: We wear shoes to school. Write the word shoes from memory.",
+      "answer": "shoes",
       "steps": [
-        "Remember the final e."
+        "Listen, repeat, write and check s-h-o-e-s."
       ]
     },
     {
@@ -238,8 +238,8 @@
     {
       "id": "q3",
       "type": "text",
-      "question": "Complete: sh__s (oe or oa), things worn on your feet.",
-      "answer": "oe",
+      "question": "Complete the whole word: sh__s (oe or oa), things worn on your feet.",
+      "answer": "shoes",
       "solution": "Shoes is spelled s-h-o-e-s."
     },
     {
@@ -294,9 +294,9 @@
     {
       "id": "q11",
       "type": "text",
-      "question": "Choose: swiming or swimming.",
-      "answer": "swimming",
-      "solution": "Double m."
+      "question": "Choose: begining or beginning.",
+      "answer": "beginning",
+      "solution": "Double the final n of begin before adding -ing."
     },
     {
       "id": "q12",
@@ -329,7 +329,7 @@
     {
       "id": "q16",
       "type": "text",
-      "question": "Complete: n__t (igh or ee), dark part of day.",
+      "question": "Complete the whole word: n__t (igh or ee), dark part of day.",
       "answer": "night",
       "solution": "Night uses igh."
     },
@@ -338,7 +338,23 @@
       "type": "text",
       "question": "Correct the day name: thursday",
       "answer": "Thursday",
-      "solution": "Day names begin with capitals."
+      "solution": "Day names begin with capitals.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Correct the spelling and capitalisation: wensday",
+      "answer": "Wednesday",
+      "solution": "Remember the written d and capital W.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Choose the correct spelling: becos or because.",
+      "answer": "because",
+      "solution": "Remember the spelling of this familiar joining word."
     }
   ],
   "summary": "Say a word, look at it, cover it, write it and check. Learn words in groups with shared patterns: light, night, bright. Add -ing to most verbs: jump becomes jumping.",
