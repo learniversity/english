@@ -4,7 +4,7 @@
   "level": "primary-2",
   "category": "Phonics",
   "introduction": "Blend adjacent consonant sounds and recognise word endings.",
-  "definition": "Blend adjacent consonant sounds and recognise word endings.",
+  "definition": "A consonant blend contains adjacent consonant sounds that can be heard separately, as in frog and hand. Blend sounds to read words and segment sounds to spell them.",
   "rules": [
     "In a blend, each consonant keeps a sound.",
     "Read the word slowly, then blend the sounds.",
@@ -14,7 +14,10 @@
     "Say each sound slowly and blend without adding extra vowel sounds.",
     "Contrast a blend with a digraph: st has two consonant sounds, sh usually represents one.",
     "Read blends in short phrases and sentences.",
-    "Try changing the first blend to form a new word: clap, flap, slap."
+    "Try changing the first blend to form a new word: clap, flap, slap.",
+    "Review CVC words (cat, pen, dog), then CCVC (frog, clap, stop) and CVCC (hand, milk, nest). C represents a consonant sound and V a vowel sound.",
+    "Practise CCV words such as play and tree. The vowel spelling may contain two letters representing one sound.",
+    "Read longer words in parts. Clap syllables in familiar words, such as picnic (pic-nic) and robot (ro-bot). Separate sounds within each part. A syllable is not the same as one sound."
   ],
   "grammar": [],
   "vocabulary": [
@@ -133,42 +136,42 @@
   ],
   "examples": [
     {
-      "question": "Complete: __ar (st or pl), an object in the night sky.",
+      "question": "Complete the word (type the whole word): __ar (st or pl), an object in the night sky.",
       "steps": [
         "The word star begins with the /s/ and /t/ sounds."
       ],
-      "answer": "st"
+      "answer": "star"
     },
     {
-      "question": "Complete: __ain (tr or bl), a railway vehicle.",
+      "question": "Complete the word (type the whole word): __ain (tr or bl), a railway vehicle.",
       "steps": [
         "Train starts with t and r."
       ],
-      "answer": "tr"
+      "answer": "train"
     },
     {
-      "question": "Complete: __ock (cl or br), something showing time.",
+      "question": "Complete the word (type the whole word): __ock (cl or br), something showing time.",
       "answer": "clock",
       "steps": [
         "Clock begins with cl."
       ]
     },
     {
-      "question": "Complete: __og (fr or sl), an animal.",
+      "question": "Complete the word (type the whole word): __og (fr or sl), an animal.",
       "answer": "frog",
       "steps": [
         "Frog begins with fr."
       ]
     },
     {
-      "question": "Complete: ju__ (mp or nt), move into the air.",
+      "question": "Complete the word (type the whole word): ju__ (mp or nt), move into the air.",
       "answer": "jump",
       "steps": [
         "Jump ends in mp."
       ]
     },
     {
-      "question": "Complete: mi__ (lk or nd), a drink.",
+      "question": "Complete the word (type the whole word): mi__ (lk or nd), a drink.",
       "answer": "milk",
       "steps": [
         "Milk ends in lk."
@@ -201,35 +204,56 @@
       "steps": [
         "Listen to f and r."
       ]
+    },
+    {
+      "question": "Segment frog into sound spellings using hyphens.",
+      "answer": "f-r-o-g",
+      "steps": [
+        "Hear /f/, /r/, short o and /g/ separately."
+      ]
+    },
+    {
+      "question": "Blend p-l-ay.",
+      "answer": "play",
+      "steps": [
+        "Join the two consonant sounds and the vowel sound written ay."
+      ]
+    },
+    {
+      "question": "Say the two syllables in picnic.",
+      "answer": "pic-nic",
+      "steps": [
+        "Clap once for pic and once for nic."
+      ]
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "text",
-      "question": "Complete: __ar (st or pl), an object in the night sky.",
-      "answer": "st",
+      "question": "Complete the word (type the whole word): __ar (st or pl), an object in the night sky.",
+      "answer": "star",
       "solution": "The word star begins with the /s/ and /t/ sounds."
     },
     {
       "id": "q2",
       "type": "text",
-      "question": "Complete: __ain (tr or bl), a railway vehicle.",
-      "answer": "tr",
+      "question": "Complete the word (type the whole word): __ain (tr or bl), a railway vehicle.",
+      "answer": "train",
       "solution": "Train starts with t and r."
     },
     {
       "id": "q3",
       "type": "text",
-      "question": "Complete: __um (pl or st), a fruit.",
-      "answer": "pl",
+      "question": "Complete the word (type the whole word): __um (pl or st), a fruit.",
+      "answer": "plum",
       "solution": "Plum starts with p and l."
     },
     {
       "id": "q4",
       "type": "text",
-      "question": "Complete: ha__ (nd or st), a body part.",
-      "answer": "nd",
+      "question": "Complete the word (type the whole word): ha__ (nd or st), a body part.",
+      "answer": "hand",
       "solution": "Hand ends with n and d."
     },
     {
@@ -249,63 +273,63 @@
     {
       "id": "q7",
       "type": "text",
-      "question": "Complete: __ue (bl or cr), a colour.",
+      "question": "Complete the word (type the whole word): __ue (bl or cr), a colour.",
       "answer": "blue",
       "solution": "Blue begins with bl."
     },
     {
       "id": "q8",
       "type": "text",
-      "question": "Complete: __ag (fl or gr), a piece of cloth on a pole.",
+      "question": "Complete the word (type the whole word): __ag (fl or gr), a piece of cloth on a pole.",
       "answer": "flag",
       "solution": "Flag begins with fl."
     },
     {
       "id": "q9",
       "type": "text",
-      "question": "Complete: __um (dr or pr), a musical instrument.",
+      "question": "Complete the word (type the whole word): __um (dr or pr), a musical instrument.",
       "answer": "drum",
       "solution": "Drum begins with dr."
     },
     {
       "id": "q10",
       "type": "text",
-      "question": "Complete: __ail (sn or sw), an animal with a shell.",
+      "question": "Complete the word (type the whole word): __ail (sn or sw), an animal with a shell.",
       "answer": "snail",
       "solution": "Snail begins with sn."
     },
     {
       "id": "q11",
       "type": "text",
-      "question": "Complete: __oon (sp or cl), an eating tool.",
+      "question": "Complete the word (type the whole word): __oon (sp or cl), an eating tool.",
       "answer": "spoon",
       "solution": "Spoon begins with sp."
     },
     {
       "id": "q12",
       "type": "text",
-      "question": "Complete: __ing (sw or br), playground equipment.",
+      "question": "Complete the word (type the whole word): __ing (sw or br), playground equipment.",
       "answer": "swing",
       "solution": "Swing begins with sw."
     },
     {
       "id": "q13",
       "type": "text",
-      "question": "Complete: la__ (mp or nd), something giving light.",
+      "question": "Complete the word (type the whole word): la__ (mp or nd), something giving light.",
       "answer": "lamp",
       "solution": "Lamp ends in mp."
     },
     {
       "id": "q14",
       "type": "text",
-      "question": "Complete: te__ (nt or sk), shelter made of fabric.",
+      "question": "Complete the word (type the whole word): te__ (nt or sk), shelter made of fabric.",
       "answer": "tent",
       "solution": "Tent ends in nt."
     },
     {
       "id": "q15",
       "type": "text",
-      "question": "Complete: de__ (sk or lt), a school table.",
+      "question": "Complete the word (type the whole word): de__ (sk or lt), a school table.",
       "answer": "desk",
       "solution": "Desk ends in sk."
     },
@@ -322,6 +346,55 @@
       "question": "Which ends like belt: felt or milk?",
       "answer": "felt",
       "solution": "Both end in lt."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Blend c-a-t.",
+      "answer": "cat",
+      "solution": "Join the three sounds."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Segment clap into sound spellings with hyphens.",
+      "answer": "c-l-a-p",
+      "solution": "There are four separate sounds."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Segment hand into sound spellings with hyphens.",
+      "answer": "h-a-n-d",
+      "solution": "Hear n and d separately."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "Blend t-r-ee.",
+      "answer": "tree",
+      "solution": "Join t, r and the vowel sound written ee."
+    },
+    {
+      "id": "q22",
+      "type": "text",
+      "question": "Segment play into sound spellings with hyphens.",
+      "answer": "p-l-ay",
+      "solution": "The ay spelling represents one vowel sound."
+    },
+    {
+      "id": "q23",
+      "type": "text",
+      "question": "How many syllables are in picnic? (1 or 2)",
+      "answer": "2",
+      "solution": "Say pic-nic in two parts."
+    },
+    {
+      "id": "q24",
+      "type": "text",
+      "question": "Blend the two syllables pic-nic.",
+      "answer": "picnic",
+      "solution": "Join the two syllables to read picnic."
     }
   ],
   "summary": "A consonant blend has two or more consonant sounds that can still be heard. Initial blends include bl, cl, fl, gl, pl, sl, br, cr, dr, fr, gr, pr, tr, sk, sm, sn, sp, st and sw. Final blends include nd, nt, mp, lk, lt, st and sk.",
