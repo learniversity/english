@@ -15,7 +15,9 @@
     "Use polite words such as please, thank you and would you like.",
     "End a note with the sender's name if needed.",
     "Check date, time, place and spelling before sending.",
-    "Reply to invitations politely, whether accepting or declining."
+    "Reply to invitations politely, whether accepting or declining.",
+    "Write brief personal information in a simple form using fictional details, then write a short note or reply from that information.",
+    "Use a short written message to give a simple instruction or request. Check that the reader knows what to do."
   ],
   "grammar": [
     {
@@ -171,6 +173,13 @@
       "steps": [
         "The day is given but not the time."
       ]
+    },
+    {
+      "question": "Complete a fictional club form: Name Hana, age eight, favourite activity drawing.",
+      "answer": "Name: Hana. Age: 8. Favourite activity: drawing.",
+      "steps": [
+        "Match each detail to the correct field."
+      ]
     }
   ],
   "exercises": [
@@ -292,6 +301,13 @@
       "question": "Write a reply accepting a friend's invitation.",
       "answer": "Thank you for inviting me. I would love to come.",
       "solution": "Accept politely."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a short note asking a classmate to bring two pencils tomorrow.",
+      "answer": "Dear Ben, please bring two pencils tomorrow. From Hana",
+      "solution": "Accept a polite request with the number, item and day."
     }
   ],
   "summary": "A note can give a reminder, request, apology or thank-you message. Begin with the recipient's name when appropriate: Dear Sara. Include the purpose in one or two clear sentences.",
