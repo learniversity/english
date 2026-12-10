@@ -8,7 +8,10 @@
   "rules": [
     "Practise handwriting on paper, making clear capital and small letters.",
     "Use spaces between words and write from left to right.",
-    "Copy varied words and short sentences. A typed answer checks spelling and spacing, not handwriting quality."
+    "Copy varied words and short sentences. A typed answer checks spelling and spacing, not handwriting quality.",
+    "Sit comfortably, rest your feet on a stable surface and hold your pencil gently. Keep the paper steady with your other hand. Use your preferred writing hand.",
+    "Warm up on paper by tracing straight lines, curves, loops and zigzags. Then copy uppercase and lowercase letters, keeping their shapes clear and their size consistent.",
+    "Use ruled paper: tall letters such as b and d reach upwards; letters such as g and p extend below the writing line. Leave a small space between words."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -47,6 +50,20 @@
         "Start a name with a capital letter."
       ],
       "answer": "Aina"
+    },
+    {
+      "question": "Practise forming B and b on paper.",
+      "steps": [
+        "Trace a model, then copy it independently. Keep the small b shorter than the capital B."
+      ],
+      "answer": "B b"
+    },
+    {
+      "question": "Copy a sentence on ruled paper.",
+      "steps": [
+        "Keep letters on the writing line and leave spaces between words."
+      ],
+      "answer": "The bird can fly."
     }
   ],
   "exercises": [
@@ -129,10 +146,84 @@
       "answer": "Ali has two cups.",
       "solution": "Keep the capital A in Ali, spaces between words and the full stop.",
       "caseSensitive": true
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Copy exactly: D d G g P p",
+      "answer": "D d G g P p",
+      "solution": "Match the capital and small letters, with a space between each.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Add spaces: Mybagisred.",
+      "answer": "My bag is red.",
+      "solution": "Separate My, bag, is and red. Keep the capital letter and full stop.",
+      "caseSensitive": true
     }
   ],
   "summary": "Write letters with clear shapes and leave spaces between words.",
   "relatedTopics": [
     "primary-1-reading-comprehension"
+  ],
+  "visuals": [
+    {
+      "label": "Pencil control",
+      "alt": "Straight line, zigzag, curved wave and loop for tracing",
+      "description": "Copy these patterns on paper before practising letters.",
+      "elements": [
+        {
+          "tag": "path",
+          "attrs": {
+            "d": "M15 20 H145 M15 40 L30 30 L45 40 L60 30 L75 40 L90 30 L105 40 L120 30 L135 40 M15 60 Q30 42 45 60 T75 60 T105 60 T135 60 M15 83 C15 66 35 66 35 83 S55 100 55 83 S75 66 75 83 S95 100 95 83 S115 66 115 83 S135 100 135 83",
+            "stroke": "currentColor",
+            "stroke-width": 2,
+            "fill": "none"
+          }
+        }
+      ]
+    },
+    {
+      "label": "Letter shapes",
+      "alt": "Capital and lowercase letters B b D d G g",
+      "description": "Observe capital letters, tall letters and letters that extend below the line.",
+      "elements": [
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 8,
+            "y1": 28,
+            "x2": 152,
+            "y2": 28,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.4
+          }
+        },
+        {
+          "tag": "line",
+          "attrs": {
+            "x1": 8,
+            "y1": 68,
+            "x2": 152,
+            "y2": 68,
+            "stroke": "currentColor",
+            "stroke-opacity": 0.6
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 30,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "B b D d G g"
+        }
+      ]
+    }
   ]
 }
