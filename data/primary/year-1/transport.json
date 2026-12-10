@@ -14,7 +14,9 @@
     "Use by with a means of transport: by bus, by car, by train. Say on foot when walking.",
     "Use take for a service: take a bus, take a train. Use ride for a bicycle.",
     "Drivers drive road vehicles; pilots fly aircraft; passengers travel in vehicles.",
-    "Travel safely: wear a seat belt in a car and a helmet when cycling. Follow crossing rules."
+    "Travel safely: wear a seat belt in a car and a helmet when cycling. Follow crossing rules.",
+    "Recognise everyday road-safety words: traffic lights, pedestrian crossing, pavement and stop sign. Follow instructions from a trusted adult.",
+    "Practise saying: Stop at the red light. Wait with an adult. Use the pedestrian crossing. Wear your seat belt."
   ],
   "grammar": [
     {
@@ -186,6 +188,22 @@
     {
       "expression": "on foot",
       "description": "travelling by walking"
+    },
+    {
+      "expression": "traffic lights",
+      "description": "Lights that control traffic."
+    },
+    {
+      "expression": "pedestrian crossing",
+      "description": "A marked place for people to cross a road."
+    },
+    {
+      "expression": "pavement",
+      "description": "A path beside a road for people walking."
+    },
+    {
+      "expression": "stop sign",
+      "description": "A sign telling road users to stop."
     }
   ],
   "examples": [
@@ -258,6 +276,13 @@
         "A helmet protects the head."
       ],
       "answer": "a helmet"
+    },
+    {
+      "question": "What does a red traffic light tell drivers?",
+      "steps": [
+        "Read the colour and the instruction."
+      ],
+      "answer": "Stop."
     }
   ],
   "exercises": [
@@ -400,6 +425,27 @@
       "question": "Write a sentence about how you travel to school.",
       "answer": "I go to school by bus.",
       "solution": "Use by with a vehicle or on foot for walking."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "Drivers must ___ at a red traffic light. (stop or go)",
+      "answer": "stop",
+      "solution": "A red light tells drivers to stop."
+    },
+    {
+      "id": "q22",
+      "type": "text",
+      "question": "Which place is marked for people to cross a road? (pedestrian crossing or airport)",
+      "answer": "pedestrian crossing",
+      "solution": "A pedestrian crossing is a marked crossing place."
+    },
+    {
+      "id": "q23",
+      "type": "text",
+      "question": "Complete: Wear your seat ___ in the car.",
+      "answer": "belt",
+      "solution": "A seat belt helps protect passengers."
     }
   ],
   "summary": "Road transport includes cars, buses, taxis, motorcycles, bicycles and lorries. Rail transport includes trains, MRT trains, LRT trains and monorails. Water transport includes boats, ships, ferries and canoes.",
