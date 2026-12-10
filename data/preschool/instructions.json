@@ -10,7 +10,10 @@
     "Follow one instruction at a time, then try two instructions in a row.",
     "Use movement, objects and classroom situations to practise.",
     "Ask a grown-up to read: Stand up. Sit down. Clap your hands.",
-    "Listen and do each action in order."
+    "Listen and do each action in order.",
+    "Have an adult ask simple spoken questions: What is this? Where is your bag? How are you? Listen and answer aloud.",
+    "Practise spoken requests: Please pass the book. Can I have a pencil? Reply with Sure, Here you are, or Sorry, I need it now.",
+    "Listen to negative instructions such as Do not run inside. Show the safe response."
   ],
   "grammar": [],
   "vocabulary": [
@@ -83,6 +86,27 @@
         "Listen for the second instruction."
       ],
       "answer": "Clap."
+    },
+    {
+      "question": "A teacher asks, 'Where is your book?'",
+      "steps": [
+        "Look for your book and answer with its location."
+      ],
+      "answer": "On the table."
+    },
+    {
+      "question": "A friend asks, 'Can I use your crayon?' You still need it.",
+      "steps": [
+        "Reply kindly without agreeing to something you cannot do."
+      ],
+      "answer": "Sorry, I need it now."
+    },
+    {
+      "question": "An adult says, 'Do not touch the hot cup.'",
+      "steps": [
+        "Listen to do not and keep your hands away."
+      ],
+      "answer": "Leave the cup alone."
     }
   ],
   "exercises": [
@@ -141,6 +165,27 @@
       "question": "In 'Sit down, then clap', what comes last?",
       "answer": "clap",
       "solution": "The word then tells you to do the second action after the first."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete the request: Can I ___ a pencil? (have or has)",
+      "answer": "have",
+      "solution": "Can I have is a polite way to request something."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which means you must not run: Do not run or Please run?",
+      "answer": "Do not run",
+      "solution": "Do not tells you not to do the action."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "A friend passes you a book. Complete: Thank ___.",
+      "answer": "you",
+      "solution": "Thank you is a polite response."
     }
   ],
   "summary": "An instruction tells us what to do. Listen carefully before acting.",
