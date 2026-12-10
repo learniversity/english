@@ -10,7 +10,9 @@
     "Use how many to ask about numbers and how old for age.",
     "Questions beginning with is, are, can or do can often be answered with yes or no.",
     "Ask for help or repetition politely. Ask and answer questions about familiar people and objects.",
-    "Use why to ask for a reason. Give a simple answer using because: Why are you wet? Because it is raining."
+    "Use why to ask for a reason. Give a simple answer using because: Why are you wet? Because it is raining.",
+    "Practise information-gap conversations: each partner chooses a different picture of a toy or animal. Ask questions to find out its colour, size, number or location without seeing the picture.",
+    "Answer yes/no questions positively or negatively: Is it red? Yes, it is. No, it isn't. Do you like apples? Yes, I do. No, I don't."
   ],
   "grammar": [
     {
@@ -93,6 +95,13 @@
         "Use why when asking for a reason."
       ],
       "answer": "Why are you wearing a raincoat?"
+    },
+    {
+      "question": "Your partner asks: Do you like bananas? Give a negative answer.",
+      "steps": [
+        "Use No, I do not or No, I don't."
+      ],
+      "answer": "No, I don't."
     }
   ],
   "exercises": [
@@ -221,6 +230,20 @@
       "question": "___ are you smiling? Because I am happy. (Why or When)",
       "answer": "Why",
       "solution": "Why asks for the reason."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Is the bag blue? No, it ___. (isn't or aren't)",
+      "answer": "isn't",
+      "solution": "Use isn't with it."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Do you like apples? Yes, I ___. (do or am)",
+      "answer": "do",
+      "solution": "Use do for a short reply to Do you ...?."
     }
   ],
   "summary": "Questions help us find out information. Answer using a short phrase or sentence.",
