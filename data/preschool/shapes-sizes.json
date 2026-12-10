@@ -261,12 +261,29 @@
     {
       "expression": "narrow",
       "description": "Not wide."
+    },
+    {
+      "expression": "soft",
+      "description": "Not hard; easy to press or bend."
+    },
+    {
+      "expression": "hard",
+      "description": "Firm and not easy to press."
+    },
+    {
+      "expression": "rough",
+      "description": "Not smooth to the touch."
+    },
+    {
+      "expression": "smooth",
+      "description": "Even to the touch, without rough bumps."
     }
   ],
   "rules": [
     "Point to each shape and say its name.",
     "Look around for objects with similar shapes.",
-    "Compare two objects and use words such as big, small, long or short."
+    "Compare two objects and use words such as big, small, long or short.",
+    "Use safe objects to explore texture. A pillow can feel soft, a stone hard, sandpaper rough and a smooth tile smooth. Describe what you see or feel."
   ],
   "examples": [
     {
@@ -303,6 +320,13 @@
         "Choose the word that describes the object."
       ],
       "answer": "long"
+    },
+    {
+      "question": "Describe the texture of a soft pillow.",
+      "steps": [
+        "Touch a clean pillow and describe how it feels."
+      ],
+      "answer": "It is soft."
     }
   ],
   "exercises": [
@@ -375,6 +399,20 @@
       "question": "A tiny ant is ___. (big or small)",
       "answer": "small",
       "solution": "Tiny means very small."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "A typical stone feels hard or soft?",
+      "answer": "hard",
+      "solution": "A stone is usually hard."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Sandpaper feels rough or smooth?",
+      "answer": "rough",
+      "solution": "Sandpaper has a rough surface."
     }
   ],
   "summary": "Name familiar shapes and describe objects using simple size words.",
