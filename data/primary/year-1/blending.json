@@ -6,10 +6,11 @@
   "introduction": "Practise blending and segmenting sounds with familiar words and short sentences.",
   "definition": "Blending joins sounds to read a word. Segmenting separates a word into sounds to help spell it.",
   "rules": [
-    "Blend short words with different vowels before moving to consonant clusters.",
-    "Say each sound without adding an extra vowel. In flag, hear f, l, the short a sound and g.",
-    "Blend /s/ /i/ /t/ to read sit.",
-    "Say stop slowly: /s/ /t/ /o/ /p/. Each sound matters."
+    "C means consonant sound and V means vowel sound. Start with CVC words such as sat, pin, dog, hen and cup. Move to CCVC words such as clap, frog and swim.",
+    "Blend by saying each sound, then joining them without pauses. For sat, say /s/, short a, /t/, then sat.",
+    "Segment by hearing the whole word, then separating its sounds. Move one counter for each sound. Cat has three sounds; clap has four.",
+    "A consonant cluster contains separate sounds: f and r in frog. A digraph can represent one sound: sh in ship. In these exercises, a hyphen separates sound spellings, not necessarily individual letters.",
+    "Ask an adult to say the word aloud before segmenting it. Say sounds without adding extra vowel sounds."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -17,7 +18,7 @@
     {
       "question": "Blend d-r-u-m.",
       "steps": [
-        "Join d and r, then u and m."
+        "Say /d/, /r/, short u and /m/ separately, then join all four sounds."
       ],
       "answer": "drum"
     },
@@ -43,83 +44,174 @@
       "answer": "swim"
     },
     {
-      "question": "Blend g-r-e-e-n.",
+      "question": "Blend g-r-ee-n.",
       "steps": [
-        "The letters ee represent one long vowel sound."
+        "Say /g/, /r/, the long ee sound and /n/; join the four sounds."
       ],
       "answer": "green"
+    },
+    {
+      "question": "Blend s-a-t.",
+      "steps": [
+        "Say /s/, short a, /t/ and join them."
+      ],
+      "answer": "sat"
+    },
+    {
+      "question": "Segment frog using hyphens.",
+      "steps": [
+        "Listen to four separate sounds: /f/, /r/, short o, /g/."
+      ],
+      "answer": "f-r-o-g"
+    },
+    {
+      "question": "Segment ship using hyphens.",
+      "steps": [
+        "The sh spelling represents a single sound, followed by short i and /p/."
+      ],
+      "answer": "sh-i-p"
     }
   ],
   "exercises": [
     {
       "id": "q1",
       "type": "text",
-      "question": "Join b-l-o-c-k.",
+      "question": "Blend b-l-o-ck.",
       "answer": "block",
-      "solution": "Blend the bl sound, short o and final ck sound."
+      "solution": "Join /b/, /l/, short o and /k/. The ck spelling represents one sound."
     },
     {
       "id": "q2",
       "type": "text",
       "question": "Join f-r-o-g.",
       "answer": "frog",
-      "solution": "Blend fr, short o and final g."
+      "solution": "Join /f/, /r/, short o and /g/."
     },
     {
       "id": "q3",
       "type": "text",
       "question": "Join s-k-i-p.",
       "answer": "skip",
-      "solution": "Blend sk, short i and final p."
+      "solution": "Join /s/, /k/, short i and /p/."
     },
     {
       "id": "q4",
       "type": "text",
-      "question": "Join s-t-a-r.",
+      "question": "Blend s-t-ar.",
       "answer": "star",
-      "solution": "Blend st with the ar sound."
+      "solution": "Join /s/, /t/ and the ar vowel pattern."
     },
     {
       "id": "q5",
       "type": "text",
       "question": "Join t-r-i-p.",
       "answer": "trip",
-      "solution": "Blend tr, short i and final p."
+      "solution": "Join /t/, /r/, short i and /p/."
     },
     {
       "id": "q6",
       "type": "text",
       "question": "Join s-n-a-p.",
       "answer": "snap",
-      "solution": "Blend sn, short a and final p."
+      "solution": "Join /s/, /n/, short a and /p/."
     },
     {
       "id": "q7",
       "type": "text",
-      "question": "Join b-r-u-s-h.",
+      "question": "Blend b-r-u-sh.",
       "answer": "brush",
-      "solution": "Blend br, short u and the sh sound."
+      "solution": "Join /b/, /r/, short u and the sh sound."
     },
     {
       "id": "q8",
       "type": "text",
-      "question": "Join g-r-a-s-s.",
+      "question": "Blend g-r-a-ss.",
       "answer": "grass",
-      "solution": "Blend gr, the vowel sound and final ss sound."
+      "solution": "Join /g/, /r/, the vowel sound and /s/. The ss spelling represents one sound."
     },
     {
       "id": "q9",
       "type": "text",
-      "question": "Write the first two letters in clap.",
-      "answer": "cl",
-      "solution": "Look at the first two letters before the a."
+      "question": "Separate the first two sound spellings in clap. Type them with a hyphen.",
+      "answer": "c-l",
+      "solution": "Clap begins with two separate sounds, /k/ and /l/."
     },
     {
       "id": "q10",
       "type": "text",
-      "question": "Write the final two letters in desk.",
-      "answer": "sk",
-      "solution": "Look at the two letters after de."
+      "question": "Separate the final two sound spellings in desk. Type them with a hyphen.",
+      "answer": "s-k",
+      "solution": "Desk ends in two separate sounds, /s/ and /k/."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Blend p-i-n.",
+      "answer": "pin",
+      "solution": "Say the three sounds and join them to read pin."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Blend h-e-n.",
+      "answer": "hen",
+      "solution": "Say the three sounds and join them to read hen."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Blend d-o-g.",
+      "answer": "dog",
+      "solution": "Say the three sounds and join them to read dog."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Blend c-u-p.",
+      "answer": "cup",
+      "solution": "Say the three sounds and join them to read cup."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Ask a partner to say 'sat'. Separate its sound spellings with hyphens.",
+      "answer": "s-a-t",
+      "solution": "sat has 3 sounds, represented by s-a-t."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Ask a partner to say 'map'. Separate its sound spellings with hyphens.",
+      "answer": "m-a-p",
+      "solution": "map has 3 sounds, represented by m-a-p."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Ask a partner to say 'frog'. Separate its sound spellings with hyphens.",
+      "answer": "f-r-o-g",
+      "solution": "frog has 4 sounds, represented by f-r-o-g."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Ask a partner to say 'clap'. Separate its sound spellings with hyphens.",
+      "answer": "c-l-a-p",
+      "solution": "clap has 4 sounds, represented by c-l-a-p."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Ask a partner to say 'ship'. Separate its sound spellings with hyphens.",
+      "answer": "sh-i-p",
+      "solution": "ship has 3 sounds, represented by sh-i-p."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Ask a partner to say 'duck'. Separate its sound spellings with hyphens.",
+      "answer": "d-u-ck",
+      "solution": "duck has 3 sounds, represented by d-u-ck."
     }
   ],
   "summary": "Blending joins sounds to read a word. Segmenting separates a word into sounds to help spell it.",
