@@ -14,7 +14,10 @@
     "Use evidence from the story to support an answer.",
     "Work out simple meanings using nearby words.",
     "Retell the main events in your own words.",
-    "Distinguish what the story directly says from what you infer."
+    "Distinguish what the story directly says from what you infer.",
+    "Read a short illustrated story for enjoyment. Use its pictures and title to predict events, then read again to check your prediction.",
+    "If a word is unfamiliar, reread the sentence slowly and look at the picture or nearby words. Ask an adult or use a picture dictionary if needed.",
+    "Read a complete short passage, then answer a main-idea question and questions about details."
   ],
   "grammar": [],
   "vocabulary": [
@@ -137,6 +140,13 @@
       "steps": [
         "Choose an idea covering the whole story."
       ]
+    },
+    {
+      "question": "A Picnic Surprise: On Saturday, Lina and Dad go to the park. They put a mat under a tree. A little bird lands nearby. Lina watches quietly while Dad opens the lunchbox. They eat lunch and walk home. What is the story mainly about?",
+      "answer": "A picnic in the park.",
+      "steps": [
+        "All the events take place during Lina's picnic."
+      ]
     }
   ],
   "exercises": [
@@ -258,6 +268,20 @@
       "question": "Retell: A boy loses his key, searches his bag and finds it.",
       "answer": "A boy loses his key, looks in his bag and finds it.",
       "solution": "Include the events in order."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Read: A Picnic Surprise. On Saturday, Lina and Dad go to the park. They put a mat under a tree. A little bird lands nearby. They eat lunch and walk home. Where is the mat? (under a tree or on a bus)",
+      "answer": "under a tree",
+      "solution": "The second sentence describes the mat's position."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Read: Ben carries a huge bag. It is so big that he needs both hands. What does huge mean? (very big or very small)",
+      "answer": "very big",
+      "solution": "The next sentence explains the size."
     }
   ],
   "summary": "Read the title and predict what the story may be about. Read the whole story before answering. Find characters (who), setting (where and when), events (what) and reasons (why).",
