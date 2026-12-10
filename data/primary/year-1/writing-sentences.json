@@ -9,7 +9,10 @@
     "Build a simple sentence with a subject and a verb. Add an object or description when needed.",
     "Use a capital letter at the beginning, spaces between words and punctuation at the end.",
     "Practise writing about different themes: school, food, family, animals, hobbies and weather.",
-    "Use and to join familiar words. Write short personal descriptions using a model. Use fictional details when practising online."
+    "Use and to join familiar words. Write short personal descriptions using a model. Use fictional details when practising online.",
+    "Write two or three simple sentences about a familiar person, object or daily routine. Use a model, then replace details with your own ideas.",
+    "Plan a short description by choosing what to say first. Read your writing again to check the capital letters, word spacing and punctuation.",
+    "Practise giving basic personal information in a fictional profile: name, age and favourite activity."
   ],
   "grammar": [
     {
@@ -65,6 +68,20 @@
         "Use has to describe a feature."
       ],
       "answer": "My schoolbag has two pockets."
+    },
+    {
+      "question": "Write three short sentences about a fictional pupil named Mei, aged seven, who likes reading.",
+      "steps": [
+        "Use one sentence for each piece of information."
+      ],
+      "answer": "My name is Mei. I am seven years old. I like reading."
+    },
+    {
+      "question": "Describe a pet using its colour and ability.",
+      "steps": [
+        "Write two complete sentences. Read them again to check punctuation."
+      ],
+      "answer": "My cat is white. It can jump."
     }
   ],
   "exercises": [
@@ -175,6 +192,21 @@
       "question": "Complete: I have a red bag ___ a blue pen.",
       "answer": "and",
       "solution": "Use and to join the two objects in the sentence."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Join the two sentences using and: I have a pen. I have a ruler. Begin with I have.",
+      "answer": "I have a pen and a ruler.",
+      "solution": "Use and to join the two objects without repeating I have.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "open",
+      "question": "Write two sentences about a fictional friend. Include a name and an interest.",
+      "answer": "This is Ali. He likes drawing.",
+      "solution": "Any two clear sentences that give the requested details are acceptable. Check capitals, spacing and punctuation."
     }
   ],
   "summary": "A simple sentence can tell who or what it is about and what happens or what it is like.",
