@@ -7,7 +7,10 @@
   "definition": "Use familiar words to describe daily weather.",
   "rules": [
     "Say each word aloud. Look for examples in everyday life.",
-    "Practise the sentences with a partner."
+    "Practise the sentences with a partner.",
+    "Describe the weather today using It is sunny, cloudy or rainy. Ask: What is the weather like today?",
+    "Practise the seven days in order: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday. Days begin with capital letters.",
+    "Keep a simple weekly weather chart. Say or write: On Monday, it is sunny. Today is Tuesday. Yesterday was Monday; tomorrow is Wednesday."
   ],
   "vocabulary": [
     {
@@ -77,6 +80,46 @@
     {
       "expression": "puddle",
       "description": "A small pool of water."
+    },
+    {
+      "expression": "Monday",
+      "description": "The day after Sunday."
+    },
+    {
+      "expression": "Tuesday",
+      "description": "The day after Monday."
+    },
+    {
+      "expression": "Wednesday",
+      "description": "The day after Tuesday."
+    },
+    {
+      "expression": "Thursday",
+      "description": "The day after Wednesday."
+    },
+    {
+      "expression": "Friday",
+      "description": "The day after Thursday."
+    },
+    {
+      "expression": "Saturday",
+      "description": "The day after Friday."
+    },
+    {
+      "expression": "Sunday",
+      "description": "The day after Saturday."
+    },
+    {
+      "expression": "today",
+      "description": "This day."
+    },
+    {
+      "expression": "tomorrow",
+      "description": "The next day."
+    },
+    {
+      "expression": "yesterday",
+      "description": "The day before today."
     }
   ],
   "examples": [
@@ -135,6 +178,20 @@
         "The morning is cool."
       ],
       "answer": "The morning is cool."
+    },
+    {
+      "question": "What day comes after Tuesday?",
+      "steps": [
+        "Say the days in order."
+      ],
+      "answer": "Wednesday"
+    },
+    {
+      "question": "Describe a sunny Monday.",
+      "steps": [
+        "Use a day name and a weather adjective."
+      ],
+      "answer": "On Monday, it is sunny."
     }
   ],
   "exercises": [
@@ -207,6 +264,41 @@
       "question": "What weather has moving air?",
       "answer": "windy",
       "solution": "Windy describes weather with noticeable moving air."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which day comes after Friday?",
+      "answer": "Saturday",
+      "solution": "Saturday follows Friday."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which day comes before Thursday?",
+      "answer": "Wednesday",
+      "solution": "Wednesday comes before Thursday."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Today is Monday. Tomorrow is ___.",
+      "answer": "Tuesday",
+      "solution": "Tuesday follows Monday."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: It is ___ today. ☔ (rainy or sunny)",
+      "answer": "rainy",
+      "solution": "The umbrella suggests rain."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Read: On Sunday, it is windy. Which day is windy?",
+      "answer": "Sunday",
+      "solution": "The sentence names Sunday."
     }
   ],
   "summary": "Use familiar words to describe daily weather.",
