@@ -16,7 +16,8 @@
     "Use an exclamation mark for strong feeling or excitement.",
     "Use commas to separate items in a simple list.",
     "Use apostrophes in familiar contractions: don't, can't, isn't.",
-    "Read each sentence aloud and check its beginning and ending."
+    "Read each sentence aloud and check its beginning and ending.",
+    "Use an apostrophe and s for ownership by one person: Ali's cap. Do not add an apostrophe just to make a word plural."
   ],
   "grammar": [
     {
@@ -38,6 +39,10 @@
     {
       "expression": "I can't swim.",
       "description": "Apostrophe replaces missing letters"
+    },
+    {
+      "expression": "Mei's bag",
+      "description": "Apostrophe + s shows ownership by Mei."
     }
   ],
   "vocabulary": [
@@ -144,6 +149,13 @@
       "steps": [
         "Capitalise first word and day, then add a full stop."
       ]
+    },
+    {
+      "question": "Show that a cap belongs to Ben.",
+      "answer": "Ben's cap",
+      "steps": [
+        "Add apostrophe + s to Ben."
+      ]
     }
   ],
   "exercises": [
@@ -224,21 +236,24 @@
       "type": "text",
       "question": "Add the correct ending: Can you swim",
       "answer": "Can you swim?",
-      "solution": "Use a question mark."
+      "solution": "Use a question mark.",
+      "caseSensitive": true
     },
     {
       "id": "q11",
       "type": "text",
       "question": "Add the correct ending: I have a pencil",
       "answer": "I have a pencil.",
-      "solution": "Use a full stop."
+      "solution": "Use a full stop.",
+      "caseSensitive": true
     },
     {
       "id": "q12",
       "type": "text",
       "question": "Add an exclamation mark: Well done",
       "answer": "Well done!",
-      "solution": "Use an exclamation mark."
+      "solution": "Use an exclamation mark.",
+      "caseSensitive": true
     },
     {
       "id": "q13",
@@ -259,7 +274,8 @@
       "type": "text",
       "question": "Add a comma: I have apples oranges and pears.",
       "answer": "I have apples, oranges and pears.",
-      "solution": "Separate list items."
+      "solution": "Separate list items.",
+      "caseSensitive": true
     },
     {
       "id": "q16",
@@ -267,6 +283,14 @@
       "question": "Write a question using correct punctuation.",
       "answer": "Where is my book?",
       "solution": "Use a capital letter and question mark."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: The hat belongs to Ali. It is ___ hat. (Ali's or Alis)",
+      "answer": "Ali's",
+      "solution": "Add apostrophe + s to the owner's name.",
+      "caseSensitive": true
     }
   ],
   "summary": "Begin every sentence with a capital letter. Capitalise names of people, places, countries and days. Always write the pronoun I with a capital letter.",
