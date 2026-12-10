@@ -13,7 +13,10 @@
     "At night we get ready for bed and sleep.",
     "Use I followed by a verb: I read, I play, I walk.",
     "Use I like followed by an activity ending in -ing: I like swimming.",
-    "Use time phrases to order your day: in the morning, after school, at night."
+    "Use time phrases to order your day: in the morning, after school, at night.",
+    "Use the present simple to talk about habits and things that happen regularly. I, you, we and they use the base verb: I play, we read.",
+    "With he, she or it, usually add s: she reads, he plays. Familiar exceptions include goes, does and has.",
+    "Use do not (don't) with I, you, we and they; use does not (doesn't) with he, she and it. After do not or does not, use the base verb: She does not play."
   ],
   "grammar": [
     {
@@ -31,6 +34,22 @@
     {
       "expression": "I play after school.",
       "description": "After school describes when"
+    },
+    {
+      "expression": "Present simple: I / you / we / they",
+      "description": "I walk to school. They play football."
+    },
+    {
+      "expression": "Present simple: he / she / it",
+      "description": "He walks to school. She reads books."
+    },
+    {
+      "expression": "Negative: do not",
+      "description": "I do not eat sweets every day."
+    },
+    {
+      "expression": "Negative: does not",
+      "description": "She does not walk to school."
     }
   ],
   "vocabulary": [
@@ -241,6 +260,20 @@
         "The first action is listed first."
       ],
       "answer": "wake up"
+    },
+    {
+      "question": "Complete: She ___ books every day. (read or reads)",
+      "steps": [
+        "With she, use reads in a positive statement."
+      ],
+      "answer": "reads"
+    },
+    {
+      "question": "Make 'He plays tennis' negative.",
+      "steps": [
+        "Use does not followed by the base verb play."
+      ],
+      "answer": "He does not play tennis."
     }
   ],
   "exercises": [
@@ -383,6 +416,55 @@
       "question": "Write one sentence about your morning routine.",
       "answer": "I eat breakfast in the morning.",
       "solution": "Use I and a daily action."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "He ___ to school every day. (walk or walks)",
+      "answer": "walks",
+      "solution": "Use walks with he."
+    },
+    {
+      "id": "q22",
+      "type": "text",
+      "question": "They ___ books every day. (read or reads)",
+      "answer": "read",
+      "solution": "Use the base verb with they."
+    },
+    {
+      "id": "q23",
+      "type": "text",
+      "question": "She ___ breakfast at home. (eat or eats)",
+      "answer": "eats",
+      "solution": "Use eats with she."
+    },
+    {
+      "id": "q24",
+      "type": "text",
+      "question": "I ___ not play tennis. (do or does)",
+      "answer": "do",
+      "solution": "Use do not with I."
+    },
+    {
+      "id": "q25",
+      "type": "text",
+      "question": "He ___ not swim. (do or does)",
+      "answer": "does",
+      "solution": "Use does not with he."
+    },
+    {
+      "id": "q26",
+      "type": "text",
+      "question": "She does not ___ milk. (drink or drinks)",
+      "answer": "drink",
+      "solution": "Use the base verb after does not."
+    },
+    {
+      "id": "q27",
+      "type": "text",
+      "question": "We do not ___ to school by car. (go or goes)",
+      "answer": "go",
+      "solution": "Use the base verb after do not."
     }
   ],
   "summary": "Morning routines may include waking up, washing, brushing teeth and eating breakfast. At school we read, write, listen and learn. Afternoon activities may include eating lunch, playing and doing homework.",
