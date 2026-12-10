@@ -9,7 +9,10 @@
     "Read a short passage twice. First understand the main idea, then look for details.",
     "Ask who, what, where and when. Use words from the passage to support your answer.",
     "Practise reading different text types: a story, a description, a note and a simple notice.",
-    "Use pictures, the title and nearby words to predict meaning. Identify what a short text is mainly about, not just individual details."
+    "Use pictures, the title and nearby words to predict meaning. Identify what a short text is mainly about, not just individual details.",
+    "Read short invitations, posters, simple descriptions and stories. Find the main idea and specific details such as people, places, days, times and prices.",
+    "Guess the meaning of an unfamiliar word using a picture or nearby familiar words. Check a picture dictionary or ask an adult when unsure.",
+    "Choose a suitable simple picture book or short text to read for enjoyment. Tell a partner what you liked about it and why."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -48,6 +51,27 @@
         "Both items suggest rain."
       ],
       "answer": "Rainy."
+    },
+    {
+      "question": "Read: Ben's party is on Sunday at 3 p.m. at his house. When is the party?",
+      "steps": [
+        "Find the day and time."
+      ],
+      "answer": "Sunday at 3 p.m."
+    },
+    {
+      "question": "Read: Milk RM2. Sandwich RM3. Which costs more?",
+      "steps": [
+        "Compare the prices."
+      ],
+      "answer": "The sandwich."
+    },
+    {
+      "question": "Read: A lost puppy finds its way home. Its owner smiles. How does the owner probably feel?",
+      "steps": [
+        "The smile gives a clue about the owner's feelings."
+      ],
+      "answer": "Happy."
     }
   ],
   "exercises": [
@@ -68,7 +92,7 @@
     {
       "id": "q3",
       "type": "text",
-      "question": "Read: Ben buys bread and milk. What does he drink? (milk or bread)",
+      "question": "Read: Ben buys bread and milk. Which one is a drink? (milk or bread)",
       "answer": "milk",
       "solution": "Choose the drink, not the solid food."
     },
@@ -155,10 +179,151 @@
       "question": "Read: The puppy is tiny. It fits in a small box. Does tiny mean big or small?",
       "answer": "small",
       "solution": "The small box provides a clue that tiny means very small."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Invitation: Come to Mei's party on Saturday at 2 p.m. Where is it? At the park. Which day is the party?",
+      "answer": "Saturday",
+      "solution": "Read the day in the invitation."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Read: Book fair, Friday, 10 a.m., school hall. What time does it start? Type 10 a.m. in full as shown.",
+      "answer": "10 a.m.",
+      "solution": "The notice gives the time as 10 a.m."
+    },
+    {
+      "id": "q18",
+      "type": "text",
+      "question": "Menu: Water RM1. Juice RM3. Which drink costs RM3?",
+      "answer": "juice",
+      "solution": "The price next to juice is RM3."
+    },
+    {
+      "id": "q19",
+      "type": "text",
+      "question": "Read: The bus is full. There are no empty seats. Does full mean no space or lots of space?",
+      "answer": "no space",
+      "solution": "No empty seats gives a clue."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Read: Aina waters a plant every day. It grows a new leaf. What is the main idea: caring for a plant or buying a toy?",
+      "answer": "caring for a plant",
+      "solution": "The sentences describe watering and growth."
     }
   ],
   "summary": "Read for the main idea and small details. Read again if you forget something.",
   "relatedTopics": [
     "primary-1-reading-words"
+  ],
+  "visuals": [
+    {
+      "label": "Birthday invitation",
+      "alt": "BEN'S PARTY, Sunday, 3 p.m., At Ben's house",
+      "description": "Read the information.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 6,
+            "y": 6,
+            "width": 148,
+            "height": 88,
+            "rx": 8,
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 29,
+            "font-size": 13,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "BEN'S PARTY"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 54,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Sunday, 3 p.m."
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 79,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "At Ben's house"
+        }
+      ]
+    },
+    {
+      "label": "Canteen menu",
+      "alt": "CANTEEN MENU, Milk: RM2, Sandwich: RM3",
+      "description": "Read the information.",
+      "elements": [
+        {
+          "tag": "rect",
+          "attrs": {
+            "x": 6,
+            "y": 6,
+            "width": 148,
+            "height": 88,
+            "rx": 8,
+            "fill": "none",
+            "stroke": "currentColor"
+          }
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 29,
+            "font-size": 13,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "CANTEEN MENU"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 54,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Milk: RM2"
+        },
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 79,
+            "font-size": 12,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "Sandwich: RM3"
+        }
+      ]
+    }
   ]
 }
