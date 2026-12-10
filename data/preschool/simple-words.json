@@ -10,7 +10,10 @@
     "Try short words with different vowels: cat, bed, pig, fox and cup.",
     "Some words have two consonants together, such as flag and frog. Learn these gradually.",
     "Say each sound slowly, then blend them together.",
-    "Practise with a grown-up."
+    "Practise with a grown-up.",
+    "Blend sounds to read a word; segment a spoken word by saying each sound separately. Use three counters, moving one for each sound in cat, pen or sun.",
+    "Read familiar words in short phrases: a red bag, my cup, the dog, I can run.",
+    "Practise common words in context, including I, a, the, is, my, you, we and to. Read them with adult guidance; some contain sound patterns not yet taught."
   ],
   "grammar": [],
   "vocabulary": [
@@ -98,6 +101,20 @@
         "Join the sounds to read cup."
       ],
       "answer": "cup"
+    },
+    {
+      "question": "Say the separate sounds in sun.",
+      "steps": [
+        "Say /s/, short u, /n/. Move one counter for each sound."
+      ],
+      "answer": "s-u-n"
+    },
+    {
+      "question": "Read 'my red bag'. Which word tells its colour?",
+      "steps": [
+        "Read the phrase together and point to a red bag."
+      ],
+      "answer": "red"
     }
   ],
   "exercises": [
@@ -170,6 +187,34 @@
       "question": "Join d-o-g.",
       "answer": "dog",
       "solution": "Blend /d/, the short o sound and /g/ into one word."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which letter represents the middle sound in cup?",
+      "answer": "u",
+      "solution": "Cup has the sounds /k/, short u and /p/."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Separate the sounds in cat. Type c-a-t or c-a-d.",
+      "answer": "c-a-t",
+      "solution": "Cat has three sounds represented by c, a and t."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: ___ dog is big. (The or To)",
+      "answer": "The",
+      "solution": "The introduces the dog."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Read: I can hop. What can I do?",
+      "answer": "hop",
+      "solution": "The action word is hop."
     }
   ],
   "summary": "Join the sounds in short words to read them. For example, c-a-t makes cat.",
