@@ -7,7 +7,9 @@
   "definition": "Describe body parts and the five familiar senses.",
   "rules": [
     "Say each word aloud. Look for examples in everyday life.",
-    "Practise the sentences with a partner."
+    "Practise the sentences with a partner.",
+    "Use everyday health phrases: I wash my hands. I brush my teeth. I feel sick. My head hurts.",
+    "Tell a trusted adult when you feel unwell. Practise asking for help: Can you help me, please?"
   ],
   "vocabulary": [
     {
@@ -89,6 +91,26 @@
     {
       "expression": "touch",
       "description": "The ability to feel contact."
+    },
+    {
+      "expression": "healthy",
+      "description": "Feeling well and keeping the body well."
+    },
+    {
+      "expression": "sick",
+      "description": "Feeling unwell."
+    },
+    {
+      "expression": "hurt",
+      "description": "Feel pain."
+    },
+    {
+      "expression": "soap",
+      "description": "Something used with water to wash."
+    },
+    {
+      "expression": "toothbrush",
+      "description": "A brush for cleaning teeth."
     }
   ],
   "examples": [
@@ -147,6 +169,13 @@
         "Wash your face."
       ],
       "answer": "Wash your face."
+    },
+    {
+      "question": "Tell an adult that your head hurts.",
+      "steps": [
+        "Use a short sentence to explain how you feel."
+      ],
+      "answer": "My head hurts."
     }
   ],
   "exercises": [
@@ -219,6 +248,27 @@
       "question": "What is a digit on the foot called?",
       "answer": "toe",
       "solution": "The digits at the end of a foot are called toes."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: I wash my hands with water and ___. (soap or paper)",
+      "answer": "soap",
+      "solution": "Soap helps clean hands."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: I brush my ___ every day.",
+      "answer": "teeth",
+      "solution": "A toothbrush cleans teeth."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: I feel ___. Can you help me? (sick or square)",
+      "answer": "sick",
+      "solution": "Sick describes feeling unwell."
     }
   ],
   "summary": "Describe body parts and the five familiar senses.",
