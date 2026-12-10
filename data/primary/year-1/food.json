@@ -19,7 +19,9 @@
     "Say: These grapes are sweet.",
     "Say: We eat rice and tofu.",
     "Say: My brother likes noodles.",
-    "Say: She drinks juice."
+    "Say: She drinks juice.",
+    "Practise simple shopping dialogues: How much is the apple? It is one ringgit. Here you are. Thank you.",
+    "Use price, ringgit, sen, buy, pay and change when talking about familiar items. Choose food and drinks in a pretend shop."
   ],
   "grammar": [
     {
@@ -171,6 +173,30 @@
     {
       "expression": "popcorn",
       "description": "Corn kernels that have puffed up."
+    },
+    {
+      "expression": "price",
+      "description": "The money needed to buy something."
+    },
+    {
+      "expression": "ringgit",
+      "description": "A unit of Malaysian money."
+    },
+    {
+      "expression": "sen",
+      "description": "A smaller unit of Malaysian money."
+    },
+    {
+      "expression": "buy",
+      "description": "Get something by paying for it."
+    },
+    {
+      "expression": "pay",
+      "description": "Give money for something."
+    },
+    {
+      "expression": "change",
+      "description": "Money returned when you pay more than the price."
     }
   ],
   "examples": [
@@ -257,6 +283,20 @@
         "She drinks juice."
       ],
       "answer": "She drinks juice."
+    },
+    {
+      "question": "Ask the price of a banana.",
+      "steps": [
+        "Use How much is ...?"
+      ],
+      "answer": "How much is the banana?"
+    },
+    {
+      "question": "A shop label reads RM2. Say the price.",
+      "steps": [
+        "Read RM as ringgit when saying the amount."
+      ],
+      "answer": "Two ringgit."
     }
   ],
   "exercises": [
@@ -357,6 +397,27 @@
       "question": "Which fruit has a rough skin and is tropical? (pineapple or grape)",
       "answer": "pineapple",
       "solution": "A pineapple is a tropical fruit with a rough outer skin."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: How ___ is the apple? (much or many)",
+      "answer": "much",
+      "solution": "How much asks for the price."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "A drink costs RM3. Write the price in words.",
+      "answer": "three ringgit",
+      "solution": "RM3 means three ringgit."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "Complete: I ___ for my food. (pay or sleep)",
+      "answer": "pay",
+      "solution": "Pay means give money for something."
     }
   ],
   "summary": "Use English to name food and drinks and express likes and dislikes.",
