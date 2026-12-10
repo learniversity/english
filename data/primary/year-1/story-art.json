@@ -14,7 +14,9 @@
     "After a story, draw a favourite character, make a simple paper model or act out an event. Say one sentence about your work. Creative responses may differ from the model.",
     "Look at pictures showing three events in a story. Put them in order and retell them using first, then and finally.",
     "Give a simple personal response to a story: name a favourite character or event and explain why you like it. Different responses are acceptable.",
-    "Work with a partner to perform a short scene, make a puppet or draw a new ending. Say a sentence about what you created."
+    "Work with a partner to perform a short scene, make a puppet or draw a new ending. Say a sentence about what you created.",
+    "Look at a short picture story with an adult. Point to and name familiar people, animals and objects. Respond with a gesture, a word or a short phrase; a full sentence is optional.",
+    "Say whether you like a story: I like it. I don't like it. Give a reason if you can, but a simple response is enough."
   ],
   "grammar": [],
   "vocabulary": [],
@@ -60,6 +62,13 @@
         "Choose a character and explain your reason in a simple sentence."
       ],
       "answer": "I like Sara because she helps the kitten."
+    },
+    {
+      "question": "Look at the pictures: 👧 🐱 🏠. A girl helps a lost kitten go home. Name the animal.",
+      "steps": [
+        "Point to the animal and say its name."
+      ],
+      "answer": "Kitten."
     }
   ],
   "exercises": [
@@ -167,6 +176,13 @@
       "question": "Write one sentence about your favourite part of any story in this lesson.",
       "answer": "I like the part when Sara helps the kitten.",
       "solution": "Accept a meaningful personal response about one of the stories."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Look at 👧 🐱 🏠. Which picture shows the animal: girl, kitten or house?",
+      "answer": "kitten",
+      "solution": "The kitten is the animal in the picture story."
     }
   ],
   "summary": "Stories can inspire us to draw, talk and make things. Think about the people, places and events in a story.",
