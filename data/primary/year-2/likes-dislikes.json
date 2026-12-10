@@ -15,7 +15,8 @@
     "Ask Do you like...? or Does she like...?",
     "Use Yes, I do or No, I don't in replies.",
     "Use favourite for the thing you like most.",
-    "Give a reason using because."
+    "Give a reason using because.",
+    "Ask two partners about a favourite activity, listen to their answers and report them using likes or doesn't like. Respect different preferences."
   ],
   "grammar": [
     {
@@ -182,6 +183,13 @@
       "answer": "He doesn't like fish.",
       "steps": [
         "Use like after doesn't."
+      ]
+    },
+    {
+      "question": "Aina says, I like tennis. Ben says, I don't like tennis. Report their answers.",
+      "answer": "Aina likes tennis. Ben doesn't like tennis.",
+      "steps": [
+        "Use third-person forms when reporting the answers."
       ]
     }
   ],
