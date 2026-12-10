@@ -9,11 +9,13 @@
     "Introduce yourself with your name, age and interests. You do not need to share private information.",
     "Use simple questions to find out another person's name, feelings or favourite activity.",
     "Practise short dialogues with a partner.",
-    "Practise asking and answering with a partner.",
     "Use a friendly voice and take turns.",
     "Practise greeting, thanking, apologising and expressing likes and dislikes with a partner. Take turns speaking.",
     "Practise friendly greetings for celebrations: Happy birthday! Happy Chinese New Year! Merry Christmas! Happy Deepavali! Selamat Hari Raya!",
-    "Role-play a birthday party: invite a friend, offer a present, say thank you and wish someone well."
+    "Role-play a birthday party: invite a friend, offer a present, say thank you and wish someone well.",
+    "Describe yourself, a friend, or a familiar object using two or three short sentences. Use fictional personal details when practising online.",
+    "Practise a short conversation in which each partner asks a question, listens to the reply and responds. Speak clearly, and use gestures or pictures if you need help.",
+    "Partner activity: Ask a friend about a favourite animal, colour or hobby. Introduce the friend to the class using the information they agree to share."
   ],
   "grammar": [
     {
@@ -133,6 +135,13 @@
         "Use a greeting for the occasion."
       ],
       "answer": "Happy birthday!"
+    },
+    {
+      "question": "Introduce a fictional friend who is seven and likes drawing.",
+      "steps": [
+        "Use the person's name, age and interest."
+      ],
+      "answer": "This is Mei. She is seven. She likes drawing."
     }
   ],
   "exercises": [
