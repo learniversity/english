@@ -1,0 +1,399 @@
+{
+  "id": "preschool-signs-labels-symbols",
+  "title": "Signs, Labels and Symbols",
+  "level": "preschool",
+  "category": "Reading",
+  "introduction": "Look at familiar signs, labels and symbols. Learn what they tell us.",
+  "definition": "Signs and symbols give us information or instructions. Labels tell us what something is. Logos help us recognise familiar organisations or products.",
+  "rules": [
+    "Look for signs and labels with an adult at home, school or in familiar public places. Point to each one, say its name and talk about its meaning.",
+    "Match simple labels such as milk, water and books to the correct object or picture.",
+    "Notice familiar logos on school materials or packaging. Talk about what each logo helps you recognise; there is no need to memorise brand names.",
+    "Follow safety signs with an adult. Never practise road crossing alone.",
+    "Draw a simple sign or make a label for your own toy box or book shelf."
+  ],
+  "grammar": [],
+  "vocabulary": [
+    {
+      "expression": "STOP",
+      "description": "Stop and wait safely."
+    },
+    {
+      "expression": "EXIT",
+      "description": "Shows a way out."
+    },
+    {
+      "expression": "Toilet",
+      "description": "Shows where toilets are."
+    },
+    {
+      "expression": "No entry",
+      "description": "Do not go in."
+    },
+    {
+      "expression": "Warning",
+      "description": "Be careful."
+    },
+    {
+      "expression": "First aid",
+      "description": "Shows where to get first aid."
+    },
+    {
+      "expression": "Milk",
+      "description": "Names the drink."
+    },
+    {
+      "expression": "Water",
+      "description": "Names the drink."
+    },
+    {
+      "expression": "Books",
+      "description": "Names a shelf of books."
+    },
+    {
+      "expression": "Recycling",
+      "description": "Shows recycling."
+    },
+    {
+      "expression": "No littering",
+      "description": "Do not drop rubbish."
+    },
+    {
+      "expression": "School",
+      "description": "Names a familiar place."
+    }
+  ],
+  "visuals": [
+    {
+      "label": "STOP",
+      "description": "Stop and wait safely.",
+      "alt": "STOP — Stop and wait safely.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🛑"
+        }
+      ]
+    },
+    {
+      "label": "EXIT",
+      "description": "Shows a way out.",
+      "alt": "EXIT — Shows a way out.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚪"
+        }
+      ]
+    },
+    {
+      "label": "Toilet",
+      "description": "Shows where toilets are.",
+      "alt": "Toilet — Shows where toilets are.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚻"
+        }
+      ]
+    },
+    {
+      "label": "No entry",
+      "description": "Do not go in.",
+      "alt": "No entry — Do not go in.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "⛔"
+        }
+      ]
+    },
+    {
+      "label": "Warning",
+      "description": "Be careful.",
+      "alt": "Warning — Be careful.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "⚠️"
+        }
+      ]
+    },
+    {
+      "label": "First aid",
+      "description": "Shows where to get first aid.",
+      "alt": "First aid — Shows where to get first aid.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🩹"
+        }
+      ]
+    },
+    {
+      "label": "Milk",
+      "description": "Names the drink.",
+      "alt": "Milk — Names the drink.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🥛"
+        }
+      ]
+    },
+    {
+      "label": "Water",
+      "description": "Names the drink.",
+      "alt": "Water — Names the drink.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "💧"
+        }
+      ]
+    },
+    {
+      "label": "Books",
+      "description": "Names a shelf of books.",
+      "alt": "Books — Names a shelf of books.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "📚"
+        }
+      ]
+    },
+    {
+      "label": "Recycling",
+      "description": "Shows recycling.",
+      "alt": "Recycling — Shows recycling.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "♻️"
+        }
+      ]
+    },
+    {
+      "label": "No littering",
+      "description": "Do not drop rubbish.",
+      "alt": "No littering — Do not drop rubbish.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🚯"
+        }
+      ]
+    },
+    {
+      "label": "School",
+      "description": "Names a familiar place.",
+      "alt": "School — Names a familiar place.",
+      "elements": [
+        {
+          "tag": "text",
+          "attrs": {
+            "x": 80,
+            "y": 68,
+            "font-size": 48,
+            "text-anchor": "middle",
+            "fill": "currentColor"
+          },
+          "text": "🏫"
+        }
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "question": "You see STOP on a red sign. What does it tell you?",
+      "steps": [
+        "Read the word and recognise the sign."
+      ],
+      "answer": "Stop."
+    },
+    {
+      "question": "Which sign helps you find a way out?",
+      "steps": [
+        "Look for the word EXIT or an exit symbol."
+      ],
+      "answer": "EXIT."
+    },
+    {
+      "question": "A bottle is labelled Water. What might it contain?",
+      "steps": [
+        "Read the label; ask an adult before drinking from an unfamiliar bottle."
+      ],
+      "answer": "Water."
+    },
+    {
+      "question": "Make a label for a box of toys.",
+      "steps": [
+        "Write or copy the word toys onto a piece of paper."
+      ],
+      "answer": "Toys."
+    },
+    {
+      "question": "You see a recycling symbol on a bin. What is it for?",
+      "steps": [
+        "Match the symbol to its familiar meaning."
+      ],
+      "answer": "Recycling."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What does STOP tell you to do? (stop or run)",
+      "answer": "stop",
+      "solution": "STOP means stop."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which sign shows a way out: EXIT or STOP?",
+      "answer": "EXIT",
+      "solution": "An exit sign shows the way out."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which sign helps you find a toilet: Toilet or Books?",
+      "answer": "Toilet",
+      "solution": "The toilet sign identifies toilets."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "A sign says No entry. Should you go in? (yes or no)",
+      "answer": "no",
+      "solution": "No entry tells you not to enter."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which word belongs on a bottle of drinking water: Water or Books?",
+      "answer": "Water",
+      "solution": "Water is the name of the drink."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which label belongs on a shelf of books: Books or Milk?",
+      "answer": "Books",
+      "solution": "Books identifies what is on the shelf."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What does ♻️ mean? (recycling or sleeping)",
+      "answer": "recycling",
+      "solution": "The arrows are a familiar recycling symbol."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What does 🚯 tell us? (no littering or no reading)",
+      "answer": "no littering",
+      "solution": "The symbol tells us not to drop rubbish."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "A warning sign tells us to be careful or to dance?",
+      "answer": "be careful",
+      "solution": "Warning signs alert us to possible danger."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Does a familiar logo help us recognise a product or organisation? (yes or no)",
+      "answer": "yes",
+      "solution": "A logo is a recognisable mark associated with a product or organisation."
+    }
+  ],
+  "summary": "Signs and symbols give us information or instructions. Labels tell us what something is. Logos help us recognise familiar organisations or products.",
+  "relatedTopics": [
+    "preschool-simple-words",
+    "preschool-classroom",
+    "preschool-stories"
+  ]
+}
