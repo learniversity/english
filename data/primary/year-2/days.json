@@ -288,7 +288,8 @@
       "type": "text",
       "question": "Correct the spelling and capitalisation: wensday",
       "answer": "Wednesday",
-      "solution": "Wednesday is the correct spelling."
+      "solution": "Wednesday is the correct spelling.",
+      "caseSensitive": true
     },
     {
       "id": "q14",
