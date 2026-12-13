@@ -18,7 +18,9 @@
     "Use imagination to write original lines, and respect different creative answers.",
     "Perform this original action chant with a partner: Tap your feet, clap your hands. Turn around and take a stand. Wave hello, count to three. Come and chant along with me.",
     "Create a simple chant or rap with a partner. Choose a familiar theme, repeat a line, and perform it to a steady beat. Rhyming is optional.",
-    "Read or listen to an illustrated story. Say which character or event you like or dislike and give a simple reason. Draw, act out or make a simple model of a favourite scene."
+    "Read or listen to an illustrated story. Say which character or event you like or dislike and give a simple reason. Draw, act out or make a simple model of a favourite scene.",
+    "Sing a simple original song to a comfortable tune invented by the class or teacher. Use clear pronunciation and a steady rhythm. Add gestures to show meaning, such as waving, pointing or clapping.",
+    "Original song words: Hello, hello, how are you? I am happy, how about you? Clap your hands and sing with me. One and two and three!"
   ],
   "grammar": [],
   "vocabulary": [
@@ -158,6 +160,13 @@
       "answer": "I like the robot because it helps its friend.",
       "steps": [
         "Name a character or event and give a reason."
+      ]
+    },
+    {
+      "question": "Sing the hello song with a partner and respond to the words with actions.",
+      "answer": "Wave for hello and clap for clap your hands.",
+      "steps": [
+        "Match gestures to the meaning and sing at a comfortable pace."
       ]
     }
   ],
