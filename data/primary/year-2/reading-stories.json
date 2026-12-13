@@ -17,7 +17,9 @@
     "Distinguish what the story directly says from what you infer.",
     "Read a short illustrated story for enjoyment. Use its pictures and title to predict events, then read again to check your prediction.",
     "If a word is unfamiliar, reread the sentence slowly and look at the picture or nearby words. Ask an adult or use a picture dictionary if needed.",
-    "Read a complete short passage, then answer a main-idea question and questions about details."
+    "Read a complete short passage, then answer a main-idea question and questions about details.",
+    "You do not have to understand every word to understand a sentence. Temporarily skip an unfamiliar descriptive word and read the remaining words. Reread to check the main meaning.",
+    "Play a sentence reading game with a partner: choose the sentence that matches a picture, follow a written instruction or guess an object from a written clue."
   ],
   "grammar": [],
   "vocabulary": [
@@ -146,6 +148,20 @@
       "answer": "A picnic in the park.",
       "steps": [
         "All the events take place during Lina's picnic."
+      ]
+    },
+    {
+      "question": "Read: A magnificent kite flies over the beach. If magnificent is unfamiliar, what is flying?",
+      "answer": "a kite",
+      "steps": [
+        "Read the familiar words to understand the main event."
+      ]
+    },
+    {
+      "question": "Sentence matching game: Your partner shows a picture of a sitting cat. Choose: The cat is sleeping. / The cat is sitting.",
+      "answer": "The cat is sitting.",
+      "steps": [
+        "Match the written sentence to the pictured action."
       ]
     }
   ],
@@ -282,6 +298,20 @@
       "question": "Read: Ben carries a huge bag. It is so big that he needs both hands. What does huge mean? (very big or very small)",
       "answer": "very big",
       "solution": "The next sentence explains the size."
+    },
+    {
+      "id": "q20",
+      "type": "text",
+      "question": "Read: A splendid boat floats on the sea. Even if splendid is unfamiliar, what floats? (boat or bus)",
+      "answer": "boat",
+      "solution": "The familiar words tell you what floats."
+    },
+    {
+      "id": "q21",
+      "type": "text",
+      "question": "Guess the object: It has two wheels and pedals. You can ride it. (bicycle or chair)",
+      "answer": "bicycle",
+      "solution": "Read both clues and choose the matching object."
     }
   ],
   "summary": "Read the title and predict what the story may be about. Read the whole story before answering. Find characters (who), setting (where and when), events (what) and reasons (why).",
