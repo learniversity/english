@@ -18,7 +18,8 @@
     "Not all words follow one rule: bead and bread have different vowel sounds.",
     "In split vowel spellings such as a-e, i-e, o-e and u-e, the letters work together across a consonant. Do not treat the final e as a separate spoken sound.",
     "Read two-syllable words such as baby, happy, open and robot. In baby, the first vowel sounds like long a and the final y sounds like ee. A written CVCV pattern does not always contain four separate sounds.",
-    "Review useful vowel patterns with different sounds: oo in moon and book, ow in cow and snow, oi in coin, oy in toy, ou in cloud, ar in farm, or in fork and ur in turn."
+    "Review useful vowel patterns with different sounds: oo in moon and book, ow in cow and snow, oi in coin, oy in toy, ou in cloud, ar in farm, or in fork and ur in turn.",
+    "Practise CVCV words with alternating consonant and vowel sounds, such as pony and baby. Say each sound slowly, then blend them. The final y represents the ee sound."
   ],
   "grammar": [],
   "vocabulary": [
@@ -195,6 +196,20 @@
       "steps": [
         "The first vowel sounds like long a; final y sounds like ee."
       ]
+    },
+    {
+      "question": "Blend p-o-n-y (long o and final ee).",
+      "answer": "pony",
+      "steps": [
+        "Say /p/, long o, /n/ and the final ee sound."
+      ]
+    },
+    {
+      "question": "Segment baby into sound spellings.",
+      "answer": "b-a-b-y",
+      "steps": [
+        "Hear /b/, long a, /b/ and final ee."
+      ]
     }
   ],
   "exercises": [
@@ -365,6 +380,20 @@
       "question": "Which word ends with the same vowel sound as happy: baby or sky?",
       "answer": "baby",
       "solution": "The final y in happy and baby sounds like ee."
+    },
+    {
+      "id": "q25",
+      "type": "text",
+      "question": "Blend p-o-n-y (long o and final ee).",
+      "answer": "pony",
+      "solution": "Join the four sounds."
+    },
+    {
+      "id": "q26",
+      "type": "text",
+      "question": "Segment baby into sound spellings with hyphens.",
+      "answer": "b-a-b-y",
+      "solution": "The final y represents the ee sound."
     }
   ],
   "summary": "Long vowel sounds often sound like the name of a vowel letter. Long a can be written ai, ay or a-e: rain, day, cake. Long e can be written ee or ea: feet, leaf.",
