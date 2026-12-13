@@ -18,7 +18,9 @@
     "Check word order, capital letters, spacing and punctuation.",
     "Use and or but to join familiar words, phrases and simple sentences. Practise describing a familiar object with two or three sentences using a picture or real object.",
     "Plan a short description using a few key words. Write a first version, reread it, and improve the wording or correct a mistake with a teacher's guidance.",
-    "Write simple instructions using a base verb. Use first and then to show the order: First fold the paper. Then draw a face."
+    "Write simple instructions using a base verb. Use first and then to show the order: First fold the paper. Then draw a face.",
+    "Write basic questions and answers about fictional personal details. For example: How old are you? I am eight years old.",
+    "Write about abilities using can or cannot plus a base verb. Join two abilities with and or contrast them with but."
   ],
   "grammar": [
     {
@@ -163,6 +165,20 @@
       "answer": "First draw a square. Then draw two arms.",
       "steps": [
         "Use action verbs and order words."
+      ]
+    },
+    {
+      "question": "Write a question asking a fictional pupil their age, followed by an answer.",
+      "answer": "How old are you? I am eight years old.",
+      "steps": [
+        "Use a question mark for the question and a full stop for the answer."
+      ]
+    },
+    {
+      "question": "Write about a robot that can walk but cannot jump.",
+      "answer": "The robot can walk but it cannot jump.",
+      "steps": [
+        "Use base verbs after can and cannot."
       ]
     }
   ],
@@ -310,6 +326,20 @@
       "question": "Write two instructions for making a paper picture. Use first and then.",
       "answer": "First draw a circle. Then colour it.",
       "solution": "Accept two safe, clear instructions in sequence."
+    },
+    {
+      "id": "q21",
+      "type": "open",
+      "question": "Write a question and answer about a fictional pupil's favourite hobby.",
+      "answer": "What is your favourite hobby? My favourite hobby is drawing.",
+      "solution": "Accept a clear question and a matching answer with suitable punctuation."
+    },
+    {
+      "id": "q22",
+      "type": "open",
+      "question": "Write a sentence about a robot that can clap but cannot swim.",
+      "answer": "The robot can clap but it cannot swim.",
+      "solution": "Accept a sentence expressing both abilities using can and cannot."
     }
   ],
   "summary": "A complete sentence usually contains a subject and a verb. The subject tells who or what the sentence is about. Add an object when the verb needs one: Mei reads a book.",
