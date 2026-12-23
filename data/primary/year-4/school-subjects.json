@@ -1,0 +1,299 @@
+{
+  "id": "primary-4-school-subjects",
+  "title": "School Subjects, Clubs and Timetables",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Talk about primary school subjects, weekly timetables, co-curricular clubs and everyday household chores.",
+  "definition": "School and weekly routine vocabulary helps pupils describe what they study, when lessons take place, and how they help at home.",
+  "rules": [
+    "Capitalise languages and specific school subjects when naming timetable entries: English, Malay, Science, Mathematics.",
+    "Use have/has to say which lessons appear on your timetable: I have Science on Tuesdays.",
+    "Use on before days of the week and at before lesson start times.",
+    "Notice British English school terms: Maths, timetable, PE (Physical Education), assembly, tuck shop/canteen.",
+    "Combine chores with frequency phrases: I sweep the porch every Saturday."
+  ],
+  "grammar": [
+    {
+      "expression": "We have Maths at half past eight on Monday.",
+      "description": "Combine subject, at + time and on + day."
+    },
+    {
+      "expression": "My favourite subject is Art because I love drawing.",
+      "description": "Give a reason with because."
+    },
+    {
+      "expression": "How often do you have PE? Twice a week.",
+      "description": "Ask and answer about timetable frequency."
+    },
+    {
+      "expression": "After school, I attend the Robotics Club.",
+      "description": "Use attend for clubs and meetings."
+    },
+    {
+      "expression": "On Fridays, we gather for morning assembly.",
+      "description": "Use on + plural day for repeating weekly events."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "Maths",
+      "description": "short British English name for Mathematics"
+    },
+    {
+      "expression": "Science",
+      "description": "study of living things, materials and the world"
+    },
+    {
+      "expression": "History",
+      "description": "study of past events and civilisations"
+    },
+    {
+      "expression": "PE",
+      "description": "Physical Education; sports and exercise lessons"
+    },
+    {
+      "expression": "Music",
+      "description": "learning to sing, listen and play instruments"
+    },
+    {
+      "expression": "Art",
+      "description": "drawing, painting and crafting lessons"
+    },
+    {
+      "expression": "ICT",
+      "description": "Information and Communications Technology (computing)"
+    },
+    {
+      "expression": "Moral Education",
+      "description": "lessons teaching good values and citizenship"
+    },
+    {
+      "expression": "co-curricular",
+      "description": "school clubs, sports and uniform units outside lessons"
+    },
+    {
+      "expression": "timetable",
+      "description": "weekly chart of subjects and times"
+    },
+    {
+      "expression": "assembly",
+      "description": "school-wide gathering for notices and the anthem"
+    },
+    {
+      "expression": "recess",
+      "description": "short break between lessons to eat and rest"
+    },
+    {
+      "expression": "take out the rubbish",
+      "description": "carry waste bags to the outdoor bin"
+    },
+    {
+      "expression": "set the table",
+      "description": "put plates, cups and cutlery ready for a meal"
+    },
+    {
+      "expression": "clear the table",
+      "description": "remove dirty plates after eating"
+    },
+    {
+      "expression": "fold the laundry",
+      "description": "neatly fold clean dry clothes"
+    },
+    {
+      "expression": "rake the leaves",
+      "description": "gather fallen leaves with a rake"
+    },
+    {
+      "expression": "wash the dishes",
+      "description": "clean plates, bowls and cups after a meal"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which subject teaches about past events and famous rulers?",
+      "steps": [
+        "Studying the past is History."
+      ],
+      "answer": "History"
+    },
+    {
+      "question": "What does PE stand for?",
+      "steps": [
+        "PE is sports and exercise class."
+      ],
+      "answer": "Physical Education"
+    },
+    {
+      "question": "Which chore means putting plates and spoons on the table before dinner?",
+      "steps": [
+        "Preparing the table before eating is set the table."
+      ],
+      "answer": "set the table"
+    },
+    {
+      "question": "What is the British English short form for Mathematics?",
+      "steps": [
+        "British English keeps the s at the end."
+      ],
+      "answer": "Maths"
+    },
+    {
+      "question": "Complete: We have Science ___ Wednesday morning. (in, on or at)",
+      "steps": [
+        "Use on before a day."
+      ],
+      "answer": "on"
+    },
+    {
+      "question": "What do we call clubs and uniform units held after normal lessons?",
+      "steps": [
+        "They are co-curricular activities."
+      ],
+      "answer": "co-curricular"
+    },
+    {
+      "question": "Which chore means putting clean dry clothes away neatly?",
+      "steps": [
+        "Clean clothes are laundry."
+      ],
+      "answer": "fold the laundry"
+    },
+    {
+      "question": "Which break allows pupils to visit the canteen during school hours?",
+      "steps": [
+        "The mid-morning break is recess."
+      ],
+      "answer": "recess"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which subject studies the past?",
+      "answer": "History",
+      "solution": "History explores past events."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which subject includes experiments with plants and magnets?",
+      "answer": "Science",
+      "solution": "Science studies the natural world."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is the British English short word for Mathematics?",
+      "answer": "Maths",
+      "solution": "British English writes Maths with an s."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What does PE stand for?",
+      "answer": "Physical Education",
+      "solution": "PE stands for Physical Education."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What is the whole-school gathering for notices called?",
+      "answer": "assembly",
+      "solution": "Morning assembly brings pupils and teachers together."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is the mid-morning break for eating snacks called?",
+      "answer": "recess",
+      "solution": "Pupils eat at the canteen during recess."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which phrase means gathering fallen leaves in the garden?",
+      "answer": "rake the leaves",
+      "solution": "A rake gathers dry leaves."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which phrase means placing plates and cutlery ready before a meal?",
+      "answer": "set the table",
+      "solution": "You set the table before eating and clear it after."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which phrase means carrying full waste bags to the outdoor bin?",
+      "answer": "take out the rubbish",
+      "solution": "Rubbish is the British English word for waste."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which word describes school clubs, sports teams and scouts?",
+      "answer": "co-curricular",
+      "solution": "Co-curricular activities support classroom learning."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: Music starts ___ 10:30 a.m. (in, on or at)",
+      "answer": "at",
+      "solution": "Use at for exact times."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: We have Art ___ Thursday. (in, on or at)",
+      "answer": "on",
+      "solution": "Use on for days of the week."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Farah ___ ICT every Tuesday. (have or has)",
+      "answer": "has",
+      "solution": "Farah is singular, so use has."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which word describes a chart of weekly lessons?",
+      "answer": "timetable",
+      "solution": "A timetable shows every lesson day and time."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: After dinner, I ___ the table. (clear or rake)",
+      "answer": "clear",
+      "solution": "Clear the table means remove dirty plates."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What subject helps pupils learn good values and honesty?",
+      "answer": "Moral Education",
+      "solution": "Moral Education focuses on values."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write three sentences about your favourite school day, naming two subjects and one club.",
+      "answer": "My favourite day is Wednesday. We have Science in the morning and Art after recess. In the afternoon, I attend the Badminton Club.",
+      "solution": "Capitalise subjects, days and clubs, and use on/at accurately."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "List two chores you help with at home each week.",
+      "answer": "Every evening I set the table before dinner. On Saturdays I help fold the laundry.",
+      "solution": "Include clear chore phrases and time signals."
+    }
+  ],
+  "summary": "Name school subjects using British English terms (Maths, PE, timetable, assembly, recess) and talk clearly about clubs and weekly household chores.",
+  "relatedTopics": ["primary-4-have-to-chores", "primary-4-present-simple-continuous", "primary-4-reading-nonfiction"]
+}

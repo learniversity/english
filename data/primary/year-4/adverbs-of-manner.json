@@ -1,0 +1,289 @@
+{
+  "id": "primary-4-adverbs-of-manner",
+  "title": "Adverbs of Manner and Preference Verbs",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Describe HOW actions are performed using adverbs of manner, and talk about likes using love, like, enjoy, prefer and hate + verb-ing.",
+  "definition": "Adverbs of manner modify verbs to show how an action is done (carefully, loudly, well, fast). Preference verbs express feelings about activities.",
+  "rules": [
+    "Form most adverbs of manner by adding -ly to an adjective: slow → slowly, neat → neatly, polite → politely.",
+    "If an adjective ends in consonant + y, change y to i and add -ly: happy → happily, easy → easily.",
+    "Learn irregular adverbs that do NOT add -ly: good → well, fast → fast, hard → hard, early → early, late → late.",
+    "Place the adverb after the verb or object: She played the match well. He tied his trainers carefully.",
+    "Follow preference verbs (love, like, enjoy, prefer, don't mind, hate) with verb-ing: I love cycling. She prefers swimming to jogging."
+  ],
+  "grammar": [
+    {
+      "expression": "The goalkeeper caught the ball quickly.",
+      "description": "Regular adverb ending in -ly modifies caught."
+    },
+    {
+      "expression": "Amir plays badminton very well.",
+      "description": "Irregular adverb well modifies plays (never: plays good)."
+    },
+    {
+      "expression": "They trained hard for the inter-school match.",
+      "description": "Hard does not add -ly when meaning with great effort."
+    },
+    {
+      "expression": "The team celebrated happily after winning.",
+      "description": "Change y to ily in happily."
+    },
+    {
+      "expression": "I prefer playing hockey to watching it.",
+      "description": "Use prefer + verb-ing + to + verb-ing."
+    },
+    {
+      "expression": "She hates losing, so she practises carefully.",
+      "description": "Combine preference verb + adverb of manner."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "slowly",
+      "description": "at a low speed"
+    },
+    {
+      "expression": "quickly",
+      "description": "at a fast speed"
+    },
+    {
+      "expression": "carefully",
+      "description": "with attention to avoid mistakes or danger"
+    },
+    {
+      "expression": "loudly",
+      "description": "with a lot of sound"
+    },
+    {
+      "expression": "quietly",
+      "description": "with very little sound"
+    },
+    {
+      "expression": "happily",
+      "description": "in a cheerful way (happy → happily)"
+    },
+    {
+      "expression": "easily",
+      "description": "without difficulty (easy → easily)"
+    },
+    {
+      "expression": "politely",
+      "description": "showing good manners"
+    },
+    {
+      "expression": "neatly",
+      "description": "in a tidy, orderly way"
+    },
+    {
+      "expression": "well",
+      "description": "irregular adverb of good"
+    },
+    {
+      "expression": "fast",
+      "description": "irregular adverb (same form as adjective)"
+    },
+    {
+      "expression": "hard",
+      "description": "irregular adverb meaning with strong effort"
+    },
+    {
+      "expression": "calmly",
+      "description": "in a relaxed, steady way"
+    },
+    {
+      "expression": "proudly",
+      "description": "showing pleased pride in an achievement"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Change careful into an adverb.",
+      "steps": [
+        "Add -ly to careful."
+      ],
+      "answer": "carefully"
+    },
+    {
+      "question": "Change happy into an adverb.",
+      "steps": [
+        "Change y to i, then add -ly."
+      ],
+      "answer": "happily"
+    },
+    {
+      "question": "Complete: Mei Ling swims very ___. (good or well)",
+      "steps": [
+        "Describe the verb swims using adverb well."
+      ],
+      "answer": "well"
+    },
+    {
+      "question": "Complete: The sprinter ran ___. (fast or fastly)",
+      "steps": [
+        "Fast has no -ly form."
+      ],
+      "answer": "fast"
+    },
+    {
+      "question": "Complete: She enjoys ___ gymnastics. (do or doing)",
+      "steps": [
+        "Use verb-ing after enjoys."
+      ],
+      "answer": "doing"
+    },
+    {
+      "question": "Complete: I prefer jogging ___ cycling. (to or than)",
+      "steps": [
+        "Use prefer ... to ..."
+      ],
+      "answer": "to"
+    },
+    {
+      "question": "Change easy into an adverb.",
+      "steps": [
+        "Change y to i and add -ly."
+      ],
+      "answer": "easily"
+    },
+    {
+      "question": "Correct: He writes very neat.",
+      "steps": [
+        "Use the adverb neatly after the verb writes."
+      ],
+      "answer": "He writes very neatly."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Write the adverb form of quick.",
+      "answer": "quickly",
+      "solution": "Add -ly."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Write the adverb form of careful.",
+      "answer": "carefully",
+      "solution": "Careful + -ly = carefully."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Write the adverb form of happy.",
+      "answer": "happily",
+      "solution": "Change y to ily."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Write the adverb form of easy.",
+      "answer": "easily",
+      "solution": "Change y to ily."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Write the adverb form of polite.",
+      "answer": "politely",
+      "solution": "Add -ly directly."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Write the adverb form of good.",
+      "answer": "well",
+      "solution": "Good → well (irregular)."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: The cheetah runs ___. (fast or fastly)",
+      "answer": "fast",
+      "solution": "Fast is irregular and never takes -ly."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: Our team practised ___ for the tournament. (hard or hardly)",
+      "answer": "hard",
+      "solution": "Hard means with strong effort."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Please speak ___ inside the library. (quiet or quietly)",
+      "answer": "quietly",
+      "solution": "Modify the verb speak with an adverb."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: Danial played table tennis really ___. (good or well)",
+      "answer": "well",
+      "solution": "Modify the verb played with well."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: The crowd cheered ___ when the goal went in. (loud or loudly)",
+      "answer": "loudly",
+      "solution": "Modify cheered with loudly."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: Farah loves ___ badminton with her sister. (play or playing)",
+      "answer": "playing",
+      "solution": "Use verb-ing after loves."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: I prefer swimming ___ running. (to or than)",
+      "answer": "to",
+      "solution": "The structure is prefer X to Y."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: She held the trophy ___. (proud or proudly)",
+      "answer": "proudly",
+      "solution": "Modify held with proudly."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: They danced very happy on stage.",
+      "answer": "They danced very happily on stage.",
+      "solution": "Use adverb happily to describe danced.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: She sings very good.",
+      "answer": "She sings very well.",
+      "solution": "Use the irregular adverb well.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences describing how athletes perform in a sport using adverbs of manner.",
+      "answer": "The archers aim calmly at the target. The relay runners pass the baton quickly.",
+      "solution": "Use adverbs correctly after verbs."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one sentence comparing two hobbies using prefer ... to ...",
+      "answer": "I prefer drawing posters to playing video games.",
+      "solution": "Use verb-ing on both sides of to."
+    }
+  ],
+  "summary": "Form adverbs with -ly (y → ily) and remember irregular adverbs (well, fast, hard). Follow preference verbs like love, enjoy, hate and prefer with verb-ing.",
+  "relatedTopics": ["primary-4-sports-competitions", "primary-4-how-questions-travel", "primary-4-writing-grammar-editing"]
+}

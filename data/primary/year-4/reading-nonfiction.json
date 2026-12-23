@@ -1,0 +1,282 @@
+{
+  "id": "primary-4-reading-nonfiction",
+  "title": "Reading Fact Files, Articles and Diagrams",
+  "level": "primary-4",
+  "category": "Reading",
+  "introduction": "Read informational texts, travel brochures, animal fact files and labelled diagrams to extract accurate facts quickly.",
+  "definition": "Non-fiction texts give real facts and explanations using features such as headings, subheadings, captions, bold words, bullet lists and tables.",
+  "rules": [
+    "Preview text features first: read the title, subheadings, captions and diagram labels before reading the body text.",
+    "Skim quickly to get the general topic, and scan for specific facts such as numbers, dates, measurements or names.",
+    "Check bold words and the glossary to learn important subject terms.",
+    "Separate provable facts (numbers, habitats, dates) from the author's opinions (amazing, best, boring)."
+  ],
+  "grammar": [
+    {
+      "expression": "Subheading: Diet and Habitat",
+      "description": "Short noun phrases organise fact files into clear sections."
+    },
+    {
+      "expression": "A Rafflesia flower can measure up to one metre across.",
+      "description": "Exact metric measurements support factual statements."
+    },
+    {
+      "expression": "Caption: A sun bear climbing a rainforest tree in Sabah.",
+      "description": "Captions describe photographs and diagrams."
+    },
+    {
+      "expression": "The glossary explains tricky words at the back of an article.",
+      "description": "Use present simple to explain text features."
+    },
+    {
+      "expression": "According to the brochure, the museum opens at 9:00 a.m.",
+      "description": "Cite the source with According to..."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "non-fiction",
+      "description": "writing based on real facts and information"
+    },
+    {
+      "expression": "fact file",
+      "description": "compact summary sheet of key facts about a topic"
+    },
+    {
+      "expression": "subheading",
+      "description": "smaller title introducing one section of a text"
+    },
+    {
+      "expression": "caption",
+      "description": "short explanation printed beneath a photo or diagram"
+    },
+    {
+      "expression": "diagram",
+      "description": "labelled drawing explaining how something works or looks"
+    },
+    {
+      "expression": "glossary",
+      "description": "mini-dictionary explaining bold terms from a text"
+    },
+    {
+      "expression": "skim",
+      "description": "read quickly to understand the general idea"
+    },
+    {
+      "expression": "scan",
+      "description": "search quickly for a specific date, number or word"
+    },
+    {
+      "expression": "brochure",
+      "description": "folded booklet giving travel or event information"
+    },
+    {
+      "expression": "source",
+      "description": "book, website or brochure where facts come from"
+    },
+    {
+      "expression": "bold text",
+      "description": "darker thicker print highlighting key words"
+    },
+    {
+      "expression": "headline",
+      "description": "large main title of a news article"
+    },
+    {
+      "expression": "bullet point",
+      "description": "dot marking a short item in a list"
+    },
+    {
+      "expression": "table",
+      "description": "grid organising facts into rows and columns"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which reading skill helps you find the year a bridge opened without reading every word?",
+      "steps": [
+        "Looking for one specific number is scanning."
+      ],
+      "answer": "scan"
+    },
+    {
+      "question": "Which reading skill helps you understand the main topic of an article in 15 seconds?",
+      "steps": [
+        "Quickly reading headings and first lines is skimming."
+      ],
+      "answer": "skim"
+    },
+    {
+      "question": "What short line of text explains a photograph inside an article?",
+      "steps": [
+        "Text under a photo is a caption."
+      ],
+      "answer": "caption"
+    },
+    {
+      "question": "Where would you check the meaning of a bold word in a science book?",
+      "steps": [
+        "The glossary defines key subject words."
+      ],
+      "answer": "glossary"
+    },
+    {
+      "question": "Fact File: 'Animal: Pygmy Elephant · Height: about 2.5 m · Habitat: Sabah rainforest.' What is its habitat?",
+      "steps": [
+        "Read directly after Habitat."
+      ],
+      "answer": "Sabah rainforest"
+    },
+    {
+      "question": "Brochure: 'Penang Hill Railway · Opens: 6:30 a.m. · Last train down: 11:00 p.m.' When does it open?",
+      "steps": [
+        "Scan for Opens."
+      ],
+      "answer": "6:30 a.m."
+    },
+    {
+      "question": "What is the main title of a newspaper article called?",
+      "steps": [
+        "News titles are headlines."
+      ],
+      "answer": "headline"
+    },
+    {
+      "question": "Is 'The proboscis monkey is the funniest monkey' a fact or an opinion?",
+      "steps": [
+        "Funniest expresses personal feeling, not a proven measurement."
+      ],
+      "answer": "opinion"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What kind of text presents real facts rather than invented stories?",
+      "answer": "non-fiction",
+      "solution": "Non-fiction includes articles, fact files and brochures."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What smaller title introduces a section inside a long article?",
+      "answer": "subheading",
+      "solution": "Subheadings help readers jump to the section they need."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What short description sits below a photograph?",
+      "answer": "caption",
+      "solution": "Captions explain photos and drawings."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What mini-dictionary defines bold subject words at the back of a text?",
+      "answer": "glossary",
+      "solution": "A glossary lists key words in alphabetical order."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which reading strategy searches quickly for a specific date or number?",
+      "answer": "scan",
+      "solution": "Scan for exact facts."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which reading strategy reads quickly for the overall main idea?",
+      "answer": "skim",
+      "solution": "Skim headings and opening sentences."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is a folded booklet giving tourist or event information?",
+      "answer": "brochure",
+      "solution": "Travel brochures highlight key attractions."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What is a labelled drawing explaining parts of a plant or machine?",
+      "answer": "diagram",
+      "solution": "Diagrams show parts clearly with labels."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is the large main title of a news article called?",
+      "answer": "headline",
+      "solution": "Headlines summarise the main news."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Fact File: 'Species: Leatherback Turtle · Diet: Jellyfish · Lifespan: up to 50 years.' What does it eat?",
+      "answer": "jellyfish",
+      "solution": "Scan after Diet."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Fact File: 'Species: Leatherback Turtle · Lifespan: up to 50 years.' Write the number of years.",
+      "answer": "50",
+      "solution": "Scan after Lifespan."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Brochure: 'Kuala Lumpur Bird Park · Adult: RM45 · Child: RM30.' How much for one child?",
+      "answer": "RM30",
+      "solution": "Scan after Child."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What grid organises numbers and facts into rows and columns?",
+      "answer": "table",
+      "solution": "Tables make comparing facts easy."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What word names the book, website or brochure where facts come from?",
+      "answer": "source",
+      "solution": "Always check reliable sources."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Fact or opinion? 'The sun bear has a golden patch on its chest.'",
+      "answer": "fact",
+      "solution": "This is observable and provable."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Fact or opinion? 'Visit our museum for the best afternoon ever!'",
+      "answer": "opinion",
+      "solution": "Best afternoon ever is a persuasive opinion."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a mini fact file about a Malaysian landmark or animal with three subheadings.",
+      "answer": "Animal: Rhinoceros Hornbill. Habitat: Rainforests of Borneo and Peninsular Malaysia. Special Feature: Large bright orange-and-red casque on its beak.",
+      "solution": "Use short factual lines and clear labels."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Explain when you would skim a text and when you would scan it.",
+      "answer": "I skim a brochure first to see what place it is about, and I scan it to find the exact opening time or ticket price.",
+      "solution": "Show the difference between general idea and specific detail."
+    }
+  ],
+  "summary": "Use titles, subheadings, captions, bold text, glossaries and tables to understand non-fiction texts quickly. Skim for the main idea, scan for exact facts, and separate facts from opinions.",
+  "relatedTopics": ["primary-4-reading-narratives", "primary-4-wildlife-adaptations", "primary-4-writing-emails-reports"]
+}

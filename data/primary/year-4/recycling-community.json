@@ -1,0 +1,290 @@
+{
+  "id": "primary-4-recycling-community",
+  "title": "Recycling, Materials and Helping Others",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Describe recyclable materials, community clean-ups (gotong-royong), charity activities and how everyone can help protect the planet.",
+  "definition": "Environment and community vocabulary helps us name materials, sort waste into recycling bins and explain ways to volunteer and help others.",
+  "rules": [
+    "Learn the 3Rs: Reduce (use less), Reuse (use again), Recycle (turn into new things).",
+    "Sort recyclables properly: blue bin for paper, brown bin for glass, orange bin for plastic and metal cans (as used in Malaysia).",
+    "Use made of to name the material of an object: This jar is made of glass.",
+    "Join helpful actions with so that or to explain purpose: We sort bottles to reduce waste."
+  ],
+  "grammar": [
+    {
+      "expression": "These boxes are made of cardboard.",
+      "description": "Use are made of + material for plural items."
+    },
+    {
+      "expression": "Everyone should help keep our neighbourhood clean.",
+      "description": "Everyone takes a singular verb or modal."
+    },
+    {
+      "expression": "Put paper in the blue recycling bin.",
+      "description": "Imperative instruction for sorting waste."
+    },
+    {
+      "expression": "She donated her old books to the school library.",
+      "description": "Past simple describing a helpful action."
+    },
+    {
+      "expression": "They are organising a gotong-royong this Saturday.",
+      "description": "British spelling organising with s."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "paper",
+      "description": "material made from wood pulp for books and newspapers"
+    },
+    {
+      "expression": "cardboard",
+      "description": "thick stiff paper used for packing boxes"
+    },
+    {
+      "expression": "glass",
+      "description": "clear hard material used for bottles and jars"
+    },
+    {
+      "expression": "metal",
+      "description": "strong material such as aluminium or steel used for tins"
+    },
+    {
+      "expression": "plastic",
+      "description": "light synthetic material used for bags and bottles"
+    },
+    {
+      "expression": "compost",
+      "description": "natural fertiliser made from rotting food scraps and leaves"
+    },
+    {
+      "expression": "gotong-royong",
+      "description": "Malaysian community spirit of working together voluntarily"
+    },
+    {
+      "expression": "volunteer",
+      "description": "person who offers to help without payment"
+    },
+    {
+      "expression": "donate",
+      "description": "give money, clothes or books to help others"
+    },
+    {
+      "expression": "charity",
+      "description": "organisation that raises help for people or animals in need"
+    },
+    {
+      "expression": "community",
+      "description": "group of people living in the same area"
+    },
+    {
+      "expression": "sleeping bag",
+      "description": "warm zipped bag used when camping"
+    },
+    {
+      "expression": "torch",
+      "description": "handheld electric light (British English)"
+    },
+    {
+      "expression": "recycling bin",
+      "description": "special bin for sorting paper, glass, metal or plastic"
+    },
+    {
+      "expression": "landfill",
+      "description": "place where large amounts of waste are buried"
+    },
+    {
+      "expression": "energy",
+      "description": "power used to run lights, fans and machines"
+    }
+  ],
+  "examples": [
+    {
+      "question": "In Malaysia, which colour recycling bin is for paper?",
+      "steps": [
+        "Blue = paper, brown = glass, orange = plastic & metal."
+      ],
+      "answer": "blue"
+    },
+    {
+      "question": "In Malaysia, which colour recycling bin is for glass?",
+      "steps": [
+        "Brown bins collect glass jars and bottles."
+      ],
+      "answer": "brown"
+    },
+    {
+      "question": "What British English word means a handheld electric light for camping?",
+      "steps": [
+        "British English uses torch."
+      ],
+      "answer": "torch"
+    },
+    {
+      "question": "What verb means to give books, clothes or money to help others?",
+      "steps": [
+        "Giving freely to those in need is donate."
+      ],
+      "answer": "donate"
+    },
+    {
+      "question": "What is thick stiff paper used for cereal or shipping boxes?",
+      "steps": [
+        "Packing boxes are made of cardboard."
+      ],
+      "answer": "cardboard"
+    },
+    {
+      "question": "What turns fruit peels and garden leaves into soil food?",
+      "steps": [
+        "Decomposed plant scraps make compost."
+      ],
+      "answer": "compost"
+    },
+    {
+      "question": "Complete: This bottle is made ___ glass. (of or from)",
+      "steps": [
+        "When you can still see the material, use made of."
+      ],
+      "answer": "of"
+    },
+    {
+      "question": "What is a person who helps a community without being paid called?",
+      "steps": [
+        "An unpaid helper is a volunteer."
+      ],
+      "answer": "volunteer"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "In Malaysia, which colour recycling bin collects paper?",
+      "answer": "blue",
+      "solution": "Blue bin = paper."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "In Malaysia, which colour recycling bin collects glass?",
+      "answer": "brown",
+      "solution": "Brown bin = glass."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "In Malaysia, which colour recycling bin collects plastic and metal?",
+      "answer": "orange",
+      "solution": "Orange bin = plastic and metal."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What thick stiff paper is used to make packing boxes?",
+      "answer": "cardboard",
+      "solution": "Cardboard boxes can be flattened and recycled."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What material are jam jars usually made of?",
+      "answer": "glass",
+      "solution": "Jars are made of glass."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is the British English word for a handheld camping light?",
+      "answer": "torch",
+      "solution": "British English uses torch."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What natural fertiliser is made from leaves and vegetable scraps?",
+      "answer": "compost",
+      "solution": "Compost feeds garden plants."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What verb means to give clothes, toys or money to people in need?",
+      "answer": "donate",
+      "solution": "Donating helps charities and families."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What do we call a person who helps freely without payment?",
+      "answer": "volunteer",
+      "solution": "Volunteers support clean-ups and charities."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What Malaysian term describes neighbours working together to clean an area?",
+      "answer": "gotong-royong",
+      "solution": "Gotong-royong builds strong community teamwork."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What place holds large amounts of buried rubbish?",
+      "answer": "landfill",
+      "solution": "Recycling reduces waste sent to landfills."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which R means to use less of something?",
+      "answer": "reduce",
+      "solution": "Reduce, Reuse, Recycle."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Those drink cans are made ___ metal. (of or by)",
+      "answer": "of",
+      "solution": "Use made of + material."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What is a warm zipped bag used for sleeping in a tent?",
+      "answer": "sleeping bag",
+      "solution": "Campers use sleeping bags at night."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What do we call a group raising help for people or animals in need?",
+      "answer": "charity",
+      "solution": "Charities support communities."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What power runs fans, lights and computers?",
+      "answer": "energy",
+      "solution": "Switching off fans saves energy."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Explain how your class can help during a school gotong-royong.",
+      "answer": "We can pick up litter, sort plastic bottles into the orange bin, and recycle old newspapers in the blue bin.",
+      "solution": "Mention recycling colours and teamwork."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two sentences describing an object you reused instead of throwing away.",
+      "answer": "I washed an empty glass jar and reused it as a pencil holder. It looks neat and helps reduce rubbish.",
+      "solution": "Name the material and how it was reused."
+    }
+  ],
+  "summary": "Sort waste into blue (paper), brown (glass) and orange (plastic/metal) bins, name materials using made of, and practise Reduce, Reuse, Recycle and community teamwork.",
+  "relatedTopics": ["primary-4-pronouns-object-possessive", "primary-4-writing-emails-reports", "primary-3-environment"]
+}

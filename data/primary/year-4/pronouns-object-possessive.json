@@ -1,0 +1,281 @@
+{
+  "id": "primary-4-pronouns-object-possessive",
+  "title": "Object Pronouns, Indefinite Pronouns and Possessives",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Avoid repeating nouns by using object pronouns, indefinite pronouns and possessive nouns correctly.",
+  "definition": "Object pronouns receive an action (me, him, her, us, them). Indefinite pronouns refer to non-specific people or things (someone, anyone, everyone, no one). Possessive 's/s' shows ownership.",
+  "rules": [
+    "Use object pronouns after verbs and prepositions: Help me! Give the torch to him. Wait for us.",
+    "Match subject → object: I→me, you→you, he→him, she→her, it→it, we→us, they→them.",
+    "Indefinite pronouns take a SINGULAR verb: Everyone is ready. Someone has left a bag.",
+    "Use some- words (someone, something) in positive sentences; any- words (anyone, anything) in questions and negatives; no- words (no one, nothing) with a positive verb.",
+    "For singular ownership add 's (Aina's bottle); for regular plural ownership add s' (the pupils' bags)."
+  ],
+  "grammar": [
+    {
+      "expression": "Can you pass the sleeping bag to me?",
+      "description": "Object pronoun me follows the preposition to."
+    },
+    {
+      "expression": "Everyone is helping to clean the park.",
+      "description": "Everyone always takes singular verb is."
+    },
+    {
+      "expression": "Is there anything inside that box?",
+      "description": "Use anything in general questions."
+    },
+    {
+      "expression": "No one was late for the clean-up.",
+      "description": "Use a positive verb with no one (never double negative)."
+    },
+    {
+      "expression": "That is my brother's bicycle.",
+      "description": "Singular noun takes 's."
+    },
+    {
+      "expression": "Those are the teachers' notebooks.",
+      "description": "Plural noun ending in s takes apostrophe only (s')."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "me / you / him / her",
+      "description": "singular object pronouns"
+    },
+    {
+      "expression": "it / us / them",
+      "description": "object pronouns for things and plural groups"
+    },
+    {
+      "expression": "someone",
+      "description": "an unknown or unspecified person (positive)"
+    },
+    {
+      "expression": "anyone",
+      "description": "any person (questions and negatives)"
+    },
+    {
+      "expression": "everyone",
+      "description": "every single person (singular verb)"
+    },
+    {
+      "expression": "no one",
+      "description": "not a single person (written as two words)"
+    },
+    {
+      "expression": "something",
+      "description": "an unspecified thing (positive)"
+    },
+    {
+      "expression": "anything",
+      "description": "any thing (questions and negatives)"
+    },
+    {
+      "expression": "everything",
+      "description": "all things together (singular verb)"
+    },
+    {
+      "expression": "nothing",
+      "description": "not anything"
+    },
+    {
+      "expression": "singular possessive ('s)",
+      "description": "ownership by one person or thing (girl's)"
+    },
+    {
+      "expression": "plural possessive (s')",
+      "description": "ownership by two or more ending in s (girls')"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Replace Ravi: Please call Ravi.",
+      "steps": [
+        "Object pronoun for a boy is him."
+      ],
+      "answer": "Please call him."
+    },
+    {
+      "question": "Replace the newspapers: Recycle the newspapers.",
+      "steps": [
+        "Plural things use them."
+      ],
+      "answer": "Recycle them."
+    },
+    {
+      "question": "Complete: Everyone ___ excited about the camp. (is or are)",
+      "steps": [
+        "Everyone always takes a singular verb."
+      ],
+      "answer": "is"
+    },
+    {
+      "question": "Complete: There isn't ___ in the blue bin yet. (something or anything)",
+      "steps": [
+        "Negative sentence uses anything."
+      ],
+      "answer": "anything"
+    },
+    {
+      "question": "Complete: ___ left a water bottle on the bench. (Someone or Anyone)",
+      "steps": [
+        "Positive statement uses Someone."
+      ],
+      "answer": "Someone"
+    },
+    {
+      "question": "Write ownership for one cat: the food of the cat.",
+      "steps": [
+        "Singular noun takes 's."
+      ],
+      "answer": "the cat's food"
+    },
+    {
+      "question": "Write ownership for many boys: the caps of the boys.",
+      "steps": [
+        "Plural ending in s takes s'."
+      ],
+      "answer": "the boys' caps"
+    },
+    {
+      "question": "Correct: No one didn't see the key.",
+      "steps": [
+        "Avoid double negatives; use positive verb saw."
+      ],
+      "answer": "No one saw the key."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: Mum asked ___ to carry the bags. (I or me)",
+      "answer": "me",
+      "solution": "Use object pronoun me after a verb."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: Those cans are heavy. Let's sort ___. (they or them)",
+      "answer": "them",
+      "solution": "Them is the object pronoun for they."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: Where is Aina? I need to give this note to ___. (she or her)",
+      "answer": "her",
+      "solution": "Use her after preposition to."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: Mr Lee taught ___ how to make compost. (we or us)",
+      "answer": "us",
+      "solution": "Us is the object pronoun for we."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: ___ is knocking at the door. (Someone or Anyone)",
+      "answer": "Someone",
+      "solution": "Positive statement takes Someone."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: Did ___ find my lost torch? (someone or anyone)",
+      "answer": "anyone",
+      "solution": "General questions take anyone."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: I can't see ___ under the sofa. (something or anything)",
+      "answer": "anything",
+      "solution": "Negatives take anything."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: Everything ___ packed in the car. (is or are)",
+      "answer": "is",
+      "solution": "Everything takes a singular verb."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Everyone ___ wearing gloves today. (is or are)",
+      "answer": "is",
+      "solution": "Everyone takes singular is."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: There is ___ inside the empty jar. (nothing or anything)",
+      "answer": "nothing",
+      "solution": "Use nothing with positive verb is."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: ___ was home when I rang the bell. (No one or Anyone)",
+      "answer": "No one",
+      "solution": "Positive verb was pairs with No one."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Write ownership for one pupil: the desk of the pupil.",
+      "answer": "the pupil's desk",
+      "solution": "Singular noun adds 's."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Write ownership for several girls: the bags of the girls.",
+      "answer": "the girls' bags",
+      "solution": "Plural noun ending in s adds apostrophe only."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Write ownership for children (irregular plural): the books of the children.",
+      "answer": "the children's books",
+      "solution": "Irregular plural not ending in s adds 's."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: Please wait for we at the gate.",
+      "answer": "Please wait for us at the gate.",
+      "solution": "Use object pronoun us after for.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: Everyone are ready to help.",
+      "answer": "Everyone is ready to help.",
+      "solution": "Everyone takes singular is.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences about helping out using one object pronoun and one indefinite pronoun.",
+      "answer": "Everyone helped collect the plastic bottles. Then we passed them to the teacher.",
+      "solution": "Check singular verb with indefinite pronoun and correct object pronoun."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one sentence with singular 's and one sentence with plural s'.",
+      "answer": "Siti's helmet is on the shelf. The pupils' bicycles are parked neatly.",
+      "solution": "Place both apostrophes accurately."
+    }
+  ],
+  "summary": "Use object pronouns (me, him, her, us, them) after verbs and prepositions, keep indefinite pronouns (everyone, someone, everything) with singular verbs, and place apostrophes carefully for 's and s'.",
+  "relatedTopics": ["primary-4-recycling-community", "primary-3-house-possessives", "primary-4-writing-grammar-editing"]
+}

@@ -1,0 +1,274 @@
+{
+  "id": "primary-4-creative-language",
+  "title": "Poems, Short Stories and Graphic Novels",
+  "level": "primary-4",
+  "category": "Language Arts",
+  "introduction": "Explore poetry techniques, expressive storytelling and graphic novel panels, and respond with your own imaginative writing.",
+  "definition": "Year 4 Language Arts deepens enjoyment of poems, short stories and graphic novels by noticing imagery, sound devices, comic features and values.",
+  "rules": [
+    "Listen for sound devices in poems: rhyme (moon/spoon), alliteration (bright blue birds) and onomatopoeia (buzz, splash, sizzle).",
+    "Read graphic novels left to right, top to bottom, combining speech bubbles, thought bubbles, captions and facial expressions.",
+    "Explain why a poem or comic panel works well using specific words from the text.",
+    "Write creative extensions such as a new stanza, an alternate ending or a comic dialogue panel."
+  ],
+  "grammar": [
+    {
+      "expression": "Seven silver seagulls soared above the sea.",
+      "description": "Alliteration repeats the initial /s/ sound."
+    },
+    {
+      "expression": "The raindrops went pitter-patter on the tin roof.",
+      "description": "Onomatopoeia imitates real sounds."
+    },
+    {
+      "expression": "In a graphic novel, a speech bubble shows spoken words.",
+      "description": "Distinguish speech bubbles from thought bubbles."
+    },
+    {
+      "expression": "The poem makes me feel calm because of its soft imagery.",
+      "description": "Personal response linking mood to word choice."
+    },
+    {
+      "expression": "Her backpack was as heavy as a sack of rocks.",
+      "description": "Simile comparing two things with as ... as."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "stanza",
+      "description": "grouped set of lines forming a section of a poem"
+    },
+    {
+      "expression": "alliteration",
+      "description": "repeating the same beginning consonant sound in nearby words"
+    },
+    {
+      "expression": "onomatopoeia",
+      "description": "word that imitates the real sound it names (splash, buzz)"
+    },
+    {
+      "expression": "mood",
+      "description": "feeling or atmosphere created by a poem or story"
+    },
+    {
+      "expression": "graphic novel",
+      "description": "story told using comic panels, pictures and short text"
+    },
+    {
+      "expression": "panel",
+      "description": "single framed picture box in a comic or graphic novel"
+    },
+    {
+      "expression": "speech bubble",
+      "description": "bubble with a pointer showing what a character says"
+    },
+    {
+      "expression": "thought bubble",
+      "description": "cloud-shaped bubble showing what a character thinks"
+    },
+    {
+      "expression": "sound effect",
+      "description": "bold printed sound word in a comic such as CRASH!"
+    },
+    {
+      "expression": "simile",
+      "description": "comparison using like or as"
+    },
+    {
+      "expression": "alternate ending",
+      "description": "different final outcome imagined by the reader"
+    },
+    {
+      "expression": "rhyme scheme",
+      "description": "pattern of rhyming end words across lines (e.g. AABB)"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which sound device is in 'Busy bees buzz beside bright blooms'?",
+      "steps": [
+        "Many words start with the /b/ sound."
+      ],
+      "answer": "alliteration"
+    },
+    {
+      "question": "Which sound device is the word 'splash'?",
+      "steps": [
+        "Splash imitates the sound of water."
+      ],
+      "answer": "onomatopoeia"
+    },
+    {
+      "question": "In a comic, what bubble shows secret thoughts inside a character's head?",
+      "steps": [
+        "Cloud-shaped bubbles hold thoughts."
+      ],
+      "answer": "thought bubble"
+    },
+    {
+      "question": "What do we call one framed picture box in a graphic novel?",
+      "steps": [
+        "Each box is called a panel."
+      ],
+      "answer": "panel"
+    },
+    {
+      "question": "What is a grouped block of lines in a poem called?",
+      "steps": [
+        "Poems are arranged into stanzas."
+      ],
+      "answer": "stanza"
+    },
+    {
+      "question": "What word describes the feeling or atmosphere of a poem?",
+      "steps": [
+        "Examples: joyful, spooky, peaceful."
+      ],
+      "answer": "mood"
+    },
+    {
+      "question": "What do we call an imagined new ending written by a reader?",
+      "steps": [
+        "Alternate means different option."
+      ],
+      "answer": "alternate ending"
+    },
+    {
+      "question": "Identify the rhyme: 'The boat glides past the glowing shore, while gentle ripples tap the oar.'",
+      "steps": [
+        "Shore and oar share the same ending sound."
+      ],
+      "answer": "shore and oar"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What sound device repeats the same beginning sound, as in 'Tall tigers tiptoe'?",
+      "answer": "alliteration",
+      "solution": "Repeated /t/ start sounds = alliteration."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What sound device uses words that imitate real sounds like buzz or bang?",
+      "answer": "onomatopoeia",
+      "solution": "Buzz, splash and sizzle are onomatopoeia."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which word is an example of onomatopoeia? (splash or blue)",
+      "answer": "splash",
+      "solution": "Splash sounds like hitting water."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is a grouped section of lines in a poem called?",
+      "answer": "stanza",
+      "solution": "Stanzas separate ideas in a poem."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What word describes the feeling created by a poem or scene?",
+      "answer": "mood",
+      "solution": "Imagery shapes the mood."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is a story told with comic panels, pictures and speech bubbles called?",
+      "answer": "graphic novel",
+      "solution": "Graphic novels blend art and words."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is one framed drawing box in a comic called?",
+      "answer": "panel",
+      "solution": "Read panels left to right, top to bottom."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which bubble shows words spoken aloud by a character?",
+      "answer": "speech bubble",
+      "solution": "Speech bubbles have a pointed tail."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which bubble shows silent ideas inside a character's mind?",
+      "answer": "thought bubble",
+      "solution": "Thought bubbles look like clouds with small circles."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What do we call bold comic words like BOOM! or WHOOSH!?",
+      "answer": "sound effect",
+      "solution": "Sound effects make action scenes lively."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What is a comparison using like or as called?",
+      "answer": "simile",
+      "solution": "Example: as quiet as a mouse."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What do we call the pattern of rhyming line endings (like AABB)?",
+      "answer": "rhyme scheme",
+      "solution": "Matching letters mark rhyming lines."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What do we call a brand-new ending imagined by a reader?",
+      "answer": "alternate ending",
+      "solution": "Writing an alternate ending shows creativity."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete the alliteration: Green grass ___ gently. (grows or shines)",
+      "answer": "grows",
+      "solution": "Green, grass and grows share the /g/ sound."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete the rhyme: The silver lantern starts to glow, while night-time breezes softly ___.",
+      "answer": "blow",
+      "solution": "Glow and blow rhyme."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which word imitates the sound of cooking oil in a frying pan? (sizzle or jump)",
+      "answer": "sizzle",
+      "solution": "Sizzle is onomatopoeia."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a 4-line stanza about a tropical rainstorm using one rhyme pair and one sound word.",
+      "answer": "Dark clouds gather high and grey, hiding all the sun away. Pitter-patter goes the rain, tapping gently on my pane.",
+      "solution": "Include rhyme and onomatopoeia."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Describe one graphic novel panel: what the character is doing, their speech bubble and their thought bubble.",
+      "answer": "In the panel, Amir holds an umbrella under heavy rain. Speech bubble: \"Don't worry, I'll share!\" Thought bubble: I hope we reach the bus stop soon.",
+      "solution": "Show clearly how pictures, speech and thoughts work together."
+    }
+  ],
+  "summary": "Enjoy poetry through stanzas, rhyme schemes, similes, alliteration and onomatopoeia, and read graphic novels by connecting panels, speech bubbles, thought bubbles and sound effects.",
+  "relatedTopics": ["primary-4-reading-narratives", "primary-4-writing-emails-reports", "primary-3-creative-language"]
+}

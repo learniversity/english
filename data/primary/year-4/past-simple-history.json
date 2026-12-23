@@ -1,0 +1,298 @@
+{
+  "id": "primary-4-past-simple-history",
+  "title": "Ancient Civilisations, Museums and History",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Learn words to talk about ancient Egypt, historical kingdoms, Malaysian heritage museums and objects from the past.",
+  "definition": "History vocabulary helps us understand timelines, artefacts, ancient buildings and the lives of people who lived long ago.",
+  "rules": [
+    "Use the simple past tense when describing what ancient people built, wore or wrote.",
+    "Capitalise proper historical names and places: Ancient Egypt, Melaka Sultanate, Sultan Mansur Shah, A Famosa.",
+    "Use time expressions like centuries ago, in ancient times and long ago.",
+    "Compare past life and modern life clearly using used to or but today."
+  ],
+  "grammar": [
+    {
+      "expression": "Ancient Egyptians built tall pyramids thousands of years ago.",
+      "description": "Irregular past verb built with a past time phrase."
+    },
+    {
+      "expression": "Visitors saw pottery and brass trays inside the museum.",
+      "description": "Describe museum exhibits in simple past."
+    },
+    {
+      "expression": "Melaka became a busy trading port in the fifteenth century.",
+      "description": "Use historical time phrases with in."
+    },
+    {
+      "expression": "Merchants travelled across the sea to trade spices.",
+      "description": "British English doubles l in travelled."
+    },
+    {
+      "expression": "They didn't have electricity in ancient times.",
+      "description": "Negative past statement with didn't + base verb."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "pyramid",
+      "description": "huge stone tomb with triangular sides in Egypt"
+    },
+    {
+      "expression": "pharaoh",
+      "description": "ruler of Ancient Egypt"
+    },
+    {
+      "expression": "mummy",
+      "description": "preserved body wrapped in cloth from Ancient Egypt"
+    },
+    {
+      "expression": "sultan",
+      "description": "ruler of a traditional Malay kingdom or state"
+    },
+    {
+      "expression": "fort",
+      "description": "strong stone building built to protect a town"
+    },
+    {
+      "expression": "artefact",
+      "description": "object made by humans long ago, often shown in museums"
+    },
+    {
+      "expression": "museum",
+      "description": "building where historical objects are displayed"
+    },
+    {
+      "expression": "exhibition",
+      "description": "public display of art or historical items"
+    },
+    {
+      "expression": "archaeologist",
+      "description": "scientist who digs up and studies ancient remains"
+    },
+    {
+      "expression": "merchant",
+      "description": "trader who buys and sells goods"
+    },
+    {
+      "expression": "spice",
+      "description": "aromatic plant part such as pepper or cinnamon used in food"
+    },
+    {
+      "expression": "century",
+      "description": "period of one hundred years"
+    },
+    {
+      "expression": "ancient",
+      "description": "belonging to the very distant past"
+    },
+    {
+      "expression": "timeline",
+      "description": "line showing events in chronological order"
+    },
+    {
+      "expression": "pottery",
+      "description": "pots, bowls and dishes shaped from clay"
+    },
+    {
+      "expression": "discovery",
+      "description": "finding something important for the first time"
+    },
+    {
+      "expression": "dynasty",
+      "description": "line of rulers from the same family"
+    },
+    {
+      "expression": "treasure",
+      "description": "collection of valuable gold, jewels or precious items"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Who ruled Ancient Egypt?",
+      "steps": [
+        "The kings and queens of Ancient Egypt were called pharaohs."
+      ],
+      "answer": "pharaoh"
+    },
+    {
+      "question": "How many years are in one century?",
+      "steps": [
+        "One century equals 100 years."
+      ],
+      "answer": "100"
+    },
+    {
+      "question": "What do we call a scientist who digs up ancient objects?",
+      "steps": [
+        "An archaeologist studies ancient remains."
+      ],
+      "answer": "archaeologist"
+    },
+    {
+      "question": "What is an object made long ago and shown in a museum called?",
+      "steps": [
+        "Old human-made items are artefacts."
+      ],
+      "answer": "artefact"
+    },
+    {
+      "question": "What do we call a person who travels to buy and sell spices?",
+      "steps": [
+        "A trader in history is a merchant."
+      ],
+      "answer": "merchant"
+    },
+    {
+      "question": "Which word means very old, from thousands of years ago?",
+      "steps": [
+        "Ancient describes the distant past."
+      ],
+      "answer": "ancient"
+    },
+    {
+      "question": "Complete: A long time ago, builders ___ (build) stone forts.",
+      "steps": [
+        "The past form of build is built."
+      ],
+      "answer": "built"
+    },
+    {
+      "question": "What displays events in order from earliest to latest?",
+      "steps": [
+        "A timeline tracks historical order."
+      ],
+      "answer": "timeline"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What huge stone tomb with triangular sides stands in Egypt?",
+      "answer": "pyramid",
+      "solution": "Pyramids were built for Egyptian pharaohs."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What was a ruler of Ancient Egypt called?",
+      "answer": "pharaoh",
+      "solution": "A pharaoh ruled Ancient Egypt."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What was a traditional ruler of the Melaka Sultanate called?",
+      "answer": "sultan",
+      "solution": "The sultan led the kingdom."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is an old human-made object kept in a museum called?",
+      "answer": "artefact",
+      "solution": "Artefact uses British English spelling with e."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What scientist digs up and studies ancient remains?",
+      "answer": "archaeologist",
+      "solution": "Archaeologists uncover clues about past life."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What word means one hundred years?",
+      "answer": "century",
+      "solution": "100 years = 1 century."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is a trader who buys and sells goods called?",
+      "answer": "merchant",
+      "solution": "Merchants traded spices in old Melaka."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What strong building protects a town from attack?",
+      "answer": "fort",
+      "solution": "A Famosa in Melaka is a famous historic fort."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is a public display of historical objects called?",
+      "answer": "exhibition",
+      "solution": "Museums hold special exhibitions."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What bowls and pots are shaped from clay?",
+      "answer": "pottery",
+      "solution": "Pottery is often found by archaeologists."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word means belonging to the very distant past?",
+      "answer": "ancient",
+      "solution": "Ancient describes very old civilisations."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What chart shows historical events in order by date?",
+      "answer": "timeline",
+      "solution": "A timeline orders dates clearly."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Ancient Egyptians ___ the pyramids. (build or built)",
+      "answer": "built",
+      "solution": "Past tense of build is built."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Traders ___ across the ocean by ship. (British spelling: traveled or travelled)",
+      "answer": "travelled",
+      "solution": "British English doubles l in travelled."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which word means finding something important for the first time?",
+      "answer": "discovery",
+      "solution": "Discoveries teach us about history."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What is a preserved cloth-wrapped body from Ancient Egypt called?",
+      "answer": "mummy",
+      "solution": "Mummies were placed inside tombs."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences describing something you can see at a history museum in Malaysia.",
+      "answer": "At the museum in Melaka, visitors can see old pottery and models of trading ships. The exhibition explains how merchants traded spices centuries ago.",
+      "solution": "Use museum vocabulary accurately."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Compare one detail of ancient life with modern life.",
+      "answer": "In ancient times, people wrote on clay or papyrus, but today we write in notebooks and on computers.",
+      "solution": "Use past tense for ancient life and present for today."
+    }
+  ],
+  "summary": "Use history words like pyramid, pharaoh, sultan, fort, artefact, merchant, century and archaeologist with the simple past tense to describe life long ago.",
+  "relatedTopics": ["primary-4-past-simple-questions", "primary-4-reading-narratives", "primary-4-writing-emails-reports"]
+}

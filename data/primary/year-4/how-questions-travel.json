@@ -1,0 +1,277 @@
+{
+  "id": "primary-4-how-questions-travel",
+  "title": "Asking About Travel: How Long, How Much and Gerunds",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Ask about journey times, ticket prices and distances, and talk about travelling preferences using gerunds (verb-ing).",
+  "definition": "Use How long to ask about duration, How much for ticket prices, and verb-ing forms (gerunds) after verbs like enjoy, love, like and hate.",
+  "rules": [
+    "Ask duration with How long does it take to get to ...? Reply with It takes + time.",
+    "Ask distance with How far is ... from ...? Reply with kilometres (km) or metres (m).",
+    "Ask price with How much is a ticket to ...? Reply with ringgit (RM).",
+    "Use by + transport (by train), on foot (walking), and leave at / arrive at + time.",
+    "Use gerunds (verb-ing) as nouns after enjoy, love, like, prefer, don't mind and hate: I enjoy travelling by ferry."
+  ],
+  "grammar": [
+    {
+      "expression": "How long does it take to get to Ipoh? It takes two hours.",
+      "description": "Use It takes + duration to answer How long."
+    },
+    {
+      "expression": "How much is a return ticket to Seremban?",
+      "description": "Ask ticket cost with How much."
+    },
+    {
+      "expression": "How far is the museum from the station? About 500 metres.",
+      "description": "Ask distance with How far."
+    },
+    {
+      "expression": "Travelling by train is comfortable and fast.",
+      "description": "Use a gerund (verb-ing) as the subject of a sentence."
+    },
+    {
+      "expression": "She doesn't mind waiting for the ferry.",
+      "description": "Use verb-ing after doesn't mind."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "How long",
+      "description": "question asking about time duration"
+    },
+    {
+      "expression": "How far",
+      "description": "question asking about distance"
+    },
+    {
+      "expression": "How much",
+      "description": "question asking about price or uncountable amount"
+    },
+    {
+      "expression": "It takes",
+      "description": "phrase giving the time needed for a journey"
+    },
+    {
+      "expression": "kilometre",
+      "description": "1,000 metres (British English spelling; short form: km)"
+    },
+    {
+      "expression": "metre",
+      "description": "metric unit of length (British English spelling; short form: m)"
+    },
+    {
+      "expression": "duration",
+      "description": "length of time something lasts"
+    },
+    {
+      "expression": "distance",
+      "description": "amount of space between two places"
+    },
+    {
+      "expression": "fare",
+      "description": "money paid for a journey by bus, train or taxi"
+    },
+    {
+      "expression": "gerund",
+      "description": "verb ending in -ing used as a noun"
+    },
+    {
+      "expression": "travelling",
+      "description": "British English -ing form of travel (double l)"
+    },
+    {
+      "expression": "don't mind",
+      "description": "feel comfortable doing something; not bothered by it"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Ask about journey time to Penang.",
+      "steps": [
+        "Use How long does it take to get to ...?"
+      ],
+      "answer": "How long does it take to get to Penang?"
+    },
+    {
+      "question": "Reply: How long does it take to walk to school? (15 minutes)",
+      "steps": [
+        "Start with It takes."
+      ],
+      "answer": "It takes 15 minutes."
+    },
+    {
+      "question": "Complete: How ___ is the bus fare to Melaka? (much or long)",
+      "steps": [
+        "Fare is a price, so use How much."
+      ],
+      "answer": "much"
+    },
+    {
+      "question": "Complete: How ___ is the beach from the hotel? (far or many)",
+      "steps": [
+        "Distance uses How far."
+      ],
+      "answer": "far"
+    },
+    {
+      "question": "Complete: I enjoy ___ by boat. (British spelling: traveling or travelling)",
+      "steps": [
+        "British English doubles l in travelling."
+      ],
+      "answer": "travelling"
+    },
+    {
+      "question": "Complete: ___ a bicycle keeps you fit. (Ride or Riding)",
+      "steps": [
+        "Use the gerund Riding as the subject."
+      ],
+      "answer": "Riding"
+    },
+    {
+      "question": "Complete: He doesn't mind ___ early for the trip. (wake or waking)",
+      "steps": [
+        "Use verb-ing after doesn't mind."
+      ],
+      "answer": "waking"
+    },
+    {
+      "question": "Correct: It take twenty minutes by LRT.",
+      "steps": [
+        "It is singular, so use takes."
+      ],
+      "answer": "It takes twenty minutes by LRT."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: How ___ does it take to reach Kuching by plane? (long or much)",
+      "answer": "long",
+      "solution": "Duration takes How long."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: How ___ is a ticket to Port Dickson? (long or much)",
+      "answer": "much",
+      "solution": "Price takes How much."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: How ___ is your house from the school? (far or long)",
+      "answer": "far",
+      "solution": "Distance takes How far."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: It ___ thirty minutes by ferry. (take or takes)",
+      "answer": "takes",
+      "solution": "It is singular."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What word means the money you pay for a bus or train ride?",
+      "answer": "fare",
+      "solution": "A bus fare or train fare."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What word means the length of time a journey lasts?",
+      "answer": "duration",
+      "solution": "Duration measures time."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is the British English spelling of 1,000 metres?",
+      "answer": "kilometre",
+      "solution": "British English uses -re."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: My sister loves ___ by train. (British spelling: traveling or travelling)",
+      "answer": "travelling",
+      "solution": "Double l in British English."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: ___ to the market on foot is good exercise. (Walk or Walking)",
+      "answer": "Walking",
+      "solution": "Use a gerund as the subject."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: Amir hates ___ in a traffic jam. (wait or waiting)",
+      "answer": "waiting",
+      "solution": "Hate is followed by verb-ing."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: I don't mind ___ the bus. (take or taking)",
+      "answer": "taking",
+      "solution": "Use verb-ing after don't mind."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: The journey takes half ___ hour. (a or an)",
+      "answer": "an",
+      "solution": "Hour starts with a vowel sound."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: We arrive ___ the station at 9:15 a.m. (at or on)",
+      "answer": "at",
+      "solution": "Use arrive at for stations and buildings."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What grammar term describes a verb-ing used like a noun?",
+      "answer": "gerund",
+      "solution": "Example: Swimming is fun."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: How long do it take by bus?",
+      "answer": "How long does it take by bus?",
+      "solution": "It requires does.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: The bridge is 200 meter long. (British spelling)",
+      "answer": "The bridge is 200 metres long.",
+      "solution": "Plural British spelling is metres.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a 4-line dialogue asking about a train ticket's price and journey time.",
+      "answer": "A: Excuse me, how much is a single ticket to Ipoh? B: It's RM36. A: How long does it take? B: It takes about two hours and thirty minutes.",
+      "solution": "Use How much, How long and It takes."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two sentences about ways you enjoy or hate travelling using gerunds.",
+      "answer": "I enjoy travelling by ferry because I can see the sea. I hate waiting in traffic jams.",
+      "solution": "Use verb-ing after enjoy, love, prefer or hate."
+    }
+  ],
+  "summary": "Ask How long for time (It takes...), How far for distance (kilometres/metres) and How much for fares. Use gerunds (verb-ing) as subjects and after enjoy, love, hate and don't mind.",
+  "relatedTopics": ["primary-4-transport-travel", "primary-4-listening-dialogues", "primary-4-adverbs-of-manner"]
+}

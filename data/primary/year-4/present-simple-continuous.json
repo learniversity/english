@@ -1,0 +1,289 @@
+{
+  "id": "primary-4-present-simple-continuous",
+  "title": "Present Simple vs Present Continuous",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Choose accurately between the present simple for habits and facts, and the present continuous for actions happening right now.",
+  "definition": "Use present simple (base verb / verb-s) for routines and general truths, and present continuous (am/is/are + verb-ing) for temporary actions happening at the moment.",
+  "rules": [
+    "Use present simple with time signals like always, usually, often, sometimes, never, every day and on Mondays.",
+    "Add -s or -es to present simple verbs with he, she, it or singular subjects: She practises daily.",
+    "Use present continuous with signals like now, right now, at the moment, today and Listen! / Look!.",
+    "Remember stative verbs (like, love, know, want, understand, believe) are usually used in present simple, not -ing.",
+    "Check the helping verb in questions: Do/Does for routines; Am/Is/Are for actions happening now."
+  ],
+  "grammar": [
+    {
+      "expression": "Amir usually cycles to school, but today he is taking the bus.",
+      "description": "Contrast routine (present simple) with a temporary change (present continuous)."
+    },
+    {
+      "expression": "Listen! The hornbills are calling in the trees.",
+      "description": "Signal word Listen! points to present continuous."
+    },
+    {
+      "expression": "She never forgets her water bottle.",
+      "description": "Never takes present simple with -s for she."
+    },
+    {
+      "expression": "Does Ravi play hockey every Friday?",
+      "description": "Use Does + base verb for routine questions."
+    },
+    {
+      "expression": "Is Mei Ling studying right now?",
+      "description": "Use Is + verb-ing for actions happening right now."
+    },
+    {
+      "expression": "I know the answer to this riddle.",
+      "description": "Stative verb know uses present simple."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "always",
+      "description": "100% of the time; every time"
+    },
+    {
+      "expression": "usually",
+      "description": "most of the time"
+    },
+    {
+      "expression": "often",
+      "description": "many times"
+    },
+    {
+      "expression": "sometimes",
+      "description": "occasionally; not always"
+    },
+    {
+      "expression": "never",
+      "description": "0% of the time; not at all"
+    },
+    {
+      "expression": "every day",
+      "description": "on each day (present simple signal)"
+    },
+    {
+      "expression": "right now",
+      "description": "at this exact moment (continuous signal)"
+    },
+    {
+      "expression": "at the moment",
+      "description": "currently happening (continuous signal)"
+    },
+    {
+      "expression": "today",
+      "description": "on this day, often used for a temporary action"
+    },
+    {
+      "expression": "routine",
+      "description": "regular pattern of daily actions"
+    },
+    {
+      "expression": "temporary",
+      "description": "lasting only for a short time"
+    },
+    {
+      "expression": "stative verb",
+      "description": "verb expressing a state, feeling or thought rather than an action"
+    },
+    {
+      "expression": "understand",
+      "description": "stative verb meaning know the meaning of"
+    },
+    {
+      "expression": "believe",
+      "description": "stative verb meaning accept as true"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: She ___ (reads or is reading) a story every night.",
+      "steps": [
+        "Every night signals a routine, so use present simple."
+      ],
+      "answer": "reads"
+    },
+    {
+      "question": "Complete: Look! The kitten ___ (climbs or is climbing) the sofa.",
+      "steps": [
+        "Look! signals an action happening right now."
+      ],
+      "answer": "is climbing"
+    },
+    {
+      "question": "Complete: ___ you usually walk to school? (Do or Are)",
+      "steps": [
+        "Usually asks about a habit, so use Do."
+      ],
+      "answer": "Do"
+    },
+    {
+      "question": "Complete: I ___ (want or am wanting) some cold water now.",
+      "steps": [
+        "Want is a stative verb, so use present simple."
+      ],
+      "answer": "want"
+    },
+    {
+      "question": "Complete: He always helps, but today he ___ (rests or is resting).",
+      "steps": [
+        "Today contrasts with his usual habit."
+      ],
+      "answer": "is resting"
+    },
+    {
+      "question": "Complete: ___ the children playing outside at the moment? (Do or Are)",
+      "steps": [
+        "At the moment + playing requires Are."
+      ],
+      "answer": "Are"
+    },
+    {
+      "question": "Complete: My father ___ (teaches or is teaching) Science at a school in Ipoh.",
+      "steps": [
+        "A permanent job uses present simple."
+      ],
+      "answer": "teaches"
+    },
+    {
+      "question": "Correct: Right now, she cooks dinner in the kitchen.",
+      "steps": [
+        "Right now needs present continuous."
+      ],
+      "answer": "Right now, she is cooking dinner in the kitchen."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: Amir ___ football every Saturday. (plays or is playing)",
+      "answer": "plays",
+      "solution": "Every Saturday signals a regular habit."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: Quiet, please! The baby ___ right now. (sleeps or is sleeping)",
+      "answer": "is sleeping",
+      "solution": "Right now signals an action in progress."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: Water ___ at 100 degrees Celsius. (boils or is boiling)",
+      "answer": "boils",
+      "solution": "Scientific facts use present simple."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: Look! It ___ outside. (rains or is raining)",
+      "answer": "is raining",
+      "solution": "Look! signals what is happening now."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: ___ Farah live in Melaka? (Does or Is)",
+      "answer": "Does",
+      "solution": "Live is a permanent fact, so use Does."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: ___ they practising for the concert now? (Do or Are)",
+      "answer": "Are",
+      "solution": "Practising + now requires Are."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: I ___ your explanation very clearly. (understand or am understanding)",
+      "answer": "understand",
+      "solution": "Understand is a stative verb."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: We usually ___ rice, but today we are eating noodles. (eat or are eating)",
+      "answer": "eat",
+      "solution": "Usually signals present simple."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: My cousin often ___ his bicycle at the park. (rides or is riding)",
+      "answer": "rides",
+      "solution": "Often signals a habit."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: At the moment, the pupils ___ a mural. (paint or are painting)",
+      "answer": "are painting",
+      "solution": "At the moment needs present continuous."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which frequency adverb means 0% of the time?",
+      "answer": "never",
+      "solution": "Never means not at any time."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which word means lasting only for a short time?",
+      "answer": "temporary",
+      "solution": "Temporary actions often use present continuous."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: She ___ like spicy food. (doesn't or isn't)",
+      "answer": "doesn't",
+      "solution": "Like is a stative verb, so use doesn't."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Listen! Someone ___ the piano. (plays or is playing)",
+      "answer": "is playing",
+      "solution": "Listen! tells us it is happening now."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: He is always arriving at seven every day.",
+      "answer": "He always arrives at seven every day.",
+      "solution": "Neutral everyday habits use present simple.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: I am knowing the capital of Sarawak.",
+      "answer": "I know the capital of Sarawak.",
+      "solution": "Know is a stative verb.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two linked sentences contrasting what you usually do on Sundays with what you are doing today.",
+      "answer": "I usually visit my grandparents on Sundays, but today I am helping my dad wash the car.",
+      "solution": "Use present simple for the habit and present continuous for today."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one routine question with Does and one right-now question with Is.",
+      "answer": "Does your brother play chess often? Is he playing chess right now?",
+      "solution": "Match Do/Does to routines and Am/Is/Are to right now."
+    }
+  ],
+  "summary": "Use present simple for routines, habits, facts and stative verbs (know, want, like). Use present continuous (am/is/are + -ing) for actions happening right now or temporary situations.",
+  "relatedTopics": ["primary-4-countries-cultures", "primary-4-school-subjects", "primary-4-writing-grammar-editing"]
+}

@@ -1,0 +1,308 @@
+{
+  "id": "primary-4-countries-cultures",
+  "title": "Countries, Cultures and Daily Life",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Explore countries, nationalities, flags, traditional foods and everyday customs in Malaysia and around the world.",
+  "definition": "Cultural vocabulary helps us describe where people come from, what languages they speak, and how communities live respectfully.",
+  "rules": [
+    "Always capitalise countries, states, nationalities, languages and festival names: Malaysia, Sarawak, Malaysian, Malay.",
+    "Use from before a country or state and am/is/are before a nationality: She is from Korea. She is Korean.",
+    "Use respect and polite phrasing when comparing different cultures and traditions.",
+    "Remember Malaysia has 13 states and 3 federal territories, each with rich food, crafts and heritage.",
+    "Use compound sentences with and or but to compare daily life across countries."
+  ],
+  "grammar": [
+    {
+      "expression": "Kenji is from Japan, and he speaks Japanese.",
+      "description": "Join origin and language with and."
+    },
+    {
+      "expression": "Are they from the UK? Yes, they are.",
+      "description": "Use the before countries like the UK and the USA."
+    },
+    {
+      "expression": "In Malaysia, people eat nasi lemak for breakfast.",
+      "description": "Use present simple for general cultural facts."
+    },
+    {
+      "expression": "Sarah lives in Penang, but her cousin lives in Sydney.",
+      "description": "Contrast two places with but."
+    },
+    {
+      "expression": "What do children in Mexico usually wear during festivals?",
+      "description": "Ask about cultural customs with present simple."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "the UK",
+      "description": "the United Kingdom; nationality: British"
+    },
+    {
+      "expression": "the USA",
+      "description": "the United States of America; nationality: American"
+    },
+    {
+      "expression": "Mexico",
+      "description": "country in North America; nationality: Mexican"
+    },
+    {
+      "expression": "Greece",
+      "description": "country in Europe; nationality: Greek"
+    },
+    {
+      "expression": "Ukraine",
+      "description": "country in Eastern Europe; nationality: Ukrainian"
+    },
+    {
+      "expression": "South Korea",
+      "description": "country in East Asia; nationality: South Korean"
+    },
+    {
+      "expression": "Turkey",
+      "description": "country between Europe and Asia; nationality: Turkish"
+    },
+    {
+      "expression": "India",
+      "description": "country in South Asia; nationality: Indian"
+    },
+    {
+      "expression": "Spain",
+      "description": "country in Europe; nationality: Spanish"
+    },
+    {
+      "expression": "Italy",
+      "description": "country in Europe; nationality: Italian"
+    },
+    {
+      "expression": "custom",
+      "description": "traditional way of doing things in a group"
+    },
+    {
+      "expression": "tradition",
+      "description": "belief or practice passed down over time"
+    },
+    {
+      "expression": "heritage",
+      "description": "valued history, culture and buildings of a people"
+    },
+    {
+      "expression": "flag",
+      "description": "coloured cloth representing a country"
+    },
+    {
+      "expression": "continent",
+      "description": "one of the seven large landmasses of Earth"
+    },
+    {
+      "expression": "currency",
+      "description": "type of money used in a country"
+    },
+    {
+      "expression": "landmark",
+      "description": "famous building or natural feature"
+    },
+    {
+      "expression": "traditional costume",
+      "description": "special clothing representing a culture"
+    },
+    {
+      "expression": "batik",
+      "description": "patterned cloth dyed using wax, well-known in Malaysia"
+    },
+    {
+      "expression": "multicultural",
+      "description": "including people from many different cultures"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: Mateo is from Mexico. He is ___.",
+      "steps": [
+        "Match Mexico to its nationality adjective."
+      ],
+      "answer": "Mexican"
+    },
+    {
+      "question": "Complete: Is Emma from ___ UK? (the or a)",
+      "steps": [
+        "Country names like UK and USA take the."
+      ],
+      "answer": "the"
+    },
+    {
+      "question": "What word describes a famous building such as the Petronas Twin Towers?",
+      "steps": [
+        "Famous places that mark a city are landmarks."
+      ],
+      "answer": "landmark"
+    },
+    {
+      "question": "Nationality of Greece?",
+      "steps": [
+        "People from Greece are Greek."
+      ],
+      "answer": "Greek"
+    },
+    {
+      "question": "What is the currency used in Malaysia?",
+      "steps": [
+        "Malaysia uses ringgit (RM)."
+      ],
+      "answer": "ringgit"
+    },
+    {
+      "question": "Which word means including many different cultures?",
+      "steps": [
+        "Multi- means many."
+      ],
+      "answer": "multicultural"
+    },
+    {
+      "question": "Nationality of Spain?",
+      "steps": [
+        "Spain matches Spanish."
+      ],
+      "answer": "Spanish"
+    },
+    {
+      "question": "Correct: they are from korea and speak korean.",
+      "steps": [
+        "Capitalise sentence start, country and language."
+      ],
+      "answer": "They are from Korea and speak Korean."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Nationality of Mexico?",
+      "answer": "Mexican",
+      "solution": "Mexico → Mexican."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Nationality of Greece?",
+      "answer": "Greek",
+      "solution": "Greece → Greek."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Nationality of the UK?",
+      "answer": "British",
+      "solution": "The UK → British."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Nationality of the USA?",
+      "answer": "American",
+      "solution": "The USA → American."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Nationality of Italy?",
+      "answer": "Italian",
+      "solution": "Italy → Italian."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Nationality of Spain?",
+      "answer": "Spanish",
+      "solution": "Spain → Spanish."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Nationality of Ukraine?",
+      "answer": "Ukrainian",
+      "solution": "Ukraine → Ukrainian."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Nationality of Turkey?",
+      "answer": "Turkish",
+      "solution": "Turkey → Turkish."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: My pen pal lives in ___ USA. (the or an)",
+      "answer": "the",
+      "solution": "Use the before USA and UK."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which word means one of Earth's seven huge landmasses?",
+      "answer": "continent",
+      "solution": "Asia is the largest continent."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word describes the type of money a country uses?",
+      "answer": "currency",
+      "solution": "The Malaysian currency is the ringgit."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which word describes a society with many different cultures?",
+      "answer": "multicultural",
+      "solution": "Malaysia is a multicultural country."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What is the famous Malaysian wax-dyed patterned cloth called?",
+      "answer": "batik",
+      "solution": "Batik is a treasured Malaysian craft."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which word means a traditional practice passed down over time?",
+      "answer": "tradition",
+      "solution": "Traditions connect families and communities."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: Sofia is from Brazil. She ___ Portuguese. (speak or speaks)",
+      "answer": "speaks",
+      "solution": "Singular subject she takes speaks."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: he is from italy.",
+      "answer": "He is from Italy.",
+      "solution": "Capitalise He and Italy.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write three sentences introducing a Malaysian landmark, food and traditional craft.",
+      "answer": "Malaysia is famous for the Petronas Twin Towers in Kuala Lumpur. Many people enjoy nasi lemak for breakfast. Batik is a colourful traditional cloth.",
+      "solution": "Capitalise proper nouns and use clear present simple facts."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two sentences comparing a daily habit in Malaysia with one in another country.",
+      "answer": "In Malaysia, the weather is warm all year, so pupils wear light uniforms. In Japan, children wear thicker coats during winter.",
+      "solution": "Use respectful language and accurate facts."
+    }
+  ],
+  "summary": "Capitalise countries, states, nationalities, languages and festivals. Use the before the UK and the USA, and share facts about cultures clearly and respectfully.",
+  "relatedTopics": ["primary-4-present-simple-continuous", "primary-4-personal-descriptions", "primary-4-celebrations-festivals"]
+}

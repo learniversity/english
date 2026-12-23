@@ -1,0 +1,290 @@
+{
+  "id": "primary-4-going-to-future",
+  "title": "Future Plans with Going To",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Talk and ask about planned holidays, celebrations and weekend activities using be going to.",
+  "definition": "Use am/is/are + going to + base verb to describe plans and intentions that are already decided for the future.",
+  "rules": [
+    "Match be to the subject: I am going to, he/she/it is going to, you/we/they are going to.",
+    "Always use the base verb after going to: We are going to visit Penang. (Not: going to visited.)",
+    "Make negatives by putting not after am/is/are: He isn't going to stay up late.",
+    "Form questions by placing Am/Is/Are before the subject: Are you going to dress up for the parade?",
+    "Pair with future time words: tomorrow, tonight, next week, next month, this weekend, soon."
+  ],
+  "grammar": [
+    {
+      "expression": "I am going to bake pineapple tarts tomorrow.",
+      "description": "Use am going to + base verb with I."
+    },
+    {
+      "expression": "She is going to wear a purple baju kurung.",
+      "description": "Use is going to + base verb with she."
+    },
+    {
+      "expression": "We aren't going to travel during the monsoon.",
+      "description": "Negative plan with aren't going to."
+    },
+    {
+      "expression": "Are they going to watch the fireworks?",
+      "description": "Yes/no future question."
+    },
+    {
+      "expression": "What are you going to do this weekend?",
+      "description": "Wh- question about plans."
+    },
+    {
+      "expression": "Look at those dark clouds! It is going to rain.",
+      "description": "Predict something about to happen based on clear evidence."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "going to",
+      "description": "phrase showing a decided future plan or clear prediction"
+    },
+    {
+      "expression": "tomorrow",
+      "description": "the day after today"
+    },
+    {
+      "expression": "tonight",
+      "description": "this coming evening or night"
+    },
+    {
+      "expression": "this weekend",
+      "description": "the coming Saturday and Sunday"
+    },
+    {
+      "expression": "next week",
+      "description": "the week after this one"
+    },
+    {
+      "expression": "next month",
+      "description": "the month after this one"
+    },
+    {
+      "expression": "next year",
+      "description": "the year after this one"
+    },
+    {
+      "expression": "soon",
+      "description": "in a short time from now"
+    },
+    {
+      "expression": "plan",
+      "description": "idea about what you intend to do"
+    },
+    {
+      "expression": "prepare",
+      "description": "get ready before an event"
+    },
+    {
+      "expression": "decorate",
+      "description": "make a room or house look festive"
+    },
+    {
+      "expression": "invite",
+      "description": "ask someone to join an event"
+    },
+    {
+      "expression": "dress up",
+      "description": "put on special or smart clothes"
+    },
+    {
+      "expression": "prediction",
+      "description": "statement about what you think will happen"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: Amir ___ going to visit his uncle next week. (am, is or are)",
+      "steps": [
+        "Amir is singular, so use is."
+      ],
+      "answer": "is"
+    },
+    {
+      "question": "Complete: We are going to ___ the hall with balloons. (decorate or decorated)",
+      "steps": [
+        "Use the base verb after going to."
+      ],
+      "answer": "decorate"
+    },
+    {
+      "question": "Make negative: She is going to buy fireworks.",
+      "steps": [
+        "Use isn't (is not)."
+      ],
+      "answer": "She isn't going to buy fireworks."
+    },
+    {
+      "question": "Answer positively: Are you going to join the parade? (Yes)",
+      "steps": [
+        "Change you to I and match with am."
+      ],
+      "answer": "Yes, I am."
+    },
+    {
+      "question": "Look at the grey sky. It ___ going to rain soon. (is or are)",
+      "steps": [
+        "It takes is."
+      ],
+      "answer": "is"
+    },
+    {
+      "question": "Put in order: going to / We / play / are / badminton / .",
+      "steps": [
+        "Subject + are + going to + base verb + object."
+      ],
+      "answer": "We are going to play badminton."
+    },
+    {
+      "question": "Answer negatively: Is Ravi going to bake a cake? (short form)",
+      "steps": [
+        "Use No, he isn't."
+      ],
+      "answer": "No, he isn't."
+    },
+    {
+      "question": "Correct: They going to watch the parade.",
+      "steps": [
+        "Add the missing helping verb are."
+      ],
+      "answer": "They are going to watch the parade."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: I ___ going to write a greeting card tonight. (am, is or are)",
+      "answer": "am",
+      "solution": "I takes am."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: Siti ___ going to draw a colourful kolam. (am, is or are)",
+      "answer": "is",
+      "solution": "Siti is singular."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: My cousins ___ going to visit us next month. (am, is or are)",
+      "answer": "are",
+      "solution": "My cousins is plural."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: We are going to ___ our neighbours. (invite or inviting)",
+      "answer": "invite",
+      "solution": "Use the base verb after going to."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: He ___ going to eat all those biscuits! (isn't or aren't)",
+      "answer": "isn't",
+      "solution": "He is singular."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: They ___ going to stay indoors because it's sunny. (isn't or aren't)",
+      "answer": "aren't",
+      "solution": "They is plural."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: ___ you going to watch the lion dance? (Is or Are)",
+      "answer": "Are",
+      "solution": "You takes Are."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: ___ Farah going to help in the kitchen? (Is or Are)",
+      "answer": "Is",
+      "solution": "Farah is singular."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Answer positively: Are the pupils going to decorate the hall? (short form)",
+      "answer": "Yes, they are.",
+      "solution": "Match they and are."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Answer negatively: Are you going to sleep early tonight? (short form with 'm not)",
+      "answer": "No, I'm not.",
+      "solution": "Change you to I and contract am not to I'm not."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: Look at the thick dark clouds. It is going to ___! (rain or rained)",
+      "answer": "rain",
+      "solution": "Use base verb rain after going to."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which future phrase means the day after today?",
+      "answer": "tomorrow",
+      "solution": "Tomorrow is the next day."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which word means a statement about what will happen?",
+      "answer": "prediction",
+      "solution": "We use going to for predictions with clear clues."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Put in order: going to / is / She / pack / her bag / .",
+      "answer": "She is going to pack her bag.",
+      "solution": "Follow subject + is + going to + base verb.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: He are going to play chess.",
+      "answer": "He is going to play chess.",
+      "solution": "He takes is, not are.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: We are going to went to Sabah.",
+      "answer": "We are going to go to Sabah.",
+      "solution": "Use base verb go after going to.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write three plans for your next school holiday using am/is/are going to.",
+      "answer": "Next holiday, I am going to visit my grandparents in Kedah. My brother is going to learn how to swim. We are going to try lots of local fruit.",
+      "solution": "Check am/is/are + going to + base verb."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one question and one answer about plans for this weekend.",
+      "answer": "What are you going to do this weekend? I am going to help my mum bake cupcakes.",
+      "solution": "Use going to in both the question and answer."
+    }
+  ],
+  "summary": "Use am/is/are + going to + base verb for future plans and clear predictions, remembering to match be with the subject and keep the main verb in its base form.",
+  "relatedTopics": ["primary-4-celebrations-festivals", "primary-4-making-plans-invitations", "primary-4-present-simple-continuous"]
+}

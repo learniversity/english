@@ -1,0 +1,275 @@
+{
+  "id": "primary-4-describing-opinions",
+  "title": "Expressing Opinions, Agreement and Reasons",
+  "level": "primary-4",
+  "category": "Speaking",
+  "introduction": "Share your thoughts politely, agree or disagree respectfully, and support every opinion with a clear reason.",
+  "definition": "Sharing an opinion means stating what you think or prefer and explaining why using linking words like because and so.",
+  "rules": [
+    "Introduce opinions with polite starters: I think..., In my opinion..., I feel that..., I prefer... to...",
+    "Always back up your opinion with because or for example.",
+    "Agree politely: I agree with you because... That's a good point.",
+    "Disagree respectfully without being rude: I see your point, but I think... / I'm not sure about that because...",
+    "Listen carefully to other speakers and take turns fairly."
+  ],
+  "grammar": [
+    {
+      "expression": "In my opinion, cycling is better than taking the car for short trips.",
+      "description": "Use comma after In my opinion."
+    },
+    {
+      "expression": "I agree with Aina because recycling saves resources.",
+      "description": "Give a clear reason for agreeing."
+    },
+    {
+      "expression": "I see your point, but I prefer reading printed books.",
+      "description": "Disagree politely using but."
+    },
+    {
+      "expression": "What do you think about starting a school garden?",
+      "description": "Ask someone else for their opinion."
+    },
+    {
+      "expression": "That's a great idea! For example, we could plant herbs.",
+      "description": "Support an idea with For example."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "opinion",
+      "description": "what someone thinks or believes about a topic"
+    },
+    {
+      "expression": "fact",
+      "description": "statement that can be proven true"
+    },
+    {
+      "expression": "agree",
+      "description": "share the same opinion"
+    },
+    {
+      "expression": "disagree",
+      "description": "have a different opinion"
+    },
+    {
+      "expression": "reason",
+      "description": "explanation of why you think something"
+    },
+    {
+      "expression": "respectful",
+      "description": "showing kindness and care for others' views"
+    },
+    {
+      "expression": "point of view",
+      "description": "a person's way of thinking about something"
+    },
+    {
+      "expression": "for example",
+      "description": "phrase introducing a specific instance"
+    },
+    {
+      "expression": "in my opinion",
+      "description": "polite starter introducing a personal view"
+    },
+    {
+      "expression": "good point",
+      "description": "useful or smart idea made by someone"
+    },
+    {
+      "expression": "convincing",
+      "description": "supported well enough to make others agree"
+    },
+    {
+      "expression": "take turns",
+      "description": "let each person speak one after another"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Fact or opinion? 'Kuala Lumpur is the capital city of Malaysia.'",
+      "steps": [
+        "This can be proven true, so it is a fact."
+      ],
+      "answer": "fact"
+    },
+    {
+      "question": "Fact or opinion? 'Badminton is the most exciting sport.'",
+      "steps": [
+        "Different people have different favourites, so it is an opinion."
+      ],
+      "answer": "opinion"
+    },
+    {
+      "question": "Agree politely with: 'We should save electricity at school.'",
+      "steps": [
+        "Use I agree + because + reason."
+      ],
+      "answer": "I agree because switching off fans saves energy."
+    },
+    {
+      "question": "Disagree politely with: 'Indoor games are always better than outdoor games.'",
+      "steps": [
+        "Use I see your point, but..."
+      ],
+      "answer": "I see your point, but I think outdoor games keep us fitter."
+    },
+    {
+      "question": "Ask a friend for their view on the school trip.",
+      "steps": [
+        "Use What do you think about ...?"
+      ],
+      "answer": "What do you think about visiting the science centre?"
+    },
+    {
+      "question": "Which word introduces an explanation?",
+      "steps": [
+        "Because links a view to its reason."
+      ],
+      "answer": "because"
+    },
+    {
+      "question": "What phrase introduces a specific illustration of your idea?",
+      "steps": [
+        "Use For example."
+      ],
+      "answer": "for example"
+    },
+    {
+      "question": "Which adjective means polite and caring toward other views?",
+      "steps": [
+        "Good discussions are always respectful."
+      ],
+      "answer": "respectful"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Fact or opinion? 'A triangle has three sides.'",
+      "answer": "fact",
+      "solution": "It is always provably true."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Fact or opinion? 'Durian tastes better than mango.'",
+      "answer": "opinion",
+      "solution": "Taste is a personal view."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Fact or opinion? 'Mount Kinabalu is in Sabah.'",
+      "answer": "fact",
+      "solution": "Location is a provable fact."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Fact or opinion? 'Science is more fun than Art.'",
+      "answer": "opinion",
+      "solution": "Enjoyment differs for each pupil."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which verb means to share the same opinion?",
+      "answer": "agree",
+      "solution": "Agree ↔ disagree."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which verb means to have a different opinion?",
+      "answer": "disagree",
+      "solution": "We can disagree respectfully."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: I agree ___ Ravi. (with or to)",
+      "answer": "with",
+      "solution": "Always say agree with + person."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: In my ___, we should walk more often. (opinion or fact)",
+      "answer": "opinion",
+      "solution": "The phrase is In my opinion."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: What do you think ___ our new class motto? (about or on)",
+      "answer": "about",
+      "solution": "Ask What do you think about ...?"
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: I see your point, ___ I think Friday is better. (but or because)",
+      "answer": "but",
+      "solution": "But introduces a contrasting view politely."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: I like group projects ___ we can share ideas. (because or or)",
+      "answer": "because",
+      "solution": "Because links to the reason."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which phrase means a person's way of seeing a topic?",
+      "answer": "point of view",
+      "solution": "Listening helps us understand another point of view."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which word describes polite, kind behaviour during a discussion?",
+      "answer": "respectful",
+      "solution": "Respectful speakers listen without interrupting."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: That's a good ___! (point or reasons)",
+      "answer": "point",
+      "solution": "Good point acknowledges a useful idea."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What phrase introduces a clear example? (for example or in common)",
+      "answer": "for example",
+      "solution": "For example illustrates a general idea."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What should group members do so everyone gets a chance to speak?",
+      "answer": "take turns",
+      "solution": "Taking turns keeps discussions fair."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Give your opinion about whether pupils should have more outdoor PE lessons, with one reason.",
+      "answer": "In my opinion, pupils should have more outdoor PE lessons because exercise helps us stay healthy and focused in class.",
+      "solution": "Use an opinion starter and a clear because reason."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a respectful reply disagreeing with: 'We should never read printed books again.'",
+      "answer": "I see your point that tablets are convenient, but I disagree because printed books don't need batteries and are restful for our eyes.",
+      "solution": "Acknowledge the other view politely, then state your own with a reason."
+    }
+  ],
+  "summary": "Distinguish facts from opinions, use polite starters (I think, In my opinion), support ideas with because and for example, and disagree respectfully using I see your point, but...",
+  "relatedTopics": ["primary-4-personal-descriptions", "primary-4-reading-nonfiction", "primary-4-writing-grammar-editing"]
+}

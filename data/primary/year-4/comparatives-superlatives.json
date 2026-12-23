@@ -1,0 +1,281 @@
+{
+  "id": "primary-4-comparatives-superlatives",
+  "title": "Comparatives, Superlatives and As...As",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Compare animals, landmarks and facts accurately using comparatives, superlatives, as...as and not as...as.",
+  "definition": "Comparatives compare two things (-er than / more ... than). Superlatives pick one from three or more (the -est / the most ...). As...as shows equality.",
+  "rules": [
+    "Two items: short adjective + -er + than (stronger than), or more/less + long adjective + than (more dangerous than).",
+    "Three or more items: the + short adjective + -est (the strongest), or the most/least + long adjective (the most famous).",
+    "Show two things are equal with as + base adjective + as: The tiger is as fast as the deer here.",
+    "Show one thing has less of a quality with not as + base adjective + as: A turtle is not as fast as a cheetah.",
+    "Never use -er or -est inside as ... as or after more/most. Remember irregular forms: good/better/best, bad/worse/worst, far/farther/farthest."
+  ],
+  "grammar": [
+    {
+      "expression": "An Asian elephant is heavier than a pygmy elephant.",
+      "description": "Compare two animals with comparative + than."
+    },
+    {
+      "expression": "Tyrannosaurus rex was one of the most frightening dinosaurs.",
+      "description": "Superlative with longer adjective."
+    },
+    {
+      "expression": "A frog is not as big as a crocodile.",
+      "description": "Unequal comparison using not as + base adjective + as."
+    },
+    {
+      "expression": "This fossil is as old as the one in the next case.",
+      "description": "Equal comparison with as + base adjective + as."
+    },
+    {
+      "expression": "Which planet is farther from the Sun: Mars or Jupiter?",
+      "description": "Irregular comparative of far."
+    },
+    {
+      "expression": "Today's quiz is better than last week's quiz.",
+      "description": "Irregular comparative of good."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "more intelligent",
+      "description": "comparative of intelligent"
+    },
+    {
+      "expression": "the most intelligent",
+      "description": "superlative of intelligent"
+    },
+    {
+      "expression": "more dangerous",
+      "description": "comparative of dangerous"
+    },
+    {
+      "expression": "the most dangerous",
+      "description": "superlative of dangerous"
+    },
+    {
+      "expression": "as ... as",
+      "description": "shows two things are equal in a quality"
+    },
+    {
+      "expression": "not as ... as",
+      "description": "shows the first thing has less of a quality"
+    },
+    {
+      "expression": "good / better / the best",
+      "description": "irregular comparison of good"
+    },
+    {
+      "expression": "bad / worse / the worst",
+      "description": "irregular comparison of bad"
+    },
+    {
+      "expression": "far / farther / the farthest",
+      "description": "irregular comparison of far (distance)"
+    },
+    {
+      "expression": "less",
+      "description": "smaller amount or degree (opposite of more)"
+    },
+    {
+      "expression": "the least",
+      "description": "smallest amount or degree (opposite of the most)"
+    },
+    {
+      "expression": "heavy / heavier / the heaviest",
+      "description": "y changes to i before -er / -est"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: A cat is not as ___ as a lion. (big or bigger)",
+      "steps": [
+        "Use the base adjective inside as ... as."
+      ],
+      "answer": "big"
+    },
+    {
+      "question": "Complete: Dolphins are ___ than goldfish. (more intelligent or intelligenter)",
+      "steps": [
+        "Intelligent is a long adjective."
+      ],
+      "answer": "more intelligent"
+    },
+    {
+      "question": "Complete: Which is ___ animal of all? (the most famous or more famous)",
+      "steps": [
+        "Comparing all animals needs the superlative."
+      ],
+      "answer": "the most famous"
+    },
+    {
+      "question": "Write the comparative of far.",
+      "steps": [
+        "Far → farther (or further)."
+      ],
+      "answer": "farther"
+    },
+    {
+      "question": "Write the superlative of bad.",
+      "steps": [
+        "Bad → worse → the worst."
+      ],
+      "answer": "the worst"
+    },
+    {
+      "question": "Complete: My bag is as ___ as yours. Both weigh 3 kg. (heavy or heavier)",
+      "steps": [
+        "Equal comparison uses base form heavy."
+      ],
+      "answer": "heavy"
+    },
+    {
+      "question": "Correct: A shark is more bigger than a clownfish.",
+      "steps": [
+        "Do not double up more and -er."
+      ],
+      "answer": "A shark is bigger than a clownfish."
+    },
+    {
+      "question": "Complete: The Rafflesia is ___ flower in the world. (the largest or larger)",
+      "steps": [
+        "Comparing among all flowers requires the superlative."
+      ],
+      "answer": "the largest"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: A horse is not as ___ as a cheetah. (fast or faster)",
+      "answer": "fast",
+      "solution": "Use the base adjective inside not as ... as."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: This riddle is as ___ as the last one. (easy or easier)",
+      "answer": "easy",
+      "solution": "Equal comparison takes the base adjective."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: A crocodile is ___ than a gecko. (more dangerous or dangerouser)",
+      "answer": "more dangerous",
+      "solution": "Long adjectives take more ... than."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: Dolphins are among ___ sea creatures. (the most intelligent or intelligenter)",
+      "answer": "the most intelligent",
+      "solution": "Long adjectives use the most for superlative."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Write the comparative of good.",
+      "answer": "better",
+      "solution": "Good → better → best."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Write the superlative of good (include the).",
+      "answer": "the best",
+      "solution": "Good → better → the best."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Write the comparative of bad.",
+      "answer": "worse",
+      "solution": "Bad → worse → worst."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Write the superlative of bad (include the).",
+      "answer": "the worst",
+      "solution": "Bad → worse → the worst."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Neptune is ___ from the Sun than Earth. (farther or more far)",
+      "answer": "farther",
+      "solution": "Far has the irregular form farther."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: An ostrich is ___ than a duck. (heavier or heavyer)",
+      "answer": "heavier",
+      "solution": "Change y to ier."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: Which is ___ peak in Malaysia? (the highest or higher)",
+      "answer": "the highest",
+      "solution": "Superlative compares all Malaysian peaks."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What is the opposite of more? (less or least)",
+      "answer": "less",
+      "solution": "More ↔ less; the most ↔ the least."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: A bicycle is ___ expensive than a car. (less or least)",
+      "answer": "less",
+      "solution": "Comparing two things uses less."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: A river is usually ___ than a stream. (wider or more wide)",
+      "answer": "wider",
+      "solution": "Wide is short and ends in e, so add -r."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: A whale is more bigger than a shark.",
+      "answer": "A whale is bigger than a shark.",
+      "solution": "Do not combine more with -er.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: He is not as taller as his sister.",
+      "answer": "He is not as tall as his sister.",
+      "solution": "Use the base adjective tall between as ... as.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Compare two animals using not as ... as and one comparative.",
+      "answer": "A sun bear is not as big as a grizzly bear. A sun bear is also smaller than a polar bear.",
+      "solution": "Use base adjective inside not as ... as."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one sentence with the most or the least comparing three sports or places.",
+      "answer": "Mount Kinabalu is the most famous mountain in Sabah.",
+      "solution": "Use the most/the least correctly with a longer adjective."
+    }
+  ],
+  "summary": "Use -er/more/less + than for two things, the -est/most/least for three or more, and the base adjective inside as ... as / not as ... as. Check irregular forms (better/best, worse/worst, farther/farthest).",
+  "relatedTopics": ["primary-4-wildlife-adaptations", "primary-3-comparatives", "primary-3-superlatives"]
+}

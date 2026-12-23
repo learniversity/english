@@ -1,0 +1,276 @@
+{
+  "id": "primary-4-writing-emails-reports",
+  "title": "Writing Emails, Diary Entries and Short Reports",
+  "level": "primary-4",
+  "category": "Writing",
+  "introduction": "Organise clear multi-paragraph emails, recounts and short factual reports with headings, linking words and matching tones.",
+  "definition": "Structured writing matches format, tone and tense to the reader—friendly and personal for emails and diaries, clear and factual for reports.",
+  "rules": [
+    "Friendly email layout: To / Subject line → Greeting (Dear...,) → Opening line → 1–2 short body paragraphs → Closing line → Sign-off (Best wishes, / Write soon,).",
+    "Diary entry layout: Date → Feeling/opening → Events in chronological order (past simple) → Closing thought.",
+    "Short fact report layout: Title → Introduction → Subheadings (e.g. Habitat, Diet, Interesting Facts) → Present simple facts.",
+    "Plan 3 short bullet points before drafting, and proofread before finishing."
+  ],
+  "grammar": [
+    {
+      "expression": "Subject: Plans for the School Holiday",
+      "description": "Clear short email subject line."
+    },
+    {
+      "expression": "How are you? I hope you and your family are well.",
+      "description": "Polite opening for a friendly email."
+    },
+    {
+      "expression": "Write back soon and tell me your news!",
+      "description": "Friendly closing line before sign-off."
+    },
+    {
+      "expression": "In addition, pygmy elephants live near rivers in Sabah.",
+      "description": "In addition adds another fact in a report."
+    },
+    {
+      "expression": "To conclude, recycling keeps our towns clean and green.",
+      "description": "Clear concluding sentence in a report."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "subject line",
+      "description": "short title showing what an email is about"
+    },
+    {
+      "expression": "recipient",
+      "description": "person receiving an email or letter"
+    },
+    {
+      "expression": "informal tone",
+      "description": "warm friendly style used with friends and family"
+    },
+    {
+      "expression": "formal tone",
+      "description": "polite careful style used in reports or official notices"
+    },
+    {
+      "expression": "subheading",
+      "description": "mini-title organising each section of a report"
+    },
+    {
+      "expression": "introduction",
+      "description": "opening section introducing the main topic"
+    },
+    {
+      "expression": "conclusion",
+      "description": "closing section wrapping up the key point"
+    },
+    {
+      "expression": "in addition",
+      "description": "linking phrase adding another supporting fact"
+    },
+    {
+      "expression": "however",
+      "description": "linking word introducing a contrasting fact"
+    },
+    {
+      "expression": "recount",
+      "description": "retelling of real past events in time order"
+    },
+    {
+      "expression": "objective",
+      "description": "based on facts rather than personal feelings"
+    },
+    {
+      "expression": "sign-off",
+      "description": "closing words before your name"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which line tells the reader an email's topic before they open it?",
+      "steps": [
+        "Emails include a short subject line."
+      ],
+      "answer": "subject line"
+    },
+    {
+      "question": "Which tone suits an email to your cousin? (informal or formal)",
+      "steps": [
+        "Friends and family use a warm informal tone."
+      ],
+      "answer": "informal"
+    },
+    {
+      "question": "Which tense fits an animal fact report? (present simple or past simple)",
+      "steps": [
+        "General facts use present simple."
+      ],
+      "answer": "present simple"
+    },
+    {
+      "question": "Which linking phrase adds another fact in a report?",
+      "steps": [
+        "In addition adds supporting information."
+      ],
+      "answer": "In addition"
+    },
+    {
+      "question": "Which linking word shows contrast in a report?",
+      "steps": [
+        "However introduces a contrasting point."
+      ],
+      "answer": "However"
+    },
+    {
+      "question": "Which tense fits a recount of yesterday's trip?",
+      "steps": [
+        "Past events use simple past."
+      ],
+      "answer": "simple past"
+    },
+    {
+      "question": "What do we call the final section that sums up a report?",
+      "steps": [
+        "Reports end with a conclusion."
+      ],
+      "answer": "conclusion"
+    },
+    {
+      "question": "Who is the person receiving an email?",
+      "steps": [
+        "The receiver is the recipient."
+      ],
+      "answer": "recipient"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What short title at the top of an email previews its topic?",
+      "answer": "subject line",
+      "solution": "Keep subject lines clear and brief."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What word names the person receiving an email?",
+      "answer": "recipient",
+      "solution": "Put the recipient's address in To."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which tone suits a message to a best friend? (informal tone or formal tone)",
+      "answer": "informal tone",
+      "solution": "Use warm, friendly words with friends."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which word means retelling past events in time order?",
+      "answer": "recount",
+      "solution": "Diary entries and trip letters are recounts."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which tense fits a factual report about living animals? (present simple or simple past)",
+      "answer": "present simple",
+      "solution": "Facts that are always true use present simple."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which linking phrase adds another fact? (In addition or Suddenly)",
+      "answer": "In addition",
+      "solution": "In addition adds supporting information."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which linking word introduces a contrast? (However or Firstly)",
+      "answer": "However",
+      "solution": "Use a comma after However."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What is the opening section of a report called?",
+      "answer": "introduction",
+      "solution": "The introduction presents the topic."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is the closing section of a report called?",
+      "answer": "conclusion",
+      "solution": "The conclusion sums up the main idea."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What mini-title divides a report into clear topics?",
+      "answer": "subheading",
+      "solution": "Examples: Habitat, Diet, Conservation."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word means based on facts rather than feelings?",
+      "answer": "objective",
+      "solution": "Fact reports aim to be objective."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete a friendly email sign-off: Write back ___, (soon or yesterday)",
+      "answer": "soon",
+      "solution": "Write back soon!"
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Add comma: In addition hornbills eat forest fruits.",
+      "answer": "In addition, hornbills eat forest fruits.",
+      "solution": "Place a comma after In addition.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Add comma: However plastic waste harms sea turtles.",
+      "answer": "However, plastic waste harms sea turtles.",
+      "solution": "Place a comma after However.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: Dear Daniel, How ___ you? (is or are)",
+      "answer": "are",
+      "solution": "You takes are."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What should every diary entry include at the very top?",
+      "answer": "date",
+      "solution": "Diary entries begin with the date."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a short friendly email (5–6 sentences) telling a pen pal about a celebration you are going to join.",
+      "answer": "Subject: Hari Raya Open House. Dear Lucas, How are you? Next week, my family is going to celebrate Hari Raya Aidilfitri. We are going to decorate the house and cook ketupat and rendang. I can't wait to invite our neighbours! Write back soon and tell me your news. Best wishes, Amir",
+      "solution": "Include subject line, greeting, going to plans, closing line and sign-off."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a brief 2-section fact report about a Malaysian animal using Habitat and Conservation subheadings.",
+      "answer": "Malayan Tiger. Habitat: Malayan tigers live in deep tropical rainforests in Peninsular Malaysia. In addition, they need wide areas to roam. Conservation: However, they are endangered. We must protect forests so they can survive.",
+      "solution": "Use present simple facts, subheadings and linking words."
+    }
+  ],
+  "summary": "Match structure and tone to the task: warm and friendly with subject line, greeting and sign-off for emails; dated past-tense recounts for diaries; and subheadings with present-simple facts for reports.",
+  "relatedTopics": ["primary-4-writing-grammar-editing", "primary-4-wildlife-adaptations", "primary-4-recycling-community"]
+}

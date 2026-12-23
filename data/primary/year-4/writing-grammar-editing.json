@@ -1,0 +1,283 @@
+{
+  "id": "primary-4-writing-grammar-editing",
+  "title": "Sentence Variety, Conjunctions and Editing",
+  "level": "primary-4",
+  "category": "Writing",
+  "introduction": "Combine sentences smoothly with subordinating conjunctions, punctuate direct speech and edit drafts accurately.",
+  "definition": "Editing means checking a draft for grammar, tense consistency, punctuation, British spelling and varied sentence structures.",
+  "rules": [
+    "Vary sentences with conjunctions of time and contrast: when, while, before, after, although, because, so.",
+    "Put a comma after an opening clause: When the bell rang, we lined up. (No comma needed when when is in the middle.)",
+    "Enclose exact spoken words inside speech marks (\"...\") and put punctuation inside the closing mark: \"Good morning,\" said Mei.",
+    "Check every draft with an editing checklist: Capitals, End marks, Spelling (British), Tenses, Subject-verb agreement."
+  ],
+  "grammar": [
+    {
+      "expression": "Before we left, we checked all the windows.",
+      "description": "Opening time clause followed by a comma."
+    },
+    {
+      "expression": "While Amir was drawing, Siti folded origami cranes.",
+      "description": "While links two actions happening together."
+    },
+    {
+      "expression": "Although the bag was heavy, he carried it cheerfully.",
+      "description": "Although shows contrast."
+    },
+    {
+      "expression": "\"Are you ready for the match?\" asked Coach Lim.",
+      "description": "Question mark sits inside speech marks."
+    },
+    {
+      "expression": "She went home early because she felt unwell.",
+      "description": "No comma before because in the middle."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "although",
+      "description": "even though; introduces a contrast"
+    },
+    {
+      "expression": "while",
+      "description": "during the time that"
+    },
+    {
+      "expression": "before",
+      "description": "earlier than"
+    },
+    {
+      "expression": "after",
+      "description": "later than"
+    },
+    {
+      "expression": "speech marks",
+      "description": "inverted commas (\" \") showing exact spoken words"
+    },
+    {
+      "expression": "editing",
+      "description": "improving clarity, word choice and accuracy in a draft"
+    },
+    {
+      "expression": "complex sentence",
+      "description": "sentence joining a main idea with a dependent clause"
+    },
+    {
+      "expression": "subject-verb agreement",
+      "description": "matching singular/plural subjects with correct verbs"
+    },
+    {
+      "expression": "checklist",
+      "description": "list of checks to review before finishing writing"
+    },
+    {
+      "expression": "dialogue",
+      "description": "written conversation between characters"
+    },
+    {
+      "expression": "clause",
+      "description": "group of words containing a subject and verb"
+    },
+    {
+      "expression": "punctuation",
+      "description": "marks like full stops, commas, apostrophes and speech marks"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Add comma: After the rain stopped we played outside.",
+      "steps": [
+        "Place a comma after the opening time clause."
+      ],
+      "answer": "After the rain stopped, we played outside."
+    },
+    {
+      "question": "Choose: ___ it was windy, we still flew the kite. (Although or Before)",
+      "steps": [
+        "These two ideas contrast."
+      ],
+      "answer": "Although"
+    },
+    {
+      "question": "Add speech marks: Watch out! shouted Ravi.",
+      "steps": [
+        "Wrap the exact spoken words and exclamation mark."
+      ],
+      "answer": "\"Watch out!\" shouted Ravi."
+    },
+    {
+      "question": "Fix subject-verb agreement: The list of items are on the desk.",
+      "steps": [
+        "The subject is list (singular), so use is."
+      ],
+      "answer": "The list of items is on the desk."
+    },
+    {
+      "question": "Fix British spelling: My favorite color is green.",
+      "steps": [
+        "Use -our in British English."
+      ],
+      "answer": "My favourite colour is green."
+    },
+    {
+      "question": "Join with while: I read a book. My sister painted.",
+      "steps": [
+        "Both happened at the same time."
+      ],
+      "answer": "While I read a book, my sister painted."
+    },
+    {
+      "question": "What do we call marks around exact spoken words?",
+      "steps": [
+        "British English calls them speech marks (or inverted commas)."
+      ],
+      "answer": "speech marks"
+    },
+    {
+      "question": "Fix verb tense: Yesterday I walk to the bakery and bought bread.",
+      "steps": [
+        "Keep both verbs in past simple."
+      ],
+      "answer": "Yesterday I walked to the bakery and bought bread."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Choose the conjunction: ___ he was tired, he finished his homework. (Although or Because)",
+      "answer": "Although",
+      "solution": "Being tired contrasts with finishing homework."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Choose the conjunction: Wash your hands ___ you eat. (before or after)",
+      "answer": "before",
+      "solution": "Wash hands earlier than eating."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Choose the conjunction: Brush your teeth ___ dinner. (after or while)",
+      "answer": "after",
+      "solution": "Brush teeth once dinner ends."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Choose the conjunction: ___ Dad cooked curry, Mum made salad. (While or Because)",
+      "answer": "While",
+      "solution": "Both actions occurred at the same time."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Add the missing comma: When the lights turned green we crossed.",
+      "answer": "When the lights turned green, we crossed.",
+      "solution": "Put a comma after an opening clause.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Add the missing comma: Before class begins check your pencil case.",
+      "answer": "Before class begins, check your pencil case.",
+      "solution": "Comma separates opening clause from main clause.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What marks enclose exact spoken words in a story?",
+      "answer": "speech marks",
+      "solution": "Example: \"Hello!\" said Aina."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Fix speech marks: Thank you! said Mei.",
+      "answer": "\"Thank you!\" said Mei.",
+      "solution": "Place speech marks around the exact words and exclamation mark.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Fix British spelling: The museum is in the city center.",
+      "answer": "The museum is in the city centre.",
+      "solution": "British English spells centre with -re.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Fix British spelling: We traveled by ferry to Penang.",
+      "answer": "We travelled by ferry to Penang.",
+      "solution": "British English doubles l in travelled.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Fix the tense: Last Sunday we visit the zoo and saw elephants.",
+      "answer": "Last Sunday we visited the zoo and saw elephants.",
+      "solution": "Keep both verbs in simple past.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Fix agreement: Everyone have a clean notebook.",
+      "answer": "Everyone has a clean notebook.",
+      "solution": "Everyone takes singular verb has.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which word means improving accuracy and clarity in a written draft?",
+      "answer": "editing",
+      "solution": "Editing makes writing polished."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What grammar term names a group of words with a subject and verb?",
+      "answer": "clause",
+      "solution": "Complex sentences combine two clauses."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Fix the punctuation: What time does the film start",
+      "answer": "What time does the film start?",
+      "solution": "Questions end with a question mark.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Fix the apostrophe: Thats my cousins bag.",
+      "answer": "That's my cousin's bag.",
+      "solution": "Contraction That's and singular possessive cousin's.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two complex sentences about a school day using Although and When.",
+      "answer": "When the bell rang, we walked neatly to assembly. Although Maths was tricky, I solved every question.",
+      "solution": "Check opening-clause commas and clear meaning."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two lines of dialogue using speech marks accurately.",
+      "answer": "\"Shall we cycle to the park?\" asked Amir. \"Yes, let's bring our helmets!\" replied Farah.",
+      "solution": "Keep punctuation inside speech marks."
+    }
+  ],
+  "summary": "Build varied sentences with when, while, before, after and although (using a comma after opening clauses), punctuate dialogue with speech marks, and edit for British spelling, tense and agreement.",
+  "relatedTopics": ["primary-4-writing-emails-reports", "primary-4-present-simple-continuous", "primary-4-pronouns-object-possessive"]
+}

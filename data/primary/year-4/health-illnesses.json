@@ -1,0 +1,298 @@
+{
+  "id": "primary-4-health-illnesses",
+  "title": "Health, Illnesses and Remedies",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Describe common illnesses, injuries, clinic visits and simple self-care habits using British English vocabulary.",
+  "definition": "Health vocabulary helps you explain how you feel when unwell, ask for help politely and understand everyday safety and first-aid items.",
+  "rules": [
+    "Use I've got (I have got) with aches and illnesses: I've got a headache. She's got a fever.",
+    "Use hurt / hurts for painful body parts: My knee hurts. My fingers hurt.",
+    "Use British English health words: plaster (Band-Aid), chemist (pharmacy), stomach ache, temperature, surgery.",
+    "Tell a trusted adult, teacher or doctor right away if someone feels very unwell or gets injured."
+  ],
+  "grammar": [
+    {
+      "expression": "What's the matter? I've got a sore throat.",
+      "description": "Ask and answer about health problems."
+    },
+    {
+      "expression": "She has got a high temperature.",
+      "description": "Use has got a + illness."
+    },
+    {
+      "expression": "My ankle hurts because I fell during PE.",
+      "description": "Use singular verb hurts for one body part."
+    },
+    {
+      "expression": "He put a plaster over the small cut.",
+      "description": "Simple past describing first aid."
+    },
+    {
+      "expression": "You should see a doctor if your fever lasts.",
+      "description": "Give helpful medical advice with should."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "headache",
+      "description": "pain inside the head"
+    },
+    {
+      "expression": "toothache",
+      "description": "pain in or around a tooth"
+    },
+    {
+      "expression": "stomach ache",
+      "description": "pain in the tummy/stomach"
+    },
+    {
+      "expression": "earache",
+      "description": "pain inside the ear"
+    },
+    {
+      "expression": "fever",
+      "description": "higher body temperature than normal"
+    },
+    {
+      "expression": "cough",
+      "description": "sudden forcing of air from the throat"
+    },
+    {
+      "expression": "cold",
+      "description": "common illness causing a runny nose and sneezing"
+    },
+    {
+      "expression": "sore throat",
+      "description": "painful, scratchy feeling when swallowing"
+    },
+    {
+      "expression": "bruise",
+      "description": "dark mark on the skin after a bump"
+    },
+    {
+      "expression": "cut",
+      "description": "opening in the skin caused by something sharp"
+    },
+    {
+      "expression": "plaster",
+      "description": "small sticky strip used to cover a minor cut (British English)"
+    },
+    {
+      "expression": "bandage",
+      "description": "strip of cloth wrapped around an injury"
+    },
+    {
+      "expression": "first-aid kit",
+      "description": "box containing plasters, bandages and antiseptic"
+    },
+    {
+      "expression": "clinic",
+      "description": "place where doctors treat patients"
+    },
+    {
+      "expression": "chemist",
+      "description": "shop that sells medicines (British English)"
+    },
+    {
+      "expression": "rest",
+      "description": "relaxing or sleeping to help the body recover"
+    },
+    {
+      "expression": "medicine",
+      "description": "substance prescribed or taken to treat illness"
+    },
+    {
+      "expression": "sunburn",
+      "description": "red painful skin from too much sunlight"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Ask a friend politely why they look unwell.",
+      "steps": [
+        "Use What's the matter?"
+      ],
+      "answer": "What's the matter?"
+    },
+    {
+      "question": "What British English word describes a sticky strip covering a small cut?",
+      "steps": [
+        "British English uses plaster."
+      ],
+      "answer": "plaster"
+    },
+    {
+      "question": "What pain happens inside a tooth?",
+      "steps": [
+        "Tooth + ache = toothache."
+      ],
+      "answer": "toothache"
+    },
+    {
+      "question": "What is a purple or dark mark on skin after knocking your arm?",
+      "steps": [
+        "A bump mark is a bruise."
+      ],
+      "answer": "bruise"
+    },
+    {
+      "question": "Where do you keep plasters, scissors and bandages for minor injuries?",
+      "steps": [
+        "A first-aid kit holds emergency supplies."
+      ],
+      "answer": "first-aid kit"
+    },
+    {
+      "question": "Complete: My eyes ___ because I looked at the bright screen. (hurt or hurts)",
+      "steps": [
+        "Eyes is plural, so use hurt."
+      ],
+      "answer": "hurt"
+    },
+    {
+      "question": "What pain makes swallowing uncomfortable?",
+      "steps": [
+        "Pain in the throat is a sore throat."
+      ],
+      "answer": "sore throat"
+    },
+    {
+      "question": "What red skin injury comes from too much sun without protection?",
+      "steps": [
+        "Sun + burn = sunburn."
+      ],
+      "answer": "sunburn"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What is a pain in the head called?",
+      "answer": "headache",
+      "solution": "Head + ache."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What is a pain in a tooth called?",
+      "answer": "toothache",
+      "solution": "Tooth + ache."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is a pain in the ear called?",
+      "answer": "earache",
+      "solution": "Ear + ache."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is a painful scratchy feeling in the throat?",
+      "answer": "sore throat",
+      "solution": "Warm water and rest help a sore throat."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What is a higher body temperature than normal called?",
+      "answer": "fever",
+      "solution": "Someone with a fever feels very warm."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What British English word means a sticky strip for a small cut?",
+      "answer": "plaster",
+      "solution": "British English uses plaster."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is a cloth strip wrapped around a sprained wrist?",
+      "answer": "bandage",
+      "solution": "Bandages protect and support injuries."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What box holds plasters and bandages for minor injuries?",
+      "answer": "first-aid kit",
+      "solution": "Schools and homes keep a first-aid kit."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What dark mark appears on skin after a bump?",
+      "answer": "bruise",
+      "solution": "A bruise heals over several days."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What red skin pain is caused by too much sunlight?",
+      "answer": "sunburn",
+      "solution": "Wear suncream and a hat outdoors."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What British English word names a shop selling medicine?",
+      "answer": "chemist",
+      "solution": "British English uses chemist (or pharmacy)."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: I've got ___ cough. (a or an)",
+      "answer": "a",
+      "solution": "Cough starts with a consonant sound."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: My left knee ___ after running. (hurt or hurts)",
+      "answer": "hurts",
+      "solution": "One knee is singular."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Both feet ___ after the long hike. (hurt or hurts)",
+      "answer": "hurt",
+      "solution": "Feet is plural."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What is the best thing to do when tired and feverish? (rest or sprint)",
+      "answer": "rest",
+      "solution": "Rest helps the body recover."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Where do doctors treat patients in a neighbourhood?",
+      "answer": "clinic",
+      "solution": "Doctors work at a clinic or hospital."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a short dialogue asking a classmate what is wrong and suggesting they tell the teacher.",
+      "answer": "A: What's the matter, Bala? B: I've got a stomach ache. A: Oh dear! You should tell our teacher and rest.",
+      "solution": "Use What's the matter?, I've got... and kind advice."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Name three items that belong inside a school first-aid kit.",
+      "answer": "A school first-aid kit should have plasters, bandages and antiseptic wipes.",
+      "solution": "List sensible first-aid items."
+    }
+  ],
+  "summary": "Use What's the matter? to ask about health, I've got a ... for illnesses, and hurts/hurt for sore body parts. Remember British terms like plaster and chemist.",
+  "relatedTopics": ["primary-4-advice-should", "primary-4-healthy-eating", "primary-4-listening-dialogues"]
+}

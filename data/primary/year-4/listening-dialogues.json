@@ -1,0 +1,274 @@
+{
+  "id": "primary-4-listening-dialogues",
+  "title": "Listening to Dialogues, Schedules and Radio Notices",
+  "level": "primary-4",
+  "category": "Listening",
+  "introduction": "Catch key details, travel times, prices, advice and speaker feelings from everyday conversations and short announcements.",
+  "definition": "Listening to dialogues means tracking who is speaking, what problem or plan they discuss, and noticing exact facts even when ideas change.",
+  "rules": [
+    "Have a partner, parent or teacher read each 'Partner reads' script aloud while you look away.",
+    "Listen closely for corrections or changes of mind (actually, sorry I meant, instead, however).",
+    "Track who agrees, disagrees or feels worried, excited or relieved.",
+    "Jot down quick notes on numbers, platforms, symptoms, times and prices while listening."
+  ],
+  "grammar": [
+    {
+      "expression": "We planned to leave at eight, but actually the bus leaves at half past eight.",
+      "description": "Notice corrections introduced by actually or but."
+    },
+    {
+      "expression": "Wait—did you say platform six or platform sixteen?",
+      "description": "Check numbers that sound alike politely."
+    },
+    {
+      "expression": "She advised him to stay home because of his fever.",
+      "description": "Summarise spoken advice clearly."
+    },
+    {
+      "expression": "The return ticket costs RM24 altogether.",
+      "description": "Combine total fare details while note-taking."
+    },
+    {
+      "expression": "Sorry to interrupt, could you spell that street name?",
+      "description": "Polite clarification during a real conversation."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "note-taking",
+      "description": "writing down short key facts while listening"
+    },
+    {
+      "expression": "correction",
+      "description": "fixing a detail just said (e.g. actually, I meant)"
+    },
+    {
+      "expression": "actually",
+      "description": "word signalling a real or updated fact"
+    },
+    {
+      "expression": "instead",
+      "description": "in place of the earlier choice"
+    },
+    {
+      "expression": "symptom",
+      "description": "sign of illness such as a cough or fever"
+    },
+    {
+      "expression": "forecast",
+      "description": "report predicting the coming weather"
+    },
+    {
+      "expression": "delayed",
+      "description": "running later than planned"
+    },
+    {
+      "expression": "cancelled",
+      "description": "called off; no longer happening (British double l)"
+    },
+    {
+      "expression": "tone",
+      "description": "feeling carried by a speaker's voice"
+    },
+    {
+      "expression": "polite interruption",
+      "description": "asking kindly when you need help understanding"
+    },
+    {
+      "expression": "abbreviated",
+      "description": "shortened form written in quick notes (e.g. Sat., 9 a.m.)"
+    },
+    {
+      "expression": "purpose",
+      "description": "reason why a speaker is talking"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Partner reads: Meet at Gate 3 at 10 o'clock—oh sorry, Gate 5! Which gate is correct?",
+      "steps": [
+        "Listen for the updated detail after sorry."
+      ],
+      "answer": "Gate 5"
+    },
+    {
+      "question": "Partner reads: The 2:00 p.m. ferry to Pangkor is delayed by thirty minutes. When will it leave?",
+      "steps": [
+        "Add 30 minutes to 2:00 p.m."
+      ],
+      "answer": "2:30 p.m."
+    },
+    {
+      "question": "Partner reads: Radio notice: Heavy thunderstorms are expected across Pahang this afternoon. What type of report is this?",
+      "steps": [
+        "A prediction of coming weather is a forecast."
+      ],
+      "answer": "forecast"
+    },
+    {
+      "question": "Partner reads: Doctor: You've got a sore throat. You should rest your voice and drink warm water. What is the patient's symptom?",
+      "steps": [
+        "Catch the illness mentioned first."
+      ],
+      "answer": "sore throat"
+    },
+    {
+      "question": "Partner reads: A: Shall we buy crisps? B: Let's get a bunch of bananas instead. What did they choose?",
+      "steps": [
+        "The word instead picks the second item."
+      ],
+      "answer": "bananas"
+    },
+    {
+      "question": "Which British spelling is right: cancelled or canceled?",
+      "steps": [
+        "British English doubles l in cancelled."
+      ],
+      "answer": "cancelled"
+    },
+    {
+      "question": "Partner reads: Sorry, could you repeat the platform number? Why did the listener ask?",
+      "steps": [
+        "To clarify a missed detail."
+      ],
+      "answer": "To hear the platform number again."
+    },
+    {
+      "question": "Partner reads: Yay! We won the inter-school quiz! What is the speaker's tone?",
+      "steps": [
+        "Yay! and exclamation show excitement."
+      ],
+      "answer": "excited"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Partner reads: The bus leaves at 8:15—actually, 8:45 a.m. What is the updated departure time?",
+      "answer": "8:45 a.m.",
+      "solution": "Listen carefully after actually for the correction."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Partner reads: The 1:00 p.m. train is delayed by 20 minutes. When will it arrive?",
+      "answer": "1:20 p.m.",
+      "solution": "1:00 p.m. + 20 minutes = 1:20 p.m."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Partner reads: Today's outdoor football practice is cancelled due to lightning. Which word means called off?",
+      "answer": "cancelled",
+      "solution": "British spelling uses double l: cancelled."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Partner reads: I was going to buy a single ticket, but I bought a return ticket for RM18 instead. Which ticket did she buy?",
+      "answer": "return ticket",
+      "solution": "Instead marks the final decision."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Partner reads: Siti told the doctor she has a fever and a cough. Name one symptom.",
+      "answer": "fever",
+      "solution": "Fever (or cough) is a symptom."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Partner reads: Tonight in Kuching will be clear and breezy, with light rain tomorrow morning. What kind of notice is this?",
+      "answer": "forecast",
+      "solution": "Weather predictions are called forecasts."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Partner reads: Please proceed to platform sixteen for the train to Butterworth. Write the platform number.",
+      "answer": "16",
+      "solution": "Sixteen is 16 (not 60)."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Partner reads: Put your names in the blue folder, not the red one. Which folder?",
+      "answer": "blue",
+      "solution": "Catch the choice before not."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Partner reads: The recycling truck comes on Tuesdays and Fridays. How many days a week?",
+      "answer": "2",
+      "solution": "Tuesday and Friday make two days."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Partner reads: Bring two cartons of milk and a jar of honey. Which container goes with honey?",
+      "answer": "jar",
+      "solution": "Listen for the container paired with honey."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Partner reads: Oh no, I dropped my library book in a puddle! How does the speaker probably feel? (worried or bored)",
+      "answer": "worried",
+      "solution": "Oh no! expresses worry."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What word means running later than scheduled?",
+      "answer": "delayed",
+      "solution": "Delayed trains leave later than planned."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What skill means jotting down short key facts while listening?",
+      "answer": "note-taking",
+      "solution": "Quick notes help you remember details."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which word often signals that a speaker is correcting themselves? (actually or finally)",
+      "answer": "actually",
+      "solution": "Actually introduces updated information."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What do we call the feeling heard in a speaker's voice?",
+      "answer": "tone",
+      "solution": "Tone shows excitement, worry or politeness."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Partner reads: The trip costs RM15 per pupil. Two pupils pay how much altogether? (e.g. RM30)",
+      "answer": "RM30",
+      "solution": "RM15 × 2 = RM30."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a 3-sentence radio weather forecast for two Malaysian cities.",
+      "answer": "Good morning! In George Town, it will be sunny and warm all day. In Kota Kinabalu, expect light breezes and evening rain.",
+      "solution": "Include places, weather adjectives and time phrases."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a polite line you can say to double-check a spelling or time during a conversation.",
+      "answer": "Sorry to interrupt—could you repeat whether the meeting is at 3:15 or 3:50, please?",
+      "solution": "Use polite wording."
+    }
+  ],
+  "summary": "Listen closely for updated details after actually, instead or sorry, note down numbers, prices and delays accurately, and read the speaker's tone to understand their feelings.",
+  "relatedTopics": ["primary-4-listening-stories", "primary-4-transport-travel", "primary-4-health-illnesses"]
+}

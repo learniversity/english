@@ -1,0 +1,297 @@
+{
+  "id": "primary-4-sports-competitions",
+  "title": "Sports, Equipment and Healthy Competition",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Name sports, playing venues, equipment, competitions and positive sportsmanship values.",
+  "definition": "Sports vocabulary helps us talk about physical activities, equipment, rules, fair play and competitions.",
+  "rules": [
+    "Use play for ball/team/racket sports (play badminton, play hockey), go for -ing activities (go swimming, go jogging) and do for individual exercise/martial arts (do gymnastics, do archery, do karate).",
+    "Use British English sports terms: football, athletics, trainers (running shoes), kit (sports clothes), match, pitch.",
+    "Always value teamwork, effort and fair play above winning."
+  ],
+  "grammar": [
+    {
+      "expression": "Malaysia is famous for badminton and squash.",
+      "description": "Use famous for + sport noun."
+    },
+    {
+      "expression": "You need a racket and a shuttlecock to play badminton.",
+      "description": "Describe sports equipment with need."
+    },
+    {
+      "expression": "She goes cycling every Sunday, and he does gymnastics.",
+      "description": "Pair go with -ing and do with gymnastics."
+    },
+    {
+      "expression": "The runners cheered politely after the race.",
+      "description": "Combine sports events with adverbs of manner."
+    },
+    {
+      "expression": "Football is played on a grass pitch.",
+      "description": "Match sports to their playing areas."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "badminton",
+      "description": "popular Malaysian racket sport played with a shuttlecock"
+    },
+    {
+      "expression": "shuttlecock",
+      "description": "feathered or plastic object hit across the net in badminton"
+    },
+    {
+      "expression": "racket",
+      "description": "light bat with strings used in badminton or tennis"
+    },
+    {
+      "expression": "hockey",
+      "description": "team sport played with curved sticks and a ball"
+    },
+    {
+      "expression": "gymnastics",
+      "description": "sport involving balance, tumbling and strength"
+    },
+    {
+      "expression": "athletics",
+      "description": "track and field sports like running, jumping and throwing"
+    },
+    {
+      "expression": "archery",
+      "description": "sport of shooting arrows at a target using a bow"
+    },
+    {
+      "expression": "table tennis",
+      "description": "indoor game played with paddles on a table"
+    },
+    {
+      "expression": "goggles",
+      "description": "close-fitting eye protection worn when swimming"
+    },
+    {
+      "expression": "trainers",
+      "description": "soft sports shoes worn for running (British English)"
+    },
+    {
+      "expression": "court",
+      "description": "hard flat playing area for badminton, tennis or basketball"
+    },
+    {
+      "expression": "pitch",
+      "description": "grass field for football or hockey (British English)"
+    },
+    {
+      "expression": "track",
+      "description": "oval path for running races"
+    },
+    {
+      "expression": "referee",
+      "description": "official who enforces rules in a match"
+    },
+    {
+      "expression": "trophy",
+      "description": "cup or prize awarded to the winner"
+    },
+    {
+      "expression": "medal",
+      "description": "flat metal prize (gold, silver or bronze)"
+    },
+    {
+      "expression": "sportsmanship",
+      "description": "fair, polite and respectful behaviour in sport"
+    },
+    {
+      "expression": "champion",
+      "description": "winner of a major competition"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: We ___ hockey on Fridays. (play, go or do)",
+      "steps": [
+        "Hockey is a team ball sport, so use play."
+      ],
+      "answer": "play"
+    },
+    {
+      "question": "Complete: Mei ___ gymnastics at the hall. (plays, goes or does)",
+      "steps": [
+        "Gymnastics takes do/does."
+      ],
+      "answer": "does"
+    },
+    {
+      "question": "Which object is hit over the net in badminton?",
+      "steps": [
+        "Badminton uses a feathered shuttlecock."
+      ],
+      "answer": "shuttlecock"
+    },
+    {
+      "question": "Which British English word means soft sports shoes?",
+      "steps": [
+        "British English uses trainers."
+      ],
+      "answer": "trainers"
+    },
+    {
+      "question": "What protects a swimmer's eyes underwater?",
+      "steps": [
+        "Swimmers wear goggles."
+      ],
+      "answer": "goggles"
+    },
+    {
+      "question": "Who makes sure players follow the rules in a football match?",
+      "steps": [
+        "The official is the referee."
+      ],
+      "answer": "referee"
+    },
+    {
+      "question": "What word describes fair, respectful behaviour during a game?",
+      "steps": [
+        "Playing fairly shows sportsmanship."
+      ],
+      "answer": "sportsmanship"
+    },
+    {
+      "question": "Where is a football match played in British English?",
+      "steps": [
+        "Football is played on a pitch."
+      ],
+      "answer": "pitch"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What feathered object do players hit in badminton?",
+      "answer": "shuttlecock",
+      "solution": "Badminton uses a racket and shuttlecock."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What equipment protects swimmers' eyes?",
+      "answer": "goggles",
+      "solution": "Goggles keep water out of the eyes."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is the British English word for running shoes?",
+      "answer": "trainers",
+      "solution": "British English uses trainers."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Where is a badminton match played? (court or pitch)",
+      "answer": "court",
+      "solution": "Badminton and tennis use a court."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Where is a hockey match played? (court or pitch)",
+      "answer": "pitch",
+      "solution": "Football and hockey use a pitch."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which sport uses a bow and arrows?",
+      "answer": "archery",
+      "solution": "Archers aim at a round target."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Who makes sure rules are followed in a match?",
+      "answer": "referee",
+      "solution": "A referee blows the whistle to guide fair play."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What cup-shaped prize goes to the winning team?",
+      "answer": "trophy",
+      "solution": "Teams lift a trophy after winning."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What word means being polite and fair whether you win or lose?",
+      "answer": "sportsmanship",
+      "solution": "Good sportsmanship respects opponents."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What is the winner of a competition called?",
+      "answer": "champion",
+      "solution": "A champion wins first place."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: My cousin ___ swimming every Saturday. (plays, goes or does)",
+      "answer": "goes",
+      "solution": "Activities ending in -ing use go/goes."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: We ___ athletics during sports practice. (play, go or do)",
+      "answer": "do",
+      "solution": "Athletics pairs with do."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: They ___ table tennis after school. (play, go or do)",
+      "answer": "play",
+      "solution": "Ball and paddle sports use play."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What curved-stick team game is popular in Malaysia?",
+      "answer": "hockey",
+      "solution": "Hockey is played on a pitch or turf."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What oval path do runners race around?",
+      "answer": "track",
+      "solution": "Track races are part of athletics."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What flat metal prize is given for 1st, 2nd or 3rd place?",
+      "answer": "medal",
+      "solution": "Gold, silver and bronze medals."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences describing a sport you enjoy and the equipment needed.",
+      "answer": "I enjoy playing badminton with my family. We need two rackets, a shuttlecock and a court.",
+      "solution": "Use play/go/do accurately with matching equipment."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Give one example of good sportsmanship after a school race.",
+      "answer": "Shaking hands with the other runners and congratulating the winner shows good sportsmanship.",
+      "solution": "Describe polite, fair behaviour."
+    }
+  ],
+  "summary": "Match sports with play, go or do, use British English terms (trainers, pitch, match, athletics), and practise good sportsmanship in every game.",
+  "relatedTopics": ["primary-4-adverbs-of-manner", "primary-3-sports", "primary-4-describing-opinions"]
+}

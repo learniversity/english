@@ -1,0 +1,277 @@
+{
+  "id": "primary-4-advice-should",
+  "title": "Giving Advice with Should and Shouldn't",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Give caring, sensible advice about health, safety and everyday problems using should, shouldn't and polite phrases.",
+  "definition": "Should and shouldn't are modal verbs used to give helpful advice or suggest the best choice: subject + should/shouldn't + base verb.",
+  "rules": [
+    "Always follow should and shouldn't with the base verb: You should rest. (Never: should rests / should to rest.)",
+    "Should and shouldn't stay the same for every subject (I, you, he, she, it, we, they).",
+    "Form questions by placing Should before the subject: Should I call the clinic?",
+    "Show empathy before giving health advice: Oh dear! I'm sorry to hear that. You should drink warm water.",
+    "Remember: should gives friendly advice, while must states a strict rule."
+  ],
+  "grammar": [
+    {
+      "expression": "You should go to the dentist for your toothache.",
+      "description": "Positive advice with should + base verb."
+    },
+    {
+      "expression": "He shouldn't eat too many sweets.",
+      "description": "Negative advice with shouldn't + base verb."
+    },
+    {
+      "expression": "Should we put ice on the bruise?",
+      "description": "Ask for advice with Should."
+    },
+    {
+      "expression": "Yes, you should. / No, you shouldn't.",
+      "description": "Matching short replies to Should questions."
+    },
+    {
+      "expression": "I think you should wear a sun hat outside.",
+      "description": "Soften advice politely with I think."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "should",
+      "description": "modal verb giving helpful positive advice"
+    },
+    {
+      "expression": "shouldn't",
+      "description": "short form of should not; advises against something"
+    },
+    {
+      "expression": "advice",
+      "description": "helpful suggestion about what to do (uncountable)"
+    },
+    {
+      "expression": "suggestion",
+      "description": "idea offered for someone to consider"
+    },
+    {
+      "expression": "empathy",
+      "description": "caring about how someone else feels"
+    },
+    {
+      "expression": "recover",
+      "description": "become healthy again after illness"
+    },
+    {
+      "expression": "suncream",
+      "description": "lotion protecting skin from sunburn (British English)"
+    },
+    {
+      "expression": "warm water",
+      "description": "soothing drink for a cough or sore throat"
+    },
+    {
+      "expression": "check-up",
+      "description": "regular visit to a doctor or dentist"
+    },
+    {
+      "expression": "careful",
+      "description": "paying attention to stay safe"
+    },
+    {
+      "expression": "touch",
+      "description": "put fingers on something (e.g. a hot stove)"
+    },
+    {
+      "expression": "stay hydrated",
+      "description": "drink enough water regularly"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: She has a fever. She ___ rest in bed. (should or shouldn't)",
+      "steps": [
+        "Resting helps a fever recover."
+      ],
+      "answer": "should"
+    },
+    {
+      "question": "Complete: You ___ play near matches. (should or shouldn't)",
+      "steps": [
+        "Matches are dangerous."
+      ],
+      "answer": "shouldn't"
+    },
+    {
+      "question": "Complete: He should ___ more water. (drink or drinks)",
+      "steps": [
+        "Use the base verb after should."
+      ],
+      "answer": "drink"
+    },
+    {
+      "question": "Answer negatively: Should I eat crisps when I have a sore throat? (short form)",
+      "steps": [
+        "Use No, you shouldn't."
+      ],
+      "answer": "No, you shouldn't."
+    },
+    {
+      "question": "Put in order: should / dentist / You / the / see / .",
+      "steps": [
+        "Subject + should + base verb + object."
+      ],
+      "answer": "You should see the dentist."
+    },
+    {
+      "question": "Complete: Oh dear! ___ you tell the nurse? (Should or Do)",
+      "steps": [
+        "Use Should to suggest or ask for advice."
+      ],
+      "answer": "Should"
+    },
+    {
+      "question": "Correct: She should to stay at home.",
+      "steps": [
+        "Remove to after should."
+      ],
+      "answer": "She should stay at home."
+    },
+    {
+      "question": "Is advice countable or uncountable?",
+      "steps": [
+        "Say some advice or a piece of advice."
+      ],
+      "answer": "uncountable"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: You ___ wash a small cut with clean water. (should or shouldn't)",
+      "answer": "should",
+      "solution": "Cleaning a cut prevents infection."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: You ___ touch a hot kettle. (should or shouldn't)",
+      "answer": "shouldn't",
+      "solution": "Touching a hot kettle causes burns."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: Ravi has a cough. He should ___ warm water. (drink or drank)",
+      "answer": "drink",
+      "solution": "Always use base verb after should."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: We ___ wear suncream at the beach. (should or shouldn't)",
+      "answer": "should",
+      "solution": "Suncream prevents sunburn."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: They ___ skip breakfast before school. (should or shouldn't)",
+      "answer": "shouldn't",
+      "solution": "Breakfast gives energy for learning."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: ___ I take my umbrella? It looks cloudy. (Should or Am)",
+      "answer": "Should",
+      "solution": "Ask for advice with Should."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Answer positively: Should we brush our teeth twice a day? (short form)",
+      "answer": "Yes, we should.",
+      "solution": "Match should with we."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Answer negatively: Should he watch screens in bed for hours? (short form)",
+      "answer": "No, he shouldn't.",
+      "solution": "Match shouldn't with he."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which word means to become well again after an illness?",
+      "answer": "recover",
+      "solution": "Rest helps you recover faster."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Is advice countable or uncountable?",
+      "answer": "uncountable",
+      "solution": "Say some advice or a piece of advice."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: He has a toothache. He ___ eat sticky sweets. (should or shouldn't)",
+      "answer": "shouldn't",
+      "solution": "Sweets make toothache worse."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: She ___ stretch gently before jogging. (should or shouldn't)",
+      "answer": "should",
+      "solution": "Warming up helps avoid injuries."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which word means caring about how someone else feels?",
+      "answer": "empathy",
+      "solution": "Empathy makes our advice kind."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What British English word means lotion that protects skin from the sun?",
+      "answer": "suncream",
+      "solution": "British English uses suncream."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: He should goes to bed early.",
+      "answer": "He should go to bed early.",
+      "solution": "Use base verb go after should.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: You shouldn't to run with scissors.",
+      "answer": "You shouldn't run with scissors.",
+      "solution": "Remove to after shouldn't.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Give two helpful pieces of advice to a friend who has a bad cold.",
+      "answer": "I'm sorry to hear that! You should drink warm water and get plenty of rest. You shouldn't go out in the rain.",
+      "solution": "Use empathy plus should and shouldn't."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one kitchen safety tip using shouldn't and one using should.",
+      "answer": "You shouldn't play near a hot stove. You should ask an adult to help when using a sharp knife.",
+      "solution": "Keep base verbs after both modals."
+    }
+  ],
+  "summary": "Always use should/shouldn't + base verb (never with to or -s) to give caring health and safety advice. Begin health responses kindly before suggesting what to do.",
+  "relatedTopics": ["primary-4-health-illnesses", "primary-4-have-to-chores", "primary-4-listening-dialogues"]
+}

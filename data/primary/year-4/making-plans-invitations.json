@@ -1,0 +1,276 @@
+{
+  "id": "primary-4-making-plans-invitations",
+  "title": "Making Plans, Invitations and Polite Replies",
+  "level": "primary-4",
+  "category": "Speaking",
+  "introduction": "Invite friends to outings, festivals and games, and accept or decline politely while confirming times and places.",
+  "definition": "Making plans politely uses clear invitation phrases, kind acceptance or refusal expressions, and exact time/place details.",
+  "rules": [
+    "Invite politely using Would you like to ...? or Shall we ...? or Let's ...",
+    "Accept warmly: I'd love to! That sounds great! What time shall we meet?",
+    "Decline politely with a brief reason: I'm sorry, I can't make it. I'm visiting my grandma.",
+    "Always confirm the day, time and meeting place before ending the conversation."
+  ],
+  "grammar": [
+    {
+      "expression": "Would you like to come to our open house on Saturday?",
+      "description": "Use Would you like to + base verb to invite."
+    },
+    {
+      "expression": "Shall we meet outside the library at ten?",
+      "description": "Use Shall we + base verb for polite suggestions."
+    },
+    {
+      "expression": "Let's bring a picnic mat and some fruit.",
+      "description": "Use Let's + base verb to suggest a shared plan."
+    },
+    {
+      "expression": "I'd love to, thank you for inviting me!",
+      "description": "Warm polite acceptance."
+    },
+    {
+      "expression": "I'm sorry, I can't make it. Maybe next time!",
+      "description": "Kind polite refusal."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "invitation",
+      "description": "spoken or written request asking someone to join an event"
+    },
+    {
+      "expression": "accept",
+      "description": "say yes to an invitation"
+    },
+    {
+      "expression": "decline",
+      "description": "say no politely to an invitation"
+    },
+    {
+      "expression": "available",
+      "description": "free and able to join at that time"
+    },
+    {
+      "expression": "confirm",
+      "description": "check and agree on exact time, date and place"
+    },
+    {
+      "expression": "meeting point",
+      "description": "exact spot where friends agree to meet"
+    },
+    {
+      "expression": "arrange",
+      "description": "organise a plan, date or meeting"
+    },
+    {
+      "expression": "suggestion",
+      "description": "idea offered for what to do"
+    },
+    {
+      "expression": "I'd love to",
+      "description": "short for I would love to; enthusiastic yes"
+    },
+    {
+      "expression": "can't make it",
+      "description": "polite expression meaning unable to attend"
+    },
+    {
+      "expression": "maybe next time",
+      "description": "friendly phrase keeping the door open for future plans"
+    },
+    {
+      "expression": "see you then",
+      "description": "closing phrase after confirming a plan"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Invite Aina to play badminton on Sunday.",
+      "steps": [
+        "Use Would you like to + base verb."
+      ],
+      "answer": "Would you like to play badminton on Sunday?"
+    },
+    {
+      "question": "Suggest meeting at 4 p.m. using Shall we.",
+      "steps": [
+        "Use Shall we meet ...?"
+      ],
+      "answer": "Shall we meet at 4 p.m.?"
+    },
+    {
+      "question": "Accept warmly with I'd love to.",
+      "steps": [
+        "Add thank you or a follow-up question."
+      ],
+      "answer": "I'd love to! Where shall we meet?"
+    },
+    {
+      "question": "Decline politely because you have tuition.",
+      "steps": [
+        "Say I'm sorry, give a short reason and stay friendly."
+      ],
+      "answer": "I'm sorry, I can't make it because I have tuition. Maybe next time!"
+    },
+    {
+      "question": "Which word means to say no politely to an invitation?",
+      "steps": [
+        "Accept = yes; decline = no politely."
+      ],
+      "answer": "decline"
+    },
+    {
+      "question": "What phrase means free to join?",
+      "steps": [
+        "Available means your time is free."
+      ],
+      "answer": "available"
+    },
+    {
+      "question": "Complete: Let's ___ at the park entrance. (meet or meeting)",
+      "steps": [
+        "Use the base verb after Let's."
+      ],
+      "answer": "meet"
+    },
+    {
+      "question": "Which phrase ends a confirmed plan warmly?",
+      "steps": [
+        "We say See you then!"
+      ],
+      "answer": "See you then!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: Would you like ___ join our study group? (to or for)",
+      "answer": "to",
+      "solution": "Would you like to + base verb."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: Shall we ___ at nine o'clock? (start or starting)",
+      "answer": "start",
+      "solution": "Shall we takes the base verb."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: Let's ___ a kite at the field. (fly or flew)",
+      "answer": "fly",
+      "solution": "Let's takes the base verb."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which verb means to say yes to an invitation?",
+      "answer": "accept",
+      "solution": "Accept = agree to attend."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which verb means to say no politely to an invitation?",
+      "answer": "decline",
+      "solution": "Decline = politely refuse."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which word means free and able to come?",
+      "answer": "available",
+      "solution": "Are you available on Friday?"
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which word means to double-check exact time and place details?",
+      "answer": "confirm",
+      "solution": "Always confirm the plan."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What phrase means the exact spot where friends will meet?",
+      "answer": "meeting point",
+      "solution": "Example: the library entrance."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is I'd short for in 'I'd love to!'?",
+      "answer": "I would",
+      "solution": "I'd love to = I would love to."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: I'm sorry, I can't ___ it today. (make or do)",
+      "answer": "make",
+      "solution": "The idiom is can't make it."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: Are you free ___ Saturday afternoon? (in or on)",
+      "answer": "on",
+      "solution": "Days take on."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: That sounds ___! (great or greatly)",
+      "answer": "great",
+      "solution": "Use adjective great after sounds."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: See you ___! (then or than)",
+      "answer": "then",
+      "solution": "See you then! refers to the agreed time."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which verb means to organise a plan or meeting?",
+      "answer": "arrange",
+      "solution": "We arranged a trip to the museum."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: Would you like going to the cinema?",
+      "answer": "Would you like to go to the cinema?",
+      "solution": "Would you like requires to + base verb.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: Let's to meet at the canteen.",
+      "answer": "Let's meet at the canteen.",
+      "solution": "Never put to after Let's.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a 4-line conversation inviting a friend to your house and confirming the time.",
+      "answer": "A: Would you like to come over to play board games on Saturday? B: I'd love to! What time? A: Shall we say three o'clock? B: Great, see you then!",
+      "solution": "Include invitation, acceptance and confirmed time."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a polite refusal to a picnic invitation, including a brief reason.",
+      "answer": "Thank you for asking, but I'm sorry I can't make it this Sunday because we are visiting my grandparents. Maybe next time!",
+      "solution": "Stay warm, polite and clear."
+    }
+  ],
+  "summary": "Use Would you like to, Shall we and Let's to make invitations, accept with I'd love to, decline kindly with a short reason, and confirm the meeting point and time.",
+  "relatedTopics": ["primary-4-going-to-future", "primary-4-celebrations-festivals", "primary-4-personal-descriptions"]
+}

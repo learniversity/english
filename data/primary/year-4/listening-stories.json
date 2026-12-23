@@ -1,0 +1,274 @@
+{
+  "id": "primary-4-listening-stories",
+  "title": "Listening to Stories, Reports and Event Sequences",
+  "level": "primary-4",
+  "category": "Listening",
+  "introduction": "Follow longer spoken stories and short factual reports, tracking chronological order, causes, results and speaker attitudes.",
+  "definition": "Listening to extended talks means connecting events in time, catching key reasons with because/so, and summarising the main idea in your own words.",
+  "rules": [
+    "Have a partner read each 'Partner reads' passage aloud twice—first for the gist, second for exact notes.",
+    "Track time markers such as in the beginning, meanwhile, suddenly, afterwards, eventually and in the end.",
+    "Connect cause and effect using clues like because, as a result, therefore and so.",
+    "Avoid copying full sentences while note-taking; write short keywords only."
+  ],
+  "grammar": [
+    {
+      "expression": "Meanwhile, the other team set up the picnic tent.",
+      "description": "Meanwhile links two actions happening at the same time."
+    },
+    {
+      "expression": "Suddenly, dark clouds rolled across the hills.",
+      "description": "Suddenly marks an unexpected turning point."
+    },
+    {
+      "expression": "As a result, the road was slippery after the storm.",
+      "description": "As a result introduces an effect."
+    },
+    {
+      "expression": "Eventually, the scouts found the right trail.",
+      "description": "Eventually signals something happening after a long time."
+    },
+    {
+      "expression": "To summarise, teamwork helped everyone finish safely.",
+      "description": "Sum up the main idea cleanly."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "gist",
+      "description": "general overall idea of a talk or story"
+    },
+    {
+      "expression": "meanwhile",
+      "description": "at the exact same time as another event"
+    },
+    {
+      "expression": "suddenly",
+      "description": "quickly and unexpectedly"
+    },
+    {
+      "expression": "eventually",
+      "description": "after a long time or series of events"
+    },
+    {
+      "expression": "as a result",
+      "description": "because of what happened before"
+    },
+    {
+      "expression": "therefore",
+      "description": "for that reason; consequently"
+    },
+    {
+      "expression": "summarise",
+      "description": "state the main points briefly (British spelling)"
+    },
+    {
+      "expression": "keyword",
+      "description": "most important word carrying the main meaning"
+    },
+    {
+      "expression": "turning point",
+      "description": "moment when a story changes direction"
+    },
+    {
+      "expression": "attitude",
+      "description": "a speaker's feeling or opinion toward something"
+    },
+    {
+      "expression": "report",
+      "description": "structured spoken or written account of facts"
+    },
+    {
+      "expression": "timeline",
+      "description": "order of events from start to finish"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Partner reads: First we pitched the tents. Meanwhile, Mr Lim cooked dinner. What happened at the same time as pitching tents?",
+      "steps": [
+        "Meanwhile links simultaneous actions."
+      ],
+      "answer": "Mr Lim cooked dinner."
+    },
+    {
+      "question": "Partner reads: The bridge was flooded. As a result, the bus turned back. What was the effect?",
+      "steps": [
+        "Effect follows As a result."
+      ],
+      "answer": "The bus turned back."
+    },
+    {
+      "question": "What word means the general overall idea of a spoken text?",
+      "steps": [
+        "First listening aims for the gist."
+      ],
+      "answer": "gist"
+    },
+    {
+      "question": "Which signal word shows something happened unexpectedly?",
+      "steps": [
+        "Suddenly marks surprise."
+      ],
+      "answer": "suddenly"
+    },
+    {
+      "question": "Partner reads: We searched for an hour, and eventually we spotted the lost kitten behind a pot. What does eventually show?",
+      "steps": [
+        "Eventually shows after a long time."
+      ],
+      "answer": "after a long time"
+    },
+    {
+      "question": "Which British spelling is correct: summarise or summarize?",
+      "steps": [
+        "British English uses -ise in summarise."
+      ],
+      "answer": "summarise"
+    },
+    {
+      "question": "When taking notes during a report, should you write full sentences or keywords?",
+      "steps": [
+        "Short keywords keep you listening without falling behind."
+      ],
+      "answer": "keywords"
+    },
+    {
+      "question": "Partner reads: Our team lost the match, yet we smiled and cheered for the winners. What attitude do they show?",
+      "steps": [
+        "Cheering politely shows positive sportsmanship."
+      ],
+      "answer": "positive"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What word means the general overall meaning of a story?",
+      "answer": "gist",
+      "solution": "Listen once for the gist."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which word means at the same time?",
+      "answer": "meanwhile",
+      "solution": "Meanwhile connects parallel actions."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which word means quickly and unexpectedly?",
+      "answer": "suddenly",
+      "solution": "Suddenly signals a surprise event."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which word means after a long time?",
+      "answer": "eventually",
+      "solution": "Eventually marks an outcome after waiting or effort."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which phrase means because of what happened earlier?",
+      "answer": "as a result",
+      "solution": "As a result introduces the effect."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which British English spelling means to state the main points briefly?",
+      "answer": "summarise",
+      "solution": "British English uses -ise."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Partner reads: Aina watered the garden while Hafiz swept the porch. Who swept the porch?",
+      "answer": "Hafiz",
+      "solution": "Catch the name before swept."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Partner reads: The power went out during the storm. Therefore, we lit a lantern. What did they light?",
+      "answer": "lantern",
+      "solution": "Therefore introduces the effect."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Partner reads: First, the eggs hatch into tadpoles. Next, back legs grow. Finally, frogs live on land. What comes second? (tadpoles, back legs or frogs)",
+      "answer": "back legs",
+      "solution": "Listen after Next."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Partner reads: The turtle laid eggs at night on Terengganu's quiet beach. Which state?",
+      "answer": "Terengganu",
+      "solution": "Catch the state name."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What do we write instead of full sentences during fast note-taking?",
+      "answer": "keywords",
+      "solution": "Keywords capture the main facts quickly."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What is the moment a story changes direction called?",
+      "answer": "turning point",
+      "solution": "Suddenly often introduces a turning point."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Partner reads: We recycled 40 plastic bottles and 25 glass jars. How many glass jars?",
+      "answer": "25",
+      "solution": "Listen for the number paired with glass jars."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What word describes a speaker's feeling or opinion about a topic?",
+      "answer": "attitude",
+      "solution": "Tone and word choice reveal attitude."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Partner reads: The cyclists wore reflective vests so drivers could see them clearly. Why did they wear vests? (visibility or speed)",
+      "answer": "visibility",
+      "solution": "So drivers could see them = visibility."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What structured spoken account shares facts about an event or project?",
+      "answer": "report",
+      "solution": "Reports present clear, organised facts."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a 3-sentence spoken report summarising a school recycling or sports event using keywords first.",
+      "answer": "Yesterday our school held a Recycling Day in the hall. Pupils sorted paper, glass and plastic into the three bins. As a result, the school collected over fifty kilograms of materials.",
+      "solution": "Include clear sequence, facts and result."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two sentences about a surprise event using suddenly and eventually.",
+      "answer": "Suddenly, a playful monkey appeared near the park bench. Eventually, it climbed back up into the tall mango tree.",
+      "solution": "Use both sequence markers naturally."
+    }
+  ],
+  "summary": "Listen first for the gist, then write short keywords tracking time markers (meanwhile, suddenly, eventually) and cause-effect links (because, as a result, therefore).",
+  "relatedTopics": ["primary-4-listening-dialogues", "primary-4-past-simple-questions", "primary-4-reading-narratives"]
+}

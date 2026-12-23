@@ -1,0 +1,298 @@
+{
+  "id": "primary-4-transport-travel",
+  "title": "Transport, Journeys and Road Safety",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Talk about public transport in Malaysia and around the world, journey details, tickets and staying safe on the road.",
+  "definition": "Transport and travel vocabulary covers vehicles, stations, tickets, routes and road-safety rules for everyday journeys.",
+  "rules": [
+    "Use by before transport modes: by train, by bus, by ferry, by bicycle.",
+    "Always say on foot (never: by foot).",
+    "Use British English transport terms: lorry (truck), motorway (highway), pavement (sidewalk), zebra crossing, underground, petrol.",
+    "Use verbs accurately: get on/off a bus or train, get into/out of a car or taxi, catch a bus, miss a train."
+  ],
+  "grammar": [
+    {
+      "expression": "We go to Kuala Lumpur Sentral by LRT.",
+      "description": "Use by + transport mode."
+    },
+    {
+      "expression": "She walks to school on foot.",
+      "description": "Always use on foot for walking."
+    },
+    {
+      "expression": "Remember to fasten your seat belt before the car moves.",
+      "description": "Safety instruction with imperative verb."
+    },
+    {
+      "expression": "Get off the train at the third station.",
+      "description": "Use get off for buses, trains and ferries."
+    },
+    {
+      "expression": "Pedestrians must use the footbridge to cross safely.",
+      "description": "Combine transport noun with must."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "ferry",
+      "description": "boat carrying passengers or vehicles across water"
+    },
+    {
+      "expression": "monorail",
+      "description": "elevated train running on a single rail"
+    },
+    {
+      "expression": "express bus",
+      "description": "fast long-distance bus making few stops"
+    },
+    {
+      "expression": "gondola",
+      "description": "long narrow boat pushed with a pole, famous in Venice"
+    },
+    {
+      "expression": "tuk-tuk",
+      "description": "three-wheeled motorised passenger vehicle common in Thailand"
+    },
+    {
+      "expression": "lorry",
+      "description": "large vehicle carrying heavy goods (British English)"
+    },
+    {
+      "expression": "pavement",
+      "description": "raised path beside a road for walkers (British English)"
+    },
+    {
+      "expression": "pedestrian",
+      "description": "person walking along a road or path"
+    },
+    {
+      "expression": "footbridge",
+      "description": "bridge built for walkers to cross a road or river"
+    },
+    {
+      "expression": "passenger",
+      "description": "person travelling in a vehicle but not driving"
+    },
+    {
+      "expression": "ticket counter",
+      "description": "desk where travellers buy tickets"
+    },
+    {
+      "expression": "single ticket",
+      "description": "ticket for one-way travel"
+    },
+    {
+      "expression": "return ticket",
+      "description": "ticket covering travel both ways (there and back)"
+    },
+    {
+      "expression": "comfortable",
+      "description": "pleasant and relaxing to sit or ride in"
+    },
+    {
+      "expression": "convenient",
+      "description": "easy to reach or use"
+    },
+    {
+      "expression": "traffic jam",
+      "description": "long line of slow or stopped vehicles"
+    },
+    {
+      "expression": "motorway",
+      "description": "wide fast road linking major cities (British English)"
+    },
+    {
+      "expression": "handlebars",
+      "description": "steering bar held when riding a bicycle"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which boat carries passengers between Butterworth and Penang Island?",
+      "steps": [
+        "Recall the word for a passenger boat across water."
+      ],
+      "answer": "ferry"
+    },
+    {
+      "question": "What do you buy if you want to travel there AND come back?",
+      "steps": [
+        "A two-way ticket is a return ticket."
+      ],
+      "answer": "return ticket"
+    },
+    {
+      "question": "Which British English word means a raised walking path beside a road?",
+      "steps": [
+        "In British English, people walk on the pavement."
+      ],
+      "answer": "pavement"
+    },
+    {
+      "question": "Which word means a person walking on the road?",
+      "steps": [
+        "A walker is called a pedestrian."
+      ],
+      "answer": "pedestrian"
+    },
+    {
+      "question": "Complete: Mei walks to the library ___ foot. (by or on)",
+      "steps": [
+        "Always use on foot."
+      ],
+      "answer": "on"
+    },
+    {
+      "question": "Complete: Keep both hands on the ___ when cycling. (handlebars or pavement)",
+      "steps": [
+        "You steer a bicycle with its handlebars."
+      ],
+      "answer": "handlebars"
+    },
+    {
+      "question": "What do we call a long line of stopped cars on the road?",
+      "steps": [
+        "Slow congested traffic is a traffic jam."
+      ],
+      "answer": "traffic jam"
+    },
+    {
+      "question": "Which verb pair fits a bus: get on/off or get into/out of?",
+      "steps": [
+        "Large shared vehicles use get on / get off."
+      ],
+      "answer": "get on/off"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What boat carries people or cars across water?",
+      "answer": "ferry",
+      "solution": "A ferry crosses water between two points."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What elevated train runs on a single track in Kuala Lumpur?",
+      "answer": "monorail",
+      "solution": "Mono- means one."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is a large goods vehicle called in British English?",
+      "answer": "lorry",
+      "solution": "British English uses lorry."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is the walking path beside a road called in British English?",
+      "answer": "pavement",
+      "solution": "British English uses pavement."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What is a person who walks along a road called?",
+      "answer": "pedestrian",
+      "solution": "Pedestrians should use footbridges or zebra crossings."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What bridge lets walkers cross safely over a busy road?",
+      "answer": "footbridge",
+      "solution": "Footbridges keep pedestrians safe from traffic."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is a ticket for travel there AND back called?",
+      "answer": "return ticket",
+      "solution": "Return = two-way journey."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What is a ticket for one-way travel called?",
+      "answer": "single ticket",
+      "solution": "Single = one-way journey."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is a person travelling on a bus or train called?",
+      "answer": "passenger",
+      "solution": "Passengers ride without driving."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What is a long line of slow cars on the road called?",
+      "answer": "traffic jam",
+      "solution": "Taking the train can avoid traffic jams."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What word means easy and helpful to use?",
+      "answer": "convenient",
+      "solution": "Public transport can be very convenient."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: Danial goes to school ___ foot. (by or on)",
+      "answer": "on",
+      "solution": "Always say on foot."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: We travelled to Kuantan ___ express bus. (by or on)",
+      "answer": "by",
+      "solution": "Use by before bus, train, car, ferry."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What is the famous narrow boat used on canals in Venice?",
+      "answer": "gondola",
+      "solution": "Gondolas are rowed through Venetian canals."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What is the steering part you hold on a bicycle?",
+      "answer": "handlebars",
+      "solution": "Keep both hands safely on the handlebars."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What wide fast road connects major cities in British English?",
+      "answer": "motorway",
+      "solution": "British English uses motorway."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two road-safety tips for cyclists or pedestrians.",
+      "answer": "Cyclists must wear a helmet and keep both hands on the handlebars. Pedestrians should cross busy roads using a footbridge.",
+      "solution": "Use clear safety vocabulary and must/should."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Compare travelling by LRT and by car in a busy city.",
+      "answer": "Taking the LRT is faster during a traffic jam and helps keep the air cleaner, while a car can be more comfortable for carrying heavy bags.",
+      "solution": "Use comparatives and transport words."
+    }
+  ],
+  "summary": "Use by with vehicles (by bus, by ferry) and on foot for walking. Remember British English terms (lorry, pavement, motorway, return ticket) and follow safe road habits.",
+  "relatedTopics": ["primary-4-how-questions-travel", "primary-4-listening-dialogues", "primary-3-rules-obligations"]
+}

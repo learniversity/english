@@ -1,0 +1,283 @@
+{
+  "id": "primary-4-personal-descriptions",
+  "title": "Talking About Origins, Routines and Interests",
+  "level": "primary-4",
+  "category": "Speaking",
+  "introduction": "Introduce yourself and others clearly by asking and answering about where people are from, their daily routines and hobbies.",
+  "definition": "Confident speaking uses polite opening questions, full-sentence replies, active listening and follow-up questions to keep a conversation going.",
+  "rules": [
+    "Begin conversations warmly: Hello! Nice to meet you. Where are you from?",
+    "Give complete, natural answers rather than single words: I'm from Kuching, Sarawak.",
+    "Use follow-up questions to show interest: Really? What do you usually do after school?",
+    "Use frequency words (always, usually, sometimes, never) when describing routines.",
+    "Respect every speaker's background, accent and interests."
+  ],
+  "grammar": [
+    {
+      "expression": "Where are you from? I'm from Kota Kinabalu.",
+      "description": "Ask and answer about hometown or country."
+    },
+    {
+      "expression": "How often do you play badminton? Twice a week.",
+      "description": "Ask and answer about hobby frequency."
+    },
+    {
+      "expression": "What do you enjoy doing in your free time?",
+      "description": "Use enjoy + verb-ing in the answer."
+    },
+    {
+      "expression": "That sounds interesting! Do you play on weekends too?",
+      "description": "Respond warmly and ask a follow-up question."
+    },
+    {
+      "expression": "He comes from Penang, and he loves painting.",
+      "description": "Introduce a friend using third-person -s."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "hometown",
+      "description": "town or city where someone lives or grew up"
+    },
+    {
+      "expression": "pen pal",
+      "description": "friend you write letters or emails to"
+    },
+    {
+      "expression": "free time",
+      "description": "hours when you do not have school or chores"
+    },
+    {
+      "expression": "follow-up question",
+      "description": "next question showing interest in an answer"
+    },
+    {
+      "expression": "introduce",
+      "description": "tell someone a person's name and background"
+    },
+    {
+      "expression": "polite",
+      "description": "kind and respectful in speech and manners"
+    },
+    {
+      "expression": "twice a week",
+      "description": "two times every week"
+    },
+    {
+      "expression": "three times a month",
+      "description": "three times every month"
+    },
+    {
+      "expression": "once a day",
+      "description": "one time every day"
+    },
+    {
+      "expression": "fascinating",
+      "description": "extremely interesting"
+    },
+    {
+      "expression": "keen on",
+      "description": "very interested in doing something"
+    },
+    {
+      "expression": "prefer",
+      "description": "like one thing more than another"
+    },
+    {
+      "expression": "in common",
+      "description": "shared between two or more people"
+    },
+    {
+      "expression": "neighbour",
+      "description": "person who lives near you"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Ask a new classmate politely where they are from.",
+      "steps": [
+        "Start with a greeting and Where are you from?"
+      ],
+      "answer": "Hello! Nice to meet you. Where are you from?"
+    },
+    {
+      "question": "Reply: How often do you water the garden? (once every day)",
+      "steps": [
+        "Use once a day."
+      ],
+      "answer": "I water the garden once a day."
+    },
+    {
+      "question": "Which phrase means very interested in something?",
+      "steps": [
+        "We say keen on + noun or verb-ing."
+      ],
+      "answer": "keen on"
+    },
+    {
+      "question": "Give a friendly follow-up question after 'I collect stamps.'",
+      "steps": [
+        "Ask about the stamps to keep chatting."
+      ],
+      "answer": "That's cool! How many stamps have you got?"
+    },
+    {
+      "question": "Complete: I enjoy ___ comics in my free time. (read or reading)",
+      "steps": [
+        "Enjoy is followed by verb-ing."
+      ],
+      "answer": "reading"
+    },
+    {
+      "question": "What phrase describes things two friends both like?",
+      "steps": [
+        "Shared interests are things in common."
+      ],
+      "answer": "in common"
+    },
+    {
+      "question": "Introduce your friend Ravi from Johor who plays chess.",
+      "steps": [
+        "Use third-person singular verbs."
+      ],
+      "answer": "This is Ravi. He is from Johor and he plays chess."
+    },
+    {
+      "question": "Reply politely: I'm sorry, could you speak a bit slower?",
+      "steps": [
+        "Acknowledge kindly and slow down."
+      ],
+      "answer": "Of course, no problem!"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: Where ___ your new neighbour from? (is or are)",
+      "answer": "is",
+      "solution": "Neighbour is singular."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: She is keen ___ photography. (on or at)",
+      "answer": "on",
+      "solution": "The phrase is keen on."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: I enjoy ___ cycling with my sister. (go or going)",
+      "answer": "going",
+      "solution": "Use verb-ing after enjoy."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which phrase means two times every week?",
+      "answer": "twice a week",
+      "solution": "Once = 1, twice = 2."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which word describes the city where someone grew up?",
+      "answer": "hometown",
+      "solution": "Your hometown is where you come from."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which word means a friend you write letters or emails to?",
+      "answer": "pen pal",
+      "solution": "A pen pal exchanges messages with you."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which word means to like one thing more than another?",
+      "answer": "prefer",
+      "solution": "I prefer tea to coffee."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: Both Mei and Aina like chess. They have something in ___.",
+      "answer": "common",
+      "solution": "In common means shared."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: How ___ do you visit your uncle? (often or many)",
+      "answer": "often",
+      "solution": "How often asks about frequency."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which word means extremely interesting?",
+      "answer": "fascinating",
+      "solution": "Fascinating shows strong interest."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: My friend ___ from Alor Setar. (come or comes)",
+      "answer": "comes",
+      "solution": "Singular subject takes comes."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which British English spelling is correct: neighbour or neighbor?",
+      "answer": "neighbour",
+      "solution": "British English spells neighbour with -our."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: I usually ___ my homework before dinner. (do or doing)",
+      "answer": "do",
+      "solution": "Usually pairs with present simple."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Once, ___, three times.",
+      "answer": "twice",
+      "solution": "Twice means two times."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What do you call a question asked after a friend's reply to continue chatting?",
+      "answer": "follow-up question",
+      "solution": "Follow-up questions show you are listening."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete: Nice to ___ you! (meet or meets)",
+      "answer": "meet",
+      "solution": "Use the base verb after to."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a short 4-line dialogue introducing yourself to a pen pal from another country.",
+      "answer": "A: Hi, I'm Nurul from Melaka, Malaysia. Where are you from? B: Hello! I'm Lucas from Canada. A: Nice to meet you! What do you do in your free time? B: I enjoy skating and reading comics.",
+      "solution": "Include greetings, origins, a follow-up question and a hobby."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Introduce a friend or fictional classmate using three facts: hometown, routine and hobby.",
+      "answer": "This is Bala. He comes from Ipoh. He usually wakes up at six o'clock and enjoys playing table tennis twice a week.",
+      "solution": "Use third-person singular verbs accurately."
+    }
+  ],
+  "summary": "Keep conversations friendly by giving full answers about your hometown, routines and hobbies, responding warmly, and asking simple follow-up questions.",
+  "relatedTopics": ["primary-4-countries-cultures", "primary-4-making-plans-invitations", "primary-4-describing-opinions"]
+}

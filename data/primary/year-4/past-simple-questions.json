@@ -1,0 +1,289 @@
+{
+  "id": "primary-4-past-simple-questions",
+  "title": "Past Simple Statements, Negatives and Questions",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Use regular and irregular past simple verbs accurately in statements, negatives, questions and with could/couldn't.",
+  "definition": "The simple past describes finished actions in the past. Use did/didn't + base verb for questions and negatives, and could/couldn't for past ability.",
+  "rules": [
+    "Regular past verbs add -ed (walked), -d (lived), -ied (studied) or double the final consonant (stopped).",
+    "Learn key irregular past verbs: go/went, see/saw, buy/bought, make/made, take/took, find/found, write/wrote, build/built, teach/taught, wear/wore.",
+    "After did or didn't, ALWAYS use the base verb: Did she go? She didn't go. (Never: didn't went.)",
+    "Form Wh- past questions with Wh-word + did + subject + base verb: Where did you buy that souvenir?",
+    "Use could / couldn't + base verb for ability in the past: Long ago, people couldn't send emails."
+  ],
+  "grammar": [
+    {
+      "expression": "We visited the National Museum last Sunday.",
+      "description": "Regular past verb with -ed."
+    },
+    {
+      "expression": "They found an old coin near the river.",
+      "description": "Irregular past form of find."
+    },
+    {
+      "expression": "She didn't take photographs inside the gallery.",
+      "description": "Use didn't + base verb."
+    },
+    {
+      "expression": "Did you enjoy the exhibition? Yes, I did.",
+      "description": "Yes/no past question and short answer."
+    },
+    {
+      "expression": "What did the archaeologist discover?",
+      "description": "Wh- question using did + base verb."
+    },
+    {
+      "expression": "Centuries ago, people could sail using the wind.",
+      "description": "Use could + base verb for past ability."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "go → went",
+      "description": "travelled to a place"
+    },
+    {
+      "expression": "build → built",
+      "description": "constructed a building or structure"
+    },
+    {
+      "expression": "find → found",
+      "description": "discovered something"
+    },
+    {
+      "expression": "write → wrote",
+      "description": "put words down on paper"
+    },
+    {
+      "expression": "teach → taught",
+      "description": "helped someone learn"
+    },
+    {
+      "expression": "wear → wore",
+      "description": "had clothes on the body"
+    },
+    {
+      "expression": "buy → bought",
+      "description": "paid money for something"
+    },
+    {
+      "expression": "take → took",
+      "description": "carried, grabbed or captured a photo"
+    },
+    {
+      "expression": "make → made",
+      "description": "created or produced"
+    },
+    {
+      "expression": "see → saw",
+      "description": "noticed with the eyes"
+    },
+    {
+      "expression": "could",
+      "description": "past form of can (able to)"
+    },
+    {
+      "expression": "couldn't",
+      "description": "past form of cannot (unable to)"
+    },
+    {
+      "expression": "didn't",
+      "description": "short form of did not"
+    },
+    {
+      "expression": "a week ago",
+      "description": "seven days before now"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Past form of write?",
+      "steps": [
+        "Write is irregular."
+      ],
+      "answer": "wrote"
+    },
+    {
+      "question": "Complete: Did Hafiz ___ the museum map? (take or took)",
+      "steps": [
+        "After Did, use the base verb take."
+      ],
+      "answer": "take"
+    },
+    {
+      "question": "Make negative: We saw a tiger.",
+      "steps": [
+        "Use didn't + base verb see."
+      ],
+      "answer": "We didn't see a tiger."
+    },
+    {
+      "question": "Past form of teach?",
+      "steps": [
+        "Teach becomes taught."
+      ],
+      "answer": "taught"
+    },
+    {
+      "question": "Complete: In 1900, children ___ watch videos on phones. (could or couldn't)",
+      "steps": [
+        "Smartphones did not exist in 1900."
+      ],
+      "answer": "couldn't"
+    },
+    {
+      "question": "Answer positively: Did they buy the guidebook? (short form)",
+      "steps": [
+        "Use Yes, they did."
+      ],
+      "answer": "Yes, they did."
+    },
+    {
+      "question": "Put in order: did / Where / go / you / yesterday / ?",
+      "steps": [
+        "Start with Where + did + subject + base verb."
+      ],
+      "answer": "Where did you go yesterday?"
+    },
+    {
+      "question": "Correct: She didn't wore her hat.",
+      "steps": [
+        "Use the base verb wear after didn't."
+      ],
+      "answer": "She didn't wear her hat."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Write the past form of build.",
+      "answer": "built",
+      "solution": "Build is irregular: build → built."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Write the past form of find.",
+      "answer": "found",
+      "solution": "Find → found."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Write the past form of teach.",
+      "answer": "taught",
+      "solution": "Teach → taught."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Write the past form of wear.",
+      "answer": "wore",
+      "solution": "Wear → wore."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Write the past form of write.",
+      "answer": "wrote",
+      "solution": "Write → wrote."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Write the past form of buy.",
+      "answer": "bought",
+      "solution": "Buy → bought."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: Did Aina ___ the fort in Melaka? (visit or visited)",
+      "answer": "visit",
+      "solution": "Always use base verb after Did."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: They didn't ___ any postcards. (buy or bought)",
+      "answer": "buy",
+      "solution": "Always use base verb after didn't."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Long ago, people ___ travel by aeroplane. (could or couldn't)",
+      "answer": "couldn't",
+      "solution": "Aeroplanes were invented only in the twentieth century."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: When I was five, I ___ ride a small tricycle. (could or can)",
+      "answer": "could",
+      "solution": "Use could for past ability."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Answer negatively: Did Danial finish the quiz? (short form)",
+      "answer": "No, he didn't.",
+      "solution": "Match didn't with he."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Answer positively: Did the pupils enjoy the museum? (short form)",
+      "answer": "Yes, they did.",
+      "solution": "The pupils becomes they."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: We ___ a colourful model ship last week. (make or made)",
+      "answer": "made",
+      "solution": "Last week calls for past form made."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: ___ you see the hornbill? (Did or Do)",
+      "answer": "Did",
+      "solution": "Past question uses Did."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: He didn't went to the exhibition.",
+      "answer": "He didn't go to the exhibition.",
+      "solution": "Use the base verb go after didn't.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: Did she saw the mummy?",
+      "answer": "Did she see the mummy?",
+      "solution": "Use the base verb see after Did.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two questions you could ask a friend about a school trip they went on last month.",
+      "answer": "Where did your class go last month? Did you enjoy the tour?",
+      "solution": "Use Did / Wh-word + did + base verb."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one thing people couldn't do 200 years ago and one thing they could do.",
+      "answer": "People couldn't send text messages 200 years ago, but they could write letters and travel by boat.",
+      "solution": "Use couldn't and could followed by base verbs."
+    }
+  ],
+  "summary": "Always return to the base verb after did and didn't in past simple questions and negatives. Use could and couldn't + base verb to express ability in the past.",
+  "relatedTopics": ["primary-4-past-simple-history", "primary-4-writing-emails-reports", "primary-4-listening-stories"]
+}

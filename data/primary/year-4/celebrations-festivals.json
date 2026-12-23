@@ -1,0 +1,299 @@
+{
+  "id": "primary-4-celebrations-festivals",
+  "title": "Malaysian and World Celebrations",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Describe major Malaysian and international festivals, decorations, traditional attire, greetings and celebrations.",
+  "definition": "Celebration vocabulary helps us talk respectfully about special holidays, family gatherings, parades and community open houses.",
+  "rules": [
+    "Capitalise all festival and public holiday names: Hari Raya Aidilfitri, Chinese New Year, Deepavali, Gawai, Kaamatan, Christmas, National Day.",
+    "Use on before a festival day or date, and during when describing the holiday period.",
+    "Explain festival traditions politely and clearly so readers from other backgrounds understand.",
+    "Pair celebrations with action verbs: decorate, celebrate, invite, prepare, perform, gather."
+  ],
+  "grammar": [
+    {
+      "expression": "We decorate our house with colourful lights for Deepavali.",
+      "description": "Use decorate with + nouns."
+    },
+    {
+      "expression": "Families gather for a joyful open house during Hari Raya.",
+      "description": "Use during + festival period."
+    },
+    {
+      "expression": "Children watch the lion dance and receive red packets.",
+      "description": "Present simple describes yearly customs."
+    },
+    {
+      "expression": "National Day falls on 31 August every year.",
+      "description": "Use on + exact date."
+    },
+    {
+      "expression": "They are going to invite their neighbours to the feast.",
+      "description": "Combine festivals with going to for upcoming plans."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "celebrate",
+      "description": "mark a special day with happy activities"
+    },
+    {
+      "expression": "open house",
+      "description": "Malaysian tradition of welcoming guests to share food during festivals"
+    },
+    {
+      "expression": "parade",
+      "description": "public march with music, flags and floats"
+    },
+    {
+      "expression": "fireworks",
+      "description": "bright exploding lights in the night sky"
+    },
+    {
+      "expression": "lantern",
+      "description": "paper or glass lamp often hung as decoration"
+    },
+    {
+      "expression": "decorations",
+      "description": "pretty items used to make a place festive"
+    },
+    {
+      "expression": "costume",
+      "description": "special outfit worn for a festival or show"
+    },
+    {
+      "expression": "baju melayu / baju kurung",
+      "description": "traditional Malay clothing worn on festive occasions"
+    },
+    {
+      "expression": "cheongsam",
+      "description": "traditional Chinese fitted dress"
+    },
+    {
+      "expression": "sari",
+      "description": "traditional draped Indian garment"
+    },
+    {
+      "expression": "kolam",
+      "description": "colourful rice-flour floor design made for Deepavali"
+    },
+    {
+      "expression": "ketupat",
+      "description": "rice cooked inside woven palm leaf pouches"
+    },
+    {
+      "expression": "mooncake",
+      "description": "sweet round pastry eaten during the Mid-Autumn Festival"
+    },
+    {
+      "expression": "lion dance",
+      "description": "traditional dance performed during Chinese New Year"
+    },
+    {
+      "expression": "harvest festival",
+      "description": "celebration thanking nature for a good harvest (e.g. Gawai, Kaamatan)"
+    },
+    {
+      "expression": "reunion dinner",
+      "description": "special meal where family members gather together"
+    },
+    {
+      "expression": "greeting card",
+      "description": "folded card wishing someone happiness on a special day"
+    },
+    {
+      "expression": "feast",
+      "description": "large special meal for many people"
+    }
+  ],
+  "examples": [
+    {
+      "question": "What colourful rice-flour pattern is drawn at doorways for Deepavali?",
+      "steps": [
+        "Recall the Deepavali decoration word."
+      ],
+      "answer": "kolam"
+    },
+    {
+      "question": "What is the Malaysian tradition of inviting friends and neighbours to eat at home during a festival?",
+      "steps": [
+        "In Malaysia, this welcoming event is an open house."
+      ],
+      "answer": "open house"
+    },
+    {
+      "question": "Which woven palm-leaf rice dish is popular during Hari Raya?",
+      "steps": [
+        "Ketupat is cooked inside woven leaves."
+      ],
+      "answer": "ketupat"
+    },
+    {
+      "question": "What do we call a public march with bands and flags on National Day?",
+      "steps": [
+        "A festive march is a parade."
+      ],
+      "answer": "parade"
+    },
+    {
+      "question": "Which pastry is eaten during the Mid-Autumn Festival?",
+      "steps": [
+        "Round pastries eaten under the full moon are mooncakes."
+      ],
+      "answer": "mooncake"
+    },
+    {
+      "question": "Which two festivals celebrate the harvest in Sarawak and Sabah?",
+      "steps": [
+        "Sarawak celebrates Gawai and Sabah celebrates Kaamatan."
+      ],
+      "answer": "Gawai and Kaamatan"
+    },
+    {
+      "question": "Complete: We decorated the hall ___ lanterns. (with or at)",
+      "steps": [
+        "Use decorate + object + with."
+      ],
+      "answer": "with"
+    },
+    {
+      "question": "What is a large special meal shared by many guests called?",
+      "steps": [
+        "A festive big meal is a feast."
+      ],
+      "answer": "feast"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What colourful rice-flour design is drawn for Deepavali?",
+      "answer": "kolam",
+      "solution": "Kolams welcome guests with bright patterns."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What is the traditional rice dish wrapped in woven palm leaves?",
+      "answer": "ketupat",
+      "solution": "Ketupat is served during Hari Raya."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What sweet round pastry is shared at the Mid-Autumn Festival?",
+      "answer": "mooncake",
+      "solution": "Mooncakes are often eaten alongside lanterns."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is the lively dance performed with drums at Chinese New Year?",
+      "answer": "lion dance",
+      "solution": "The lion dance symbolises good luck."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What Malaysian tradition welcomes neighbours to share festive food at home?",
+      "answer": "open house",
+      "solution": "Open houses build friendship across communities."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is a public march with flags, uniforms and music called?",
+      "answer": "parade",
+      "solution": "Parades take place on National Day."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What are bright exploding lights in the night sky called?",
+      "answer": "fireworks",
+      "solution": "Fireworks light up major celebrations."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What hanging lamp is used as a festive decoration?",
+      "answer": "lantern",
+      "solution": "Paper lanterns glow warmly at night."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is a large special meal for many people called?",
+      "answer": "feast",
+      "solution": "Families prepare a feast for guests."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What harvest festival is celebrated in Sarawak?",
+      "answer": "Gawai",
+      "solution": "Gawai Dayak is celebrated on 1 June."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What harvest festival is celebrated in Sabah?",
+      "answer": "Kaamatan",
+      "solution": "Pesta Kaamatan is celebrated in May."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What is the special family meal on Chinese New Year's Eve called?",
+      "answer": "reunion dinner",
+      "solution": "Relatives return home for reunion dinner."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: We decorate our classroom ___ flags for Merdeka. (with or of)",
+      "answer": "with",
+      "solution": "Use decorate with."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Malaysia Day is ___ 16 September. (in or on)",
+      "answer": "on",
+      "solution": "Exact dates take on."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which word means to mark a special day joyfully?",
+      "answer": "celebrate",
+      "solution": "Celebrate is the main festival verb."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: we love deepavali lights.",
+      "answer": "We love Deepavali lights.",
+      "solution": "Capitalise We and the festival name Deepavali.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write three sentences describing a festival celebrated in Malaysia.",
+      "answer": "We celebrate Hari Raya Aidilfitri with our family and neighbours. My family wears traditional clothes and prepares ketupat and rendang. In the afternoon, friends visit our open house.",
+      "solution": "Capitalise the festival name and include clear details."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a warm greeting card message for a friend celebrating a festival.",
+      "answer": "Dear Mei Ling, Happy Chinese New Year! I wish you and your family health, joy and good luck. From, Aina",
+      "solution": "Include a greeting, good wish and sign-off."
+    }
+  ],
+  "summary": "Capitalise festival names, use on with exact dates and decorate with for decorations, and describe Malaysian and world celebrations respectfully.",
+  "relatedTopics": ["primary-4-going-to-future", "primary-4-countries-cultures", "primary-4-making-plans-invitations"]
+}

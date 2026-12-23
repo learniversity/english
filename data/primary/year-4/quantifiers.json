@@ -1,0 +1,289 @@
+{
+  "id": "primary-4-quantifiers",
+  "title": "Countable, Uncountable and Quantifiers",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Use some, any, much, many, a lot of, a few and a little accurately with countable and uncountable nouns.",
+  "definition": "Quantifiers tell us how much or how many of something there is, depending on whether the noun can be counted.",
+  "rules": [
+    "Countable nouns have singular and plural forms (egg/eggs, mango/mangoes); uncountable nouns do not (rice, milk, water, flour, sugar).",
+    "Use some in positive sentences and polite offers/requests; use any in negatives and normal questions.",
+    "Use How many + plural countable noun (How many eggs?), and How much + uncountable noun (How much rice?).",
+    "Use a few with plural countable nouns (a few biscuits) and a little with uncountable nouns (a little honey).",
+    "Use a lot of / lots of with both countable and uncountable nouns in positive sentences."
+  ],
+  "grammar": [
+    {
+      "expression": "There is some juice in the jug.",
+      "description": "Some with an uncountable noun in a positive sentence."
+    },
+    {
+      "expression": "We haven't got any tomatoes.",
+      "description": "Any in a negative sentence."
+    },
+    {
+      "expression": "Would you like some mango pudding?",
+      "description": "Polite offers use some even as a question."
+    },
+    {
+      "expression": "How many bananas are left?",
+      "description": "How many + plural countable noun."
+    },
+    {
+      "expression": "How much sugar do we need?",
+      "description": "How much + uncountable noun."
+    },
+    {
+      "expression": "Add a few raisins and a little yoghurt.",
+      "description": "A few (countable) vs a little (uncountable)."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "countable",
+      "description": "noun that can be counted with numbers (one, two, three)"
+    },
+    {
+      "expression": "uncountable",
+      "description": "noun that cannot be counted individually (milk, rice)"
+    },
+    {
+      "expression": "some",
+      "description": "an unspecified amount in positive sentences or polite offers"
+    },
+    {
+      "expression": "any",
+      "description": "used in negatives and general questions"
+    },
+    {
+      "expression": "many",
+      "description": "a large number of (countable nouns)"
+    },
+    {
+      "expression": "much",
+      "description": "a large amount of (uncountable nouns)"
+    },
+    {
+      "expression": "a lot of",
+      "description": "a large number or amount of (both types)"
+    },
+    {
+      "expression": "a few",
+      "description": "a small number of (countable nouns)"
+    },
+    {
+      "expression": "a little",
+      "description": "a small amount of (uncountable nouns)"
+    },
+    {
+      "expression": "flour",
+      "description": "uncountable powder used for baking"
+    },
+    {
+      "expression": "sugar",
+      "description": "uncountable sweet substance"
+    },
+    {
+      "expression": "butter",
+      "description": "uncountable dairy spread"
+    },
+    {
+      "expression": "cereal",
+      "description": "uncountable breakfast grain"
+    },
+    {
+      "expression": "peaches",
+      "description": "plural countable fruit"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: How ___ oranges are in the basket? (many or much)",
+      "steps": [
+        "Oranges can be counted."
+      ],
+      "answer": "many"
+    },
+    {
+      "question": "Complete: How ___ water do you drink daily? (many or much)",
+      "steps": [
+        "Water is uncountable."
+      ],
+      "answer": "much"
+    },
+    {
+      "question": "Complete: There isn't ___ milk left. (some or any)",
+      "steps": [
+        "Negative sentence takes any."
+      ],
+      "answer": "any"
+    },
+    {
+      "question": "Complete: We need ___ eggs for the cake. (a few or a little)",
+      "steps": [
+        "Eggs are countable."
+      ],
+      "answer": "a few"
+    },
+    {
+      "question": "Complete: Pour ___ honey onto the oats. (a few or a little)",
+      "steps": [
+        "Honey is uncountable."
+      ],
+      "answer": "a little"
+    },
+    {
+      "question": "Complete: Would you like ___ tea? (some or any)",
+      "steps": [
+        "A polite offer uses some."
+      ],
+      "answer": "some"
+    },
+    {
+      "question": "Is flour countable or uncountable?",
+      "steps": [
+        "Powders like flour cannot be counted piece by piece."
+      ],
+      "answer": "uncountable"
+    },
+    {
+      "question": "Correct: How many cheese is on the plate?",
+      "steps": [
+        "Cheese is uncountable, so use How much."
+      ],
+      "answer": "How much cheese is on the plate?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: How ___ biscuits are in the tin? (many or much)",
+      "answer": "many",
+      "solution": "Biscuits is plural countable."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: How ___ butter do we need? (many or much)",
+      "answer": "much",
+      "solution": "Butter is uncountable."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: How ___ flour is in that packet? (many or much)",
+      "answer": "much",
+      "solution": "Flour is uncountable."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: How ___ mangoes did Mum buy? (many or much)",
+      "answer": "many",
+      "solution": "Mangoes is plural countable."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: There are ___ peaches in the bowl. (some or any)",
+      "answer": "some",
+      "solution": "Positive statement takes some."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: Have we got ___ eggs? (some or any)",
+      "answer": "any",
+      "solution": "General questions take any."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: There isn't ___ rice left in the pot. (some or any)",
+      "answer": "any",
+      "solution": "Negatives take any."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: Add ___ salt to the soup. (a few or a little)",
+      "answer": "a little",
+      "solution": "Salt is uncountable."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Put ___ blueberries on your yoghurt. (a few or a little)",
+      "answer": "a few",
+      "solution": "Blueberries are countable."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: Would you like ___ pineapple juice? (some or any)",
+      "answer": "some",
+      "solution": "Polite offers use some."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: There ___ a lot of sugar in soft drinks. (is or are)",
+      "answer": "is",
+      "solution": "Sugar is uncountable, so use is."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: There ___ a few apples on the counter. (is or are)",
+      "answer": "are",
+      "solution": "Apples is plural."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Is honey countable or uncountable?",
+      "answer": "uncountable",
+      "solution": "Honey is a liquid/uncountable noun."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Is pancake countable or uncountable?",
+      "answer": "countable",
+      "solution": "You can count one pancake, two pancakes."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: We haven't got some cereal.",
+      "answer": "We haven't got any cereal.",
+      "solution": "Use any in negative sentences.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: She bought a little tomatoes.",
+      "answer": "She bought a few tomatoes.",
+      "solution": "Tomatoes are countable, so use a few.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two questions about ingredients using How many and How much.",
+      "answer": "How many eggs do we need? How much milk is in the fridge?",
+      "solution": "Pair How many with countable plural and How much with uncountable."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Describe what is in a kitchen cupboard using some, any, a few and a little.",
+      "answer": "There are some tins of beans and a few apples. There is a little honey, but there isn't any jam.",
+      "solution": "Use each quantifier with the correct noun type."
+    }
+  ],
+  "summary": "Match countable plural nouns with many, a few and are, and uncountable nouns with much, a little and is. Use some in positive sentences/polite offers and any in negatives and normal questions.",
+  "relatedTopics": ["primary-4-healthy-eating", "primary-3-shopping", "primary-3-meals"]
+}

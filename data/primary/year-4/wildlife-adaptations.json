@@ -1,0 +1,298 @@
+{
+  "id": "primary-4-wildlife-adaptations",
+  "title": "Amazing Animals, Dinosaurs and Adaptations",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Explore endangered Malaysian wildlife, prehistoric dinosaurs and special body features that help animals survive.",
+  "definition": "Wildlife and adaptation vocabulary describes threatened species, extinct creatures, food chains and physical features suited to habitats.",
+  "rules": [
+    "Use simple present for animal facts and adaptations: A proboscis monkey lives in mangrove forests.",
+    "Use simple past for extinct animals and dinosaurs: Tyrannosaurus rex walked on two legs.",
+    "Distinguish extinct (no longer alive anywhere) from endangered (at risk of disappearing).",
+    "Use because to explain how a feature helps survival: Chameleons use camouflage because it hides them from predators."
+  ],
+  "grammar": [
+    {
+      "expression": "The Malayan tiger is an endangered species.",
+      "description": "Use an before endangered (vowel sound)."
+    },
+    {
+      "expression": "Dinosaurs became extinct millions of years ago.",
+      "description": "Past tense for prehistoric events."
+    },
+    {
+      "expression": "Camouflage helps insects hide from predators.",
+      "description": "Present simple describing survival adaptations."
+    },
+    {
+      "expression": "The proboscis monkey has got a long nose and webbed feet.",
+      "description": "Describe physical features clearly."
+    },
+    {
+      "expression": "We must protect rainforests so wildlife can survive.",
+      "description": "Explain conservation purpose with so."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "Malayan tiger",
+      "description": "endangered wild tiger native to Peninsular Malaysia"
+    },
+    {
+      "expression": "proboscis monkey",
+      "description": "large-nosed monkey found in Borneo's mangroves"
+    },
+    {
+      "expression": "pygmy elephant",
+      "description": "smaller endangered elephant living in Sabah"
+    },
+    {
+      "expression": "sun bear",
+      "description": "smallest bear in the world, found in Southeast Asian forests"
+    },
+    {
+      "expression": "dinosaur",
+      "description": "reptile that lived on Earth millions of years ago"
+    },
+    {
+      "expression": "fossil",
+      "description": "remains or imprint of ancient life preserved in rock"
+    },
+    {
+      "expression": "extinct",
+      "description": "having no living members left on Earth"
+    },
+    {
+      "expression": "endangered",
+      "description": "in danger of dying out forever"
+    },
+    {
+      "expression": "species",
+      "description": "group of similar living things"
+    },
+    {
+      "expression": "camouflage",
+      "description": "colours or patterns that help an animal blend in"
+    },
+    {
+      "expression": "predator",
+      "description": "animal that hunts other animals for food"
+    },
+    {
+      "expression": "prey",
+      "description": "animal that is hunted by a predator"
+    },
+    {
+      "expression": "adaptation",
+      "description": "special feature helping a living thing survive"
+    },
+    {
+      "expression": "webbed feet",
+      "description": "feet with skin between toes for swimming"
+    },
+    {
+      "expression": "beak",
+      "description": "hard pointed mouth of a bird"
+    },
+    {
+      "expression": "horns",
+      "description": "hard pointed growths on some animals' heads"
+    },
+    {
+      "expression": "pouch",
+      "description": "pocket of skin where animals like kangaroos carry young"
+    },
+    {
+      "expression": "mangrove",
+      "description": "coastal forest growing in salty muddy water"
+    }
+  ],
+  "examples": [
+    {
+      "question": "What word means no longer living anywhere on Earth?",
+      "steps": [
+        "Dinosaurs are extinct."
+      ],
+      "answer": "extinct"
+    },
+    {
+      "question": "What word describes an animal at risk of disappearing forever?",
+      "steps": [
+        "Endangered means very few are left."
+      ],
+      "answer": "endangered"
+    },
+    {
+      "question": "What feature helps an animal blend into leaves or bark?",
+      "steps": [
+        "Blending in to hide is camouflage."
+      ],
+      "answer": "camouflage"
+    },
+    {
+      "question": "Which monkey native to Borneo has a large nose and webbed feet?",
+      "steps": [
+        "Recall the Borneo mangrove monkey."
+      ],
+      "answer": "proboscis monkey"
+    },
+    {
+      "question": "What is the animal that gets hunted by a predator called?",
+      "steps": [
+        "A hunter is a predator; the hunted animal is prey."
+      ],
+      "answer": "prey"
+    },
+    {
+      "question": "What rock-preserved remains teach scientists about dinosaurs?",
+      "steps": [
+        "Ancient imprints in rock are fossils."
+      ],
+      "answer": "fossil"
+    },
+    {
+      "question": "Which bear is the smallest in the world and lives in Malaysia?",
+      "steps": [
+        "The sun bear lives in tropical forests."
+      ],
+      "answer": "sun bear"
+    },
+    {
+      "question": "Why do ducks and otters have webbed feet?",
+      "steps": [
+        "Skin between toes pushes water efficiently."
+      ],
+      "answer": "To swim well."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which word means no living members remain on Earth?",
+      "answer": "extinct",
+      "solution": "Dinosaurs are extinct."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which word means at risk of becoming extinct?",
+      "answer": "endangered",
+      "solution": "Malayan tigers are endangered."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What do we call ancient animal remains preserved in rock?",
+      "answer": "fossil",
+      "solution": "Fossils show us what dinosaurs looked like."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What feature lets an animal blend into its surroundings?",
+      "answer": "camouflage",
+      "solution": "Camouflage hides predators and prey."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What is an animal that hunts other animals called?",
+      "answer": "predator",
+      "solution": "Eagles and tigers are predators."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is an animal hunted for food called?",
+      "answer": "prey",
+      "solution": "Prey animals often use speed or camouflage."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What special feature helps animals survive in their habitat?",
+      "answer": "adaptation",
+      "solution": "Webbed feet and thick fur are adaptations."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which endangered monkey in Borneo has a long nose?",
+      "answer": "proboscis monkey",
+      "solution": "Proboscis monkeys live in mangroves."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which smaller endangered elephant lives in Sabah?",
+      "answer": "pygmy elephant",
+      "solution": "Borneo pygmy elephants are smaller than Asian elephants."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which coastal forest grows in salty muddy water?",
+      "answer": "mangrove",
+      "solution": "Mangroves shelter fish, crabs and proboscis monkeys."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which bear is the smallest in the world?",
+      "answer": "sun bear",
+      "solution": "Sun bears live in Southeast Asian rainforests."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What hard mouth part do birds have?",
+      "answer": "beak",
+      "solution": "Beaks match what birds eat."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What skin pocket helps kangaroos carry their babies?",
+      "answer": "pouch",
+      "solution": "Joeys grow safely inside a pouch."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What feet have skin between the toes to aid swimming?",
+      "answer": "webbed feet",
+      "solution": "Ducks and frogs have webbed feet."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: A Malayan tiger is ___ endangered animal. (a or an)",
+      "answer": "an",
+      "solution": "Endangered starts with a vowel sound."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which word names a group of similar living things?",
+      "answer": "species",
+      "solution": "Species is both singular and plural."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences describing one Malaysian animal, its habitat and an adaptation.",
+      "answer": "The proboscis monkey lives in mangrove forests in Borneo. It has got webbed feet because they help it swim across rivers.",
+      "solution": "Use present simple and because."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one reason why we should protect endangered species.",
+      "answer": "We should protect endangered species so that future generations can still see them and habitats stay balanced.",
+      "solution": "Give a thoughtful conservation reason."
+    }
+  ],
+  "summary": "Use present simple for living species and adaptations, past simple for extinct dinosaurs, and distinguish endangered from extinct when discussing Malaysian wildlife.",
+  "relatedTopics": ["primary-4-comparatives-superlatives", "primary-4-reading-nonfiction", "primary-4-writing-emails-reports"]
+}

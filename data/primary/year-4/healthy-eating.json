@@ -1,0 +1,298 @@
+{
+  "id": "primary-4-healthy-eating",
+  "title": "Healthy Eating, Food Groups and Containers",
+  "level": "primary-4",
+  "category": "Vocabulary",
+  "introduction": "Talk about balanced meals, food groups, nutrients and common food containers using clear British English vocabulary.",
+  "definition": "Healthy eating vocabulary covers foods, drinks, balanced food groups and the containers used to measure or pack them.",
+  "rules": [
+    "Pair uncountable foods with container phrases to count them: a carton of milk, a tin of beans, a jar of jam.",
+    "Use British English food terms: biscuits, crisps, sweets, tin (can), packet.",
+    "Balance meals using vegetables, fruit, wholegrains, protein and plenty of water.",
+    "Use plural verbs with two or more containers: two packets of noodles."
+  ],
+  "grammar": [
+    {
+      "expression": "We bought two cartons of milk and a loaf of bread.",
+      "description": "Use container nouns to count uncountable items."
+    },
+    {
+      "expression": "Fruit and vegetables give us vitamins and fibre.",
+      "description": "Present simple for general nutrition facts."
+    },
+    {
+      "expression": "Would you like a slice of watermelon?",
+      "description": "Polite offer using a slice of."
+    },
+    {
+      "expression": "She eats a balanced lunch every day.",
+      "description": "Adjective balanced describes healthy variety."
+    },
+    {
+      "expression": "There is a jar of honey in the cupboard.",
+      "description": "Singular verb is matches a jar."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "carton",
+      "description": "cardboard box used for milk or juice"
+    },
+    {
+      "expression": "tin",
+      "description": "sealed metal container for beans, soup or fish"
+    },
+    {
+      "expression": "packet",
+      "description": "small bag or box for biscuits, crisps or noodles"
+    },
+    {
+      "expression": "jar",
+      "description": "glass container with a lid for jam or honey"
+    },
+    {
+      "expression": "loaf",
+      "description": "whole piece of baked bread (plural: loaves)"
+    },
+    {
+      "expression": "slice",
+      "description": "thin flat piece cut from bread, cake or fruit"
+    },
+    {
+      "expression": "bunch",
+      "description": "group of bananas or grapes growing together"
+    },
+    {
+      "expression": "bowl",
+      "description": "deep round dish for soup, rice or cereal"
+    },
+    {
+      "expression": "protein",
+      "description": "nutrient found in eggs, fish, beans and chicken"
+    },
+    {
+      "expression": "carbohydrate",
+      "description": "energy-giving nutrient in rice, noodles and bread"
+    },
+    {
+      "expression": "vitamin",
+      "description": "substance in fruit and vegetables that keeps us healthy"
+    },
+    {
+      "expression": "fibre",
+      "description": "part of plants that helps digestion"
+    },
+    {
+      "expression": "balanced meal",
+      "description": "meal containing different healthy food groups"
+    },
+    {
+      "expression": "wholegrain",
+      "description": "grain containing all its natural healthy parts"
+    },
+    {
+      "expression": "yoghurt",
+      "description": "smooth dairy food made from milk"
+    },
+    {
+      "expression": "oats",
+      "description": "healthy grain often eaten as porridge for breakfast"
+    },
+    {
+      "expression": "crisps",
+      "description": "thin fried or baked potato slices (British English)"
+    },
+    {
+      "expression": "biscuits",
+      "description": "small baked sweet or savoury snacks (British English)"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which container holds milk or orange juice?",
+      "steps": [
+        "Milk and juice often come in cardboard cartons."
+      ],
+      "answer": "carton"
+    },
+    {
+      "question": "Which container holds jam or honey?",
+      "steps": [
+        "A glass container with a lid is a jar."
+      ],
+      "answer": "jar"
+    },
+    {
+      "question": "Write the plural of loaf.",
+      "steps": [
+        "Change -f to -ves."
+      ],
+      "answer": "loaves"
+    },
+    {
+      "question": "Which nutrient gives our bodies energy in rice and bread?",
+      "steps": [
+        "Rice and bread are rich in carbohydrates."
+      ],
+      "answer": "carbohydrate"
+    },
+    {
+      "question": "Which British English word describes thin crunchy potato snacks?",
+      "steps": [
+        "British English uses crisps."
+      ],
+      "answer": "crisps"
+    },
+    {
+      "question": "What do we call a group of bananas growing together?",
+      "steps": [
+        "Bananas and grapes grow in a bunch."
+      ],
+      "answer": "bunch"
+    },
+    {
+      "question": "Which nutrient in fish, eggs and beans helps muscles grow?",
+      "steps": [
+        "Eggs, beans and fish provide protein."
+      ],
+      "answer": "protein"
+    },
+    {
+      "question": "Complete: Would you like a ___ of pizza? (slice or jar)",
+      "steps": [
+        "Pizza is cut into slices."
+      ],
+      "answer": "slice"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which container usually holds milk or fruit juice?",
+      "answer": "carton",
+      "solution": "A carton of milk."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which glass container holds jam or peanut butter?",
+      "answer": "jar",
+      "solution": "A jar of jam."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which metal container holds baked beans or sardines?",
+      "answer": "tin",
+      "solution": "British English often says a tin of beans."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which container holds a bag of biscuits or noodles?",
+      "answer": "packet",
+      "solution": "A packet of biscuits."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Write the plural of loaf.",
+      "answer": "loaves",
+      "solution": "Loaf becomes loaves."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What do we call a group of grapes or bananas?",
+      "answer": "bunch",
+      "solution": "A bunch of bananas."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which thin flat piece is cut from a loaf of bread?",
+      "answer": "slice",
+      "solution": "A slice of bread."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which nutrient in eggs, beans and fish helps growth?",
+      "answer": "protein",
+      "solution": "Protein builds and repairs body tissues."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Which nutrient in rice and wholegrain bread provides energy?",
+      "answer": "carbohydrate",
+      "solution": "Carbohydrates give steady energy."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which plant part helps digestion?",
+      "answer": "fibre",
+      "solution": "Fibre uses British spelling -re."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which British English word means sweet baked snacks?",
+      "answer": "biscuits",
+      "solution": "British English uses biscuits."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which British English word means thin potato snacks?",
+      "answer": "crisps",
+      "solution": "British English uses crisps."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which grain is cooked to make porridge?",
+      "answer": "oats",
+      "solution": "Oats are a healthy wholegrain breakfast."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which dairy food is smooth and made from milk?",
+      "answer": "yoghurt",
+      "solution": "British English often spells it yoghurt."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: There ___ two bowls of soup on the table. (is or are)",
+      "answer": "are",
+      "solution": "Two bowls is plural."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "What do we call a meal that mixes vegetables, protein, grains and fruit?",
+      "answer": "balanced meal",
+      "solution": "A balanced meal keeps us healthy."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Plan a healthy balanced lunch using three different food groups.",
+      "answer": "For lunch, I would eat brown rice for energy, grilled fish for protein, and papaya with spinach for vitamins and fibre.",
+      "solution": "Include food groups and explain why each helps."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a short shopping list with three different container phrases.",
+      "answer": "Please buy a carton of milk, a jar of honey and two packets of oats.",
+      "solution": "Use three container words accurately."
+    }
+  ],
+  "summary": "Use container words (carton, tin, packet, jar, loaf, bunch, slice, bowl) to count foods, and describe balanced meals using protein, carbohydrates, vitamins and fibre.",
+  "relatedTopics": ["primary-4-quantifiers", "primary-4-health-illnesses", "primary-4-writing-emails-reports"]
+}

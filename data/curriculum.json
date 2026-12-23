@@ -937,6 +937,216 @@
       "title": "Poems, Stories and Creative Responses",
       "path": "data/primary/year-3/creative-language.json",
       "category": "Language Arts"
+    },
+    {
+      "id": "primary-4-countries-cultures",
+      "level": "primary-4",
+      "title": "Countries, Cultures and Daily Life",
+      "path": "data/primary/year-4/countries-cultures.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-present-simple-continuous",
+      "level": "primary-4",
+      "title": "Present Simple vs Present Continuous",
+      "path": "data/primary/year-4/present-simple-continuous.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-personal-descriptions",
+      "level": "primary-4",
+      "title": "Talking About Origins, Routines and Interests",
+      "path": "data/primary/year-4/personal-descriptions.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-4-school-subjects",
+      "level": "primary-4",
+      "title": "School Subjects, Clubs and Timetables",
+      "path": "data/primary/year-4/school-subjects.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-have-to-chores",
+      "level": "primary-4",
+      "title": "Have To, Has To and Everyday Obligations",
+      "path": "data/primary/year-4/have-to-chores.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-past-simple-history",
+      "level": "primary-4",
+      "title": "Ancient Civilisations, Museums and History",
+      "path": "data/primary/year-4/past-simple-history.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-past-simple-questions",
+      "level": "primary-4",
+      "title": "Past Simple Statements, Negatives and Questions",
+      "path": "data/primary/year-4/past-simple-questions.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-celebrations-festivals",
+      "level": "primary-4",
+      "title": "Malaysian and World Celebrations",
+      "path": "data/primary/year-4/celebrations-festivals.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-going-to-future",
+      "level": "primary-4",
+      "title": "Future Plans with Going To",
+      "path": "data/primary/year-4/going-to-future.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-healthy-eating",
+      "level": "primary-4",
+      "title": "Healthy Eating, Food Groups and Containers",
+      "path": "data/primary/year-4/healthy-eating.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-quantifiers",
+      "level": "primary-4",
+      "title": "Countable, Uncountable and Quantifiers",
+      "path": "data/primary/year-4/quantifiers.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-transport-travel",
+      "level": "primary-4",
+      "title": "Transport, Journeys and Road Safety",
+      "path": "data/primary/year-4/transport-travel.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-how-questions-travel",
+      "level": "primary-4",
+      "title": "Asking About Travel: How Long, How Much and Gerunds",
+      "path": "data/primary/year-4/how-questions-travel.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-recycling-community",
+      "level": "primary-4",
+      "title": "Recycling, Materials and Helping Others",
+      "path": "data/primary/year-4/recycling-community.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-pronouns-object-possessive",
+      "level": "primary-4",
+      "title": "Object Pronouns, Indefinite Pronouns and Possessives",
+      "path": "data/primary/year-4/pronouns-object-possessive.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-wildlife-adaptations",
+      "level": "primary-4",
+      "title": "Amazing Animals, Dinosaurs and Adaptations",
+      "path": "data/primary/year-4/wildlife-adaptations.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-comparatives-superlatives",
+      "level": "primary-4",
+      "title": "Comparatives, Superlatives and As...As",
+      "path": "data/primary/year-4/comparatives-superlatives.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-sports-competitions",
+      "level": "primary-4",
+      "title": "Sports, Equipment and Healthy Competition",
+      "path": "data/primary/year-4/sports-competitions.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-adverbs-of-manner",
+      "level": "primary-4",
+      "title": "Adverbs of Manner and Preference Verbs",
+      "path": "data/primary/year-4/adverbs-of-manner.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-health-illnesses",
+      "level": "primary-4",
+      "title": "Health, Illnesses and Remedies",
+      "path": "data/primary/year-4/health-illnesses.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-4-advice-should",
+      "level": "primary-4",
+      "title": "Giving Advice with Should and Shouldn't",
+      "path": "data/primary/year-4/advice-should.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-4-making-plans-invitations",
+      "level": "primary-4",
+      "title": "Making Plans, Invitations and Polite Replies",
+      "path": "data/primary/year-4/making-plans-invitations.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-4-describing-opinions",
+      "level": "primary-4",
+      "title": "Expressing Opinions, Agreement and Reasons",
+      "path": "data/primary/year-4/describing-opinions.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-4-reading-narratives",
+      "level": "primary-4",
+      "title": "Reading Narratives, Folktales and Biographies",
+      "path": "data/primary/year-4/reading-narratives.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-4-reading-nonfiction",
+      "level": "primary-4",
+      "title": "Reading Fact Files, Articles and Diagrams",
+      "path": "data/primary/year-4/reading-nonfiction.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-4-listening-dialogues",
+      "level": "primary-4",
+      "title": "Listening to Dialogues, Schedules and Radio Notices",
+      "path": "data/primary/year-4/listening-dialogues.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-4-listening-stories",
+      "level": "primary-4",
+      "title": "Listening to Stories, Reports and Event Sequences",
+      "path": "data/primary/year-4/listening-stories.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-4-writing-grammar-editing",
+      "level": "primary-4",
+      "title": "Sentence Variety, Conjunctions and Editing",
+      "path": "data/primary/year-4/writing-grammar-editing.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-4-writing-emails-reports",
+      "level": "primary-4",
+      "title": "Writing Emails, Diary Entries and Short Reports",
+      "path": "data/primary/year-4/writing-emails-reports.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-4-creative-language",
+      "level": "primary-4",
+      "title": "Poems, Short Stories and Graphic Novels",
+      "path": "data/primary/year-4/creative-language.json",
+      "category": "Language Arts"
     }
   ]
 }

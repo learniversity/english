@@ -1,0 +1,281 @@
+{
+  "id": "primary-4-have-to-chores",
+  "title": "Have To, Has To and Everyday Obligations",
+  "level": "primary-4",
+  "category": "Grammar",
+  "introduction": "Express duties, school responsibilities and chores using have to, has to, don't have to and doesn't have to.",
+  "definition": "Have to / has to expresses something necessary to do. Don't have to / doesn't have to expresses something that is NOT necessary.",
+  "rules": [
+    "Use have to + base verb with I, you, we, they and plural nouns: We have to line up.",
+    "Use has to + base verb with he, she, it and singular nouns: Amir has to feed the fish.",
+    "Negatives use don't have to / doesn't have to + base verb (meaning no need): You don't have to bring food.",
+    "Note the difference: mustn't means not allowed, while don't have to means not necessary.",
+    "Form questions with Do/Does + subject + have to + base verb: Does she have to sweep today?"
+  ],
+  "grammar": [
+    {
+      "expression": "I have to finish my Maths worksheet tonight.",
+      "description": "Use have to + base verb with I."
+    },
+    {
+      "expression": "Hafiz has to rake the leaves on Saturday.",
+      "description": "Use has to + base verb with a singular subject."
+    },
+    {
+      "expression": "They don't have to wear uniforms on sports day.",
+      "description": "Negative means it is not necessary."
+    },
+    {
+      "expression": "She doesn't have to cook tonight.",
+      "description": "After doesn't, always return to have to (not has to)."
+    },
+    {
+      "expression": "Do you have to take out the rubbish? Yes, I do.",
+      "description": "Yes/no question and matching short reply."
+    },
+    {
+      "expression": "What does he have to do before bed?",
+      "description": "Wh- question using does + have to."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "have to",
+      "description": "need to; required to (I/you/we/they)"
+    },
+    {
+      "expression": "has to",
+      "description": "need to; required to (he/she/it)"
+    },
+    {
+      "expression": "don't have to",
+      "description": "not necessary (I/you/we/they)"
+    },
+    {
+      "expression": "doesn't have to",
+      "description": "not necessary (he/she/it)"
+    },
+    {
+      "expression": "duty",
+      "description": "task you are responsible for doing"
+    },
+    {
+      "expression": "chore",
+      "description": "regular job around the house"
+    },
+    {
+      "expression": "prefect",
+      "description": "pupil chosen to help keep school order"
+    },
+    {
+      "expression": "monitor",
+      "description": "pupil who helps the teacher with classroom tasks"
+    },
+    {
+      "expression": "uniform",
+      "description": "matching set of clothes worn at school"
+    },
+    {
+      "expression": "necessary",
+      "description": "needed; required"
+    },
+    {
+      "expression": "optional",
+      "description": "your choice; not required"
+    },
+    {
+      "expression": "responsible",
+      "description": "doing your duties properly"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: Nurul ___ to set the table. (have or has)",
+      "steps": [
+        "Nurul is singular, so use has to."
+      ],
+      "answer": "has"
+    },
+    {
+      "question": "Complete: Does Ravi ___ to practise the piano today? (have or has)",
+      "steps": [
+        "After Does, always use base form have."
+      ],
+      "answer": "have"
+    },
+    {
+      "question": "Complete: Tomorrow is a public holiday, so we ___ go to school. (mustn't or don't have to)",
+      "steps": [
+        "It is not necessary, so use don't have to."
+      ],
+      "answer": "don't have to"
+    },
+    {
+      "question": "Complete: You ___ shout in the library. (mustn't or don't have to)",
+      "steps": [
+        "Shouting is forbidden, so use mustn't."
+      ],
+      "answer": "mustn't"
+    },
+    {
+      "question": "Answer negatively: Does he have to stay back? (short form)",
+      "steps": [
+        "Use No, he doesn't."
+      ],
+      "answer": "No, he doesn't."
+    },
+    {
+      "question": "Answer positively: Do we have to wear badges? (short form)",
+      "steps": [
+        "Use Yes, we do."
+      ],
+      "answer": "Yes, we do."
+    },
+    {
+      "question": "Correct: She doesn't has to water the plants.",
+      "steps": [
+        "Change has to have after doesn't."
+      ],
+      "answer": "She doesn't have to water the plants."
+    },
+    {
+      "question": "Which word describes something that is NOT required (your choice)?",
+      "steps": [
+        "The opposite of necessary is optional."
+      ],
+      "answer": "optional"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: I ___ to tidy my desk every afternoon. (have or has)",
+      "answer": "have",
+      "solution": "Use have to with I."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: She ___ to feed her rabbit twice a day. (have or has)",
+      "answer": "has",
+      "solution": "Use has to with she."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: The prefects ___ to arrive early. (have or has)",
+      "answer": "have",
+      "solution": "Prefects is plural."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: He doesn't ___ to buy a ticket. It's free. (have or has)",
+      "answer": "have",
+      "solution": "Use have after doesn't."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: ___ Chong have to clear the whiteboard? (Do or Does)",
+      "answer": "Does",
+      "solution": "Chong is singular."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: ___ you have to walk the dog tonight? (Do or Does)",
+      "answer": "Do",
+      "solution": "You takes Do."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: Entry is free, so visitors ___ pay. (don't have to or mustn't)",
+      "answer": "don't have to",
+      "solution": "Not required = don't have to."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: Pupils ___ cheat during a test. (don't have to or mustn't)",
+      "answer": "mustn't",
+      "solution": "Cheating is strictly forbidden."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: We have to ___ our hands carefully. (wash or washing)",
+      "answer": "wash",
+      "solution": "Use the base verb after have to."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Answer positively: Does Mei Ling have to fold the laundry? (short form)",
+      "answer": "Yes, she does.",
+      "solution": "Match does with singular female subject."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Answer negatively: Do they have to sweep the hall today? (short form)",
+      "answer": "No, they don't.",
+      "solution": "Match don't with they."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which word means not required; your own choice?",
+      "answer": "optional",
+      "solution": "Optional means you don't have to do it."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which word describes a pupil who helps keep order at school?",
+      "answer": "prefect",
+      "solution": "Prefects help with school duties."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: My sister ___ to wake up early on Sunday. (don't have or doesn't have)",
+      "answer": "doesn't have",
+      "solution": "My sister is singular."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: He has to finishes his project.",
+      "answer": "He has to finish his project.",
+      "solution": "Use the base verb finish after has to.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: Do she have to sweep the stairs?",
+      "answer": "Does she have to sweep the stairs?",
+      "solution": "She requires Does.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write one thing you have to do on school days and one thing you don't have to do on Sundays.",
+      "answer": "I have to wear my school uniform on weekdays. I don't have to wake up at six o'clock on Sundays.",
+      "solution": "Use have to and don't have to accurately."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a sentence explaining the difference between mustn't and don't have to with an example.",
+      "answer": "We mustn't run on wet floors because it is forbidden, but we don't have to bring extra paper if the teacher gives it.",
+      "solution": "Show forbidden vs not necessary."
+    }
+  ],
+  "summary": "Use have to / has to + base verb for duties, and don't have to / doesn't have to when something is optional. Form questions with Do/Does + subject + have to.",
+  "relatedTopics": ["primary-4-school-subjects", "primary-3-rules-obligations", "primary-4-advice-should"]
+}

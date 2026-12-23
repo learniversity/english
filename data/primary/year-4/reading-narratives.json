@@ -1,0 +1,291 @@
+{
+  "id": "primary-4-reading-narratives",
+  "title": "Reading Narratives, Folktales and Biographies",
+  "level": "primary-4",
+  "category": "Reading",
+  "introduction": "Read longer stories, traditional folktales and short biographies to analyse plots, character traits, themes and implied meanings.",
+  "definition": "Narrative reading combines finding stated facts with making smart inferences using clues from a character's actions, speech and setting.",
+  "rules": [
+    "Read carefully to spot the five story elements: setting, characters, plot (beginning, middle, end), conflict and resolution.",
+    "Use context clues from surrounding words to guess the meaning of unfamiliar vocabulary.",
+    "Make inferences by combining text clues with what you already know: If she clenched her fists and frowned, she was probably annoyed.",
+    "Notice the difference between fiction (imagined stories like folktales) and biography (true life stories).",
+    "Summarise the main message or theme in one clear sentence."
+  ],
+  "grammar": [
+    {
+      "expression": "Although the hill was steep, Hang Tuah climbed steadily.",
+      "description": "Although introduces a contrast inside a narrative sentence."
+    },
+    {
+      "expression": "The villagers cheered when the bridge was finally finished.",
+      "description": "When links two past events clearly."
+    },
+    {
+      "expression": "Because she stayed calm, she solved the riddle quickly.",
+      "description": "Explain character choices with because."
+    },
+    {
+      "expression": "In 1929, P. Ramlee was born in Penang.",
+      "description": "Biographies frequently use exact years with in + past passive/simple past."
+    },
+    {
+      "expression": "\"Keep trying!\" whispered the coach.",
+      "description": "Speech marks show exact spoken words in narratives."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "plot",
+      "description": "connected sequence of main events in a story"
+    },
+    {
+      "expression": "conflict",
+      "description": "central problem or challenge in a story"
+    },
+    {
+      "expression": "resolution",
+      "description": "how the conflict is solved near the end"
+    },
+    {
+      "expression": "theme",
+      "description": "big message or value running through a story"
+    },
+    {
+      "expression": "inference",
+      "description": "smart guess based on text clues and experience"
+    },
+    {
+      "expression": "context clue",
+      "description": "nearby words that help reveal an unfamiliar word's meaning"
+    },
+    {
+      "expression": "biography",
+      "description": "true account of a real person's life written by someone else"
+    },
+    {
+      "expression": "fiction",
+      "description": "invented or imaginative stories"
+    },
+    {
+      "expression": "trait",
+      "description": "lasting quality of a character such as bravery or honesty"
+    },
+    {
+      "expression": "courageous",
+      "description": "brave even when facing fear"
+    },
+    {
+      "expression": "determined",
+      "description": "refusing to give up until a goal is reached"
+    },
+    {
+      "expression": "exhausted",
+      "description": "extremely tired"
+    },
+    {
+      "expression": "relieved",
+      "description": "glad and calm because a worry is over"
+    },
+    {
+      "expression": "whisper",
+      "description": "speak very softly"
+    },
+    {
+      "expression": "narrator",
+      "description": "the voice telling a story"
+    },
+    {
+      "expression": "chronological",
+      "description": "ordered from earliest event to latest"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Read: After walking ten kilometres in the sun, Bala dropped onto the bench and sighed. Infer what exhausted means.",
+      "steps": [
+        "Walking ten kilometres in the sun causes deep tiredness."
+      ],
+      "answer": "extremely tired"
+    },
+    {
+      "question": "Read: Mei found the lost puppy safe in the garden and hugged it tightly. How did Mei feel?",
+      "steps": [
+        "The worry ended happily, so she felt relieved."
+      ],
+      "answer": "relieved"
+    },
+    {
+      "question": "What is a true story written about a famous Malaysian athlete's life called?",
+      "steps": [
+        "A real life story written by another person is a biography."
+      ],
+      "answer": "biography"
+    },
+    {
+      "question": "Read: Despite falling three times, Farah stood up and crossed the finish line. What character trait does Farah show?",
+      "steps": [
+        "Refusing to give up shows determination."
+      ],
+      "answer": "determined"
+    },
+    {
+      "question": "What is the main challenge in a story called?",
+      "steps": [
+        "The central problem is the conflict."
+      ],
+      "answer": "conflict"
+    },
+    {
+      "question": "What is the ending part where the problem is solved called?",
+      "steps": [
+        "Conflict leads to resolution."
+      ],
+      "answer": "resolution"
+    },
+    {
+      "question": "What do we call the voice that tells the story?",
+      "steps": [
+        "The storyteller in the text is the narrator."
+      ],
+      "answer": "narrator"
+    },
+    {
+      "question": "Read: 'Look at the glowing cave,' Amir murmured quietly. What clue helps you understand murmured?",
+      "steps": [
+        "Quietly shows that murmured means spoke softly."
+      ],
+      "answer": "quietly"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What is the connected sequence of events in a story called?",
+      "answer": "plot",
+      "solution": "The plot links beginning, middle and end."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What is the central problem in a narrative called?",
+      "answer": "conflict",
+      "solution": "Characters work to overcome the conflict."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is the part of a story where the problem gets solved?",
+      "answer": "resolution",
+      "solution": "The resolution wraps up the conflict."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What is the big message or value of a story called?",
+      "answer": "theme",
+      "solution": "Examples include teamwork, honesty or courage."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "What do we call a smart guess using clues from the text?",
+      "answer": "inference",
+      "solution": "Inferences read between the lines."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is a true written account of a real person's life?",
+      "answer": "biography",
+      "solution": "Biographies share real achievements in chronological order."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What word describes stories invented from imagination?",
+      "answer": "fiction",
+      "solution": "Folktales and fantasy are fiction."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Read: The firefighter entered the smoky building to rescue the kitten. Which trait fits? (courageous or greedy)",
+      "answer": "courageous",
+      "solution": "Acting bravely despite danger shows courage."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Read: Even when the puzzle was hard, Chong refused to give up. Which trait fits? (determined or nervous)",
+      "answer": "determined",
+      "solution": "Refusing to quit shows determination."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Read: After hours of rowing the boat, the fishermen were exhausted. What does exhausted mean? (very tired or very hungry)",
+      "answer": "very tired",
+      "solution": "Context clues point to extreme tiredness."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Read: When Nurul saw her missing glasses on the shelf, she smiled and sighed softly. How did she feel?",
+      "answer": "relieved",
+      "solution": "Finding a lost item brings relief."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What do we call nearby words that help you guess an unknown word?",
+      "answer": "context clue",
+      "solution": "Context clues unlock unfamiliar vocabulary."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What word means events arranged from earliest date to latest date?",
+      "answer": "chronological",
+      "solution": "Biographies usually follow chronological order."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What is the voice telling a story called?",
+      "answer": "narrator",
+      "solution": "A narrator may speak as I or he/she."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Read: 'Keep down,' she whispered so nobody would hear. Which word means spoke very softly?",
+      "answer": "whispered",
+      "solution": "Whisper means speak softly."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which word joins contrasting ideas in 'Although it rained, they kept playing.'?",
+      "answer": "Although",
+      "solution": "Although introduces a contrast."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Read: A boy found an injured hornbill near the kampung. He gently cared for it until it healed and could fly back to the forest. State the conflict, resolution and theme.",
+      "answer": "Conflict: The hornbill was injured. Resolution: The boy cared for it until it flew home. Theme: Kindness and caring for wildlife.",
+      "solution": "Identify problem, solution and core value clearly."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two sentences explaining how context clues help you read unfamiliar words without a dictionary.",
+      "answer": "Context clues let me look at nearby words, actions and feelings in the sentence to make a sensible guess about a new word's meaning.",
+      "solution": "Explain clearly using a helpful example if desired."
+    }
+  ],
+  "summary": "Identify plot, conflict, resolution and theme in narratives; use context clues for new words; make inferences from actions and dialogue; and follow chronological order in biographies.",
+  "relatedTopics": ["primary-4-reading-nonfiction", "primary-4-creative-language", "primary-4-past-simple-history"]
+}
