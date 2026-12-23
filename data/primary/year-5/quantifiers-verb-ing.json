@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-quantifiers-verb-ing",
+  "title": "Countable/Uncountable, Quantifiers and Verb + -ing",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Use countable and uncountable nouns with much, many, a lot of, some and any, and express likes and dislikes using verb + -ing.",
+  "definition": "Quantifiers tell us how much or how many of something there is, while verb + -ing forms express attitudes towards activities.",
+  "rules": [
+    "Countable nouns have singular and plural forms (one egg, three eggs); uncountable nouns have no plural form (rice, water, soup, sugar, advice).",
+    "Use many and How many with countable plural nouns; use much and How much with uncountable nouns.",
+    "Use a lot of / lots of in positive sentences with both countable and uncountable nouns.",
+    "Use some in positive sentences and polite offers (Would you like some tea?); use any in negatives and ordinary questions.",
+    "Follow like, love, enjoy, prefer, hate and don't mind with verb + -ing: I don't mind washing the dishes."
+  ],
+  "grammar": [
+    { "expression": "How much rice do we need for the fried rice?", "description": "Use How much with uncountable noun rice." },
+    { "expression": "There aren't many apples left in the fruit bowl.", "description": "Use many with countable plural apples." },
+    { "expression": "Would you like some warm teh tarik?", "description": "Use some in polite offers and requests." },
+    { "expression": "We eat a lot of fresh vegetables every week.", "description": "Use a lot of with plural countable or uncountable nouns." },
+    { "expression": "Farah loves swimming, but she doesn't mind jogging slowly.", "description": "Use verb-ing after love and don't mind." }
+  ],
+  "vocabulary": [
+    { "expression": "countable", "description": "nouns that can be counted as one, two, three" },
+    { "expression": "uncountable", "description": "nouns seen as a mass or liquid, without plural -s" },
+    { "expression": "quantifier", "description": "a word showing amount or quantity" },
+    { "expression": "much", "description": "large amount of an uncountable noun (negatives/questions)" },
+    { "expression": "many", "description": "large number of countable plural nouns" },
+    { "expression": "a lot of", "description": "a large amount or number of either type of noun" },
+    { "expression": "some", "description": "an unspecified amount in positives and polite offers" },
+    { "expression": "any", "description": "an unspecified amount in negatives and questions" },
+    { "expression": "a few", "description": "a small number of countable nouns" },
+    { "expression": "a little", "description": "a small amount of an uncountable noun" },
+    { "expression": "not enough", "description": "less than what is needed" },
+    { "expression": "too much", "description": "more than is good (uncountable)" },
+    { "expression": "too many", "description": "more than is good (countable plural)" },
+    { "expression": "don't mind", "description": "not bothered about doing something; neutral feeling" },
+    { "expression": "hate", "description": "dislike very strongly" },
+    { "expression": "enjoy", "description": "get pleasure from doing something" }
+  ],
+  "examples": [
+    { "question": "Complete: How ___ water do you drink daily? (much or many)", "steps": ["Water is uncountable → much."], "answer": "much" },
+    { "question": "Complete: How ___ bananas are in the bunch? (much or many)", "steps": ["Bananas are countable plural → many."], "answer": "many" },
+    { "question": "Complete: Would you like ___ soup? (some or any)", "steps": ["Polite offer takes some."], "answer": "some" },
+    { "question": "Complete: Add just ___ salt to the curry. (a few or a little)", "steps": ["Salt is uncountable → a little."], "answer": "a little" },
+    { "question": "Complete: Eating too ___ sweets harms your teeth. (much or many)", "steps": ["Sweets is countable plural → many."], "answer": "many" },
+    { "question": "Complete: I don't mind ___ the table. (lay or laying)", "steps": ["Follow don't mind with verb-ing."], "answer": "laying" },
+    { "question": "Complete: Amir hates ___ in long queues. (wait or waiting)", "steps": ["Follow hate with verb-ing."], "answer": "waiting" },
+    { "question": "Correct: there isnt many milk in the fridge.", "steps": ["Capitalise There, isn't, and use much with uncountable milk."], "answer": "There isn't much milk in the fridge." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: How ___ sugar is in that drink? (much or many)", "answer": "much", "solution": "Sugar is uncountable." },
+    { "id": "q2", "type": "text", "question": "Complete: How ___ eggs do we need for the omelette? (much or many)", "answer": "many", "solution": "Eggs are countable plural." },
+    { "id": "q3", "type": "text", "question": "Complete: There isn't ___ juice left in the jug. (much or many)", "answer": "much", "solution": "Juice is uncountable." },
+    { "id": "q4", "type": "text", "question": "Complete: Are there ___ mangoes on the tree? (some or any)", "answer": "any", "solution": "Use any in ordinary questions." },
+    { "id": "q5", "type": "text", "question": "Complete: Would you like ___ biscuits with your tea? (some or any)", "answer": "some", "solution": "Use some in polite offers." },
+    { "id": "q6", "type": "text", "question": "Complete: We need ___ carrots for the soup. (a few or a little)", "answer": "a few", "solution": "Carrots are countable plural." },
+    { "id": "q7", "type": "text", "question": "Complete: Pour ___ oil into the wok. (a few or a little)", "answer": "a little", "solution": "Oil is uncountable." },
+    { "id": "q8", "type": "text", "question": "Complete: Too ___ salt is bad for your heart. (much or many)", "answer": "much", "solution": "Salt is uncountable." },
+    { "id": "q9", "type": "text", "question": "Complete: Too ___ crisps make a meal unhealthy. (much or many)", "answer": "many", "solution": "Crisps are countable plural." },
+    { "id": "q10", "type": "text", "question": "Is advice countable or uncountable?", "answer": "uncountable", "solution": "Say some advice, never an advice or advices." },
+    { "id": "q11", "type": "text", "question": "Complete: Ravi enjoys ___ badminton after school. (play or playing)", "answer": "playing", "solution": "Enjoy takes verb-ing." },
+    { "id": "q12", "type": "text", "question": "Complete: Siti doesn't mind ___ vegetables. (chop or chopping)", "answer": "chopping", "solution": "Don't mind takes verb-ing; double p." },
+    { "id": "q13", "type": "text", "question": "Complete: We love ___ freshly baked buns. (eat or eating)", "answer": "eating", "solution": "Love takes verb-ing." },
+    { "id": "q14", "type": "text", "question": "Complete: Daniel hates ___ late at night. (study or studying)", "answer": "studying", "solution": "Hate takes verb-ing." },
+    { "id": "q15", "type": "text", "question": "Complete: My cousin drinks a ___ of water after PE. (lot or lots)", "answer": "lot", "solution": "Phrase: a lot of (lots of has no a)." },
+    { "id": "q16", "type": "text", "question": "Correct: there arent much grapes on the plate", "answer": "There aren't many grapes on the plate.", "solution": "Capitalise There, add apostrophe in aren't, use many with grapes and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences describing what is in your kitchen using some, many and a little.", "answer": "There is some fresh rice in the container. There are not many tomatoes left in the basket. There is only a little cooking oil in the bottle.", "solution": "Match each quantifier to countable or uncountable nouns." },
+    { "id": "q18", "type": "open", "question": "Write three sentences about cooking or exercise using love, don't mind and hate with verb + -ing.", "answer": "I love riding my bike along the river path. I don't mind washing vegetables before dinner. I hate skipping breakfast on school days.", "solution": "Follow each attitude verb with verb-ing." }
+  ],
+  "summary": "Pair much / a little with uncountable nouns, many / a few with countable plurals, some for polite offers, and verb-ing after attitude verbs.",
+  "relatedTopics": ["primary-5-food-health-lifestyle", "primary-4-quantifiers", "primary-5-making-suggestions-travel"]
+}

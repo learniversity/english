@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-present-continuous-contrast",
+  "title": "Present Continuous and Contrast with Present Simple",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Use the present continuous for actions happening right now or around today, and contrast it accurately with the present simple for habits and facts.",
+  "definition": "Present continuous (am/is/are + verb-ing) describes temporary actions happening now; present simple describes regular routines and lasting truths.",
+  "rules": [
+    "Form present continuous with am/is/are + verb-ing (spelling: run → running, make → making, study → studying, lie → lying).",
+    "Signal words for present continuous: now, right now, at the moment, today, this week.",
+    "Signal words for present simple: always, usually, often, every day, on Mondays.",
+    "Do NOT use continuous forms with stative verbs such as know, understand, want, need, like, love, believe.",
+    "In questions, put am/is/are before the subject: What are the pupils doing right now?"
+  ],
+  "grammar": [
+    { "expression": "Look! Mei Ling is making notes in her exercise book right now.", "description": "Action happening at the moment of speaking." },
+    { "expression": "Are they revising for the Science quiz today? Yes, they are.", "description": "Present continuous question and short answer." },
+    { "expression": "Amir usually takes the bus, but today he is walking to school.", "description": "Contrast habit (present simple) with exception (present continuous)." },
+    { "expression": "We understand this grammar rule clearly now.", "description": "Stative verb understand stays in present simple." },
+    { "expression": "My brother isn't watching television; he's practising the piano.", "description": "Negative and positive continuous pair." }
+  ],
+  "vocabulary": [
+    { "expression": "at the moment", "description": "right now, at this very second" },
+    { "expression": "right now", "description": "immediately at the present instant" },
+    { "expression": "nowadays", "description": "in these modern times; around now" },
+    { "expression": "this week", "description": "during the current seven-day period" },
+    { "expression": "temporary", "description": "lasting only for a short time" },
+    { "expression": "permanent", "description": "lasting for a long time or always true" },
+    { "expression": "stative verb", "description": "verb describing a state, feeling or thought rather than an action" },
+    { "expression": "running", "description": "-ing spelling with doubled n" },
+    { "expression": "writing", "description": "-ing spelling dropping final e" },
+    { "expression": "sitting", "description": "-ing spelling with doubled t" },
+    { "expression": "studying", "description": "-ing spelling keeping y" },
+    { "expression": "understand", "description": "stative verb — avoid saying understanding for mental states" },
+    { "expression": "believe", "description": "stative verb for holding an opinion" },
+    { "expression": "want", "description": "stative verb expressing desire" },
+    { "expression": "habit", "description": "an action done regularly" },
+    { "expression": "exception", "description": "something different from the usual routine" }
+  ],
+  "examples": [
+    { "question": "Make -ing form: write → ___", "steps": ["Drop final -e, add -ing."], "answer": "writing" },
+    { "question": "Make -ing form: swim → ___", "steps": ["CVC one-syllable word → double m."], "answer": "swimming" },
+    { "question": "Choose: Quiet! The baby ___ now. (sleeps or is sleeping)", "steps": ["Signal word now → present continuous."], "answer": "is sleeping" },
+    { "question": "Choose: Chong ___ football every Saturday. (plays or is playing)", "steps": ["Every Saturday = routine → present simple."], "answer": "plays" },
+    { "question": "Choose: I ___ the answer! (know or am knowing)", "steps": ["Know is a stative verb."], "answer": "know" },
+    { "question": "Short answer: Is she reading a novel? Yes, ___.", "steps": ["Match she with is."], "answer": "she is" },
+    { "question": "Complete: What ___ you doing at the moment?", "steps": ["You pairs with are."], "answer": "are" },
+    { "question": "Correct: look! farah makes a poster right now.", "steps": ["Capitalise Look and Farah; use is making."], "answer": "Look! Farah is making a poster right now." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Make the -ing form of run.", "answer": "running", "solution": "Double n before -ing." },
+    { "id": "q2", "type": "text", "question": "Make the -ing form of make.", "answer": "making", "solution": "Drop final -e and add -ing." },
+    { "id": "q3", "type": "text", "question": "Make the -ing form of study.", "answer": "studying", "solution": "Always keep y before -ing." },
+    { "id": "q4", "type": "text", "question": "Make the -ing form of sit.", "answer": "sitting", "solution": "Double t before -ing." },
+    { "id": "q5", "type": "text", "question": "Choose: Listen! Someone ___ the piano. (plays or is playing)", "answer": "is playing", "solution": "Listen! signals right now." },
+    { "id": "q6", "type": "text", "question": "Choose: Our school ___ at 7.30 a.m. every day. (starts or is starting)", "answer": "starts", "solution": "Every day = present simple habit." },
+    { "id": "q7", "type": "text", "question": "Choose: Today we ___ in the computer lab. (work or are working)", "answer": "are working", "solution": "Today signals a temporary action." },
+    { "id": "q8", "type": "text", "question": "Choose: Bala ___ to learn Japanese. (wants or is wanting)", "answer": "wants", "solution": "Want is a stative verb." },
+    { "id": "q9", "type": "text", "question": "Choose: Do you ___ this paragraph? (understand or understanding)", "answer": "understand", "solution": "Understand is a stative verb." },
+    { "id": "q10", "type": "text", "question": "Complete: Look! The boys ___ over the fence. (isn't climbing or aren't climbing)", "answer": "aren't climbing", "solution": "Plural subject boys takes aren't." },
+    { "id": "q11", "type": "text", "question": "Complete: ___ Siti revising for her exam right now?", "answer": "Is", "solution": "Singular subject Siti takes Is." },
+    { "id": "q12", "type": "text", "question": "Short answer: Are you making notes? Yes, ___.", "answer": "I am", "solution": "Match question to you with I am." },
+    { "id": "q13", "type": "text", "question": "Short answer: Is Hafiz talking on the phone? No, ___.", "answer": "he isn't", "solution": "Negative short answer for he." },
+    { "id": "q14", "type": "text", "question": "Choose: She usually ___ tea, but today she is drinking Milo. (drinks or is drinking)", "answer": "drinks", "solution": "Usually signals present simple." },
+    { "id": "q15", "type": "text", "question": "Choose: At the moment, the class ___ a group project. (does or is doing)", "answer": "is doing", "solution": "At the moment takes present continuous." },
+    { "id": "q16", "type": "text", "question": "Correct: i am wanting a new dictionary today", "answer": "I want a new dictionary today.", "solution": "Capitalise I, use stative present simple want and add a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write two sentences contrasting what you usually do after school with what you are doing today.", "answer": "I usually do my homework at four o'clock in the afternoon. Today, I am visiting my cousin in Shah Alam instead.", "solution": "Use present simple for usually and present continuous for today." },
+    { "id": "q18", "type": "open", "question": "Look around you and write three present continuous sentences describing actions happening right now.", "answer": "The ceiling fan is spinning quietly. My friend is writing in her notebook. Birds are chirping outside the window.", "solution": "Use am/is/are + verb-ing accurately." }
+  ],
+  "summary": "Use present continuous for happening-now and temporary actions, present simple for habits and routines, and keep stative verbs in simple forms.",
+  "relatedTopics": ["primary-5-learning-world-languages", "primary-5-present-simple-frequency", "primary-4-present-simple-continuous"]
+}

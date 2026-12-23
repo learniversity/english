@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-listening-interviews-podcasts",
+  "title": "Listening to Interviews, Radio Reports and Descriptions",
+  "level": "primary-5",
+  "category": "Listening",
+  "introduction": "Sharpen your ear for key facts, numbers, attitudes and main ideas when listening to interviews, podcasts and short radio reports.",
+  "definition": "Active listening involves predicting what you will hear, noting exact keywords and catching tone clues about how speakers feel.",
+  "rules": [
+    "Read the questions BEFORE listening so you know what details (names, numbers, places, reasons) to listen for.",
+    "Write brief key notes, not whole sentences, so you do not miss the next point.",
+    "Watch out for distractors — speakers sometimes correct themselves: 'Wait, no, it started at half past nine, not nine!'",
+    "Notice tone and stress: rising excitement, hesitating pauses or careful emphasis reveal feelings.",
+    "Check spelling and units (RM, km, a.m./p.m., metres) right after listening."
+  ],
+  "grammar": [
+    { "expression": "The reporter mentioned that the festival began at 10.30 a.m. instead of 9.00 a.m.", "description": "Watch for self-corrections and distractors." },
+    { "expression": "Did the speaker sound enthusiastic or disappointed about the result?", "description": "Listen for speaker attitude." },
+    { "expression": "What key fact did the marine biologist share about green turtles?", "description": "Focus on specific information." },
+    { "expression": "I caught the city name, but I missed the exact year.", "description": "Identify gaps accurately during a second listen." },
+    { "expression": "According to the podcast, pupils should check facts from two sources.", "description": "Summarise main spoken messages." }
+  ],
+  "vocabulary": [
+    { "expression": "podcast", "description": "an audio episode or series people listen to online" },
+    { "expression": "reporter", "description": "a journalist presenting news or interviews" },
+    { "expression": "distractor", "description": "a misleading detail or changed answer testing careful listening" },
+    { "expression": "keyword", "description": "the most important word carrying core meaning" },
+    { "expression": "attitude", "description": "a speaker's feeling or stance towards a topic" },
+    { "expression": "enthusiastic", "description": "showing excited interest and energy" },
+    { "expression": "hesitate", "description": "to pause briefly because you are unsure" },
+    { "expression": "broadcast", "description": "a radio or television programme sent to listeners" },
+    { "expression": "note-taking", "description": "jotting down short main points while listening" },
+    { "expression": "predict", "description": "to guess likely content before listening begins" },
+    { "expression": "self-correct", "description": "to fix one's own spoken mistake mid-sentence" },
+    { "expression": "unit", "description": "a measure such as km, kg, RM or minutes" },
+    { "expression": "accent", "description": "the distinctive way a speaker pronounces words" },
+    { "expression": "main idea", "description": "the central message of a spoken report" },
+    { "expression": "tone", "description": "the emotional quality of someone's voice" },
+    { "expression": "re-listen", "description": "to listen a second time to verify exact details" }
+  ],
+  "examples": [
+    { "question": "Transcript: 'We planned to leave on Tuesday — actually, let's say Wednesday.' Which day did they choose?", "steps": ["Listen after actually for the final corrected answer."], "answer": "Wednesday" },
+    { "question": "What should you do BEFORE pressing play?", "steps": ["Read questions first to focus attention."], "answer": "predict" },
+    { "question": "Which word names a misleading detail before the real answer?", "steps": ["Misleading detail = distractor."], "answer": "distractor" },
+    { "question": "Transcript: 'Sorry, the tickets are RM15, not RM12.' Final price?", "steps": ["Use the corrected value."], "answer": "RM15" },
+    { "question": "Which adjective describes a speaker bursting with excitement?", "steps": ["Excited energy = enthusiastic."], "answer": "enthusiastic" },
+    { "question": "What tells you a speaker is happy or nervous even without reading words?", "steps": ["Voice quality = tone."], "answer": "tone" },
+    { "question": "What should you write down during a fast audio clip?", "steps": ["Jot short keywords, not full sentences."], "answer": "keywords" },
+    { "question": "Correct: the radio report begins at 8 am", "steps": ["Capitalise The; use a.m. and full stop."], "answer": "The radio report begins at 8 a.m." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Transcript: 'Meet at Gate B — oh sorry, Gate C is closer!' Which gate?", "answer": "Gate C", "solution": "Listen carefully after corrections." },
+    { "id": "q2", "type": "text", "question": "Transcript: 'The race lasted 45 minutes — well, actually 42 minutes.' Final time in minutes?", "answer": "42", "solution": "Accept the speaker's corrected number." },
+    { "id": "q3", "type": "text", "question": "Transcript: 'Admission is RM20 for adults, but RM8 for pupils.' How much does one pupil pay?", "answer": "RM8", "solution": "Match the exact audience category." },
+    { "id": "q4", "type": "text", "question": "Transcript: 'She sounded upbeat and cheered throughout.' What was her attitude? (enthusiastic or upset)", "answer": "enthusiastic", "solution": "Upbeat cheering signals enthusiasm." },
+    { "id": "q5", "type": "text", "question": "What term names a wrong first detail that gets corrected?", "answer": "distractor", "solution": "Watch out for distractors in listening tasks." },
+    { "id": "q6", "type": "text", "question": "Should you write whole sentences or short ___ while listening?", "answer": "keywords", "solution": "Short keywords keep you in sync with the audio." },
+    { "id": "q7", "type": "text", "question": "What word means pausing briefly because you are unsure?", "answer": "hesitate", "solution": "Hesitation can signal uncertainty." },
+    { "id": "q8", "type": "text", "question": "What is an online audio episode called?", "answer": "podcast", "solution": "Many youth podcasts feature short interviews." },
+    { "id": "q9", "type": "text", "question": "Who presents news and interviews on a radio broadcast?", "answer": "reporter", "solution": "A reporter gathers and presents stories." },
+    { "id": "q10", "type": "text", "question": "What quality of voice shows feelings like surprise or calm?", "answer": "tone", "solution": "Tone reveals emotion." },
+    { "id": "q11", "type": "text", "question": "Transcript: 'We'll film the episode in Ipoh, not Taiping.' Where will they film?", "answer": "Ipoh", "solution": "Listen carefully to not." },
+    { "id": "q12", "type": "text", "question": "Transcript: 'Wait — bring two towels, not three.' How many towels?", "answer": "two", "solution": "Count the final corrected amount." },
+    { "id": "q13", "type": "text", "question": "Transcript: 'The interview lasts from 10.00 to 10.25.' How many minutes long is it?", "answer": "25", "solution": "10.25 minus 10.00 = 25 minutes." },
+    { "id": "q14", "type": "text", "question": "What should you always include beside numbers like 15 or 400?", "answer": "units", "solution": "Units (RM, km, kg) clarify numbers." },
+    { "id": "q15", "type": "text", "question": "What verb means guessing what a report will cover before playing it?", "answer": "predict", "solution": "Predicting prepares your mind." },
+    { "id": "q16", "type": "text", "question": "Correct: listen carefully for key details", "answer": "Listen carefully for key details.", "solution": "Capitalise Listen and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Transcript: 'In our wildlife podcast today, Dr Lin explains that Malayan tigers swim well and avoid busy roads. She reminds listeners to protect forest corridors so young tigers can travel safely.' Write two bullet-style notes capturing the main points.", "answer": "• Malayan tigers are strong swimmers and avoid busy roads.\n• Protecting forest corridors helps young tigers move safely.", "solution": "Keep notes short, factual and accurate." },
+    { "id": "q18", "type": "open", "question": "Describe two listening strategies that help you avoid missing answers during a fast radio report.", "answer": "Before the audio plays, I read the questions and underline key details like times and prices. While listening, I jot short keywords and watch carefully for corrections after words like actually or sorry.", "solution": "Explain practical before- and while-listening habits." }
+  ],
+  "summary": "Read questions before listening, capture short keywords and units, listen for self-corrections (distractors), and notice speaker tone and attitude.",
+  "relatedTopics": ["primary-5-interviews-biographies", "primary-5-listening-plans-instructions", "primary-5-technology-media"]
+}

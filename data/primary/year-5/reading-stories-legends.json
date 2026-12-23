@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-reading-stories-legends",
+  "title": "Reading Stories, Legends and Literary Extracts",
+  "level": "primary-5",
+  "category": "Reading",
+  "introduction": "Read short narratives, Malaysian legends and literary extracts closely to infer feelings, spot themes and sequence key events.",
+  "definition": "Literary reading goes beyond surface facts to understand character motives, moral lessons, figurative clues and plot structure.",
+  "rules": [
+    "Trace story structure: setting/characters → problem/conflict → climax → resolution → moral.",
+    "Infer feelings using action clues (hands trembled = nervous; sighed quietly = disappointed or relieved).",
+    "Use context clues around unfamiliar words before reaching for a dictionary.",
+    "Distinguish literal statements (what actually happened) from figurative images (similes like brave as a lion).",
+    "Support every opinion about a character with a direct clue or quote from the text."
+  ],
+  "grammar": [
+    { "expression": "Although the fisherman felt frightened, he rowed back to warn the village.", "description": "Explain character courage using contrast." },
+    { "expression": "The author writes that her hands trembled, which suggests she was nervous.", "description": "Cite evidence to support an inference." },
+    { "expression": "By the end of the legend, the proud prince had learned humility.", "description": "Summarise character change across a story." },
+    { "expression": "Read carefully: \"Don't judge anyone by appearances,\" whispered the elder.", "description": "Notice how direct speech reveals a moral." },
+    { "expression": "First, the villagers ignored the warning; eventually, they worked together.", "description": "Sequence narrative turning points." }
+  ],
+  "vocabulary": [
+    { "expression": "legend", "description": "a traditional story handed down through generations" },
+    { "expression": "setting", "description": "where and when a story takes place" },
+    { "expression": "character", "description": "a person, animal or figure inside a story" },
+    { "expression": "conflict", "description": "the central problem the characters must solve" },
+    { "expression": "climax", "description": "the most exciting or tense turning point of a story" },
+    { "expression": "resolution", "description": "how the story's problem is finally solved" },
+    { "expression": "moral", "description": "the life lesson a story teaches" },
+    { "expression": "infer", "description": "to work out a hidden meaning from text clues" },
+    { "expression": "evidence", "description": "words or details from the text proving an answer" },
+    { "expression": "theme", "description": "the main message or big idea behind a story" },
+    { "expression": "narrator", "description": "the voice telling the story" },
+    { "expression": "motive", "description": "the reason why a character behaves a certain way" },
+    { "expression": "humble", "description": "modest and not boastful" },
+    { "expression": "generous", "description": "willing to give and help others freely" },
+    { "expression": "simile", "description": "a comparison using like or as" },
+    { "expression": "foreshadowing", "description": "a subtle hint about something that will happen later" }
+  ],
+  "examples": [
+    { "question": "Passage: 'Siti stared at the dark clouds and gripped her brother's hand tightly.' How did Siti feel?", "steps": ["Gripping tightly beside dark clouds signals fear or worry."], "answer": "worried" },
+    { "question": "What story element means the lesson taught at the end?", "steps": ["The lesson is the moral."], "answer": "moral" },
+    { "question": "What story element means the most exciting turning point?", "steps": ["Peak tension = climax."], "answer": "climax" },
+    { "question": "What compares two things using like or as?", "steps": ["Brave as a tiger = simile."], "answer": "simile" },
+    { "question": "Which word means working out a clue not directly written?", "steps": ["Reading between the lines = infer."], "answer": "infer" },
+    { "question": "What do we call the reason behind a character's action?", "steps": ["The why behind an action = motive."], "answer": "motive" },
+    { "question": "Which adjective describes someone who is modest and not boastful?", "steps": ["Not proud/boastful = humble."], "answer": "humble" },
+    { "question": "Correct: the legend of mahsuri comes from langkawi.", "steps": ["Capitalise The, Mahsuri and Langkawi."], "answer": "The legend of Mahsuri comes from Langkawi." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Read: 'Long ago, beside a quiet river in Sarawak, lived a generous boatman named Lajang.' What is the setting?", "answer": "a quiet river in Sarawak", "solution": "Setting states where and when." },
+    { "id": "q2", "type": "text", "question": "Which word describes Lajang if he freely shared his catch with hungry neighbours?", "answer": "generous", "solution": "Generous means willing to share." },
+    { "id": "q3", "type": "text", "question": "What do we call the main problem in a story?", "answer": "conflict", "solution": "Conflict drives the plot." },
+    { "id": "q4", "type": "text", "question": "What do we call the most exciting turning point?", "answer": "climax", "solution": "The climax is the peak of tension." },
+    { "id": "q5", "type": "text", "question": "What do we call the part showing how the problem ends?", "answer": "resolution", "solution": "Resolution wraps up the conflict." },
+    { "id": "q6", "type": "text", "question": "What do we call the life lesson taught by a legend?", "answer": "moral", "solution": "A moral guides good behaviour." },
+    { "id": "q7", "type": "text", "question": "What word means reading between the lines using clues?", "answer": "infer", "solution": "We infer feelings and motives from clues." },
+    { "id": "q8", "type": "text", "question": "What word names the facts/quotes from a passage proving your answer?", "answer": "evidence", "solution": "Always support answers with text evidence." },
+    { "id": "q9", "type": "text", "question": "Which word names the voice telling the story?", "answer": "narrator", "solution": "The narrator guides the reader." },
+    { "id": "q10", "type": "text", "question": "Which word names a character's reason for doing something?", "answer": "motive", "solution": "Motive explains why." },
+    { "id": "q11", "type": "text", "question": "Identify the device: 'Her laughter rang out like silver bells.'", "answer": "simile", "solution": "Uses like to compare two things." },
+    { "id": "q12", "type": "text", "question": "Read: 'Amir dropped his eyes and smiled shyly when praised.' Was Amir boastful or humble?", "answer": "humble", "solution": "Shy reaction to praise shows humility." },
+    { "id": "q13", "type": "text", "question": "What do we call a traditional story passed down over generations?", "answer": "legend", "solution": "Malaysia has rich legends like Puteri Gunung Ledang." },
+    { "id": "q14", "type": "text", "question": "What do we call the central big idea of a story (e.g. friendship)?", "answer": "theme", "solution": "Theme sums up the main message." },
+    { "id": "q15", "type": "text", "question": "Read: 'Before the flood came, the ants marched furiously up the hill.' What clue technique is this?", "answer": "foreshadowing", "solution": "Foreshadowing hints at future events." },
+    { "id": "q16", "type": "text", "question": "Correct: we enjoyed the story of sang kancil", "answer": "We enjoyed the story of Sang Kancil.", "solution": "Capitalise We and Sang Kancil, end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Read: 'Though the wooden boat was tiny, Sang Kancil calmly tricked the greedy crocodile into lining up across the river.' Explain what moral this Malaysian folktale teaches.", "answer": "This folktale teaches that cleverness and calmness can overcome bigger dangers. It also warns that greed makes people careless.", "solution": "State a clear lesson supported by the extract." },
+    { "id": "q18", "type": "open", "question": "Describe one character from a story or legend you know well and give one clue proving their main trait.", "answer": "Sang Kancil is clever and resourceful. When he needed to cross the river safely, he used quick thinking instead of fighting the crocodiles.", "solution": "Name the trait and back it with evidence." }
+  ],
+  "summary": "Read stories closely by tracking setting, conflict, climax and resolution, inferring character traits from clues, and supporting every answer with evidence.",
+  "relatedTopics": ["primary-5-creative-language", "primary-4-reading-narratives", "primary-5-writing-paragraphs-linking"]
+}

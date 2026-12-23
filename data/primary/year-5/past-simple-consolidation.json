@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-past-simple-consolidation",
+  "title": "Past Simple: There Was/Were, Ago and Irregular Verbs",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Use there was / there were, past time expressions with ago, and regular and irregular past simple verbs to recount sporting and historical events.",
+  "definition": "Past simple talks about finished actions and situations at a known time in the past.",
+  "rules": [
+    "Use there was/wasn't with singular or uncountable nouns and there were/weren't with plural nouns.",
+    "Put ago after a length of time to count back from now: two days ago, ten years ago.",
+    "Regular verbs add -ed/-d (started, cheered, stopped, carried, travelled — double l in British English).",
+    "Memorise common irregular past verbs: win → won, lose → lost, run → ran, swim → swam, go → went, break → broke, catch → caught, take → took.",
+    "Check past time markers: yesterday, last night/week/year, in 2024, three hours ago."
+  ],
+  "grammar": [
+    { "expression": "There was a huge crowd at the stadium, and there were cheering fans everywhere.", "description": "Match there was (singular) and there were (plural)." },
+    { "expression": "Our team travelled to Ipoh for the hockey match two weeks ago.", "description": "British spelling travelled; time length + ago." },
+    { "expression": "The swimmer broke her personal record yesterday afternoon.", "description": "Irregular past form break → broke." },
+    { "expression": "There weren't any empty seats left before kick-off.", "description": "Negative plural past with any." },
+    { "expression": "Malaysia hosted the Commonwealth Games in 1998.", "description": "Use in before a past year." }
+  ],
+  "vocabulary": [
+    { "expression": "there was", "description": "past existence of one thing or uncountable noun" },
+    { "expression": "there were", "description": "past existence of more than one thing" },
+    { "expression": "ago", "description": "placed after a time span to measure back from now" },
+    { "expression": "yesterday", "description": "the day before today" },
+    { "expression": "last week", "description": "the week before this one" },
+    { "expression": "travelled", "description": "British past simple of travel (double l)" },
+    { "expression": "stopped", "description": "regular past simple of stop (double p)" },
+    { "expression": "won", "description": "irregular past simple of win" },
+    { "expression": "lost", "description": "irregular past simple of lose" },
+    { "expression": "broke", "description": "irregular past simple of break" },
+    { "expression": "ran", "description": "irregular past simple of run" },
+    { "expression": "swam", "description": "irregular past simple of swim" },
+    { "expression": "caught", "description": "irregular past simple of catch" },
+    { "expression": "took", "description": "irregular past simple of take" },
+    { "expression": "began", "description": "irregular past simple of begin" },
+    { "expression": "became", "description": "irregular past simple of become" }
+  ],
+  "examples": [
+    { "question": "Complete: There ___ twenty athletes on the starting line.", "steps": ["Plural noun athletes takes were."], "answer": "were" },
+    { "question": "Complete: The race started ten minutes ___. (before or ago)", "steps": ["Count back from now with ago."], "answer": "ago" },
+    { "question": "Past simple of travel (British English):", "steps": ["Double l before -ed."], "answer": "travelled" },
+    { "question": "Past simple of win:", "steps": ["Irregular: win → won."], "answer": "won" },
+    { "question": "Past simple of break:", "steps": ["Irregular: break → broke."], "answer": "broke" },
+    { "question": "Past simple of carry:", "steps": ["Consonant + y → -ied."], "answer": "carried" },
+    { "question": "Past simple of swim:", "steps": ["Irregular: swim → swam."], "answer": "swam" },
+    { "question": "Correct: there was many spectators yesterday.", "steps": ["Capitalise There; plural spectators takes were."], "answer": "There were many spectators yesterday." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: There ___ a bright rainbow after the match. (was or were)", "answer": "was", "solution": "Singular noun rainbow takes was." },
+    { "id": "q2", "type": "text", "question": "Complete: There ___ no injuries during Sports Day. (was or were)", "answer": "were", "solution": "Plural noun injuries takes were." },
+    { "id": "q3", "type": "text", "question": "Complete: Our school won the cup three years ___.", "answer": "ago", "solution": "Time duration + ago." },
+    { "id": "q4", "type": "text", "question": "Past simple (British spelling): travel → ___", "answer": "travelled", "solution": "Double l in British English." },
+    { "id": "q5", "type": "text", "question": "Past simple: stop → ___", "answer": "stopped", "solution": "Double p before -ed." },
+    { "id": "q6", "type": "text", "question": "Past simple: win → ___", "answer": "won", "solution": "Irregular past verb." },
+    { "id": "q7", "type": "text", "question": "Past simple: lose → ___", "answer": "lost", "solution": "Irregular past verb." },
+    { "id": "q8", "type": "text", "question": "Past simple: run → ___", "answer": "ran", "solution": "Irregular past verb." },
+    { "id": "q9", "type": "text", "question": "Past simple: swim → ___", "answer": "swam", "solution": "Irregular past verb." },
+    { "id": "q10", "type": "text", "question": "Past simple: break → ___", "answer": "broke", "solution": "Irregular past verb." },
+    { "id": "q11", "type": "text", "question": "Past simple: catch → ___", "answer": "caught", "solution": "Irregular past verb." },
+    { "id": "q12", "type": "text", "question": "Past simple: begin → ___", "answer": "began", "solution": "Irregular past verb." },
+    { "id": "q13", "type": "text", "question": "Past simple: become → ___", "answer": "became", "solution": "Irregular past verb." },
+    { "id": "q14", "type": "text", "question": "Past simple: take → ___", "answer": "took", "solution": "Irregular past verb." },
+    { "id": "q15", "type": "text", "question": "Complete: ___ 2022, the badminton team trained in Bukit Jalil.", "answer": "In", "solution": "Use In before a year." },
+    { "id": "q16", "type": "text", "question": "Correct: two weeks ago, we win our first match", "answer": "Two weeks ago, we won our first match.", "solution": "Capitalise Two, use past won and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences recounting your last school Sports Day using there was/were and two irregular past verbs.", "answer": "There were colourful house tents all around the field. I ran in the 100-metre relay and my team won bronze. There was loud cheering from our teachers and parents.", "solution": "Keep all verbs consistently in past simple." },
+    { "id": "q18", "type": "open", "question": "Write two sentences about something memorable you did recently using ago.", "answer": "Two months ago, my family travelled to Langkawi by ferry. Three days ago, I began learning a new song on the ukulele.", "solution": "Put ago right after the length of time." }
+  ],
+  "summary": "Match there was/were to singular or plural nouns, place ago after time lengths, and use regular (travelled) and irregular past forms accurately.",
+  "relatedTopics": ["primary-5-sport-events-achievements", "primary-5-past-simple-negatives-questions", "primary-4-past-simple-history"]
+}

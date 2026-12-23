@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-future-going-to-will",
+  "title": "Future Forms: Be Going To vs Will / Won't",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Choose confidently between be going to for decided plans and will / won't for predictions, promises and instant decisions.",
+  "definition": "English uses different future forms depending on whether you already planned an action (be going to) or are predicting/deciding right now (will / won't).",
+  "rules": [
+    "Use am/is/are going to + base verb for plans and intentions decided BEFORE speaking: We're going to visit Kuching next month.",
+    "Use will / won't + base verb for predictions, opinions (I think / probably), promises and quick on-the-spot decisions.",
+    "Put probably after will and before won't: It will probably rain. He won't probably forget (incorrect) → He probably won't forget.",
+    "Never put to after will/won't: say She will pack (NOT She will to pack).",
+    "Use future time expressions: tomorrow, next week/year, soon, this weekend, in the future."
+  ],
+  "grammar": [
+    { "expression": "Are you going to take a ferry to Langkawi? Yes, we are.", "description": "Be going to question for a planned holiday." },
+    { "expression": "I think it will be hot and sunny on Saturday.", "description": "Use will for predictions after I think." },
+    { "expression": "Oh no, my bag is too heavy! Wait, I'll help you carry it.", "description": "Instant offer made at the moment of speaking." },
+    { "expression": "We probably won't go to the beach if the storm continues.", "description": "Place probably before won't." },
+    { "expression": "Siti isn't going to forget her passport this time.", "description": "Negative intention with isn't going to + base verb." }
+  ],
+  "vocabulary": [
+    { "expression": "be going to", "description": "future form for prior plans and intentions" },
+    { "expression": "will", "description": "modal verb for predictions, promises and quick decisions" },
+    { "expression": "won't", "description": "short negative form of will not" },
+    { "expression": "I'll", "description": "short form of I will" },
+    { "expression": "intention", "description": "something you already plan or mean to do" },
+    { "expression": "prediction", "description": "a guess about what will happen in the future" },
+    { "expression": "promise", "description": "a firm statement saying you definitely will do something" },
+    { "expression": "instant decision", "description": "a choice made right at the moment of speaking" },
+    { "expression": "probably", "description": "very likely, around 80% sure" },
+    { "expression": "definitely", "description": "certainly, 100% sure" },
+    { "expression": "tomorrow", "description": "the day after today" },
+    { "expression": "next week", "description": "the week after this one" },
+    { "expression": "soon", "description": "in a short time from now" },
+    { "expression": "in the future", "description": "at a time later than the present" },
+    { "expression": "because", "description": "conjunction giving a reason" },
+    { "expression": "so", "description": "conjunction showing a result" }
+  ],
+  "examples": [
+    { "question": "Plan decided yesterday: Next Friday, we ___ visit Melaka. (are going to or will)", "steps": ["Already planned → are going to."], "answer": "are going to" },
+    { "question": "Prediction: I think Malaysia ___ win the match. (will or going)", "steps": ["Opinion/prediction after I think → will."], "answer": "will" },
+    { "question": "Instant offer: The phone is ringing. ___ answer it! (I'll or I'm going to)", "steps": ["Decided right now → I'll."], "answer": "I'll" },
+    { "question": "Negative of will:", "steps": ["Will not contracts to won't."], "answer": "won't" },
+    { "question": "Word order: She will ___ arrive early. (probably)", "steps": ["After will → will probably."], "answer": "probably" },
+    { "question": "Word order: They ___ won't cancel the trip. (probably)", "steps": ["Before won't → probably won't."], "answer": "probably" },
+    { "question": "Complete: Is Amir going to ___ his camera? (bring or brings)", "steps": ["Use base verb after going to."], "answer": "bring" },
+    { "question": "Correct: we will to stay at a campsite.", "steps": ["Capitalise We; drop to after will."], "answer": "We will stay at a campsite." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete (plan): My cousins ___ going to fly to Kuching next week.", "answer": "are", "solution": "Plural cousins takes are." },
+    { "id": "q2", "type": "text", "question": "Complete (plan): Farah ___ going to pack a waterproof coat.", "answer": "is", "solution": "Singular Farah takes is." },
+    { "id": "q3", "type": "text", "question": "Complete (plan): Are you going to ___ the guidebook? (read or reads)", "answer": "read", "solution": "Use base verb after going to." },
+    { "id": "q4", "type": "text", "question": "Complete (prediction): I think it ___ be sunny tomorrow.", "answer": "will", "solution": "Predictions use will." },
+    { "id": "q5", "type": "text", "question": "Complete (negative prediction): Don't worry, it ___ rain all day. (won't or isn't)", "answer": "won't", "solution": "Use won't + base verb rain." },
+    { "id": "q6", "type": "text", "question": "Complete (promise): I promise I ___ forget your souvenir.", "answer": "won't", "solution": "Negative promise: won't forget." },
+    { "id": "q7", "type": "text", "question": "Complete (instant offer): You look tired. ___ carry the rucksack.", "answer": "I'll", "solution": "Instant offers use I'll." },
+    { "id": "q8", "type": "text", "question": "Word order: It will ___ rain tonight. (probably)", "answer": "probably", "solution": "Place probably after will." },
+    { "id": "q9", "type": "text", "question": "Word order: He ___ won't miss the ferry. (probably)", "answer": "probably", "solution": "Place probably before won't." },
+    { "id": "q10", "type": "text", "question": "Short answer: Are they going to camp? Yes, ___.", "answer": "they are", "solution": "Match they with are." },
+    { "id": "q11", "type": "text", "question": "Short answer: Will it be windy? No, ___.", "answer": "it won't", "solution": "Negative short answer for will." },
+    { "id": "q12", "type": "text", "question": "Complete: We are going to leave early ___ there is a lot of traffic. (because or so)", "answer": "because", "solution": "Because introduces the reason." },
+    { "id": "q13", "type": "text", "question": "Complete: There is a storm coming, ___ we are staying indoors. (because or so)", "answer": "so", "solution": "So introduces the result." },
+    { "id": "q14", "type": "text", "question": "Complete: Look at those dark clouds! It ___ going to pour.", "answer": "is", "solution": "Visible evidence takes be going to." },
+    { "id": "q15", "type": "text", "question": "What is the contracted form of will not?", "answer": "won't", "solution": "Will not → won't." },
+    { "id": "q16", "type": "text", "question": "Correct: i will probably to visit ipoh soon", "answer": "I will probably visit Ipoh soon.", "solution": "Capitalise I and Ipoh, drop to after will and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write two sentences about your next school holiday using be going to for plans.", "answer": "During the next school holiday, my family is going to visit my grandparents in Johor. We are also going to explore a nearby wildlife park.", "solution": "Use am/is/are going to + base verb." },
+    { "id": "q18", "type": "open", "question": "Write two predictions about life or travel in the future using will and probably won't.", "answer": "In the future, electric buses will become very common in Malaysian cities. People probably won't need paper tickets because everything will be digital.", "solution": "Place probably after will and before won't." }
+  ],
+  "summary": "Use be going to for decided plans and visible evidence, will/won't for predictions, promises and quick offers, and keep base verbs after both.",
+  "relatedTopics": ["primary-5-going-away-holidays", "primary-4-going-to-future", "primary-5-making-suggestions-travel"]
+}

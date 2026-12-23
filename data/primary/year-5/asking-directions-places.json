@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-asking-directions-places",
+  "title": "Asking About Places, Comparing Cities and Giving Directions",
+  "level": "primary-5",
+  "category": "Speaking",
+  "introduction": "Practise asking politely for information about places, giving clear step-by-step directions and comparing towns in spoken English.",
+  "definition": "Direction and place-comparison speaking skills help visitors navigate safely and let you express clear reasons for preferring a place.",
+  "rules": [
+    "Open politely with Excuse me, could you tell me the way to ...? or How far is ... from here?",
+    "Give clear imperative directions in order: Go straight on, turn left at the traffic lights, cross at the zebra crossing.",
+    "Use landmarks and prepositions (opposite, next to, between, on the corner) so listeners never get lost.",
+    "Ask for distance and travel time with How far ...? and How long does it take ...?",
+    "Close politely: Thank you very much! / You're welcome — enjoy your visit!"
+  ],
+  "grammar": [
+    { "expression": "Excuse me, how far is the Heritage Museum from the bus station?", "description": "Polite opener with How far." },
+    { "expression": "Go straight on past the mosque, then turn right into Market Street.", "description": "Sequence imperatives for clear directions." },
+    { "expression": "It takes about ten minutes on foot.", "description": "Give walking time with on foot." },
+    { "expression": "I prefer Kuching to big cities because it feels calmer and greener.", "description": "State a preference and justify it." },
+    { "expression": "The library is opposite the post office, next to the park.", "description": "Anchor landmarks with exact prepositions." }
+  ],
+  "vocabulary": [
+    { "expression": "Excuse me", "description": "polite phrase used to get someone's attention" },
+    { "expression": "go straight on", "description": "continue walking or driving forward without turning" },
+    { "expression": "turn left", "description": "change direction towards the left" },
+    { "expression": "turn right", "description": "change direction towards the right" },
+    { "expression": "cross the road", "description": "walk from one side of a street to the other" },
+    { "expression": "traffic lights", "description": "red, amber and green signals controlling vehicles" },
+    { "expression": "roundabout", "description": "a circular road junction where traffic goes round" },
+    { "expression": "opposite", "description": "directly facing across a street or space" },
+    { "expression": "on the corner", "description": "where two streets meet" },
+    { "expression": "between", "description": "in the middle space separating two places" },
+    { "expression": "next to", "description": "right beside something" },
+    { "expression": "past", "description": "moving further beyond a landmark" },
+    { "expression": "on foot", "description": "walking rather than travelling by vehicle" },
+    { "expression": "how far", "description": "question asking about distance" },
+    { "expression": "how long", "description": "question asking about travel time" },
+    { "expression": "pedestrian", "description": "a person travelling on foot" }
+  ],
+  "examples": [
+    { "question": "Best polite opener when asking a stranger for help?", "steps": ["Start with Excuse me."], "answer": "Excuse me" },
+    { "question": "Complete: Walk ___ foot to the railway station.", "steps": ["Fixed phrase: on foot."], "answer": "on" },
+    { "question": "Complete: How ___ does it take to walk there? Ten minutes.", "steps": ["Ask duration with How long."], "answer": "long" },
+    { "question": "Complete: How ___ is the bridge from here? About two kilometres.", "steps": ["Ask distance with How far."], "answer": "far" },
+    { "question": "Which preposition means facing directly across the street?", "steps": ["Across facing = opposite."], "answer": "opposite" },
+    { "question": "Which circular junction helps traffic move around smoothly?", "steps": ["Circular junction = roundabout."], "answer": "roundabout" },
+    { "question": "Complete: Go straight ___ until you see the bank.", "steps": ["British phrase: go straight on."], "answer": "on" },
+    { "question": "Correct: excuse me, where is the museum", "steps": ["Capitalise Excuse and end with a question mark."], "answer": "Excuse me, where is the museum?" }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "What polite two-word phrase starts a request to a stranger?", "answer": "Excuse me", "solution": "Always start politely with Excuse me." },
+    { "id": "q2", "type": "text", "question": "Complete: It takes five minutes ___ foot.", "answer": "on", "solution": "Use on foot for walking." },
+    { "id": "q3", "type": "text", "question": "Complete: How ___ is the park from your house? One kilometre.", "answer": "far", "solution": "How far asks about distance." },
+    { "id": "q4", "type": "text", "question": "Complete: How ___ does the ferry take? Thirty minutes.", "answer": "long", "solution": "How long asks about duration." },
+    { "id": "q5", "type": "text", "question": "Complete: Go straight ___ past the clock tower.", "answer": "on", "solution": "Phrase: go straight on." },
+    { "id": "q6", "type": "text", "question": "Which preposition means facing directly across the road?", "answer": "opposite", "solution": "Opposite means directly across from." },
+    { "id": "q7", "type": "text", "question": "Which preposition means right in the middle of two buildings?", "answer": "between", "solution": "Between separates two landmarks." },
+    { "id": "q8", "type": "text", "question": "Which circular road junction appears in many Malaysian towns?", "answer": "roundabout", "solution": "Drive carefully around a roundabout." },
+    { "id": "q9", "type": "text", "question": "What do red, amber and green road lights control? Traffic ___.", "answer": "lights", "solution": "Wait at the traffic lights." },
+    { "id": "q10", "type": "text", "question": "Complete: The café is ___ the corner of Jalan Bunga and Jalan Utama.", "answer": "on", "solution": "Phrase: on the corner." },
+    { "id": "q11", "type": "text", "question": "Complete: Turn ___ at the mosque. (left or straight)", "answer": "left", "solution": "Turn goes with left or right." },
+    { "id": "q12", "type": "text", "question": "Which word names a person walking along the pavement?", "answer": "pedestrian", "solution": "Pedestrians use zebra crossings." },
+    { "id": "q13", "type": "text", "question": "Polite reply to Thank you very much! → You're ___.", "answer": "welcome", "solution": "Reply with You're welcome." },
+    { "id": "q14", "type": "text", "question": "Complete: Walk ___ the cinema until you reach the square. (past or between)", "answer": "past", "solution": "Walk past means go beyond a building." },
+    { "id": "q15", "type": "text", "question": "Complete: Is there a chemist ___ to the bakery? (next or opposite)", "answer": "next", "solution": "Phrase: next to." },
+    { "id": "q16", "type": "text", "question": "Correct: turn right at the traffic lights, please", "answer": "Turn right at the traffic lights, please.", "solution": "Capitalise Turn and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short four-line dialogue where a visitor asks for the way to the town library and receives clear directions.", "answer": "Visitor: Excuse me, could you tell me the way to the town library?\nLocal: Yes, of course. Go straight on past the post office and turn left at the traffic lights.\nVisitor: How long does it take on foot?\nLocal: About five minutes. It is opposite the park — you can't miss it!", "solution": "Include a polite opener, sequenced directions, a landmark and travel time." },
+    { "id": "q18", "type": "open", "question": "In two sentences, explain which Malaysian town or city you prefer visiting and why.", "answer": "I prefer visiting George Town to a crowded shopping district because it has colourful street art and historic buildings. It is also famous for delicious local food and friendly people.", "solution": "State your preference clearly with supporting reasons." }
+  ],
+  "summary": "Open politely with Excuse me, sequence clear direction imperatives with landmarks and exact prepositions, and ask distance or travel time with How far / How long.",
+  "relatedTopics": ["primary-5-towns-cities", "primary-5-there-is-are-comparatives", "primary-5-listening-plans-instructions"]
+}

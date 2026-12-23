@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-connectors-modals-review",
+  "title": "Modals, Should/Must/Could and Sentence Connectors",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Bring Year 5 grammar together by choosing accurate modal verbs (should, must, mustn't, could, can, might) and joining ideas smoothly with connectors.",
+  "definition": "Modal verbs express advice, rules, ability and possibility. Connectors link clauses to show reason, result, contrast or sequence.",
+  "rules": [
+    "All modal verbs (can, could, must, mustn't, should, shouldn't, might, will) are followed directly by the BASE verb (no to, no -s, no -ed).",
+    "Use should/shouldn't for helpful advice, must for strong rules and mustn't for things that are strictly forbidden.",
+    "Use because (reason), so (result), although / but (contrast), and first / next / then / finally (sequence).",
+    "Never pair although and but in the same sentence: say Although it rained, we played (NOT Although it rained, but we played).",
+    "Place a comma after although-clauses and sequence adverbs at the start of a sentence."
+  ],
+  "grammar": [
+    { "expression": "You mustn't run near the slippery swimming pool.", "description": "Use mustn't for forbidden safety rules." },
+    { "expression": "We should drink plain water instead of sweet fizzy drinks.", "description": "Use should for sensible advice." },
+    { "expression": "Although the hike was tiring, everyone enjoyed the view.", "description": "Use although without but for contrast." },
+    { "expression": "Because the ferry was delayed, we arrived after sunset.", "description": "Show cause and effect with because." },
+    { "expression": "First, pack your essentials; then, check the weather forecast.", "description": "Sequence steps clearly." }
+  ],
+  "vocabulary": [
+    { "expression": "must", "description": "modal expressing a strong rule or necessity" },
+    { "expression": "mustn't", "description": "modal meaning strictly not allowed" },
+    { "expression": "should", "description": "modal giving helpful advice or recommendation" },
+    { "expression": "shouldn't", "description": "modal advising against doing something" },
+    { "expression": "might", "description": "modal showing uncertain possibility" },
+    { "expression": "could", "description": "modal showing past ability or polite suggestion/request" },
+    { "expression": "because", "description": "connector introducing a reason" },
+    { "expression": "so", "description": "connector introducing a result" },
+    { "expression": "although", "description": "connector showing surprising contrast" },
+    { "expression": "however", "description": "formal contrast connector at a new sentence start" },
+    { "expression": "but", "description": "contrast connector joining two clauses" },
+    { "expression": "and", "description": "connector adding similar ideas" },
+    { "expression": "or", "description": "connector showing a choice" },
+    { "expression": "therefore", "description": "connector meaning as a result" },
+    { "expression": "first", "description": "sequence word introducing step one" },
+    { "expression": "finally", "description": "sequence word introducing the last step" }
+  ],
+  "examples": [
+    { "question": "Complete: You ___ shout inside the library. (mustn't or don't)", "steps": ["Strong rule against shouting = mustn't."], "answer": "mustn't" },
+    { "question": "Complete: You ___ bring an umbrella; it looks cloudy. (should or mustn't)", "steps": ["Helpful advice = should."], "answer": "should" },
+    { "question": "Complete: ___ it was windy, the boat sailed safely. (Although or Because)", "steps": ["Contrast between wind and safe sailing = Although."], "answer": "Although" },
+    { "question": "Complete: He studied carefully, ___ he passed easily. (so or although)", "steps": ["Result = so."], "answer": "so" },
+    { "question": "Complete: She rested early ___ she felt tired. (because or so)", "steps": ["Reason = because."], "answer": "because" },
+    { "question": "Complete: Visitors must ___ their shoes before entering. (remove or removes)", "steps": ["Base verb after must."], "answer": "remove" },
+    { "question": "Complete: ___ we check the map together? (polite suggestion)", "steps": ["Could works well for suggestions."], "answer": "Could" },
+    { "question": "Correct: although she was tired, but she helped.", "steps": ["Capitalise Although; remove but."], "answer": "Although she was tired, she helped." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: Pupils ___ wear seatbelts in the school van. (must or might)", "answer": "must", "solution": "Safety law = must." },
+    { "id": "q2", "type": "text", "question": "Complete: You ___ share your password with strangers. (mustn't or should)", "answer": "mustn't", "solution": "Strictly forbidden = mustn't." },
+    { "id": "q3", "type": "text", "question": "Complete: You ___ brush your teeth after dinner. (should or mustn't)", "answer": "should", "solution": "Good health advice = should." },
+    { "id": "q4", "type": "text", "question": "Complete: He ___ eat too many crisps before lunch. (shouldn't or must)", "answer": "shouldn't", "solution": "Advising against = shouldn't." },
+    { "id": "q5", "type": "text", "question": "Complete: We ___ spot a hornbill if we are quiet. (might or must)", "answer": "might", "solution": "Uncertain possibility = might." },
+    { "id": "q6", "type": "text", "question": "Complete: ___ I borrow your ruler, please? (Could or Must)", "answer": "Could", "solution": "Polite request = Could." },
+    { "id": "q7", "type": "text", "question": "Complete: We should ___ water carefully. (save or saves)", "answer": "save", "solution": "Base verb after should." },
+    { "id": "q8", "type": "text", "question": "Complete: They stayed indoors ___ the thunderstorm started. (because or so)", "answer": "because", "solution": "Because introduces the reason." },
+    { "id": "q9", "type": "text", "question": "Complete: It was very hot, ___ we drank cold water. (so or because)", "answer": "so", "solution": "So introduces the result." },
+    { "id": "q10", "type": "text", "question": "Complete: ___ the path was muddy, we reached the waterfall. (Although or So)", "answer": "Although", "solution": "Contrast takes Although." },
+    { "id": "q11", "type": "text", "question": "Complete: Would you like nasi lemak ___ mee goreng? (or or because)", "answer": "or", "solution": "Use or for choices." },
+    { "id": "q12", "type": "text", "question": "Complete: She likes reading ___ drawing comics. (and or but)", "answer": "and", "solution": "Use and to add similar ideas." },
+    { "id": "q13", "type": "text", "question": "Complete: The hall was crowded, ___ we found seats at the back. (but or so)", "answer": "but", "solution": "Use but for contrast." },
+    { "id": "q14", "type": "text", "question": "Complete: ___ we washed the fruit; finally, we served the salad. (First or Because)", "answer": "First", "solution": "First starts a sequence." },
+    { "id": "q15", "type": "text", "question": "Complete: Can we ___ the museum before closing time? (visit or visited)", "answer": "visit", "solution": "Base verb after Can." },
+    { "id": "q16", "type": "text", "question": "Correct: although it rained, but the match continued", "answer": "Although it rained, the match continued.", "solution": "Capitalise Although, remove but and add a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences giving advice and rules for a school camping trip using should, must and mustn't.", "answer": "You should pack a warm jacket and torch. Everyone must stay near the campsite after dark. Pupils mustn't wander into the forest alone.", "solution": "Follow each modal with a base verb." },
+    { "id": "q18", "type": "open", "question": "Join your own ideas in three sentences using because, so and although.", "answer": "I wore my raincoat because dark clouds covered the sky. The bus arrived early, so we reached school in time for assembly. Although the Maths test was challenging, I stayed calm and checked my answers.", "solution": "Use each connector logically without pairing although with but." }
+  ],
+  "summary": "Always follow modals with base verbs, distinguish advice (should) from rules (must/mustn't), and connect clauses clearly without combining although and but.",
+  "relatedTopics": ["primary-5-superlatives-can-might", "primary-5-technology-media", "primary-5-writing-paragraphs-linking"]
+}

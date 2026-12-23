@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-listening-plans-instructions",
+  "title": "Listening to Travel Plans, Weather Forecasts and Instructions",
+  "level": "primary-5",
+  "category": "Listening",
+  "introduction": "Follow spoken holiday itineraries, weather forecasts, safety announcements and multi-step instructions accurately.",
+  "definition": "Instructional and announcement listening requires catching exact sequence words, times, platforms, warnings and required items.",
+  "rules": [
+    "Listen for sequence markers (first, next, after that, before, finally) to keep steps in exact order.",
+    "Track time changes and warnings closely: delayed, cancelled (British double l), platform changed, thunderstorm expected.",
+    "Write exact numbers for bus platforms, departure times, packing counts and temperatures (°C).",
+    "Notice modal clues for safety: must / have to (mandatory), should (helpful advice), mustn't (forbidden).",
+    "Double-check your notes immediately if an announcement repeats important details."
+  ],
+  "grammar": [
+    { "expression": "First, collect your boarding pass; then, proceed to Gate 4.", "description": "Sequence spoken travel instructions." },
+    { "expression": "The 9.15 ferry has been delayed by twenty minutes due to strong winds.", "description": "Catch updated times and reasons." },
+    { "expression": "Visitors must stay behind the yellow safety line on the platform.", "description": "Mandatory rule marked by must." },
+    { "expression": "Remember to pack a raincoat because showers are expected this afternoon.", "description": "Weather warning linked to action." },
+    { "expression": "Could everyone assemble beside the main clock tower before noon?", "description": "Meeting point and deadline." }
+  ],
+  "vocabulary": [
+    { "expression": "announcement", "description": "a public spoken notice giving important updates" },
+    { "expression": "delayed", "description": "made later than originally planned" },
+    { "expression": "cancelled", "description": "called off and not taking place (British spelling)" },
+    { "expression": "on time", "description": "arriving or leaving exactly as scheduled" },
+    { "expression": "platform", "description": "the raised area beside a railway track for boarding" },
+    { "expression": "assemble", "description": "to gather together as a group at a meeting point" },
+    { "expression": "mandatory", "description": "required by rules; compulsory" },
+    { "expression": "sequence", "description": "the exact order in which actions happen" },
+    { "expression": "temperature", "description": "how hot or cold the air is, measured in °C" },
+    { "expression": "shower", "description": "a brief period of light or moderate rain" },
+    { "expression": "forecast", "description": "predicted weather information for upcoming hours or days" },
+    { "expression": "boarding pass", "description": "ticket permitting a passenger to board a flight or ferry" },
+    { "expression": "locker", "description": "a small lockable cupboard for bags" },
+    { "expression": "deadline", "description": "the latest time by which something must be done" },
+    { "expression": "warning", "description": "notice alerting people to possible danger" },
+    { "expression": "route", "description": "the chosen path or roads taken to reach a destination" }
+  ],
+  "examples": [
+    { "question": "Announcement: 'The 10.00 train is delayed by 15 minutes.' New departure time?", "steps": ["10.00 + 15 minutes."], "answer": "10.15" },
+    { "question": "Which British English spelling means called off?", "steps": ["Double l in British English."], "answer": "cancelled" },
+    { "question": "Announcement: 'Please assemble near the fountain by 3.00 p.m.' Which word means gather together?", "steps": ["Gather as a group = assemble."], "answer": "assemble" },
+    { "question": "What phrase means not early and not late?", "steps": ["Right on schedule = on time."], "answer": "on time" },
+    { "question": "Which modal word signals a mandatory safety warning?", "steps": ["Required rule = must."], "answer": "must" },
+    { "question": "Announcement: 'Temperatures in Kuching will reach 32°C.' What unit measures temperature?", "steps": ["Malaysia uses degrees Celsius (°C)."], "answer": "°C" },
+    { "question": "Which brief rain is lighter and shorter than a monsoon storm?", "steps": ["Brief rain = shower."], "answer": "shower" },
+    { "question": "Correct: the bus is delayed, so wait on platform 3", "steps": ["Capitalise The and Platform; add full stop."], "answer": "The bus is delayed, so wait on Platform 3." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Announcement: 'The 8.30 bus is delayed by 20 minutes.' New time?", "answer": "8.50", "solution": "8.30 + 20 minutes = 8.50." },
+    { "id": "q2", "type": "text", "question": "Spell the British English word meaning called off (c__nc__ll__d).", "answer": "cancelled", "solution": "British English doubles the l." },
+    { "id": "q3", "type": "text", "question": "What phrase means leaving exactly on schedule?", "answer": "on time", "solution": "Opposite of delayed." },
+    { "id": "q4", "type": "text", "question": "Where do passengers wait beside a train track?", "answer": "platform", "solution": "Stand behind the safety line on the platform." },
+    { "id": "q5", "type": "text", "question": "Which verb means gathering together at a meeting point?", "answer": "assemble", "solution": "Pupils assemble in the hall." },
+    { "id": "q6", "type": "text", "question": "Which word means the latest allowed time to arrive?", "answer": "deadline", "solution": "Meet before the deadline." },
+    { "id": "q7", "type": "text", "question": "Transcript: 'First, put on your life jacket. Next, step onto the ferry.' What comes first?", "answer": "put on your life jacket", "solution": "Follow sequence word First." },
+    { "id": "q8", "type": "text", "question": "Transcript: 'Bring water, sun cream and — wait, a cap too.' Name the last added item.", "answer": "cap", "solution": "Listen through to the end for additions." },
+    { "id": "q9", "type": "text", "question": "What brief rain period is common in tropical afternoons?", "answer": "shower", "solution": "Carry a small umbrella for afternoon showers." },
+    { "id": "q10", "type": "text", "question": "Which word means a path taken to reach a destination?", "answer": "route", "solution": "Plan the safest route." },
+    { "id": "q11", "type": "text", "question": "Which document lets you step onto a plane or ferry?", "answer": "boarding pass", "solution": "Have your boarding pass ready." },
+    { "id": "q12", "type": "text", "question": "Transcript: 'Passengers must stay seated until the boat stops.' Is staying seated optional or mandatory?", "answer": "mandatory", "solution": "Must marks a mandatory safety rule." },
+    { "id": "q13", "type": "text", "question": "Transcript: 'High of 21°C in Cameron Highlands tonight.' Cool or boiling?", "answer": "cool", "solution": "21°C is comfortably cool for Malaysia." },
+    { "id": "q14", "type": "text", "question": "Which word alerts travellers to possible storm danger?", "answer": "warning", "solution": "Never ignore a thunderstorm warning." },
+    { "id": "q15", "type": "text", "question": "Transcript: 'Platform changed from 2 to 5.' Which platform should you go to?", "answer": "5", "solution": "Go to the updated platform number." },
+    { "id": "q16", "type": "text", "question": "Correct: first, check the weather forecast", "answer": "First, check the weather forecast.", "solution": "Capitalise First, keep comma and add full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Transcript: 'Attention, Year 5! Tomorrow's science trip bus leaves at 7.45 a.m. sharp from the main gate. Please wear your sports uniform and bring a water bottle and raincoat. We return at 4.00 p.m.' Write a quick 3-line checklist from this notice.", "answer": "• Departure: 7.45 a.m. from the main gate (return 4.00 p.m.).\n• Attire: Sports uniform.\n• Bring: Water bottle and raincoat.", "solution": "Capture times, venue and required items." },
+    { "id": "q18", "type": "open", "question": "Give two polite safety reminders a teacher could announce before a boat trip.", "answer": "First, everyone must wear a fastened life jacket before boarding the boat. Second, please stay seated and keep your hands inside the rails until we reach the jetty.", "solution": "Use clear sequence markers and modal safety verbs." }
+  ],
+  "summary": "Track sequence markers, updated times, British spelling (cancelled), platform numbers and mandatory safety rules when listening to announcements and travel plans.",
+  "relatedTopics": ["primary-5-going-away-holidays", "primary-5-asking-directions-places", "primary-5-future-going-to-will"]
+}

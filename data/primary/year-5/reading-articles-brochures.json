@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-reading-articles-brochures",
+  "title": "Reading Articles, Interviews, Reviews and Travel Guides",
+  "level": "primary-5",
+  "category": "Reading",
+  "introduction": "Skim and scan factual articles, travel brochures, reviews and online profiles to locate accurate details and separate facts from opinions.",
+  "definition": "Non-fiction reading equips you to gather reliable information quickly from headings, subheadings, bullet points, tables and reviews.",
+  "rules": [
+    "Skim first (headings, captions, bold words) to grasp the main idea or purpose of the text.",
+    "Scan for specific details (numbers, opening hours, RM ticket prices, dates, names).",
+    "Distinguish FACT (can be proved true or false) from OPINION (personal feeling or judgement).",
+    "Check review clues: star ratings, adjectives like disappointing / outstanding, and recommendations.",
+    "Summarise paragraphs in your own words rather than copying long sentences word for word."
+  ],
+  "grammar": [
+    { "expression": "Mount Kinabalu rises 4,095 metres above sea level.", "description": "Factual statement verifiable by measurement." },
+    { "expression": "In my opinion, the ferry ride was the most relaxing part of our trip.", "description": "Opinion signalled by personal judgement." },
+    { "expression": "According to the brochure, entry is free for children under six.", "description": "Cite source accurately with According to." },
+    { "expression": "Tickets cost RM15 for Malaysian adults and RM8 for pupils.", "description": "Scan currency and audience categories." },
+    { "expression": "Despite minor queues, I highly recommend visiting early in the morning.", "description": "Balanced recommendation typical of reviews." }
+  ],
+  "vocabulary": [
+    { "expression": "skim", "description": "read quickly to get the general main idea" },
+    { "expression": "scan", "description": "search rapidly for a specific number, date or name" },
+    { "expression": "brochure", "description": "a folded printed leaflet advertising or explaining a place" },
+    { "expression": "subheading", "description": "a smaller title dividing a text into clear sections" },
+    { "expression": "caption", "description": "short text explaining a photograph or diagram" },
+    { "expression": "fact", "description": "a statement that can be checked and proved true" },
+    { "expression": "opinion", "description": "a personal belief, taste or feeling" },
+    { "expression": "review", "description": "an evaluation giving praise, criticism and a recommendation" },
+    { "expression": "recommend", "description": "to suggest something as worth trying or visiting" },
+    { "expression": "opening hours", "description": "the times a place is open to visitors" },
+    { "expression": "admission", "description": "the cost or permission to enter a venue" },
+    { "expression": "highlight", "description": "the best or most memorable feature of an experience" },
+    { "expression": "summarise", "description": "to state the main points briefly (British spelling)" },
+    { "expression": "purpose", "description": "the reason a writer created a text (inform, persuade, entertain)" },
+    { "expression": "source", "description": "the book, website or person providing information" },
+    { "expression": "audience", "description": "the group of readers a text is written for" }
+  ],
+  "examples": [
+    { "question": "Which reading skill helps you find the opening time quickly?", "steps": ["Hunting for a specific detail = scanning."], "answer": "scan" },
+    { "question": "Which reading skill gives you the gist of an article?", "steps": ["Quick read for main idea = skimming."], "answer": "skim" },
+    { "question": "Fact or opinion: 'Sabah is located on the island of Borneo.'", "steps": ["Provable geographic reality = fact."], "answer": "fact" },
+    { "question": "Fact or opinion: 'Sabah has the best food in the world.'", "steps": ["Personal taste = opinion."], "answer": "opinion" },
+    { "question": "What explains what a photo in a travel guide shows?", "steps": ["Short label under a picture = caption."], "answer": "caption" },
+    { "question": "Spell the British English verb meaning give the main points briefly.", "steps": ["British English uses -ise."], "answer": "summarise" },
+    { "question": "What text type aims to give star ratings and advice to travellers?", "steps": ["Ratings + recommendation = review."], "answer": "review" },
+    { "question": "Correct: according to the guide, admission is rm10.", "steps": ["Capitalise According and RM10."], "answer": "According to the guide, admission is RM10." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Which skill means reading quickly for the overall main idea?", "answer": "skim", "solution": "Skim headings and topic sentences." },
+    { "id": "q2", "type": "text", "question": "Which skill means searching rapidly for an RM price or date?", "answer": "scan", "solution": "Scan for exact figures and keywords." },
+    { "id": "q3", "type": "text", "question": "Fact or opinion: 'The Petronas Twin Towers are in Kuala Lumpur.'", "answer": "fact", "solution": "Can be checked and proved." },
+    { "id": "q4", "type": "text", "question": "Fact or opinion: 'Waiting in a queue is boring.'", "answer": "opinion", "solution": "Personal feeling." },
+    { "id": "q5", "type": "text", "question": "What short text beneath a photo describes what it shows?", "answer": "caption", "solution": "Captions clarify images." },
+    { "id": "q6", "type": "text", "question": "What smaller title introduces each section of an article?", "answer": "subheading", "solution": "Subheadings help readers navigate." },
+    { "id": "q7", "type": "text", "question": "Which folded leaflet gives information to tourists?", "answer": "brochure", "solution": "Tourism offices offer free brochures." },
+    { "id": "q8", "type": "text", "question": "Which word means the entry fee for a museum or park?", "answer": "admission", "solution": "Admission is often cheaper for pupils." },
+    { "id": "q9", "type": "text", "question": "Which verb means suggesting a place is worth visiting?", "answer": "recommend", "solution": "Reviews often recommend top attractions." },
+    { "id": "q10", "type": "text", "question": "Spell the British English verb meaning briefly state main points (s__mm__r__se).", "answer": "summarise", "solution": "British English uses -ise." },
+    { "id": "q11", "type": "text", "question": "Read: 'Open Tuesday–Sunday, 9.00 a.m.–5.00 p.m. Closed Mondays.' Which day is it closed?", "answer": "Mondays", "solution": "Scan directly for Closed." },
+    { "id": "q12", "type": "text", "question": "Read: 'The guide's main goal is to encourage families to visit Langkawi.' Is the purpose to inform, persuade or scare?", "answer": "persuade", "solution": "Encouraging action aims to persuade." },
+    { "id": "q13", "type": "text", "question": "Which word means the best moment of a trip?", "answer": "highlight", "solution": "The boat ride was the highlight." },
+    { "id": "q14", "type": "text", "question": "What word names the readers a brochure is aimed at?", "answer": "audience", "solution": "Writers tailor tone to their audience." },
+    { "id": "q15", "type": "text", "question": "Complete: ___ to the timetable, the last ferry leaves at 6.30 p.m.", "answer": "According", "solution": "Phrase: According to." },
+    { "id": "q16", "type": "text", "question": "Correct: the brochure opens at 9 am in penang", "answer": "The brochure opens at 9 a.m. in Penang.", "solution": "Capitalise The and Penang; use a.m. and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Read: 'Bako National Park (Sarawak) is open daily from 8.00 a.m. to 5.00 p.m. Visitors often spot proboscis monkeys along peaceful forest trails, making it unforgettable!' Identify one fact and one opinion.", "answer": "Fact: Bako National Park is in Sarawak and opens daily from 8.00 a.m. to 5.00 p.m. Opinion: It is unforgettable.", "solution": "Separate verifiable details from personal judgements." },
+    { "id": "q18", "type": "open", "question": "Write a two-sentence summary in your own words of why travellers should read reviews before booking a holiday.", "answer": "Reviews give helpful clues about a place's strengths and possible problems, such as long queues or opening times. Reading several reviews helps families plan safer and more enjoyable trips.", "solution": "Summarise concisely without copying." }
+  ],
+  "summary": "Skim for main ideas, scan for exact numbers and dates, check captions and subheadings, and separate verifiable facts from personal opinions.",
+  "relatedTopics": ["primary-5-towns-cities", "primary-5-wild-life-conservation", "primary-5-writing-reviews-emails-biographies"]
+}

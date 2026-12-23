@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-making-suggestions-travel",
+  "title": "Making Suggestions, Ordering Food and Planning Holidays",
+  "level": "primary-5",
+  "category": "Speaking",
+  "introduction": "Use polite everyday expressions to suggest activities, agree or decline kindly, order food at a café and plan trips together.",
+  "definition": "Suggestion and ordering expressions help groups cooperate politely when choosing meals, weekend outings or holiday itineraries.",
+  "rules": [
+    "Make suggestions with Let's + base verb, Shall we + base verb?, Why don't we + base verb?, or How about + verb-ing?",
+    "Accept warmly: That's a great idea! / Yes, sounds lovely! Decline politely: I'm afraid I can't. Maybe next time.",
+    "Order food politely using Could I have ..., please? or I'd like ..., please? — never blunt I want ...",
+    "Check prices politely in Malaysia: How much is that altogether, please? (Ringgit and sen).",
+    "Use negotiation words to compromise: Instead, how about ...? / Both ideas sound good."
+  ],
+  "grammar": [
+    { "expression": "How about visiting the Bird Park after lunch?", "description": "Use How about + verb-ing for suggestions." },
+    { "expression": "Shall we pack extra water bottles for the hike?", "description": "Use Shall we + base verb? (British English suggestion)." },
+    { "expression": "Could I have a plate of chicken rice and a glass of warm barli, please?", "description": "Polite café order using Could I have + please." },
+    { "expression": "I'd love to come, but I have to finish my Science poster first.", "description": "Decline gently with a clear reason." },
+    { "expression": "Let's meet outside the school gate at half past eight.", "description": "Use Let's + base verb for agreed plans." }
+  ],
+  "vocabulary": [
+    { "expression": "Let's", "description": "suggestion starter meaning let us" },
+    { "expression": "Shall we", "description": "polite British English phrase proposing a joint action" },
+    { "expression": "How about", "description": "suggestion starter followed by a noun or verb-ing" },
+    { "expression": "Why don't we", "description": "friendly suggestion starter followed by a base verb" },
+    { "expression": "Could I have", "description": "polite phrase for ordering food or requesting an item" },
+    { "expression": "I'd like", "description": "polite form of I would like" },
+    { "expression": "altogether", "description": "in total, adding every item's price together" },
+    { "expression": "menu", "description": "list of dishes and drinks available at a café or restaurant" },
+    { "expression": "bill", "description": "written note showing the total money to pay (British English)" },
+    { "expression": "itinerary", "description": "a planned schedule of places and times for a trip" },
+    { "expression": "compromise", "description": "an agreement where everyone adjusts slightly" },
+    { "expression": "decline", "description": "to politely say no to an offer or invitation" },
+    { "expression": "booking", "description": "a reservation for tickets, seats or accommodation" },
+    { "expression": "departure", "description": "the time a bus, train or plane leaves" },
+    { "expression": "arrival", "description": "the time a bus, train or plane reaches its stop" },
+    { "expression": "change", "description": "money returned when you pay more than the price" }
+  ],
+  "examples": [
+    { "question": "Complete: How about ___ by train? (go or going)", "steps": ["How about takes verb-ing."], "answer": "going" },
+    { "question": "Complete: Shall we ___ at the library? (meet or meeting)", "steps": ["Shall we takes base verb."], "answer": "meet" },
+    { "question": "Best polite way to ask for nasi lemak?", "steps": ["Use Could I have ..., please?"], "answer": "Could I have nasi lemak, please?" },
+    { "question": "What British English word means the total to pay at a café?", "steps": ["British English asks for the bill."], "answer": "bill" },
+    { "question": "Which word means a planned schedule of stops during a holiday?", "steps": ["A trip plan is an itinerary."], "answer": "itinerary" },
+    { "question": "Which word means the total cost of several items added up?", "steps": ["In total = altogether."], "answer": "altogether" },
+    { "question": "Which verb means politely saying no?", "steps": ["Decline means turn down politely."], "answer": "decline" },
+    { "question": "Correct: lets take the ferry on sunday", "steps": ["Capitalise Let's and Sunday; add apostrophe and full stop."], "answer": "Let's take the ferry on Sunday." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: How about ___ a picnic by the lake? (have or having)", "answer": "having", "solution": "How about + verb-ing." },
+    { "id": "q2", "type": "text", "question": "Complete: Shall we ___ the museum first? (visit or visiting)", "answer": "visit", "solution": "Shall we + base verb." },
+    { "id": "q3", "type": "text", "question": "Complete: Why don't we ___ a guidebook? (buy or buying)", "answer": "buy", "solution": "Why don't we + base verb." },
+    { "id": "q4", "type": "text", "question": "Complete: Let's ___ early tomorrow morning. (leave or leaving)", "answer": "leave", "solution": "Let's + base verb." },
+    { "id": "q5", "type": "text", "question": "Complete: ___ I have a cup of Milo, please?", "answer": "Could", "solution": "Polite order: Could I have." },
+    { "id": "q6", "type": "text", "question": "Complete: I'___ like the vegetable fried rice, please.", "answer": "d", "solution": "I'd = I would." },
+    { "id": "q7", "type": "text", "question": "What British English word names the paper showing the total to pay at a restaurant?", "answer": "bill", "solution": "Ask for the bill in British English." },
+    { "id": "q8", "type": "text", "question": "Which word means the total price of all items added together?", "answer": "altogether", "solution": "That is RM18.50 altogether." },
+    { "id": "q9", "type": "text", "question": "Which word means a planned holiday schedule?", "answer": "itinerary", "solution": "An itinerary lists places and times." },
+    { "id": "q10", "type": "text", "question": "Which word means the time a train or bus leaves?", "answer": "departure", "solution": "Check the departure board." },
+    { "id": "q11", "type": "text", "question": "Which word means the money given back after paying?", "answer": "change", "solution": "Count your change politely." },
+    { "id": "q12", "type": "text", "question": "Which verb means politely refusing an invitation?", "answer": "decline", "solution": "Always decline with kindness." },
+    { "id": "q13", "type": "text", "question": "What is the agreement where both sides adjust a little?", "answer": "compromise", "solution": "Compromising helps groups plan happily." },
+    { "id": "q14", "type": "text", "question": "Which word means a ticket or hotel reservation?", "answer": "booking", "solution": "Keep your booking confirmation safe." },
+    { "id": "q15", "type": "text", "question": "Complete: That's a great ___! (idea or ideas)", "answer": "idea", "solution": "Singular article a pairs with idea." },
+    { "id": "q16", "type": "text", "question": "Correct: shall we order some fruit juice", "answer": "Shall we order some fruit juice?", "solution": "Capitalise Shall and end with a question mark.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short four-line café dialogue ordering two healthy items and asking for the total price in RM.", "answer": "Waiter: Hello, what would you like to order?\nCustomer: Could I have grilled chicken noodles and a fresh orange juice, please?\nWaiter: Certainly. Anything else?\nCustomer: No, thank you. How much is that altogether? Waiter: That's RM14.00, please.", "solution": "Use polite requests, healthy items and RM pricing." },
+    { "id": "q18", "type": "open", "question": "Write two suggestions for a weekend class outing using How about and Let's, plus one polite reply accepting or compromising.", "answer": "How about going cycling at the lake gardens this Saturday? Or let's visit the science centre if it rains. That's a great idea — cycling sounds fun as long as the weather stays sunny!", "solution": "Match verb forms accurately after each suggestion starter." }
+  ],
+  "summary": "Match verb forms after Let's / Shall we / Why don't we (base verb) and How about (verb-ing), order politely at cafés and compromise kindly when planning trips.",
+  "relatedTopics": ["primary-5-food-health-lifestyle", "primary-5-going-away-holidays", "primary-5-future-going-to-will"]
+}

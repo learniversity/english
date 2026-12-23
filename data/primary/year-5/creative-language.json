@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-creative-language",
+  "title": "Poetry, Folktales, Graphic Novels and Creative Responses",
+  "level": "primary-5",
+  "category": "Language Arts",
+  "introduction": "Enjoy poems, graphic novels, Malaysian folktales and expressive writing — spotting imagery, rhythm, personification and personal responses.",
+  "definition": "Language Arts builds imagination and confidence by exploring how poets, illustrators and storytellers play with sounds, images and feelings.",
+  "rules": [
+    "Identify poetic devices: rhyme (end sounds), rhythm (beat), alliteration (repeated starting sounds), simile (like/as), metaphor (direct comparison) and personification (giving human traits to things).",
+    "Read graphic novels carefully by combining speech bubbles, thought bubbles, captions and facial expressions.",
+    "Explain how a poem or scene makes you feel, backing your opinion with a specific image or line.",
+    "Keep poems vivid using strong verbs (gleam, dart, whisper) and sensory adjectives (crisp, golden, fragrant).",
+    "Practise reading poetry aloud with pauses, clear pronunciation and expressive volume."
+  ],
+  "grammar": [
+    { "expression": "The bamboo leaves danced gracefully in the evening breeze.", "description": "Personification gives human action (danced) to leaves." },
+    { "expression": "The calm sea was a sparkling blue mirror under the sun.", "description": "Metaphor compares sea directly to a mirror." },
+    { "expression": "Swift silver swallows soared above the paddy fields.", "description": "Alliteration repeats the initial /s/ sound." },
+    { "expression": "This stanza makes me feel peaceful because of the gentle imagery.", "description": "Personal response linking mood to poetic detail." },
+    { "expression": "Notice how the speech bubble shows anger through jagged lines.", "description": "Visual literacy in graphic novels." }
+  ],
+  "vocabulary": [
+    { "expression": "stanza", "description": "a grouped set of lines inside a poem" },
+    { "expression": "rhythm", "description": "the regular beat or flow heard when a poem is read aloud" },
+    { "expression": "rhyme", "description": "matching ending sounds in words such as sky and fly" },
+    { "expression": "alliteration", "description": "repeating the same starting consonant sound in nearby words" },
+    { "expression": "simile", "description": "comparing two things using like or as" },
+    { "expression": "metaphor", "description": "comparing two things directly without like or as" },
+    { "expression": "personification", "description": "giving human feelings or actions to objects or nature" },
+    { "expression": "imagery", "description": "vivid words helping readers picture sights, sounds or smells" },
+    { "expression": "mood", "description": "the atmosphere or emotion created by a poem or scene" },
+    { "expression": "onomatopoeia", "description": "sound-imitation words such as splash, buzz and crackle" },
+    { "expression": "graphic novel", "description": "a story told through sequential illustrations and speech text" },
+    { "expression": "speech bubble", "description": "outline enclosing words spoken aloud by a comic character" },
+    { "expression": "thought bubble", "description": "cloud-shaped outline showing what a character thinks" },
+    { "expression": "panel", "description": "a single framed box in a comic or graphic novel" },
+    { "expression": "acrostic", "description": "a poem whose first letters spell a word vertically" },
+    { "expression": "expression", "description": "using voice, pace and pauses to bring writing alive" }
+  ],
+  "examples": [
+    { "question": "Identify the device: 'The wind whispered secrets through the palms.'", "steps": ["Wind cannot whisper like a person = personification."], "answer": "personification" },
+    { "question": "Identify the device: 'Her smile was a bright lantern in the dusk.'", "steps": ["Direct comparison without like/as = metaphor."], "answer": "metaphor" },
+    { "question": "Identify the device: 'Quietly quivering quails queued near the bush.'", "steps": ["Repeated /kw/ starting sound = alliteration."], "answer": "alliteration" },
+    { "question": "Identify the device: 'The rain went pitter-patter on the zinc roof.'", "steps": ["Sound word = onomatopoeia."], "answer": "onomatopoeia" },
+    { "question": "What do we call one framed picture box in a graphic novel?", "steps": ["Comic box = panel."], "answer": "panel" },
+    { "question": "What cloud-shaped outline shows silent thinking in comics?", "steps": ["Cloud outline = thought bubble."], "answer": "thought bubble" },
+    { "question": "What do we call a group of lines in a poem?", "steps": ["Poetic paragraph = stanza."], "answer": "stanza" },
+    { "question": "Correct: the poem uses bright imagery", "steps": ["Capitalise The and add a full stop."], "answer": "The poem uses bright imagery." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "What do we call a grouped verse or set of lines in a poem?", "answer": "stanza", "solution": "Stanzas break poems into sections." },
+    { "id": "q2", "type": "text", "question": "Identify the device: 'Busy bees buzzed beside bright blossoms.'", "answer": "alliteration", "solution": "Repeated starting /b/ sound." },
+    { "id": "q3", "type": "text", "question": "Identify the device: 'The river ran like a silver ribbon.'", "answer": "simile", "solution": "Comparison using like." },
+    { "id": "q4", "type": "text", "question": "Identify the device: 'The night sky was a velvet blanket.'", "answer": "metaphor", "solution": "Direct comparison without like or as." },
+    { "id": "q5", "type": "text", "question": "Identify the device: 'The lonely moon smiled over the village.'", "answer": "personification", "solution": "Gives human action (smiled) to the moon." },
+    { "id": "q6", "type": "text", "question": "Identify the device: 'Splash! went the frog into the pond.'", "answer": "onomatopoeia", "solution": "Imitates a real sound." },
+    { "id": "q7", "type": "text", "question": "What word describes vivid details appealing to the five senses?", "answer": "imagery", "solution": "Imagery paints pictures with words." },
+    { "id": "q8", "type": "text", "question": "What word names the emotional feeling of a poem (e.g. peaceful, joyful)?", "answer": "mood", "solution": "Mood shapes the reader's reaction." },
+    { "id": "q9", "type": "text", "question": "What is one framed illustration box inside a graphic novel called?", "answer": "panel", "solution": "Read panels in sequence." },
+    { "id": "q10", "type": "text", "question": "Which outline encloses spoken words in a comic?", "answer": "speech bubble", "solution": "Speech bubbles point to the speaker." },
+    { "id": "q11", "type": "text", "question": "Which cloud-shaped outline shows silent inner thoughts?", "answer": "thought bubble", "solution": "Thought bubbles reveal inner feelings." },
+    { "id": "q12", "type": "text", "question": "What is the beat or musical pulse heard in a poem called?", "answer": "rhythm", "solution": "Read aloud to hear the rhythm." },
+    { "id": "q13", "type": "text", "question": "Which poetic form spells a word down the first letters of each line?", "answer": "acrostic", "solution": "Acrostic poems are fun to write for themes like MALAYSIA." },
+    { "id": "q14", "type": "text", "question": "Write a rhyming word for 'bright' from nature: ___ (e.g. light, night, kite).", "answer": "light", "solution": "Bright / light share the -ight ending." },
+    { "id": "q15", "type": "text", "question": "Reading a poem aloud with clear pace, pauses and feeling uses good ___.", "answer": "expression", "solution": "Expression brings poetry alive." },
+    { "id": "q16", "type": "text", "question": "Correct: the golden sunset whispered goodnight", "answer": "The golden sunset whispered goodnight.", "solution": "Capitalise The and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short four-line rhyming poem about a rainy afternoon or evening in Malaysia. Include one simile or piece of personification.", "answer": "Silver raindrops dance upon the street,\nMaking puddles ripple at my feet.\nDark clouds whisper softly overhead,\nWhile warm teh tarik greets us in the shed.", "solution": "Use clear rhythm, rhyme and one figurative image." },
+    { "id": "q18", "type": "open", "question": "Imagine a comic panel showing a pupil rescuing a stray kitten in the rain. Describe the picture, one speech bubble and one thought bubble.", "answer": "In the panel, a smiling pupil holds a blue umbrella over a shivering kitten near the bus stop. Thought bubble: 'Poor little thing — it must be freezing!' Speech bubble: 'Come on, let's get you somewhere dry and warm.'", "solution": "Combine visual detail, inner thought and spoken dialogue." }
+  ],
+  "summary": "Bring poetry, folktales and graphic novels to life by noticing imagery, rhyme, simile, metaphor, personification, alliteration and visual comic clues.",
+  "relatedTopics": ["primary-5-reading-stories-legends", "primary-4-creative-language", "primary-5-writing-paragraphs-linking"]
+}

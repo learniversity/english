@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-writing-paragraphs-linking",
+  "title": "Paragraph Cohesion, Direct Speech and Editing",
+  "level": "primary-5",
+  "category": "Writing",
+  "introduction": "Organise writing into clear, cohesive paragraphs, punctuate direct speech accurately and edit drafts confidently for grammar and spelling.",
+  "definition": "Paragraph cohesion links sentences smoothly with topic sentences, pronouns and connectors, while accurate punctuation makes dialogue easy to read.",
+  "rules": [
+    "Build each paragraph around ONE main idea: Topic sentence → supporting details → closing/linking sentence.",
+    "Link sentences smoothly using pronouns (he, she, they, it, this) and connectors (however, also, as a result, finally).",
+    "Punctuate direct speech neatly: inverted commas around spoken words, comma/question mark/exclamation mark inside, new line for a new speaker.",
+    "Check every draft with CUPS: Capital letters, Understanding (makes sense), Punctuation, Spelling (British English).",
+    "Avoid run-on sentences joined only by commas — use a full stop or a proper conjunction."
+  ],
+  "grammar": [
+    { "expression": "\"Shall we visit the river park?\" asked Amir.", "description": "Question mark stays inside closing inverted commas." },
+    { "expression": "The hike was steep; however, everyone cheered at the viewpoint.", "description": "Show contrast clearly with however." },
+    { "expression": "Siti packed her camera because she wanted to photograph hornbills.", "description": "Pronoun she links cleanly back to Siti." },
+    { "expression": "My favourite festival is Hari Raya. We visit relatives and share ketupat.", "description": "Topic sentence followed by supporting detail." },
+    { "expression": "\"Watch out for the wet steps!\" warned our guide.", "description": "Exclamation mark inside quotes before reporting verb." }
+  ],
+  "vocabulary": [
+    { "expression": "topic sentence", "description": "the sentence stating the main idea of a paragraph" },
+    { "expression": "cohesion", "description": "how smoothly sentences connect inside a piece of writing" },
+    { "expression": "direct speech", "description": "the exact spoken words placed inside inverted commas" },
+    { "expression": "inverted commas", "description": "speech marks (' ' or \" \") enclosing spoken words (British term)" },
+    { "expression": "reporting verb", "description": "verb introducing speech, such as said, asked, whispered, replied" },
+    { "expression": "new speaker, new line", "description": "rule starting a fresh paragraph whenever someone else speaks" },
+    { "expression": "however", "description": "linking word introducing a contrasting point" },
+    { "expression": "therefore", "description": "linking word introducing a logical result" },
+    { "expression": "furthermore", "description": "formal linking word meaning in addition" },
+    { "expression": "proofread", "description": "to read carefully to spot and fix mistakes" },
+    { "expression": "draft", "description": "an early version of writing before final editing" },
+    { "expression": "run-on sentence", "description": "two sentences wrongly jammed together without proper punctuation" },
+    { "expression": "synonym", "description": "a word with a similar meaning to avoid repeating words" },
+    { "expression": "conclusion", "description": "the closing sentence or paragraph wrapping up ideas" },
+    { "expression": "edit", "description": "to improve clarity, grammar, choice of words and punctuation" },
+    { "expression": "British English", "description": "preferred spelling system (colour, favourite, travelled, programme)" }
+  ],
+  "examples": [
+    { "question": "What sentence states the main idea of a paragraph?", "steps": ["Opening idea sentence = topic sentence."], "answer": "topic sentence" },
+    { "question": "What do British teachers call speech marks?", "steps": ["Speech marks = inverted commas."], "answer": "inverted commas" },
+    { "question": "Which reporting verb fits a quiet voice better than said?", "steps": ["Quiet voice = whispered."], "answer": "whispered" },
+    { "question": "Which linker means 'as a result'?", "steps": ["Result linker = therefore."], "answer": "therefore" },
+    { "question": "Which rule tells you what to do when a second person speaks?", "steps": ["New speaker, new line."], "answer": "new speaker, new line" },
+    { "question": "Fix the run-on: 'I love Penang, it has tasty food.'", "steps": ["Join with because or split with a full stop."], "answer": "I love Penang because it has tasty food." },
+    { "question": "What verb means checking a final draft for errors?", "steps": ["Final error check = proofread."], "answer": "proofread" },
+    { "question": "Correct: \"let's go\" said ravi.", "steps": ["Capitalise Let's and Ravi; add comma inside quotes."], "answer": "\"Let's go,\" said Ravi." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Which sentence introduces a paragraph's main idea?", "answer": "topic sentence", "solution": "Every clear paragraph opens with a topic sentence." },
+    { "id": "q2", "type": "text", "question": "What word describes how smoothly sentences connect together?", "answer": "cohesion", "solution": "Pronouns and linkers build cohesion." },
+    { "id": "q3", "type": "text", "question": "What is the British English term for speech marks?", "answer": "inverted commas", "solution": "Inverted commas enclose direct speech." },
+    { "id": "q4", "type": "text", "question": "Which verb means reading carefully to catch spelling and grammar mistakes?", "answer": "proofread", "solution": "Always proofread before handing work in." },
+    { "id": "q5", "type": "text", "question": "Which linker introduces a surprising contrast? (however or therefore)", "answer": "however", "solution": "However shows contrast." },
+    { "id": "q6", "type": "text", "question": "Which linker introduces a result? (however or therefore)", "answer": "therefore", "solution": "Therefore shows consequence." },
+    { "id": "q7", "type": "text", "question": "Which word means adding extra supporting information? (furthermore or although)", "answer": "furthermore", "solution": "Furthermore means in addition." },
+    { "id": "q8", "type": "text", "question": "Better reporting verb for speaking softly: ___ (shouted or whispered)", "answer": "whispered", "solution": "Whispered matches a soft voice." },
+    { "id": "q9", "type": "text", "question": "Better reporting verb for asking a question: ___ (asked or shouted)", "answer": "asked", "solution": "Asked fits a question." },
+    { "id": "q10", "type": "text", "question": "What do you call an early unedited version of a story?", "answer": "draft", "solution": "Write a draft, then edit and polish." },
+    { "id": "q11", "type": "text", "question": "When a new character starts speaking, start a new ___.", "answer": "line", "solution": "Rule: new speaker, new line." },
+    { "id": "q12", "type": "text", "question": "What do you call a word with a similar meaning used to avoid repetition?", "answer": "synonym", "solution": "Synonyms improve vocabulary variety." },
+    { "id": "q13", "type": "text", "question": "Fix the British spelling: We traveled to Melaka.", "answer": "travelled", "solution": "Double l in British English." },
+    { "id": "q14", "type": "text", "question": "Fix the British spelling: My favorite colour is green.", "answer": "favourite", "solution": "British English keeps ou." },
+    { "id": "q15", "type": "text", "question": "What is the error called when two full sentences are glued only by a comma?", "answer": "run-on sentence", "solution": "Split with a full stop or join with a conjunction." },
+    { "id": "q16", "type": "text", "question": "Correct: \"where is my torch\" asked aina", "answer": "\"Where is my torch?\" asked Aina.", "solution": "Capitalise Where and Aina, add question mark inside quotes and full stop at the end.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write one cohesive paragraph (4 sentences) about keeping your school environment clean. Start with a topic sentence and include one linker.", "answer": "Keeping our school clean makes learning healthier and more enjoyable for everyone. Every afternoon, pupils sweep the classroom and sort paper into recycling bins. However, a few wrappers still appear near the canteen drain. Therefore, we should remind our friends to always use the rubbish bins.", "solution": "Include a clear topic sentence, supporting facts and cohesive linkers." },
+    { "id": "q18", "type": "open", "question": "Rewrite this dialogue correctly using inverted commas and 'new speaker, new line': did you bring your raincoat asked farah yes it is in my rucksack replied daniel", "answer": "\"Did you bring your raincoat?\" asked Farah.\n\"Yes, it is in my rucksack,\" replied Daniel.", "solution": "Place punctuation inside inverted commas and start a new line for Daniel." }
+  ],
+  "summary": "Build cohesive paragraphs around one topic sentence, punctuate direct speech accurately with new speaker/new line, and proofread every draft in British English.",
+  "relatedTopics": ["primary-5-connectors-modals-review", "primary-5-writing-reviews-emails-biographies", "primary-4-writing-grammar-editing"]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-interviews-biographies",
+  "title": "Conducting Interviews and Talking About Past Events",
+  "level": "primary-5",
+  "category": "Speaking",
+  "introduction": "Learn how to interview classmates, relatives or local heroes politely, ask follow-up questions and react naturally to past stories.",
+  "definition": "Interview speaking skills combine open-ended past questions, active listening and friendly reactions so conversations flow smoothly.",
+  "rules": [
+    "Prepare open Wh- questions (When did you...?, What was it like?, Why did you choose...?) instead of only yes/no questions.",
+    "React warmly before asking your next question: Really? That sounds amazing! / How interesting!",
+    "Ask follow-up questions to keep the conversation going: What happened next?",
+    "Maintain polite turn-taking: Thank you for answering my questions! / Could you repeat that, please?",
+    "Use clear past simple verbs when sharing what someone told you."
+  ],
+  "grammar": [
+    { "expression": "Can I ask you a few questions about your childhood?", "description": "Polite interview opener." },
+    { "expression": "When did you first win a school medal?", "description": "Open past question with did + base verb." },
+    { "expression": "What was your proudest moment as a young athlete?", "description": "Past question using was." },
+    { "expression": "Really? That must have been very exciting!", "description": "Natural listener reaction." },
+    { "expression": "Sorry, could you say that again a little more slowly?", "description": "Polite clarification request." }
+  ],
+  "vocabulary": [
+    { "expression": "interview", "description": "a planned question-and-answer conversation to gather facts" },
+    { "expression": "interviewer", "description": "the person asking the questions" },
+    { "expression": "interviewee", "description": "the person answering the questions" },
+    { "expression": "follow-up question", "description": "an extra question based on the speaker's previous answer" },
+    { "expression": "biography", "description": "the true story of a person's life written by someone else" },
+    { "expression": "inspiration", "description": "someone or something encouraging others to do well" },
+    { "expression": "achievement", "description": "something important accomplished through effort" },
+    { "expression": "proudest", "description": "feeling the greatest pride about something" },
+    { "expression": "memory", "description": "something remembered from the past" },
+    { "expression": "reaction", "description": "a spoken or facial response showing interest or feeling" },
+    { "expression": "turn-taking", "description": "waiting politely until the other person finishes speaking" },
+    { "expression": "open-ended", "description": "a question needing more than yes or no as an answer" },
+    { "expression": "clarify", "description": "to ask someone to explain something more clearly" },
+    { "expression": "amazing", "description": "surprising and wonderful" },
+    { "expression": "polite", "description": "showing good manners and respect" },
+    { "expression": "thank", "description": "to express gratitude after an interview" }
+  ],
+  "examples": [
+    { "question": "Which phrase reacts positively to good news?", "steps": ["Warm reaction shows you are listening."], "answer": "That sounds amazing!" },
+    { "question": "Which word names the person asking interview questions?", "steps": ["-er does the asking."], "answer": "interviewer" },
+    { "question": "Which word names the person answering interview questions?", "steps": ["-ee receives/answers."], "answer": "interviewee" },
+    { "question": "Complete: Could you ___ that again, please?", "steps": ["Polite clarification phrase."], "answer": "say" },
+    { "question": "Best follow-up after I visited Sabah: What happened ___?", "steps": ["Keep the story moving forward."], "answer": "next" },
+    { "question": "Complete: When ___ you start playing hockey? (did or were)", "steps": ["Action verb start takes did."], "answer": "did" },
+    { "question": "What do you call a true account of someone's life?", "steps": ["Bio = life; graphy = writing."], "answer": "biography" },
+    { "question": "Correct: thank you for your time, puan aminah", "steps": ["Capitalise Thank, Puan and Aminah; end with full stop."], "answer": "Thank you for your time, Puan Aminah." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Who asks the questions during an interview?", "answer": "interviewer", "solution": "Interviewer asks; interviewee answers." },
+    { "id": "q2", "type": "text", "question": "Who answers the questions during an interview?", "answer": "interviewee", "solution": "Interviewee gives the answers." },
+    { "id": "q3", "type": "text", "question": "What do you call an extra question linked to the previous answer? A follow-___ question.", "answer": "up", "solution": "Follow-up questions deepen conversations." },
+    { "id": "q4", "type": "text", "question": "What do you call the true written story of someone's life?", "answer": "biography", "solution": "A biography tells someone's life story." },
+    { "id": "q5", "type": "text", "question": "Complete: Where ___ you grow up? (did or was)", "answer": "did", "solution": "Action verb grow takes did." },
+    { "id": "q6", "type": "text", "question": "Complete: What ___ your favourite subject in Year 5? (did or was)", "answer": "was", "solution": "No action verb → use was." },
+    { "id": "q7", "type": "text", "question": "Complete: Sorry, could you ___ that more slowly? (repeat or repeated)", "answer": "repeat", "solution": "Base verb after could." },
+    { "id": "q8", "type": "text", "question": "Complete: Really? What happened ___?", "answer": "next", "solution": "Natural follow-up prompt." },
+    { "id": "q9", "type": "text", "question": "Which noun means a success earned through hard work?", "answer": "achievement", "solution": "Winning a medal is an achievement." },
+    { "id": "q10", "type": "text", "question": "Which word means someone who encourages others to do well?", "answer": "inspiration", "solution": "Role models are an inspiration." },
+    { "id": "q11", "type": "text", "question": "Complete: Waiting quietly while others speak is called polite ___-taking.", "answer": "turn", "solution": "Good turn-taking respects every speaker." },
+    { "id": "q12", "type": "text", "question": "Which type of question requires a full explanation rather than yes/no?", "answer": "open-ended", "solution": "Wh- questions are open-ended." },
+    { "id": "q13", "type": "text", "question": "Complete: Can I ask you a ___ questions about your school days?", "answer": "few", "solution": "Questions is countable plural → a few." },
+    { "id": "q14", "type": "text", "question": "Complete: That ___ very exciting! (sounds or sound)", "answer": "sounds", "solution": "Singular subject That takes sounds." },
+    { "id": "q15", "type": "text", "question": "What should you always do at the end of an interview? ___ the interviewee.", "answer": "Thank", "solution": "Close politely by thanking the guest." },
+    { "id": "q16", "type": "text", "question": "Correct: when did you visit sarawak", "answer": "When did you visit Sarawak?", "solution": "Capitalise When and Sarawak, end with a question mark.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short four-line interview between a Year 5 reporter and a school athlete who just won a race.", "answer": "Reporter: Congratulations! How did you feel when you crossed the finish line?\nAthlete: I felt amazed and very proud of our relay team.\nReporter: How long did you train for the tournament?\nAthlete: We trained every afternoon for two months. Thank you for interviewing me!", "solution": "Use polite opening, open-ended past questions and natural closing." },
+    { "id": "q18", "type": "open", "question": "Write two polite phrases you could use if you did not hear an answer clearly during an interview.", "answer": "Excuse me, could you repeat that, please? Sorry, I didn't catch the year — could you say it a little more slowly?", "solution": "Keep the tone polite and respectful." }
+  ],
+  "summary": "Conduct smooth interviews with polite openers, open-ended past questions, warm listener reactions, follow-up prompts and respectful thanks.",
+  "relatedTopics": ["primary-5-past-simple-negatives-questions", "primary-5-growing-up-appearance", "primary-5-sport-events-achievements"]
+}

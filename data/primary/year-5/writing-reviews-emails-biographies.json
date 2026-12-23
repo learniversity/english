@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-writing-reviews-emails-biographies",
+  "title": "Writing Emails, City Guides, Profiles and Short Biographies",
+  "level": "primary-5",
+  "category": "Writing",
+  "introduction": "Write clear, purposeful Year 5 texts — friendly emails, city mini-guides, animal profiles and short biographies — matching format, tone and tense.",
+  "definition": "Real-world writing tasks follow recognisable structures (greeting, paragraphs, closing) so readers understand your message immediately.",
+  "rules": [
+    "Friendly emails: open with Hi / Dear + name, write short clear paragraphs (replying to each point), and sign off warmly (Best wishes, / Write soon,).",
+    "City guides & reviews: include location, top highlights, practical tips (hours/RM prices) and a clear recommendation.",
+    "Wildlife profiles: organise facts under clear subheadings (Habitat, Diet, Appearance, Conservation).",
+    "Short biographies: follow chronological order in past simple (birth/childhood → key milestones → achievements → legacy).",
+    "Match tone to audience — warm and conversational for friends, clear and informative for guides and profiles."
+  ],
+  "grammar": [
+    { "expression": "Hi Daniel, thanks for your email! Here is my plan for the holidays.", "description": "Friendly email greeting and opening line." },
+    { "expression": "Don't miss the night market, where you can try local dishes for under RM10.", "description": "Engaging recommendation in a city guide." },
+    { "expression": "Born in Penang in 1983, Nicol David started playing squash at age five.", "description": "Concise biography opener in chronological order." },
+    { "expression": "Overall, I highly recommend this park for families with young children.", "description": "Clear closing judgement in a review." },
+    { "expression": "Write back soon and tell me all about your trip!", "description": "Natural email closing sentence." }
+  ],
+  "vocabulary": [
+    { "expression": "greeting", "description": "opening salutation such as Dear Aina or Hi Ravi" },
+    { "expression": "sign-off", "description": "closing phrase such as Best wishes or See you soon" },
+    { "expression": "chronological order", "description": "arranging events from earliest to latest in time" },
+    { "expression": "subheading", "description": "mini title guiding readers through a profile or guide" },
+    { "expression": "profile", "description": "a structured fact sheet describing a person, animal or place" },
+    { "expression": "biography", "description": "a short true life story of a real person" },
+    { "expression": "recommendation", "description": "advice explaining why others should visit or try something" },
+    { "expression": "tone", "description": "the mood or level of friendliness in your writing" },
+    { "expression": "purpose", "description": "what your text aims to achieve (inform, invite, review)" },
+    { "expression": "audience", "description": "the reader you are writing for" },
+    { "expression": "highlight", "description": "best attraction or achievement worth spotlighting" },
+    { "expression": "practical tip", "description": "useful advice such as best time to visit or what to pack" },
+    { "expression": "paragraph", "description": "grouped sentences sharing one clear topic" },
+    { "expression": "overall", "description": "considering everything together, in summary" },
+    { "expression": "milestones", "description": "key life events forming a biography timeline" },
+    { "expression": "subject line", "description": "short title summarising an email's topic" }
+  ],
+  "examples": [
+    { "question": "Which part of an email gives a short preview of its topic?", "steps": ["Shown before opening = subject line."], "answer": "subject line" },
+    { "question": "In what order should a biography list life events?", "steps": ["Earliest to latest = chronological order."], "answer": "chronological order" },
+    { "question": "Best sign-off for a friendly email to a classmate?", "steps": ["Warm casual close = Best wishes."], "answer": "Best wishes," },
+    { "question": "Which tense dominates a biography of past milestones?", "steps": ["Past events use past simple."], "answer": "past simple" },
+    { "question": "Which subheading fits facts about what a sun bear eats?", "steps": ["Food facts belong under Diet."], "answer": "Diet" },
+    { "question": "What phrase signals the final verdict of a review?", "steps": ["Summary word = Overall."], "answer": "Overall" },
+    { "question": "Which word names useful advice like 'arrive before 9 a.m.'?", "steps": ["Helpful visitor advice = practical tip."], "answer": "practical tip" },
+    { "question": "Correct: dear mei ling, thank you for inviting me.", "steps": ["Capitalise Dear, Mei and Ling."], "answer": "Dear Mei Ling, thank you for inviting me." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "What is the short title at the top of an email showing its topic?", "answer": "subject line", "solution": "Keep the subject line clear and brief." },
+    { "id": "q2", "type": "text", "question": "What is the opening phrase like 'Hi Amir,' called?", "answer": "greeting", "solution": "Every email begins with a greeting." },
+    { "id": "q3", "type": "text", "question": "What is the closing phrase like 'Best wishes,' called?", "answer": "sign-off", "solution": "Match the sign-off to your reader." },
+    { "id": "q4", "type": "text", "question": "In what order are events arranged from earliest to latest?", "answer": "chronological order", "solution": "Biographies follow chronological order." },
+    { "id": "q5", "type": "text", "question": "Which tense is mainly used to write about a person's past life milestones?", "answer": "past simple", "solution": "Use past simple for completed life events." },
+    { "id": "q6", "type": "text", "question": "Which subheading fits facts about where an animal lives?", "answer": "Habitat", "solution": "Habitat describes natural homes." },
+    { "id": "q7", "type": "text", "question": "Which subheading fits facts about what an animal eats?", "answer": "Diet", "solution": "Diet covers food sources." },
+    { "id": "q8", "type": "text", "question": "Which word introduces the overall final opinion in a review?", "answer": "Overall", "solution": "Overall summarises your verdict." },
+    { "id": "q9", "type": "text", "question": "What is advice telling readers why they should visit called?", "answer": "recommendation", "solution": "End reviews and guides with a recommendation." },
+    { "id": "q10", "type": "text", "question": "Which word describes how formal or friendly a piece of writing sounds?", "answer": "tone", "solution": "Adjust tone to suit your audience." },
+    { "id": "q11", "type": "text", "question": "What do we call the reader an article or email is meant for?", "answer": "audience", "solution": "Know your audience before drafting." },
+    { "id": "q12", "type": "text", "question": "What do we call a structured fact sheet about an animal or city?", "answer": "profile", "solution": "Profiles use crisp subheadings." },
+    { "id": "q13", "type": "text", "question": "What is a helpful piece of advice like 'bring cash in RM' called? A practical ___.", "answer": "tip", "solution": "Practical tips assist travellers." },
+    { "id": "q14", "type": "text", "question": "Complete: Don't ___ the street art along Armenian Street! (miss or loses)", "answer": "miss", "solution": "Engaging guide phrase: Don't miss." },
+    { "id": "q15", "type": "text", "question": "What do we call the best or most exciting feature of a city?", "answer": "highlight", "solution": "Spotlighting highlights attracts visitors." },
+    { "id": "q16", "type": "text", "question": "Correct: best wishes, kavita", "answer": "Best wishes, Kavita", "solution": "Capitalise Best and Kavita.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short friendly email (5–6 lines) inviting a friend to visit a place in your town during the school holidays.", "answer": "Subject: Holiday Visit to Taiping!\nHi Ravi,\nThanks for your last message! Would you like to visit Taiping during the holidays? We can cycle around the Lake Gardens and explore the museum. Let me know which weekend suits you best.\nBest wishes,\nAmir", "solution": "Include subject line, greeting, clear invitation and sign-off." },
+    { "id": "q18", "type": "open", "question": "Write a short four-sentence biography of a real Malaysian hero or athlete in chronological order.", "answer": "Dato' Nicol Ann David was born in Penang in 1983. She started learning squash when she was five years old and quickly showed amazing skill. Later, she became world number one and held the title for nine straight years. She continues to inspire young Malaysian athletes to dream big.", "solution": "Follow chronological order with accurate past simple verbs." }
+  ],
+  "summary": "Match format, tone and tense to each task — warm paragraphs for emails, subheadings for profiles and guides, and chronological past simple for biographies.",
+  "relatedTopics": ["primary-5-writing-paragraphs-linking", "primary-5-reading-articles-brochures", "primary-5-growing-up-appearance"]
+}

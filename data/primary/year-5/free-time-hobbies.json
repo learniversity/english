@@ -1,0 +1,91 @@
+{
+  "id": "primary-5-free-time-hobbies",
+  "title": "Free Time, Hobbies and Everyday Objects",
+  "level": "primary-5",
+  "category": "Vocabulary",
+  "introduction": "Talk about free-time activities, interests and everyday belongings in Malaysia and around the world.",
+  "definition": "Hobby and object vocabulary helps you describe what you enjoy doing after school, at the weekend and during holidays.",
+  "rules": [
+    "Use be interested in, be good at and be keen on followed by a noun or verb-ing: She is keen on cycling.",
+    "Use like, love, prefer and hate with verb-ing to talk about general tastes: I prefer reading to gaming.",
+    "Use into before a hobby casually in conversation: Amir is into photography.",
+    "Match everyday items with their correct verbs: take photos, play chess, collect stamps, ride a bike.",
+    "Remember British English terms such as trainers, mobile phone, film and at the weekend."
+  ],
+  "grammar": [
+    {
+      "expression": "Aina is interested in photography and cycling.",
+      "description": "Use be interested in + noun or -ing form for hobbies."
+    },
+    {
+      "expression": "My brother isn't keen on watching horror films.",
+      "description": "Use not keen on + verb-ing for dislikes."
+    },
+    {
+      "expression": "Are you good at playing badminton?",
+      "description": "Form questions with be + subject + good at + verb-ing."
+    },
+    {
+      "expression": "We usually meet our friends at the weekend.",
+      "description": "Use at the weekend in British English."
+    },
+    {
+      "expression": "Daniel prefers drawing comics to playing video games.",
+      "description": "Use prefer A to B to compare two interests."
+    }
+  ],
+  "vocabulary": [
+    { "expression": "photography", "description": "the hobby of taking pictures with a camera" },
+    { "expression": "cycling", "description": "riding a bicycle for sport or leisure" },
+    { "expression": "skateboarding", "description": "riding and doing tricks on a skateboard" },
+    { "expression": "video games", "description": "electronic games played on a console, computer or phone" },
+    { "expression": "reading", "description": "enjoying books, comics or magazines" },
+    { "expression": "chatting online", "description": "talking to friends using messages on the internet" },
+    { "expression": "art", "description": "drawing, painting and creative crafts" },
+    { "expression": "cooking", "description": "preparing meals as an activity or hobby" },
+    { "expression": "meeting friends", "description": "spending time together with people you know" },
+    { "expression": "music", "description": "songs, instruments and listening to melodies" },
+    { "expression": "collecting", "description": "gathering items such as stamps, coins or stickers" },
+    { "expression": "hiking", "description": "walking along forest or hill trails for exercise" },
+    { "expression": "trainers", "description": "soft sports shoes worn for running or casual wear" },
+    { "expression": "rucksack", "description": "a bag carried on your back for school or trips" },
+    { "expression": "wallet", "description": "a small flat case for holding ringgit notes and cards" },
+    { "expression": "headphones", "description": "a device worn over the ears to listen to audio" },
+    { "expression": "mobile phone", "description": "a portable telephone carried in a pocket or bag" },
+    { "expression": "board game", "description": "a game played on a flat board, such as chess or congkak" },
+    { "expression": "keen on", "description": "very interested in or enthusiastic about something" },
+    { "expression": "favourite", "description": "liked more than all others of the same kind" }
+  ],
+  "examples": [
+    { "question": "Complete: Mei Ling is interested ___ cycling.", "steps": ["The fixed phrase is be interested in."], "answer": "in" },
+    { "question": "Complete: Ravi is good ___ playing the guitar.", "steps": ["The fixed phrase is be good at."], "answer": "at" },
+    { "question": "Complete: They aren't keen ___ waking up early.", "steps": ["The fixed phrase is be keen on."], "answer": "on" },
+    { "question": "Which British English word means soft sports shoes?", "steps": ["British English uses trainers."], "answer": "trainers" },
+    { "question": "Which bag do you carry on your back when hiking?", "steps": ["A backpack is called a rucksack in British English."], "answer": "rucksack" },
+    { "question": "Complete: I prefer swimming ___ running.", "steps": ["Use to between the two things compared with prefer."], "answer": "to" },
+    { "question": "Which hobby involves walking along hill trails like Penang Hill?", "steps": ["Walking along trails for leisure is hiking."], "answer": "hiking" },
+    { "question": "Correct: we play badminton on the weekend.", "steps": ["Capitalise We and use at the weekend."], "answer": "We play badminton at the weekend." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: Siti is interested ___ photography.", "answer": "in", "solution": "Use interested in." },
+    { "id": "q2", "type": "text", "question": "Complete: Hafiz is very good ___ chess.", "answer": "at", "solution": "Use good at." },
+    { "id": "q3", "type": "text", "question": "Complete: I'm not keen ___ horror films.", "answer": "on", "solution": "Use keen on." },
+    { "id": "q4", "type": "text", "question": "Complete: Are you ___ comics? (into or over)", "answer": "into", "solution": "Be into means to enjoy casually." },
+    { "id": "q5", "type": "text", "question": "Which British English word means soft sports shoes?", "answer": "trainers", "solution": "Trainers is the standard British English term." },
+    { "id": "q6", "type": "text", "question": "Which word describes a bag carried on your back?", "answer": "rucksack", "solution": "A rucksack is carried on the back." },
+    { "id": "q7", "type": "text", "question": "Which object lets you listen to music privately over your ears?", "answer": "headphones", "solution": "Headphones are worn over the ears." },
+    { "id": "q8", "type": "text", "question": "Which small case holds paper money and cards?", "answer": "wallet", "solution": "Ringgit notes and cards are kept in a wallet." },
+    { "id": "q9", "type": "text", "question": "Which hobby involves taking pictures with a camera?", "answer": "photography", "solution": "Photography means taking photographs." },
+    { "id": "q10", "type": "text", "question": "Which hobby involves walking on forest or hill trails?", "answer": "hiking", "solution": "Hiking is walking along natural trails." },
+    { "id": "q11", "type": "text", "question": "Complete: Nurul prefers baking ___ skateboarding.", "answer": "to", "solution": "Prefer A to B." },
+    { "id": "q12", "type": "text", "question": "Complete: She enjoys ___ stamps from ASEAN countries. (collect or collecting)", "answer": "collecting", "solution": "Use verb-ing after enjoy." },
+    { "id": "q13", "type": "text", "question": "Complete: Chong goes ___ every Saturday morning in Ipoh. (cycle or cycling)", "answer": "cycling", "solution": "Use go + -ing for sport activities." },
+    { "id": "q14", "type": "text", "question": "Spell the British English word for the thing you like best (f__v__ur__te).", "answer": "favourite", "solution": "British English spells it favourite." },
+    { "id": "q15", "type": "text", "question": "Complete: What is your hobby? I like chatting ___ with my cousins.", "answer": "online", "solution": "Chatting online means messaging over the internet." },
+    { "id": "q16", "type": "text", "question": "Correct: amir is keen on art at the weekend", "answer": "Amir is keen on art at the weekend.", "solution": "Capitalise Amir and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences about your favourite free-time activities using interested in, good at and prefer.", "answer": "I am interested in cycling around the park. I am good at drawing comics. I prefer reading mystery books to watching television.", "solution": "Use the target hobby phrases accurately." },
+    { "id": "q18", "type": "open", "question": "Describe three everyday objects inside your school rucksack and why you need them.", "answer": "Inside my rucksack, I keep a wallet for canteen money, a water bottle to stay hydrated and a pencil case for my stationery.", "solution": "Name clear everyday objects with reasons." }
+  ],
+  "summary": "Use interested in, good at, keen on and prefer A to B to talk accurately about hobbies, interests and everyday objects in British English.",
+  "relatedTopics": ["primary-5-be-have-got-possessives", "primary-5-present-simple-frequency", "primary-4-personal-descriptions"]
+}

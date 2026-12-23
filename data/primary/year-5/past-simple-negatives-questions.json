@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-past-simple-negatives-questions",
+  "title": "Past Simple Negatives, Questions and Object Pronouns",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Form accurate past simple negatives and questions using didn't and did, and use object pronouns smoothly so sentences avoid repetition.",
+  "definition": "Past simple negatives and questions use the helper did/didn't plus the base verb. Object pronouns replace nouns receiving an action.",
+  "rules": [
+    "In past simple negatives, use didn't + BASE verb: She didn't go (NOT didn't went).",
+    "In past simple questions, use (Wh- word) + did + subject + BASE verb: Where did he grow up?",
+    "Short answers use did / didn't: Did they visit the museum? Yes, they did. / No, they didn't.",
+    "Never use did with was/were: ask Were you at home? (NOT Did you be at home?).",
+    "Replace repeated object nouns with object pronouns: me, you, him, her, it, us, them."
+  ],
+  "grammar": [
+    { "expression": "Did your grandmother go to university? No, she didn't.", "description": "Past yes/no question with base verb go." },
+    { "expression": "We didn't see the parade because we arrived late.", "description": "Past negative with didn't + base verb see." },
+    { "expression": "When did the author write her first novel?", "description": "Wh- question in past simple." },
+    { "expression": "My uncle sent us a postcard, and we thanked him.", "description": "Object pronouns us and him avoid repeating nouns." },
+    { "expression": "I lost my keys yesterday, but Aina found them near the gate.", "description": "Plural object pronoun them replaces my keys." }
+  ],
+  "vocabulary": [
+    { "expression": "did", "description": "past simple helper used in questions and short answers" },
+    { "expression": "didn't", "description": "short form of did not used for past negatives" },
+    { "expression": "object pronoun", "description": "pronoun receiving an action: me, you, him, her, it, us, them" },
+    { "expression": "subject pronoun", "description": "pronoun doing an action: I, you, he, she, it, we, they" },
+    { "expression": "me", "description": "object pronoun for I" },
+    { "expression": "him", "description": "object pronoun for he" },
+    { "expression": "her", "description": "object pronoun for she" },
+    { "expression": "us", "description": "object pronoun for we" },
+    { "expression": "them", "description": "object pronoun for they or plural things" },
+    { "expression": "base verb", "description": "unchanged verb form after did or didn't" },
+    { "expression": "short answer", "description": "brief reply like Yes, I did or No, she didn't" },
+    { "expression": "wh- question", "description": "question starting with who, what, where, when, why, which or how" },
+    { "expression": "repetition", "description": "saying the same noun unnecessarily" },
+    { "expression": "auxiliary", "description": "a helping verb such as do, does or did" },
+    { "expression": "clarify", "description": "to make meaning clearer by asking questions" },
+    { "expression": "reply", "description": "an answer to a question or message" }
+  ],
+  "examples": [
+    { "question": "Negative: He met his cousin yesterday. (Use didn't)", "steps": ["didn't + base verb meet."], "answer": "He didn't meet his cousin yesterday." },
+    { "question": "Question: ___ you finish the biography? (Did or Were)", "steps": ["Finish is an action verb → Did."], "answer": "Did" },
+    { "question": "Complete: Where did she ___ up? (grow or grew)", "steps": ["After did, use base verb grow."], "answer": "grow" },
+    { "question": "Replace with an object pronoun: I helped Ravi. → I helped ___.", "steps": ["Ravi (he) → him."], "answer": "him" },
+    { "question": "Replace with an object pronoun: Call Aina and me. → Call ___.", "steps": ["Aina and me (we) → us."], "answer": "us" },
+    { "question": "Short answer: Did the children like the poem? Yes, ___.", "steps": ["Match children (they) with did."], "answer": "they did" },
+    { "question": "Complete: ___ they tired after the trip? (Did or Were)", "steps": ["Tired is an adjective → Were."], "answer": "Were" },
+    { "question": "Correct: she didnt took the bus home.", "steps": ["Capitalise She, add apostrophe in didn't, base verb take."], "answer": "She didn't take the bus home." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: Amir didn't ___ the train. (catch or caught)", "answer": "catch", "solution": "Use base verb after didn't." },
+    { "id": "q2", "type": "text", "question": "Complete: Did Mei Ling ___ her glasses? (find or found)", "answer": "find", "solution": "Use base verb after Did." },
+    { "id": "q3", "type": "text", "question": "Complete: What time did the film ___? (start or started)", "answer": "start", "solution": "Use base verb after did." },
+    { "id": "q4", "type": "text", "question": "Complete: We didn't ___ much time at the museum. (have or had)", "answer": "have", "solution": "Use base verb have." },
+    { "id": "q5", "type": "text", "question": "Complete: ___ you excited before the interview? (Did or Were)", "answer": "Were", "solution": "Use Were with adjectives like excited." },
+    { "id": "q6", "type": "text", "question": "Short answer: Did Daniel draw that portrait? Yes, ___.", "answer": "he did", "solution": "Match Daniel (he) with did." },
+    { "id": "q7", "type": "text", "question": "Short answer: Did they visit Sabah last year? No, ___.", "answer": "they didn't", "solution": "Negative short answer for they." },
+    { "id": "q8", "type": "text", "question": "Object pronoun for he: I met ___ yesterday.", "answer": "him", "solution": "Object form of he is him." },
+    { "id": "q9", "type": "text", "question": "Object pronoun for she: Please pass the note to ___.", "answer": "her", "solution": "Object form of she is her." },
+    { "id": "q10", "type": "text", "question": "Object pronoun for they: Those photos are great — save ___!", "answer": "them", "solution": "Object form of plural photos is them." },
+    { "id": "q11", "type": "text", "question": "Object pronoun for we: Our teacher praised ___ for working well.", "answer": "us", "solution": "Object form of we is us." },
+    { "id": "q12", "type": "text", "question": "Object pronoun for I: My sister helped ___ revise.", "answer": "me", "solution": "Object form of I is me." },
+    { "id": "q13", "type": "text", "question": "Object pronoun for it (the wallet): Who found ___?", "answer": "it", "solution": "It stays it as an object pronoun." },
+    { "id": "q14", "type": "text", "question": "Complete: Why ___ Kavita leave early? (did or was)", "answer": "did", "solution": "Action verb leave needs did." },
+    { "id": "q15", "type": "text", "question": "Complete: The story didn't ___ on page five. (end or ended)", "answer": "end", "solution": "Use base verb after didn't." },
+    { "id": "q16", "type": "text", "question": "Correct: did you saw him at the library", "answer": "Did you see him at the library?", "solution": "Capitalise Did, use base verb see and add a question mark.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write two past simple questions you would ask a grandparent about their childhood.", "answer": "Where did you grow up when you were young? Did you walk to school with your friends every day?", "solution": "Use Did / Wh- + did + subject + base verb." },
+    { "id": "q18", "type": "open", "question": "Write two sentences about something you didn't do yesterday and include an object pronoun.", "answer": "I didn't see my cousin yesterday, so I sent him a message. My sister lent me her comic, but I didn't finish reading it.", "solution": "Use didn't + base verb and accurate object pronouns." }
+  ],
+  "summary": "Always pair did and didn't with base verbs, keep was/were for adjectives and nouns, and replace repeated objects with me/you/him/her/it/us/them.",
+  "relatedTopics": ["primary-5-growing-up-appearance", "primary-5-past-simple-consolidation", "primary-5-interviews-biographies"]
+}

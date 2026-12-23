@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-superlatives-can-might",
+  "title": "Superlatives, Can/Could and Possibility (Might)",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Compare groups using superlative adjectives, talk about animal and human abilities with can/could, and express possibility with might.",
+  "definition": "Superlatives identify the top or bottom in a group of three or more; can/could express ability; might expresses something that is possible but not certain.",
+  "rules": [
+    "Always put the before superlatives: the tallest, the heaviest, the most endangered.",
+    "Form superlatives: short adjectives add -est (the fastest, the biggest); long adjectives use the most + adjective (the most colourful).",
+    "Irregular superlatives: good → the best, bad → the worst, far → the furthest.",
+    "Use can/can't for present ability, could/couldn't for past ability or polite requests, and always follow with a base verb.",
+    "Use might / might not + base verb for possibility: We might see a proboscis monkey near the river."
+  ],
+  "grammar": [
+    { "expression": "The blue whale is the largest animal on Earth.", "description": "Use the + -est for short superlative adjectives." },
+    { "expression": "The Malayan tiger is one of the most endangered mammals.", "description": "Use one of the most + long adjective + plural noun." },
+    { "expression": "How fast can an ostrich run? It can run up to 70 kilometres an hour.", "description": "Ask ability questions with How + adjective + can." },
+    { "expression": "When Ravi was six, he couldn't swim, but now he can.", "description": "Contrast past ability (couldn't) with present ability (can)." },
+    { "expression": "Take a torch because it might get dark along the trail.", "description": "Use might + base verb for possibility." }
+  ],
+  "vocabulary": [
+    { "expression": "superlative", "description": "adjective form comparing three or more things" },
+    { "expression": "the best", "description": "irregular superlative of good" },
+    { "expression": "the worst", "description": "irregular superlative of bad" },
+    { "expression": "the furthest", "description": "irregular superlative of far (British English)" },
+    { "expression": "the biggest", "description": "superlative of big (double g)" },
+    { "expression": "the heaviest", "description": "superlative of heavy (y → iest)" },
+    { "expression": "the most intelligent", "description": "superlative of intelligent" },
+    { "expression": "can", "description": "modal verb showing present ability or permission" },
+    { "expression": "could", "description": "modal verb showing past ability or polite request" },
+    { "expression": "might", "description": "modal verb showing uncertain future or present possibility" },
+    { "expression": "might not", "description": "negative form meaning possibly not" },
+    { "expression": "how heavy", "description": "asks about weight" },
+    { "expression": "how tall", "description": "asks about height" },
+    { "expression": "how far", "description": "asks about distance" },
+    { "expression": "how long", "description": "asks about length or duration" },
+    { "expression": "possibility", "description": "something that may happen or be true" }
+  ],
+  "examples": [
+    { "question": "Superlative of fast:", "steps": ["Add the + -est."], "answer": "the fastest" },
+    { "question": "Superlative of heavy:", "steps": ["Change y to i and add -est."], "answer": "the heaviest" },
+    { "question": "Superlative of colourful:", "steps": ["Long adjective → the most."], "answer": "the most colourful" },
+    { "question": "Superlative of good:", "steps": ["Irregular form."], "answer": "the best" },
+    { "question": "Complete: ___ a penguin fly? No, it can't.", "steps": ["Present ability question: Can."], "answer": "Can" },
+    { "question": "Complete: We ___ spot fireflies tonight if it stays dry. (might or must)", "steps": ["Uncertain possibility uses might."], "answer": "might" },
+    { "question": "Complete: How ___ is Mount Kinabalu? 4,095 metres.", "steps": ["Ask mountain height with How high."], "answer": "high" },
+    { "question": "Correct: cheetahs are the most fastest land animals.", "steps": ["Capitalise Cheetahs; drop most."], "answer": "Cheetahs are the fastest land animals." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Write the superlative of big.", "answer": "the biggest", "solution": "Double g and add -est." },
+    { "id": "q2", "type": "text", "question": "Write the superlative of rare.", "answer": "the rarest", "solution": "Add -st after final e." },
+    { "id": "q3", "type": "text", "question": "Write the superlative of heavy.", "answer": "the heaviest", "solution": "Change y to iest." },
+    { "id": "q4", "type": "text", "question": "Write the superlative of noisy.", "answer": "the noisiest", "solution": "Change y to iest." },
+    { "id": "q5", "type": "text", "question": "Write the superlative of dangerous.", "answer": "the most dangerous", "solution": "Long adjective takes the most." },
+    { "id": "q6", "type": "text", "question": "Write the superlative of intelligent.", "answer": "the most intelligent", "solution": "Long adjective takes the most." },
+    { "id": "q7", "type": "text", "question": "Write the superlative of good.", "answer": "the best", "solution": "Good → the best." },
+    { "id": "q8", "type": "text", "question": "Write the superlative of bad.", "answer": "the worst", "solution": "Bad → the worst." },
+    { "id": "q9", "type": "text", "question": "Complete: Last year, Nurul ___ swim, but now she swims well. (can't or couldn't)", "answer": "couldn't", "solution": "Use couldn't for past ability." },
+    { "id": "q10", "type": "text", "question": "Complete: ___ I borrow your binoculars, please? (polite request)", "answer": "Could", "solution": "Could makes a polite request." },
+    { "id": "q11", "type": "text", "question": "Complete: Owls can ___ in very dim light. (see or sees)", "answer": "see", "solution": "Use base verb after can." },
+    { "id": "q12", "type": "text", "question": "Complete: Bring a raincoat because it ___ rain in the jungle. (might or is)", "answer": "might", "solution": "Might expresses possibility." },
+    { "id": "q13", "type": "text", "question": "Complete: How ___ is a king cobra? Around four metres.", "answer": "long", "solution": "Ask snake length with How long." },
+    { "id": "q14", "type": "text", "question": "Complete: How ___ can a horse jump? About two metres.", "answer": "high", "solution": "Ask jump height with How high." },
+    { "id": "q15", "type": "text", "question": "Complete: It might ___ easy to spot the camouflaged frog. (not be or isn't)", "answer": "not be", "solution": "Negative of might is might not + base verb." },
+    { "id": "q16", "type": "text", "question": "Correct: the rafflesia is the largest flower in the world", "answer": "The Rafflesia is the largest flower in the world.", "solution": "Capitalise The and Rafflesia, end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three superlative sentences about animals or landmarks in Malaysia.", "answer": "Mount Kinabalu is the highest peak in Malaysia. The sun bear is the smallest bear in the world. The Rafflesia is one of the rarest flowers on Earth.", "solution": "Include the before each superlative." },
+    { "id": "q18", "type": "open", "question": "Write two sentences about a rainforest trip using can and might.", "answer": "Visitors can walk across the canopy bridge in Taman Negara. If we stay quiet, we might hear hornbills calling from the treetops.", "solution": "Follow can and might with base verbs." }
+  ],
+  "summary": "Always include the with superlatives, pair modals (can, could, might) with base verbs, and use might when something is possible but uncertain.",
+  "relatedTopics": ["primary-5-wild-life-conservation", "primary-5-there-is-are-comparatives", "primary-5-connectors-modals-review"]
+}

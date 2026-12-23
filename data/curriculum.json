@@ -1147,6 +1147,216 @@
       "title": "Poems, Short Stories and Graphic Novels",
       "path": "data/primary/year-4/creative-language.json",
       "category": "Language Arts"
+    },
+    {
+      "id": "primary-5-free-time-hobbies",
+      "level": "primary-5",
+      "title": "Free Time, Hobbies and Everyday Objects",
+      "path": "data/primary/year-5/free-time-hobbies.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-be-have-got-possessives",
+      "level": "primary-5",
+      "title": "Review: Be, Have Got, Possessive 's and Demonstratives",
+      "path": "data/primary/year-5/be-have-got-possessives.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-towns-cities",
+      "level": "primary-5",
+      "title": "Towns, Cities, Buildings and Describing Places",
+      "path": "data/primary/year-5/towns-cities.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-there-is-are-comparatives",
+      "level": "primary-5",
+      "title": "Is There / Are There and Comparing Places",
+      "path": "data/primary/year-5/there-is-are-comparatives.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-daily-routines-celebrations",
+      "level": "primary-5",
+      "title": "Daily Routines, Time Expressions and Special Days",
+      "path": "data/primary/year-5/daily-routines-celebrations.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-present-simple-frequency",
+      "level": "primary-5",
+      "title": "Present Simple Questions, Negatives and Adverbs of Frequency",
+      "path": "data/primary/year-5/present-simple-frequency.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-wild-life-conservation",
+      "level": "primary-5",
+      "title": "Wild Life, Habitats and Endangered Species",
+      "path": "data/primary/year-5/wild-life-conservation.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-superlatives-can-might",
+      "level": "primary-5",
+      "title": "Superlatives, Can/Could and Possibility (Might)",
+      "path": "data/primary/year-5/superlatives-can-might.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-learning-world-languages",
+      "level": "primary-5",
+      "title": "School Life, Learning Strategies and World Languages",
+      "path": "data/primary/year-5/learning-world-languages.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-present-continuous-contrast",
+      "level": "primary-5",
+      "title": "Present Continuous and Contrast with Present Simple",
+      "path": "data/primary/year-5/present-continuous-contrast.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-food-health-lifestyle",
+      "level": "primary-5",
+      "title": "Food, Nutrition, Exercise and Healthy Lifestyle",
+      "path": "data/primary/year-5/food-health-lifestyle.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-quantifiers-verb-ing",
+      "level": "primary-5",
+      "title": "Countable/Uncountable, Quantifiers and Verb + -ing",
+      "path": "data/primary/year-5/quantifiers-verb-ing.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-sport-events-achievements",
+      "level": "primary-5",
+      "title": "Sports, Championships, Athletes and Records",
+      "path": "data/primary/year-5/sport-events-achievements.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-past-simple-consolidation",
+      "level": "primary-5",
+      "title": "Past Simple: There Was/Were, Ago and Irregular Verbs",
+      "path": "data/primary/year-5/past-simple-consolidation.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-growing-up-appearance",
+      "level": "primary-5",
+      "title": "Describing Appearance, Life Stages and Milestones",
+      "path": "data/primary/year-5/growing-up-appearance.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-past-simple-negatives-questions",
+      "level": "primary-5",
+      "title": "Past Simple Negatives, Questions and Object Pronouns",
+      "path": "data/primary/year-5/past-simple-negatives-questions.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-going-away-holidays",
+      "level": "primary-5",
+      "title": "Holidays, Packing, Weather Forecasts and Travel Plans",
+      "path": "data/primary/year-5/going-away-holidays.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-future-going-to-will",
+      "level": "primary-5",
+      "title": "Future Forms: Be Going To vs Will / Won't",
+      "path": "data/primary/year-5/future-going-to-will.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-technology-media",
+      "level": "primary-5",
+      "title": "Digital Citizenship, Media and Everyday Technology",
+      "path": "data/primary/year-5/technology-media.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-5-connectors-modals-review",
+      "level": "primary-5",
+      "title": "Modals, Should/Must/Could and Sentence Connectors",
+      "path": "data/primary/year-5/connectors-modals-review.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-5-asking-directions-places",
+      "level": "primary-5",
+      "title": "Asking About Places, Comparing Cities and Giving Directions",
+      "path": "data/primary/year-5/asking-directions-places.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-5-interviews-biographies",
+      "level": "primary-5",
+      "title": "Conducting Interviews and Talking About Past Events",
+      "path": "data/primary/year-5/interviews-biographies.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-5-making-suggestions-travel",
+      "level": "primary-5",
+      "title": "Making Suggestions, Ordering Food and Planning Holidays",
+      "path": "data/primary/year-5/making-suggestions-travel.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-5-reading-stories-legends",
+      "level": "primary-5",
+      "title": "Reading Stories, Legends and Literary Extracts",
+      "path": "data/primary/year-5/reading-stories-legends.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-5-reading-articles-brochures",
+      "level": "primary-5",
+      "title": "Reading Articles, Interviews, Reviews and Travel Guides",
+      "path": "data/primary/year-5/reading-articles-brochures.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-5-listening-interviews-podcasts",
+      "level": "primary-5",
+      "title": "Listening to Interviews, Radio Reports and Descriptions",
+      "path": "data/primary/year-5/listening-interviews-podcasts.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-5-listening-plans-instructions",
+      "level": "primary-5",
+      "title": "Listening to Travel Plans, Weather Forecasts and Instructions",
+      "path": "data/primary/year-5/listening-plans-instructions.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-5-writing-paragraphs-linking",
+      "level": "primary-5",
+      "title": "Paragraph Cohesion, Direct Speech and Editing",
+      "path": "data/primary/year-5/writing-paragraphs-linking.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-5-writing-reviews-emails-biographies",
+      "level": "primary-5",
+      "title": "Writing Emails, City Guides, Profiles and Short Biographies",
+      "path": "data/primary/year-5/writing-reviews-emails-biographies.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-5-creative-language",
+      "level": "primary-5",
+      "title": "Poetry, Folktales, Graphic Novels and Creative Responses",
+      "path": "data/primary/year-5/creative-language.json",
+      "category": "Language Arts"
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-present-simple-frequency",
+  "title": "Present Simple Questions, Negatives and Adverbs of Frequency",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Master present simple questions, negatives, third-person -s/-es endings and adverbs of frequency for habits and routines.",
+  "definition": "Present simple describes habits, routines and general facts. Adverbs of frequency tell how often something happens.",
+  "rules": [
+    "Add -s or -es after he, she and it in positive sentences (plays, watches, studies, goes, has).",
+    "Use don't / doesn't + base verb for negatives: She doesn't eat durians (not doesn't eats).",
+    "Form questions with Do/Does + subject + base verb: Where does your uncle live?",
+    "Place adverbs of frequency (always, usually, often, sometimes, never) BEFORE the main verb, but AFTER the verb be.",
+    "Do not use a double negative with never: say He never arrives late (not He doesn't never arrive late)."
+  ],
+  "grammar": [
+    { "expression": "Does Mei Ling always walk to school? Yes, she does.", "description": "Question with Does + base verb and adverb before main verb." },
+    { "expression": "Hafiz is never late for morning assembly.", "description": "Frequency adverb goes after the verb be." },
+    { "expression": "They don't usually watch television on school nights.", "description": "Position frequency adverb after don't/doesn't." },
+    { "expression": "How often do you practise speaking English?", "description": "Ask frequency with How often." },
+    { "expression": "My grandmother studies recipes from her old notebook.", "description": "Consonant + y changes to -ies in third person." }
+  ],
+  "vocabulary": [
+    { "expression": "always", "description": "100% of the time" },
+    { "expression": "usually", "description": "around 80% of the time; most days" },
+    { "expression": "often", "description": "many times; frequently" },
+    { "expression": "sometimes", "description": "occasionally; around 40% of the time" },
+    { "expression": "rarely", "description": "not often; almost never" },
+    { "expression": "never", "description": "0% of the time; not at all" },
+    { "expression": "normally", "description": "in the usual way" },
+    { "expression": "how often", "description": "question phrase asking about frequency" },
+    { "expression": "base verb", "description": "the unchanged form of a verb without -s, -ed or -ing" },
+    { "expression": "third person", "description": "he, she, it or a singular noun subject" },
+    { "expression": "does not / doesn't", "description": "negative helper for he, she, it" },
+    { "expression": "do not / don't", "description": "negative helper for I, you, we, they" },
+    { "expression": "once a week", "description": "one time every week" },
+    { "expression": "twice a day", "description": "two times every day" },
+    { "expression": "every day", "description": "each day without exception" },
+    { "expression": "routine", "description": "a regular pattern of actions" }
+  ],
+  "examples": [
+    { "question": "Complete: She ___ her teeth twice a day. (brush)", "steps": ["Words ending in -sh take -es."], "answer": "brushes" },
+    { "question": "Complete: He ___ (study) Maths every afternoon.", "steps": ["Consonant + y → -ies."], "answer": "studies" },
+    { "question": "Negative: Amir likes spicy sambal. (Use doesn't)", "steps": ["Use doesn't + base verb like."], "answer": "Amir doesn't like spicy sambal." },
+    { "question": "Question: ___ they celebrate Kaamatan in Sabah?", "steps": ["They takes Do."], "answer": "Do" },
+    { "question": "Put always correctly: She / late / is / for class.", "steps": ["Place always after is."], "answer": "She is always late for class." },
+    { "question": "Put never correctly: We / litter / in the park.", "steps": ["Place never before the main verb litter."], "answer": "We never litter in the park." },
+    { "question": "Complete: How ___ do you visit Penang? Once a year.", "steps": ["Frequency question: How often."], "answer": "often" },
+    { "question": "Correct: does ravi plays badminton on fridays?", "steps": ["Capitalise Does, Ravi, Fridays; base verb play."], "answer": "Does Ravi play badminton on Fridays?" }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Third person form: watch → ___", "answer": "watches", "solution": "Add -es after -ch." },
+    { "id": "q2", "type": "text", "question": "Third person form: study → ___", "answer": "studies", "solution": "Change consonant + y to -ies." },
+    { "id": "q3", "type": "text", "question": "Third person form: have → ___", "answer": "has", "solution": "Have is irregular: has." },
+    { "id": "q4", "type": "text", "question": "Third person form: go → ___", "answer": "goes", "solution": "Go takes -es: goes." },
+    { "id": "q5", "type": "text", "question": "Complete: ___ Kavita play the violin? (Do or Does)", "answer": "Does", "solution": "Singular subject Kavita takes Does." },
+    { "id": "q6", "type": "text", "question": "Complete: My parents ___ drive on muddy tracks. (don't or doesn't)", "answer": "don't", "solution": "Plural subject parents takes don't." },
+    { "id": "q7", "type": "text", "question": "Complete: Bala doesn't ___ seafood. (eat or eats)", "answer": "eat", "solution": "After doesn't, always use the base verb." },
+    { "id": "q8", "type": "text", "question": "Complete: Does she ___ in Johor? (live or lives)", "answer": "live", "solution": "After Does, use the base verb." },
+    { "id": "q9", "type": "text", "question": "Complete: How ___ do you borrow library books? Every Tuesday.", "answer": "often", "solution": "Ask frequency with How often." },
+    { "id": "q10", "type": "text", "question": "Which adverb means 0% of the time?", "answer": "never", "solution": "Never means not at all." },
+    { "id": "q11", "type": "text", "question": "Which adverb means 100% of the time?", "answer": "always", "solution": "Always means every single time." },
+    { "id": "q12", "type": "text", "question": "Short answer: Does your brother help cook? Yes, ___.", "answer": "he does", "solution": "Match brother (he) with does." },
+    { "id": "q13", "type": "text", "question": "Short answer: Do they finish early? No, ___.", "answer": "they don't", "solution": "Negative short answer for they." },
+    { "id": "q14", "type": "text", "question": "Choose the right order: He ___ polite. (is always or always is)", "answer": "is always", "solution": "Frequency adverbs follow be." },
+    { "id": "q15", "type": "text", "question": "Choose the right order: She ___ early. (wakes usually or usually wakes)", "answer": "usually wakes", "solution": "Frequency adverbs come before main verbs." },
+    { "id": "q16", "type": "text", "question": "Correct: they never forgets their homework", "answer": "They never forget their homework.", "solution": "Capitalise They, use base plural verb forget and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences about your family's weekly habits using always, sometimes and never.", "answer": "My father always reads the news before work. My sister sometimes bakes biscuits on Sundays. We never throw rubbish out of the car window.", "solution": "Place adverbs before main verbs or after be." },
+    { "id": "q18", "type": "open", "question": "Write two present simple questions you could ask a friend about their daily routine.", "answer": "What time do you usually get up on school days? How often does your family go to the night market?", "solution": "Use Do/Does + subject + base verb." }
+  ],
+  "summary": "Use base verbs after do/does/don't/doesn't, add -s/-es correctly for third person, and place frequency adverbs after be and before main verbs.",
+  "relatedTopics": ["primary-5-daily-routines-celebrations", "primary-5-present-continuous-contrast", "primary-4-present-simple-continuous"]
+}

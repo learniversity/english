@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-there-is-are-comparatives",
+  "title": "Is There / Are There and Comparing Places",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Use there is / there are (statements, negatives and questions) together with comparative adjectives to describe and compare places.",
+  "definition": "There is / there are says what exists in a place, while comparative adjectives compare two towns, buildings or routes.",
+  "rules": [
+    "Use there is (there's) / isn't with singular or uncountable nouns: There's a café. There isn't any traffic.",
+    "Use there are / aren't with plural nouns: Are there any parks? Yes, there are.",
+    "Use some in positive plural sentences and any in negative sentences and questions.",
+    "Form comparatives: short adjectives add -er (bigger, cleaner, noisier); long adjectives use more + adjective (more modern, more expensive).",
+    "Remember irregular comparatives: good → better, bad → worse, far → further/farther."
+  ],
+  "grammar": [
+    { "expression": "Is there a train station near your flat? No, there isn't.", "description": "Singular question and short answer." },
+    { "expression": "There aren't any shopping centres in the small village.", "description": "Use any in negative plural sentences." },
+    { "expression": "Are there many bridges across the river? Yes, there are.", "description": "Use many with countable plural nouns." },
+    { "expression": "Kuching is quieter and greener than central Kuala Lumpur.", "description": "Compare two cities with short -er adjectives + than." },
+    { "expression": "A museum visit is more interesting than waiting in traffic.", "description": "Use more + long adjective + than." }
+  ],
+  "vocabulary": [
+    { "expression": "there is", "description": "states one thing exists" },
+    { "expression": "there are", "description": "states more than one thing exists" },
+    { "expression": "some", "description": "used in positive sentences for an unspecified amount" },
+    { "expression": "any", "description": "used in negatives and questions" },
+    { "expression": "many", "description": "a large number of countable items" },
+    { "expression": "comparative", "description": "adjective form comparing two things" },
+    { "expression": "than", "description": "word used right after a comparative adjective" },
+    { "expression": "bigger", "description": "comparative of big (double the g)" },
+    { "expression": "prettier", "description": "comparative of pretty (change y to ier)" },
+    { "expression": "noisier", "description": "comparative of noisy (change y to ier)" },
+    { "expression": "more modern", "description": "comparative of modern" },
+    { "expression": "more expensive", "description": "comparative of expensive" },
+    { "expression": "better", "description": "irregular comparative of good" },
+    { "expression": "worse", "description": "irregular comparative of bad" },
+    { "expression": "further", "description": "irregular comparative of far (British English)" },
+    { "expression": "how many", "description": "question phrase asking for the number of countable things" }
+  ],
+  "examples": [
+    { "question": "Complete: ___ there a library near the mosque?", "steps": ["Singular noun a library takes Is."], "answer": "Is" },
+    { "question": "Complete: There aren't ___ cinemas on that island. (some or any)", "steps": ["Negative sentence uses any."], "answer": "any" },
+    { "question": "Comparative of big:", "steps": ["One-syllable CVC doubles the final consonant."], "answer": "bigger" },
+    { "question": "Comparative of noisy:", "steps": ["Ends in consonant + y → -ier."], "answer": "noisier" },
+    { "question": "Comparative of expensive:", "steps": ["Three syllables → use more."], "answer": "more expensive" },
+    { "question": "Comparative of good:", "steps": ["Irregular form."], "answer": "better" },
+    { "question": "Complete: Kota Kinabalu is smaller ___ Kuala Lumpur.", "steps": ["Use than after a comparative."], "answer": "than" },
+    { "question": "Correct: penang is more cleaner than yesterday.", "steps": ["Never combine more and -er; capitalise Penang."], "answer": "Penang is cleaner than yesterday." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: ___ there a post office opposite the bank?", "answer": "Is", "solution": "Singular noun takes Is." },
+    { "id": "q2", "type": "text", "question": "Complete: ___ there any heritage houses on this street?", "answer": "Are", "solution": "Plural noun takes Are." },
+    { "id": "q3", "type": "text", "question": "Complete: There ___ some great bookshops in Subang Jaya. (is or are)", "answer": "are", "solution": "Plural noun bookshops takes are." },
+    { "id": "q4", "type": "text", "question": "Complete: There aren't ___ skyscrapers in the kampung. (some or any)", "answer": "any", "solution": "Use any in negatives." },
+    { "id": "q5", "type": "text", "question": "Complete: How ___ schools are there in your neighbourhood?", "answer": "many", "solution": "Schools are countable, so use How many." },
+    { "id": "q6", "type": "text", "question": "Write the comparative of clean.", "answer": "cleaner", "solution": "Add -er to clean." },
+    { "id": "q7", "type": "text", "question": "Write the comparative of big.", "answer": "bigger", "solution": "Double g and add -er." },
+    { "id": "q8", "type": "text", "question": "Write the comparative of friendly.", "answer": "friendlier", "solution": "Change y to i and add -er." },
+    { "id": "q9", "type": "text", "question": "Write the comparative of noisy.", "answer": "noisier", "solution": "Change y to i and add -er." },
+    { "id": "q10", "type": "text", "question": "Write the comparative of dangerous.", "answer": "more dangerous", "solution": "Long adjective uses more." },
+    { "id": "q11", "type": "text", "question": "Write the comparative of modern.", "answer": "more modern", "solution": "Modern takes more modern." },
+    { "id": "q12", "type": "text", "question": "Write the comparative of good.", "answer": "better", "solution": "Good is irregular: better." },
+    { "id": "q13", "type": "text", "question": "Write the comparative of bad.", "answer": "worse", "solution": "Bad is irregular: worse." },
+    { "id": "q14", "type": "text", "question": "Write the British English comparative of far (f__rth__r).", "answer": "further", "solution": "Further is standard in British English." },
+    { "id": "q15", "type": "text", "question": "Complete: Putrajaya is quieter ___ central Kuala Lumpur.", "answer": "than", "solution": "Place than after the comparative adjective." },
+    { "id": "q16", "type": "text", "question": "Correct: there isnt any park near the bus station", "answer": "There isn't any park near the bus station.", "solution": "Capitalise There, add apostrophe in isn't and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences saying what there is, isn't and are in your neighbourhood.", "answer": "There is a clean playground near my house. There isn't a cinema in my neighbourhood. There are some friendly cafés along the main road.", "solution": "Use singular/plural forms and some/any correctly." },
+    { "id": "q18", "type": "open", "question": "Write two sentences comparing two Malaysian places using one short comparative and one long comparative.", "answer": "Johor Bahru is bigger than Alor Setar. Cameron Highlands is more peaceful than the busy city centre.", "solution": "Use -er + than and more + adjective + than correctly." }
+  ],
+  "summary": "Combine there is/are with some/any accurately, and form regular and irregular comparatives without mixing more and -er.",
+  "relatedTopics": ["primary-5-towns-cities", "primary-5-superlatives-can-might", "primary-4-comparatives-superlatives"]
+}

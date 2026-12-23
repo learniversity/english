@@ -1,0 +1,72 @@
+{
+  "id": "primary-5-be-have-got-possessives",
+  "title": "Review: Be, Have Got, Possessive 's and Demonstratives",
+  "level": "primary-5",
+  "category": "Grammar",
+  "introduction": "Review core Year 5 foundation structures: the verb be, have got, possessive adjectives, possessive 's and this/that/these/those.",
+  "definition": "These foundation grammar structures help you introduce people, state who owns something and point to nearby or distant objects clearly.",
+  "rules": [
+    "Match be to the subject: I am, he/she/it is, we/you/they are.",
+    "Use have got with I/we/you/they and has got with he/she/it for possession.",
+    "Add 's to singular nouns and irregular plurals (Aina's bag, children's books); add only ' after regular plural -s (pupils' desks).",
+    "Use this/these for things near you and that/those for things further away.",
+    "Use possessive adjectives (my, your, his, her, its, our, their) before a noun — never add an apostrophe to its for possession."
+  ],
+  "grammar": [
+    { "expression": "We aren't from Sarawak; we're from Sabah.", "description": "Negative and affirmative short forms of be." },
+    { "expression": "Has Bala got a new bicycle? No, he hasn't.", "description": "Question and short answer with has got." },
+    { "expression": "That is Kavita's notebook, and those are the teachers' books.", "description": "Singular 's vs plural s' possession." },
+    { "expression": "These trainers are comfortable, but those boots are too heavy.", "description": "Plural demonstratives near vs far." },
+    { "expression": "The cat licked its paws beside our sofa.", "description": "Possessive adjective its has no apostrophe." }
+  ],
+  "vocabulary": [
+    { "expression": "affirmative", "description": "a positive statement saying something is true" },
+    { "expression": "negative", "description": "a sentence using not to deny something" },
+    { "expression": "possessive", "description": "showing who owns or belongs to something" },
+    { "expression": "apostrophe", "description": "the punctuation mark ' used in contractions and possession" },
+    { "expression": "demonstrative", "description": "a word pointing to near or far things: this, that, these, those" },
+    { "expression": "singular", "description": "referring to one person, animal or thing" },
+    { "expression": "plural", "description": "referring to more than one person, animal or thing" },
+    { "expression": "contraction", "description": "a shortened form joined with an apostrophe, like isn't" },
+    { "expression": "its", "description": "belonging to it (no apostrophe)" },
+    { "expression": "it's", "description": "short form of it is or it has" },
+    { "expression": "their", "description": "belonging to them" },
+    { "expression": "our", "description": "belonging to us" },
+    { "expression": "whose", "description": "question word asking who something belongs to" },
+    { "expression": "ownership", "description": "the state of having or owning something" },
+    { "expression": "subject", "description": "the person or thing doing the action or being described" },
+    { "expression": "pronoun", "description": "a word replacing a noun, such as he, she, they" }
+  ],
+  "examples": [
+    { "question": "Complete: ___ you from Terengganu? (Is or Are)", "steps": ["The subject you pairs with are."], "answer": "Are" },
+    { "question": "Complete: Farah ___ got two younger brothers. (have or has)", "steps": ["Singular subject Farah takes has got."], "answer": "has" },
+    { "question": "Add the possessive apostrophe: the boys football (more than one boy)", "steps": ["Regular plural boys ends in -s, so add ' after s."], "answer": "the boys' football" },
+    { "question": "Choose the near plural word: ___ keys right here in my hand.", "steps": ["Near + plural = these."], "answer": "These" },
+    { "question": "Choose its or it's: The sun bear loves ___ honey.", "steps": ["Shows possession (belonging to the bear), no apostrophe."], "answer": "its" },
+    { "question": "Complete: ___ rucksack is that on the bench? (Who or Whose)", "steps": ["Ask about ownership with Whose."], "answer": "Whose" },
+    { "question": "Short answer: Have they got helmets? Yes, ___.", "steps": ["Match they with have."], "answer": "they have" },
+    { "question": "Correct: thats amins new watch.", "steps": ["Capitalise That's, add apostrophes to That's and Amin's."], "answer": "That's Amin's new watch." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: I ___ very happy to meet our new classmate.", "answer": "am", "solution": "I always takes am." },
+    { "id": "q2", "type": "text", "question": "Complete: My cousins ___ at school today because it is a holiday. (isn't or aren't)", "answer": "aren't", "solution": "Plural subject my cousins takes aren't." },
+    { "id": "q3", "type": "text", "question": "Complete: ___ Daniel got a spare pencil? (Have or Has)", "answer": "Has", "solution": "Singular subject Daniel takes Has." },
+    { "id": "q4", "type": "text", "question": "Complete: We ___ got enough chairs for everyone. (haven't or hasn't)", "answer": "haven't", "solution": "We takes haven't." },
+    { "id": "q5", "type": "text", "question": "Complete: ___ dictionary is on the desk? (Who or Whose)", "answer": "Whose", "solution": "Use Whose to ask about possession." },
+    { "id": "q6", "type": "text", "question": "Choose near singular: ___ pencil in my fingers is sharp.", "answer": "This", "solution": "Near + singular = This." },
+    { "id": "q7", "type": "text", "question": "Choose far plural: Look at ___ kites high in the sky!", "answer": "those", "solution": "Far + plural = those." },
+    { "id": "q8", "type": "text", "question": "Choose its or it's: ___ raining heavily in Kuching now.", "answer": "It's", "solution": "It's means It is." },
+    { "id": "q9", "type": "text", "question": "Choose its or it's: The hornbill spread ___ large wings.", "answer": "its", "solution": "Its shows possession without an apostrophe." },
+    { "id": "q10", "type": "text", "question": "Choose their or there: The pupils left ___ coats in the hall.", "answer": "their", "solution": "Their is the possessive adjective." },
+    { "id": "q11", "type": "text", "question": "Write the possessive form: the bag belonging to Mei Ling.", "answer": "Mei Ling's bag", "solution": "Singular noun takes 's." },
+    { "id": "q12", "type": "text", "question": "Write the possessive form: the playground belonging to the children.", "answer": "the children's playground", "solution": "Irregular plural children takes 's." },
+    { "id": "q13", "type": "text", "question": "Write the possessive form: the lockers belonging to the girls.", "answer": "the girls' lockers", "solution": "Regular plural girls ends in -s, so add '." },
+    { "id": "q14", "type": "text", "question": "Short answer: Has Siti got a laptop? No, ___.", "answer": "she hasn't", "solution": "Negative short answer for Siti (she)." },
+    { "id": "q15", "type": "text", "question": "Short answer: Are those your trainers? Yes, ___.", "answer": "they are", "solution": "Refer to plural trainers with they are." },
+    { "id": "q16", "type": "text", "question": "Correct: those are the teachers folders", "answer": "Those are the teachers' folders.", "solution": "Capitalise Those, add plural apostrophe teachers', end with full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences describing your classroom using this, these and those.", "answer": "This is my desk near the window. These are my English exercise books. Those are the art posters at the back wall.", "solution": "Match near/far and singular/plural accurately." },
+    { "id": "q18", "type": "open", "question": "Write three sentences about what your family members have got or haven't got.", "answer": "My father has got a silver car. My sister has got a blue bicycle. We haven't got a pet cat at home.", "solution": "Use has got, have got and haven't/hasn't got correctly." }
+  ],
+  "summary": "Check subject-verb agreement with be and have got, place possessive apostrophes accurately, and distinguish its/it's and this/that/these/those.",
+  "relatedTopics": ["primary-5-free-time-hobbies", "primary-5-there-is-are-comparatives", "primary-4-pronouns-object-possessive"]
+}
