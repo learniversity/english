@@ -11,7 +11,9 @@
     "Place frequency adverbs after be: He is always early.",
     "Ask How often...? to learn about frequency.",
     "Use every day, twice a week and once a month to state a routine.",
-    "Use at with clock times, on with days and in with parts of the day."
+    "Use at with clock times, on with days and in with parts of the day.",
+    "Use the present simple for habits: add -s or -es with he, she and it.",
+    "Use do not or does not followed by the base verb for negative habits."
   ],
   "grammar": [
     {
@@ -33,6 +35,14 @@
     {
       "expression": "We eat at seven.",
       "description": "Clock time with at"
+    },
+    {
+      "expression": "She walks to school, but he takes the bus.",
+      "description": "Present simple habits joined with but"
+    },
+    {
+      "expression": "He does not play football on Mondays.",
+      "description": "Negative habit with does not and the base verb"
     }
   ],
   "vocabulary": [
@@ -280,6 +290,27 @@
       "question": "Describe your fictional weekly routine.",
       "answer": "I swim twice a week.",
       "solution": "Include a frequency phrase."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Every morning, Amir ___ to school. (walk or walks)",
+      "answer": "walks",
+      "solution": "Use walks with a third-person singular subject."
+    },
+    {
+      "id": "q17",
+      "type": "text",
+      "question": "She does not ___ TV before school. (watch or watches)",
+      "answer": "watch",
+      "solution": "Use the base verb after does not."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write two different daily habits joined with but.",
+      "answer": "I walk to school, but my sister takes the bus.",
+      "solution": "Join two contrasting habits with but."
     }
   ],
   "summary": "Use always, usually, often, sometimes and never to show frequency. Place frequency adverbs before most main verbs: She often reads. Place frequency adverbs after be: He is always early.",
