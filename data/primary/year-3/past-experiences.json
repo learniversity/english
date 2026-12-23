@@ -23,12 +23,12 @@
       "description": "Then links events in order."
     },
     {
-      "expression": "Melaka",
-      "description": "Find the place in the sentence."
+      "expression": "Amir visited Melaka on Saturday.",
+      "description": "Use simple past verbs with time and place details."
     },
     {
-      "expression": "They missed the bus.",
-      "description": "The first clause gives the reason."
+      "expression": "We missed the bus, so we walked.",
+      "description": "Use so to connect a cause to its result."
     },
     {
       "expression": "I was excited.",
@@ -248,7 +248,7 @@
   "exercises": [
     {
       "id": "q1",
-      "type": "text",
+      "type": "open",
       "question": "Ask about a finished weekend.",
       "answer": "What did you do last weekend?",
       "solution": "Use did and the base verb do."
@@ -269,7 +269,7 @@
     },
     {
       "id": "q4",
-      "type": "text",
+      "type": "open",
       "question": "Read: We missed the bus, so we walked. Why did they walk?",
       "answer": "They missed the bus.",
       "solution": "The first clause gives the reason."
@@ -283,7 +283,7 @@
     },
     {
       "id": "q6",
-      "type": "text",
+      "type": "open",
       "question": "Tell someone how a trip ended.",
       "answer": "Finally, we returned home. I felt happy.",
       "solution": "End with a final event and feeling."
@@ -374,5 +374,5 @@
     }
   ],
   "summary": "Use the simple past for completed events. Begin with when and where the event happened. Use first, next, then and finally to order events.",
-  "relatedTopics": []
+  "relatedTopics": ["primary-3-was-were", "primary-3-past-regular", "primary-3-past-irregular", "primary-3-writing-paragraphs"]
 }

@@ -1,0 +1,313 @@
+{
+  "id": "primary-3-house-possessives",
+  "title": "Rooms, Prepositions of Place and Possessive Pronouns",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Describe where things are around the home and say who objects belong to using possessive pronouns.",
+  "definition": "Possessive pronouns (mine, yours, his, hers, ours, theirs) replace a possessive adjective plus noun to show ownership. Prepositions of place tell us where objects are located.",
+  "rules": [
+    "Ask Whose + noun + is this/are these? to find out who owns something.",
+    "Possessive pronouns stand alone without a noun after them: This bag is mine. (Not: This bag is mine bag.)",
+    "Match each subject to its possessive pronoun: I → mine, you → yours, he → his, she → hers, we → ours, they → theirs.",
+    "Do not add an apostrophe to yours, hers, ours or theirs.",
+    "Use prepositions of place to describe exact positions: next to, in front of, behind, between, opposite, above, below.",
+    "Use there is for one item and there are for two or more items in a room."
+  ],
+  "grammar": [
+    {
+      "expression": "Whose cushion is this? It is hers.",
+      "description": "Ask ownership with Whose and answer with a possessive pronoun."
+    },
+    {
+      "expression": "These slippers are theirs.",
+      "description": "Use are with plural nouns and a stand-alone possessive pronoun."
+    },
+    {
+      "expression": "The lamp is next to the sofa.",
+      "description": "Show position beside another object."
+    },
+    {
+      "expression": "The table is between the two chairs.",
+      "description": "Use between for a position in the middle of two things."
+    },
+    {
+      "expression": "The shoes are in front of the door.",
+      "description": "Use in front of for something ahead of another object."
+    },
+    {
+      "expression": "There is a mirror above the basin.",
+      "description": "Use there is for singular items and above for higher position."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "mine",
+      "description": "belonging to me"
+    },
+    {
+      "expression": "yours",
+      "description": "belonging to you"
+    },
+    {
+      "expression": "his",
+      "description": "belonging to him"
+    },
+    {
+      "expression": "hers",
+      "description": "belonging to her"
+    },
+    {
+      "expression": "ours",
+      "description": "belonging to us"
+    },
+    {
+      "expression": "theirs",
+      "description": "belonging to them"
+    },
+    {
+      "expression": "whose",
+      "description": "question word asking who owns something"
+    },
+    {
+      "expression": "next to",
+      "description": "right beside"
+    },
+    {
+      "expression": "in front of",
+      "description": "facing or ahead of something"
+    },
+    {
+      "expression": "behind",
+      "description": "at the back of something"
+    },
+    {
+      "expression": "between",
+      "description": "in the space separating two things"
+    },
+    {
+      "expression": "opposite",
+      "description": "facing across a space"
+    },
+    {
+      "expression": "above",
+      "description": "higher than something"
+    },
+    {
+      "expression": "below",
+      "description": "lower than something"
+    },
+    {
+      "expression": "armchair",
+      "description": "comfortable chair with side supports for arms"
+    },
+    {
+      "expression": "cupboard",
+      "description": "cabinet with shelves and doors for storage"
+    },
+    {
+      "expression": "wardrobe",
+      "description": "tall cupboard for hanging clothes"
+    },
+    {
+      "expression": "mat",
+      "description": "small flat covering for a floor"
+    },
+    {
+      "expression": "cushion",
+      "description": "soft pillow used on a sofa or chair"
+    },
+    {
+      "expression": "bookcase",
+      "description": "piece of furniture with shelves for books"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Replace my book: This is my book. This book is ___.",
+      "steps": [
+        "The possessive pronoun for I/my is mine."
+      ],
+      "answer": "mine"
+    },
+    {
+      "question": "Replace her scarf: Is that her scarf? Is that ___?",
+      "steps": [
+        "The possessive pronoun for she/her is hers."
+      ],
+      "answer": "hers"
+    },
+    {
+      "question": "Complete: ___ umbrella is behind the door? (Who or Whose)",
+      "steps": [
+        "Use Whose to ask about ownership."
+      ],
+      "answer": "Whose"
+    },
+    {
+      "question": "Complete: The clock is ___ the painting. (higher position: above or below)",
+      "steps": [
+        "Above means higher than."
+      ],
+      "answer": "above"
+    },
+    {
+      "question": "Replace their house: That big house is ___.",
+      "steps": [
+        "The possessive pronoun for they/their is theirs."
+      ],
+      "answer": "theirs"
+    },
+    {
+      "question": "Which preposition means in the middle of two objects?",
+      "steps": [
+        "Between separates two items."
+      ],
+      "answer": "between"
+    },
+    {
+      "question": "Correct: Those socks are our's.",
+      "steps": [
+        "Possessive pronouns do not take apostrophes."
+      ],
+      "answer": "Those socks are ours."
+    },
+    {
+      "question": "Complete: The sofa is ___ the television. (facing across: opposite or between)",
+      "steps": [
+        "Opposite means facing across a space."
+      ],
+      "answer": "opposite"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: This water bottle belongs to me. It is ___.",
+      "answer": "mine",
+      "solution": "Mine replaces my + noun."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: That blue bag belongs to you. It is ___.",
+      "answer": "yours",
+      "solution": "Yours replaces your + noun."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: This cap belongs to Hafiz. It is ___.",
+      "answer": "his",
+      "solution": "His is used for a male owner."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: The pink pencil case belongs to Mei Ling. It is ___.",
+      "answer": "hers",
+      "solution": "Hers replaces her + noun."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: This classroom belongs to us. It is ___.",
+      "answer": "ours",
+      "solution": "Ours replaces our + noun."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: Those bicycles belong to Ravi and Bala. They are ___.",
+      "answer": "theirs",
+      "solution": "Theirs replaces their + noun."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: ___ sandals are these? (Who or Whose)",
+      "answer": "Whose",
+      "solution": "Use Whose to ask who owns something."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Choose the correct spelling: hers or her's.",
+      "answer": "hers",
+      "solution": "Possessive pronouns never use an apostrophe."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Choose the correct spelling: theirs or their's.",
+      "answer": "theirs",
+      "solution": "Possessive pronouns never use an apostrophe."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "The stool is in the middle of the sofa and the lamp. It is ___ them.",
+      "answer": "between",
+      "solution": "Use between for a middle position between two things."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "The cat is hiding at the back of the curtain. It is ___ the curtain.",
+      "answer": "behind",
+      "solution": "Behind means at the back of."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "The mat is right beside the wardrobe. It is ___ the wardrobe. (next to or above)",
+      "answer": "next to",
+      "solution": "Next to means right beside."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "The bookshelf hangs higher than the desk. It is ___ the desk. (above or below)",
+      "answer": "above",
+      "solution": "Above means higher than."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: There ___ four cushions on the sofa. (is or are)",
+      "answer": "are",
+      "solution": "Cushions is plural, so use are."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: That ruler is mine ruler.",
+      "answer": "That ruler is mine.",
+      "solution": "Possessive pronouns stand alone without repeating the noun.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which room word describes a tall cupboard for hanging clothes?",
+      "answer": "wardrobe",
+      "solution": "A wardrobe stores hanging clothes."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Describe where three objects are in a living room or bedroom.",
+      "answer": "The armchair is next to the bookcase. A cushion is on the sofa. A mirror is above the table.",
+      "solution": "Use three different prepositions of place."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a short question and answer using whose and a possessive pronoun.",
+      "answer": "Whose jacket is on the chair? It is his.",
+      "solution": "Use Whose in the question and mine/yours/his/hers/ours/theirs in the reply."
+    }
+  ],
+  "summary": "Use Whose to ask about ownership and mine, yours, his, hers, ours or theirs without a following noun and without apostrophes. Use next to, behind, in front of, between, opposite, above and below to describe exact locations.",
+  "relatedTopics": ["primary-3-have-got", "primary-3-directions", "primary-3-present-continuous"]
+}

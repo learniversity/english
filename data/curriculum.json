@@ -750,10 +750,45 @@
       "category": "Vocabulary"
     },
     {
+      "id": "primary-3-present-continuous",
+      "level": "primary-3",
+      "title": "Actions Happening Now (Present Continuous)",
+      "path": "data/primary/year-3/present-continuous.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-3-months-seasons",
+      "level": "primary-3",
+      "title": "Months, Seasons, Dates and Weather",
+      "path": "data/primary/year-3/months-seasons.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-3-prepositions-time",
+      "level": "primary-3",
+      "title": "Prepositions of Time: In, On and At",
+      "path": "data/primary/year-3/prepositions-time.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-3-house-possessives",
+      "level": "primary-3",
+      "title": "Rooms, Prepositions of Place and Possessive Pronouns",
+      "path": "data/primary/year-3/house-possessives.json",
+      "category": "Grammar"
+    },
+    {
       "id": "primary-3-comparatives",
       "level": "primary-3",
       "title": "Comparing People, Animals and Objects",
       "path": "data/primary/year-3/comparatives.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-3-superlatives",
+      "level": "primary-3",
+      "title": "Superlatives: Comparing Three or More",
+      "path": "data/primary/year-3/superlatives.json",
       "category": "Grammar"
     },
     {
@@ -783,6 +818,13 @@
       "title": "Asking for and Giving Directions",
       "path": "data/primary/year-3/directions.json",
       "category": "Speaking"
+    },
+    {
+      "id": "primary-3-rules-obligations",
+      "level": "primary-3",
+      "title": "Rules, Obligations and Imperatives",
+      "path": "data/primary/year-3/rules-obligations.json",
+      "category": "Grammar"
     },
     {
       "id": "primary-3-meals",
@@ -820,6 +862,13 @@
       "category": "Vocabulary"
     },
     {
+      "id": "primary-3-was-were",
+      "level": "primary-3",
+      "title": "Was and Were (Past Tense of Be)",
+      "path": "data/primary/year-3/was-were.json",
+      "category": "Grammar"
+    },
+    {
       "id": "primary-3-past-regular",
       "level": "primary-3",
       "title": "Regular Past-Tense Verbs",
@@ -839,6 +888,55 @@
       "title": "Talking About Past Experiences",
       "path": "data/primary/year-3/past-experiences.json",
       "category": "Speaking"
+    },
+    {
+      "id": "primary-3-reading-stories",
+      "level": "primary-3",
+      "title": "Reading Short Stories and Fables",
+      "path": "data/primary/year-3/reading-stories.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-3-reading-information",
+      "level": "primary-3",
+      "title": "Reading Posters, Timetables and Short Texts",
+      "path": "data/primary/year-3/reading-information.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-3-listening-details",
+      "level": "primary-3",
+      "title": "Listening for Key Details and Sequences",
+      "path": "data/primary/year-3/listening-details.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-3-listening-instructions",
+      "level": "primary-3",
+      "title": "Following Multi-Step Instructions and Directions",
+      "path": "data/primary/year-3/listening-instructions.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-3-writing-punctuation",
+      "level": "primary-3",
+      "title": "Punctuation, Conjunctions and Sentence Accuracy",
+      "path": "data/primary/year-3/writing-punctuation.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-3-writing-paragraphs",
+      "level": "primary-3",
+      "title": "Writing Short Paragraphs, Notes and Postcards",
+      "path": "data/primary/year-3/writing-paragraphs.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-3-creative-language",
+      "level": "primary-3",
+      "title": "Poems, Stories and Creative Responses",
+      "path": "data/primary/year-3/creative-language.json",
+      "category": "Language Arts"
     }
   ]
 }

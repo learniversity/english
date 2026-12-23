@@ -1,0 +1,307 @@
+{
+  "id": "primary-3-rules-obligations",
+  "title": "Rules, Obligations and Imperatives",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Give clear instructions, advice and safety rules using imperatives, must, mustn't, should and shouldn't.",
+  "definition": "Imperatives give direct commands or instructions. Must and mustn't state strong rules, while should and shouldn't give helpful advice.",
+  "rules": [
+    "Begin a positive imperative with the base verb: Queue up neatly. Turn off the tap.",
+    "Begin a negative imperative with Do not or Don't + base verb: Don't run near the pool.",
+    "Use must + base verb for rules we have to follow: We must wear our school badges.",
+    "Use mustn't (must not) + base verb for things that are not allowed: You mustn't throw litter.",
+    "Use should / shouldn't + base verb for polite advice: You should look both ways before crossing.",
+    "Never add -s, -ed or -ing to the verb after must, mustn't, should or shouldn't.",
+    "Notice common irregular plural nouns used in rules: children, feet, teeth, people, men, women, mice."
+  ],
+  "grammar": [
+    {
+      "expression": "Look left and right before you cross.",
+      "description": "Positive imperative for road safety."
+    },
+    {
+      "expression": "Don't shout in the library.",
+      "description": "Negative imperative with Don't + base verb."
+    },
+    {
+      "expression": "You must wear a helmet on a bicycle.",
+      "description": "Use must for an important rule."
+    },
+    {
+      "expression": "We mustn't talk with food in our mouths.",
+      "description": "Use mustn't for something forbidden."
+    },
+    {
+      "expression": "You should drink plenty of water.",
+      "description": "Use should for good advice."
+    },
+    {
+      "expression": "Children must walk along the corridor.",
+      "description": "Children is an irregular plural noun."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "must",
+      "description": "shows a strong rule or obligation"
+    },
+    {
+      "expression": "mustn't",
+      "description": "short form of must not; not allowed"
+    },
+    {
+      "expression": "should",
+      "description": "shows good advice"
+    },
+    {
+      "expression": "shouldn't",
+      "description": "short form of should not; not a good idea"
+    },
+    {
+      "expression": "queue up",
+      "description": "wait in a neat line"
+    },
+    {
+      "expression": "zebra crossing",
+      "description": "black and white stripes on a road for pedestrians"
+    },
+    {
+      "expression": "helmet",
+      "description": "hard hat that protects the head"
+    },
+    {
+      "expression": "seat belt",
+      "description": "safety strap worn in a car"
+    },
+    {
+      "expression": "corridor",
+      "description": "long passage inside a school or building"
+    },
+    {
+      "expression": "quietly",
+      "description": "without making loud noise"
+    },
+    {
+      "expression": "safely",
+      "description": "in a way that avoids danger"
+    },
+    {
+      "expression": "turn off",
+      "description": "switch off a light, fan or tap"
+    },
+    {
+      "expression": "children",
+      "description": "irregular plural of child"
+    },
+    {
+      "expression": "teeth",
+      "description": "irregular plural of tooth"
+    },
+    {
+      "expression": "feet",
+      "description": "irregular plural of foot"
+    },
+    {
+      "expression": "people",
+      "description": "irregular plural of person"
+    },
+    {
+      "expression": "mice",
+      "description": "irregular plural of mouse"
+    },
+    {
+      "expression": "sheep",
+      "description": "same form for singular and plural"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: You ___ run along the wet corridor. (must or mustn't)",
+      "steps": [
+        "Running on a wet floor is dangerous and not allowed."
+      ],
+      "answer": "mustn't"
+    },
+    {
+      "question": "Complete: ___ quiet in the library. (Be or Being)",
+      "steps": [
+        "Use the base verb Be for an imperative."
+      ],
+      "answer": "Be"
+    },
+    {
+      "question": "Complete: We must ___ our hands before eating. (wash or washes)",
+      "steps": [
+        "Always use the base verb after must."
+      ],
+      "answer": "wash"
+    },
+    {
+      "question": "Write the plural of child.",
+      "steps": [
+        "Child is irregular."
+      ],
+      "answer": "children"
+    },
+    {
+      "question": "Write the plural of tooth.",
+      "steps": [
+        "Tooth becomes teeth."
+      ],
+      "answer": "teeth"
+    },
+    {
+      "question": "Complete: You ___ fasten your seat belt in the car. (should or shouldn't)",
+      "steps": [
+        "Fastening a seat belt keeps you safe."
+      ],
+      "answer": "should"
+    },
+    {
+      "question": "Correct: Don't running in the classroom.",
+      "steps": [
+        "Use the base verb run after Don't."
+      ],
+      "answer": "Don't run in the classroom."
+    },
+    {
+      "question": "What do you cross a busy road on?",
+      "steps": [
+        "Look for the striped crossing."
+      ],
+      "answer": "zebra crossing"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: Pupils ___ queue up at the canteen. (must or mustn't)",
+      "answer": "must",
+      "solution": "Queueing up is a required rule."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: You ___ throw rubbish into the river. (must or mustn't)",
+      "answer": "mustn't",
+      "solution": "Littering in rivers is harmful and forbidden."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: We must ___ the teacher's instructions. (follow or followed)",
+      "answer": "follow",
+      "solution": "Use the base verb after must."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: ___ pick the flowers in the park. (Do or Don't)",
+      "answer": "Don't",
+      "solution": "Use Don't to forbid an action."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: You ___ brush your teeth twice a day. (should or shouldn't)",
+      "answer": "should",
+      "solution": "Brushing twice a day is good advice."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: You ___ stay up very late on a school night. (should or shouldn't)",
+      "answer": "shouldn't",
+      "solution": "Children need enough sleep for school."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: ___ off the lights when leaving the room. (Turn or Turns)",
+      "answer": "Turn",
+      "solution": "Start a positive imperative with the base verb."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Write the plural of child.",
+      "answer": "children",
+      "solution": "Child is an irregular plural noun."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Write the plural of foot.",
+      "answer": "feet",
+      "solution": "Foot changes vowel to feet."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Write the plural of tooth.",
+      "answer": "teeth",
+      "solution": "Tooth changes vowel to teeth."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Write the plural of mouse.",
+      "answer": "mice",
+      "solution": "Mouse becomes mice."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Write the plural of sheep.",
+      "answer": "sheep",
+      "solution": "Sheep stays the same in the plural."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Write the plural of person.",
+      "answer": "people",
+      "solution": "The usual plural of person is people."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What protects your head when cycling?",
+      "answer": "helmet",
+      "solution": "Always wear a helmet on a bicycle."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: He must eats his vegetables.",
+      "answer": "He must eat his vegetables.",
+      "solution": "Use the base verb eat after must.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: We mustn't plays near the road.",
+      "answer": "We mustn't play near the road.",
+      "solution": "Use the base verb play after mustn't.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two library rules using must and mustn't.",
+      "answer": "We must read quietly in the library. We mustn't eat inside the library.",
+      "solution": "Use must/mustn't followed by base verbs."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one piece of advice about road safety using should.",
+      "answer": "You should use the zebra crossing when crossing the road.",
+      "solution": "Use should plus a base verb."
+    }
+  ],
+  "summary": "Use imperatives for direct instructions, must/mustn't for firm rules and should/shouldn't for advice—always followed by the base verb. Remember irregular plurals like children, feet, teeth, mice, people and sheep.",
+  "relatedTopics": ["primary-3-community", "primary-3-directions", "primary-3-environment"]
+}

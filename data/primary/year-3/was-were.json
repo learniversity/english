@@ -1,0 +1,305 @@
+{
+  "id": "primary-3-was-were",
+  "title": "Was and Were (Past Tense of Be)",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Talk and ask about where people were and how things were in the past using was and were.",
+  "definition": "Was and were are the simple past forms of the verb be (am, is, are). They describe past places, times, weather and feelings.",
+  "rules": [
+    "Use was with I, he, she, it and singular nouns: I was at the library. The weather was hot.",
+    "Use were with you, we, they and plural nouns: We were at the beach. The pupils were excited.",
+    "Make negatives with was not (wasn't) and were not (weren't).",
+    "Form yes/no questions by placing Was or Were before the subject: Were you at home yesterday?",
+    "Give short answers with the matching verb: Yes, I was. / No, I wasn't. / Yes, they were. / No, they weren't.",
+    "Ask about past locations with Where was/were + subject + time phrase: Where were you yesterday evening?"
+  ],
+  "grammar": [
+    {
+      "expression": "I was at the bookshop yesterday.",
+      "description": "Use was with I."
+    },
+    {
+      "expression": "They were at the night market.",
+      "description": "Use were with they."
+    },
+    {
+      "expression": "It wasn't rainy last Sunday.",
+      "description": "Negative past form for singular subject."
+    },
+    {
+      "expression": "We weren't late for school.",
+      "description": "Negative past form for plural subject."
+    },
+    {
+      "expression": "Where were you last night?",
+      "description": "Past location question with were."
+    },
+    {
+      "expression": "Was she happy with her drawing? Yes, she was.",
+      "description": "Yes/no question and matching short reply."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "was",
+      "description": "past form of am and is"
+    },
+    {
+      "expression": "were",
+      "description": "past form of are"
+    },
+    {
+      "expression": "wasn't",
+      "description": "short form of was not"
+    },
+    {
+      "expression": "weren't",
+      "description": "short form of were not"
+    },
+    {
+      "expression": "yesterday morning",
+      "description": "the morning of the day before today"
+    },
+    {
+      "expression": "yesterday evening",
+      "description": "the evening of the day before today"
+    },
+    {
+      "expression": "last night",
+      "description": "the night before today"
+    },
+    {
+      "expression": "last Saturday",
+      "description": "the Saturday before now"
+    },
+    {
+      "expression": "at home",
+      "description": "inside one's own house"
+    },
+    {
+      "expression": "at the cinema",
+      "description": "at a place where films are shown"
+    },
+    {
+      "expression": "at the bookshop",
+      "description": "at a shop that sells books"
+    },
+    {
+      "expression": "at the shopping centre",
+      "description": "at a large building with many shops"
+    },
+    {
+      "expression": "at the night market",
+      "description": "at an outdoor evening market (pasar malam)"
+    },
+    {
+      "expression": "noisy",
+      "description": "full of loud sounds"
+    },
+    {
+      "expression": "crowded",
+      "description": "full of many people"
+    },
+    {
+      "expression": "boring",
+      "description": "not interesting"
+    },
+    {
+      "expression": "interesting",
+      "description": "holding your attention well"
+    },
+    {
+      "expression": "scary",
+      "description": "making someone feel frightened"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: She ___ at the clinic yesterday. (was or were)",
+      "steps": [
+        "She is singular, so use was."
+      ],
+      "answer": "was"
+    },
+    {
+      "question": "Complete: My cousins ___ in Kuching last week. (was or were)",
+      "steps": [
+        "My cousins is plural, so use were."
+      ],
+      "answer": "were"
+    },
+    {
+      "question": "Make negative: The film was boring.",
+      "steps": [
+        "Use wasn't (was not)."
+      ],
+      "answer": "The film wasn't boring."
+    },
+    {
+      "question": "Complete: ___ you at school on Friday? (Was or Were)",
+      "steps": [
+        "You always takes were."
+      ],
+      "answer": "Were"
+    },
+    {
+      "question": "Answer positively: Was Amir at the library? (short form)",
+      "steps": [
+        "Use he and was."
+      ],
+      "answer": "Yes, he was."
+    },
+    {
+      "question": "Answer negatively: Were they tired? (short form)",
+      "steps": [
+        "Use they and weren't."
+      ],
+      "answer": "No, they weren't."
+    },
+    {
+      "question": "Complete: There ___ many people at the night market. (was or were)",
+      "steps": [
+        "Many people is plural, so use were."
+      ],
+      "answer": "were"
+    },
+    {
+      "question": "Put in order: were / yesterday / Where / you / ?",
+      "steps": [
+        "Start with Where, then were, subject and time word."
+      ],
+      "answer": "Where were you yesterday?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: I ___ at the park yesterday morning. (was or were)",
+      "answer": "was",
+      "solution": "I takes was."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: You ___ very helpful during the picnic. (was or were)",
+      "answer": "were",
+      "solution": "You always takes were."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: The bookshop ___ closed last night. (was or were)",
+      "answer": "was",
+      "solution": "The bookshop is singular, so use was."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: We ___ at the museum last Saturday. (was or were)",
+      "answer": "were",
+      "solution": "We takes were."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: The mangoes ___ sweet and juicy. (was or were)",
+      "answer": "were",
+      "solution": "The mangoes is plural, so use were."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: There ___ a rainbow after the storm. (was or were)",
+      "answer": "was",
+      "solution": "A rainbow is singular."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: There ___ two buses at the stop. (was or were)",
+      "answer": "were",
+      "solution": "Two buses is plural."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Write the short negative form of was not.",
+      "answer": "wasn't",
+      "solution": "was not contracts to wasn't."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Write the short negative form of were not.",
+      "answer": "weren't",
+      "solution": "were not contracts to weren't."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: The street ___ noisy. It was quiet. (wasn't or weren't)",
+      "answer": "wasn't",
+      "solution": "The street is singular."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: The children ___ scared of the gecko. (wasn't or weren't)",
+      "answer": "weren't",
+      "solution": "The children is plural."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: ___ Nurul at the cinema yesterday? (Was or Were)",
+      "answer": "Was",
+      "solution": "Nurul is singular."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: ___ your parents at the night market? (Was or Were)",
+      "answer": "Were",
+      "solution": "Your parents is plural."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Answer positively: Was the exhibition interesting? (short form)",
+      "answer": "Yes, it was.",
+      "solution": "The exhibition becomes it."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Answer negatively: Were you at home at noon? (short form with wasn't)",
+      "answer": "No, I wasn't.",
+      "solution": "Change you to I and match with wasn't."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: They was happy yesterday.",
+      "answer": "They were happy yesterday.",
+      "solution": "They takes were, not was.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences telling where you and your family were yesterday.",
+      "answer": "I was at school yesterday morning. In the evening, my family and I were at the night market.",
+      "solution": "Use was for singular subjects and were for plural subjects."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Describe what a place you visited was like using was, wasn't, were or weren't.",
+      "answer": "The beach was clean and breezy. There weren't many people there.",
+      "solution": "Include a description and a past be verb."
+    }
+  ],
+  "summary": "Use was/wasn't with I, he, she, it and singular nouns, and were/weren't with you, we, they and plural nouns. Use Where was/were to ask about past locations.",
+  "relatedTopics": ["primary-3-past-regular", "primary-3-past-irregular", "primary-3-past-experiences"]
+}

@@ -1,0 +1,291 @@
+{
+  "id": "primary-3-reading-information",
+  "title": "Reading Posters, Timetables and Short Texts",
+  "level": "primary-3",
+  "category": "Reading",
+  "introduction": "Scan posters, notices, menus, maps and school timetables to find accurate information quickly.",
+  "definition": "Reading informational texts means locating key facts such as titles, dates, times, venues, prices and rules without reading every single word slowly.",
+  "rules": [
+    "Read the heading or title first to see what the poster, notice or timetable is about.",
+    "Scan for key details: What (event), When (date and time), Where (venue) and How much (fee or price).",
+    "On a timetable, follow the row across from the day and down from the time to find the subject or event.",
+    "Check footnotes, opening hours and bold warnings such as Free entry or Closed on Mondays.",
+    "Compare numbers carefully when reading prices in ringgit (RM) and sen."
+  ],
+  "grammar": [
+    {
+      "expression": "The book fair opens at 9:00 a.m. on Saturday.",
+      "description": "Use at for exact opening times and on for days."
+    },
+    {
+      "expression": "Admission is free for children under twelve.",
+      "description": "State entry conditions clearly on notices."
+    },
+    {
+      "expression": "A glass of orange juice costs RM3.50.",
+      "description": "Use costs for singular prices."
+    },
+    {
+      "expression": "Visitors must bring a reusable water bottle.",
+      "description": "Use must for required event rules."
+    },
+    {
+      "expression": "Which lesson comes after recess on Tuesday?",
+      "description": "Ask timetable questions using after or before."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "poster",
+      "description": "large printed notice with clear headings and pictures"
+    },
+    {
+      "expression": "timetable",
+      "description": "chart showing lessons or transport times"
+    },
+    {
+      "expression": "venue",
+      "description": "place where an event happens"
+    },
+    {
+      "expression": "admission",
+      "description": "entry or ticket to enter a place"
+    },
+    {
+      "expression": "fee",
+      "description": "money paid to join an event or service"
+    },
+    {
+      "expression": "free",
+      "description": "costing no money (RM0)"
+    },
+    {
+      "expression": "deadline",
+      "description": "the last day or time to hand something in"
+    },
+    {
+      "expression": "register",
+      "description": "sign up to join an activity"
+    },
+    {
+      "expression": "organiser",
+      "description": "person or group planning an event"
+    },
+    {
+      "expression": "heading",
+      "description": "title at the top of a text or section"
+    },
+    {
+      "expression": "leaflet",
+      "description": "folded sheet giving short information"
+    },
+    {
+      "expression": "schedule",
+      "description": "planned list of times for activities"
+    },
+    {
+      "expression": "menu",
+      "description": "list of food and drinks with prices"
+    },
+    {
+      "expression": "departure",
+      "description": "the time a bus or train leaves"
+    },
+    {
+      "expression": "arrival",
+      "description": "the time a bus or train reaches its stop"
+    },
+    {
+      "expression": "contact",
+      "description": "phone number or email for asking questions"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Poster: 'Gotong-Royong Day · 18 July · 8:00 a.m. · School Field · Bring gloves.' What is the venue?",
+      "steps": [
+        "Look for the place where the event takes place."
+      ],
+      "answer": "School Field"
+    },
+    {
+      "question": "Poster: 'Library Story Hour · Every Friday · 3:30 p.m. · Free.' How much does it cost?",
+      "steps": [
+        "Free means no fee."
+      ],
+      "answer": "free"
+    },
+    {
+      "question": "Timetable: Monday 8:00 Maths, 9:00 English, 10:00 Recess. Which subject is at 9:00?",
+      "steps": [
+        "Match 9:00 to the subject right after it."
+      ],
+      "answer": "English"
+    },
+    {
+      "question": "Menu: Nasi Lemak RM4.00, Mee Goreng RM4.50, Milo Ice RM2.50. Which item is the cheapest?",
+      "steps": [
+        "Compare RM4.00, RM4.50 and RM2.50."
+      ],
+      "answer": "Milo Ice"
+    },
+    {
+      "question": "Notice: 'Submit your drawing by 5 May to Pn. Salma.' What is the deadline?",
+      "steps": [
+        "The date after by is the deadline."
+      ],
+      "answer": "5 May"
+    },
+    {
+      "question": "Bus Schedule: Departs Ipoh 8:15 a.m., Arrives Taiping 9:30 a.m. When is the departure?",
+      "steps": [
+        "Departure means leaving time."
+      ],
+      "answer": "8:15 a.m."
+    },
+    {
+      "question": "Notice: 'Open Tuesday to Sunday, 9 a.m.–5 p.m. Closed on Mondays.' Which day is it closed?",
+      "steps": [
+        "Check the final sentence."
+      ],
+      "answer": "Monday"
+    },
+    {
+      "question": "Poster: 'Join the Art Club! Register at the hall desk.' What does register mean?",
+      "steps": [
+        "To register means to sign up."
+      ],
+      "answer": "sign up"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Poster: 'Recycling Campaign · 12 June · School Hall · 8:30 a.m.' What is the venue?",
+      "answer": "School Hall",
+      "solution": "The venue is the place where the campaign happens."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Poster: 'School Sports Day · Saturday · 7:45 a.m. · Stadium.' On which day is the event?",
+      "answer": "Saturday",
+      "solution": "Scan for the day of the week."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Notice: 'Admission: RM5 for adults, free for children.' How much must a nine-year-old pay? (RM5 or free)",
+      "answer": "free",
+      "solution": "Children enter for free."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Notice: 'Return library books by 20 March.' Which word means the last day to return something?",
+      "answer": "deadline",
+      "solution": "A deadline is the final date."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Timetable: Tuesday 8:00 Science, 9:00 Malay, 10:00 Music. Which lesson is at 8:00?",
+      "answer": "Science",
+      "solution": "Match 8:00 to Science."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Timetable: Wednesday 8:00 English, 9:00 Art, 10:00 PE. Which lesson comes right after Art?",
+      "answer": "PE",
+      "solution": "PE follows Art at 10:00."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Menu: Roti Canai RM2.00, Fried Rice RM5.00, Plain Water RM1.00. Which is the most expensive item?",
+      "answer": "Fried Rice",
+      "solution": "RM5.00 is the highest price."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Menu: Chicken Rice RM6.00, Teh Tarik RM2.50. How much do both cost together? (write RM and amount)",
+      "answer": "RM8.50",
+      "solution": "RM6.00 + RM2.50 = RM8.50."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Train Schedule: Departs KL Sentral 10:00 a.m., Arrives Seremban 11:20 a.m. Which word means leaving time?",
+      "answer": "departure",
+      "solution": "Departure is when a train leaves."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Train Schedule: Departs KL Sentral 10:00 a.m., Arrives Seremban 11:20 a.m. When is arrival?",
+      "answer": "11:20 a.m.",
+      "solution": "Arrival is when the train reaches Seremban."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Notice: 'Open 9:00 a.m.–6:00 p.m. Closed on public holidays.' When does the museum close on normal days?",
+      "answer": "6:00 p.m.",
+      "solution": "The ending time of opening hours is 6:00 p.m."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which word means money paid to enter or join an activity?",
+      "answer": "fee",
+      "solution": "A fee is a charge for entry or participation."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which word means the title at the top of a poster?",
+      "answer": "heading",
+      "solution": "The heading shows the main topic."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which word means a person or group planning an event?",
+      "answer": "organiser",
+      "solution": "Organiser uses British spelling with -s-."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Notice: 'Bring a hat, suncream and RM5.' How many things must pupils bring?",
+      "answer": "3",
+      "solution": "Hat, suncream and RM5 make three items."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Poster: 'Sign up at Room 3B by Friday.' Which vocabulary word means sign up?",
+      "answer": "register",
+      "solution": "To register is to put your name down to join."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a short poster notice for a School Book Fair including title, date, time, venue and one rule.",
+      "answer": "School Book Fair! Date: 15 October. Time: 8:30 a.m. to 2:00 p.m. Venue: School Hall. Please queue up neatly.",
+      "solution": "Include clear what, when, where details and a polite rule."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Explain why reading opening hours and deadlines carefully is useful before a trip.",
+      "answer": "It helps us arrive on time and make sure we do not miss the event or find the place closed.",
+      "solution": "Give a practical reason related to timing or planning."
+    }
+  ],
+  "summary": "Scan posters, notices, menus and timetables for titles, dates, times, venues, prices and deadlines so you can find exact facts quickly.",
+  "relatedTopics": ["primary-3-time", "primary-3-numbers", "primary-3-countries"]
+}

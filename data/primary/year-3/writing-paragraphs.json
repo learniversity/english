@@ -1,0 +1,285 @@
+{
+  "id": "primary-3-writing-paragraphs",
+  "title": "Writing Short Paragraphs, Notes and Postcards",
+  "level": "primary-3",
+  "category": "Writing",
+  "introduction": "Plan, draft and check short paragraphs, postcards, emails and diary entries about everyday topics and holidays.",
+  "definition": "A short paragraph groups related sentences about one main idea, usually with a topic sentence, supporting details and a closing sentence.",
+  "rules": [
+    "Plan before writing by listing quick notes: Who? What? Where? When? Feeling?",
+    "Begin a paragraph with a topic sentence that introduces the main idea.",
+    "Add two or three detail sentences using adjectives and linking words (first, next, then, finally, and, but, because, so).",
+    "For a postcard or friendly email, start with Dear + name, write a short message in the middle, and finish with a closing such as Best wishes or From + your name.",
+    "Keep verb tenses consistent: use simple past for a finished trip or diary entry, and present simple for habits.",
+    "Always proofread your draft for capitals, full stops, spelling and missing words."
+  ],
+  "grammar": [
+    {
+      "expression": "Last Saturday, my family visited Penang.",
+      "description": "Strong topic sentence naming time, people and place."
+    },
+    {
+      "expression": "First, we walked around George Town. Then, we ate laksa.",
+      "description": "Order details clearly using sequence words."
+    },
+    {
+      "expression": "Dear Mei Ling, How are you?",
+      "description": "Friendly opening greeting for a postcard or email."
+    },
+    {
+      "expression": "From, Daniel",
+      "description": "Simple friendly sign-off for a note or postcard."
+    },
+    {
+      "expression": "I had a wonderful time because the weather was sunny.",
+      "description": "Closing sentence combining a feeling and a reason."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "paragraph",
+      "description": "group of sentences about one main idea"
+    },
+    {
+      "expression": "topic sentence",
+      "description": "sentence that introduces the main idea"
+    },
+    {
+      "expression": "detail",
+      "description": "extra fact or description supporting the main idea"
+    },
+    {
+      "expression": "closing sentence",
+      "description": "final sentence that wraps up a paragraph"
+    },
+    {
+      "expression": "postcard",
+      "description": "card sent by post with a short holiday message"
+    },
+    {
+      "expression": "email",
+      "description": "message sent electronically"
+    },
+    {
+      "expression": "diary entry",
+      "description": "dated personal note about what happened that day"
+    },
+    {
+      "expression": "greeting",
+      "description": "opening words such as Dear or Hello"
+    },
+    {
+      "expression": "sign-off",
+      "description": "closing words such as From or Best wishes"
+    },
+    {
+      "expression": "draft",
+      "description": "first version of a piece of writing"
+    },
+    {
+      "expression": "proofread",
+      "description": "check writing carefully for mistakes"
+    },
+    {
+      "expression": "plan",
+      "description": "quick notes made before writing"
+    },
+    {
+      "expression": "consistent",
+      "description": "staying the same (such as using past tense throughout)"
+    },
+    {
+      "expression": "descriptive",
+      "description": "giving clear pictures using adjectives"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which sentence makes the best topic sentence for a paragraph about a pet? (A: It eats fish. / B: I have a playful pet cat named Milo.)",
+      "steps": [
+        "Choose the sentence that introduces the main idea."
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Put these greetings in a postcard opening: Dear + cousin's name (Siti).",
+      "steps": [
+        "Start with Dear, then the capitalised name and a comma."
+      ],
+      "answer": "Dear Siti,"
+    },
+    {
+      "question": "Which verb tense is best for a diary entry about yesterday?",
+      "steps": [
+        "Yesterday is finished, so use the past tense."
+      ],
+      "answer": "simple past"
+    },
+    {
+      "question": "Add a detail word to improve: We saw a beach.",
+      "steps": [
+        "Use a clear adjective before beach."
+      ],
+      "answer": "We saw a clean, sandy beach."
+    },
+    {
+      "question": "What is the first version of your writing called?",
+      "steps": [
+        "Writers write a draft before checking."
+      ],
+      "answer": "draft"
+    },
+    {
+      "question": "What should you do right before handing in your paragraph?",
+      "steps": [
+        "Read carefully to fix mistakes."
+      ],
+      "answer": "proofread"
+    },
+    {
+      "question": "Put a postcard sign-off in order: wishes / Best / ,",
+      "steps": [
+        "Best wishes is a common friendly closing."
+      ],
+      "answer": "Best wishes,"
+    },
+    {
+      "question": "Which sentence does NOT belong in a paragraph about healthy breakfasts? (A: Oats give us energy. / B: My pencil is blue.)",
+      "steps": [
+        "Keep every sentence about the same main idea."
+      ],
+      "answer": "B"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What is a group of sentences about one main idea called?",
+      "answer": "paragraph",
+      "solution": "A paragraph focuses on one topic."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What do we call the sentence that introduces the main idea?",
+      "answer": "topic sentence",
+      "solution": "The topic sentence opens the paragraph."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What do we call the first version of a piece of writing?",
+      "answer": "draft",
+      "solution": "A draft can be improved and edited."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "What word means reading carefully to fix errors before finishing?",
+      "answer": "proofread",
+      "solution": "Proofreading checks spelling, punctuation and tense."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which tense fits a diary entry about last weekend? (present simple or simple past)",
+      "answer": "simple past",
+      "solution": "Finished past events use the simple past."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "What is the opening 'Dear Aina,' called? (greeting or sign-off)",
+      "answer": "greeting",
+      "solution": "The greeting begins a postcard or email."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is the closing 'Best wishes,' called? (greeting or sign-off)",
+      "answer": "sign-off",
+      "solution": "The sign-off ends a friendly message."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What card with a picture and short message do people send on holiday?",
+      "answer": "postcard",
+      "solution": "Postcards are sent while travelling."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete the greeting with a capital and comma: dear farah",
+      "answer": "Dear Farah,",
+      "solution": "Capitalise Dear and the name, then add a comma.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which sentence fits the topic 'My Favourite Animal'? (A: Penguins can swim fast. / B: My bag is heavy.)",
+      "answer": "A",
+      "solution": "Sentence A stays on topic."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: First we packed. Next we drove. ___, we reached Langkawi. (Finally or Because)",
+      "answer": "Finally",
+      "solution": "Finally introduces the last step."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Which tense fits a paragraph describing your daily morning routine? (present simple or simple past)",
+      "answer": "present simple",
+      "solution": "Habits and routines use the present simple."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What do we call extra facts that support the topic sentence? (details or titles)",
+      "answer": "details",
+      "solution": "Supporting details explain or describe the main idea."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What do we call quick notes made before writing? (plan or postcard)",
+      "answer": "plan",
+      "solution": "Planning organises your ideas first."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: Yesterday I ___ a postcard to my uncle. (write or wrote)",
+      "answer": "wrote",
+      "solution": "Yesterday signals the past form wrote."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which word means keeping the same verb tense throughout a paragraph?",
+      "answer": "consistent",
+      "solution": "Consistent tenses keep writing clear."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a short postcard (4–5 sentences) to a friend about a holiday in Malaysia.",
+      "answer": "Dear Aina, I am having a great time in Kota Kinabalu! Yesterday we went to the market and saw colourful crafts. The weather is sunny and warm. See you soon! From, Mei Ling",
+      "solution": "Include a greeting, place, past or present details, feeling and sign-off."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a 4-sentence paragraph about your daily routine after school.",
+      "answer": "Every afternoon, I follow a neat routine after school. First, I wash my hands and eat lunch. Then, I finish my homework and read a book. Finally, I play badminton with my brother in the evening.",
+      "solution": "Include a topic sentence, sequence words and a closing detail in present simple."
+    }
+  ],
+  "summary": "Plan your notes first, open with a topic sentence, add clear supporting details with linking words and consistent tenses, and always proofread your draft. Use a greeting and sign-off for postcards and emails.",
+  "relatedTopics": ["primary-3-writing-punctuation", "primary-3-past-experiences", "primary-3-reading-stories"]
+}

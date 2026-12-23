@@ -1,0 +1,283 @@
+{
+  "id": "primary-3-creative-language",
+  "title": "Poems, Stories and Creative Responses",
+  "level": "primary-3",
+  "category": "Language Arts",
+  "introduction": "Enjoy poems, chants, rhymes and folktales, and create short imaginative lines, posters and character responses.",
+  "definition": "Language Arts encourages learners to appreciate rhythm, rhyme, imagery and meaning in poems and stories, and to respond creatively.",
+  "rules": [
+    "Read poems and chants aloud to feel their beat (rhythm) and spot matching ending sounds (rhymes).",
+    "Notice descriptive words and simple comparisons (like/as) that paint pictures in your mind.",
+    "Identify the main idea, setting, characters and moral in folktales such as Sang Kancil stories.",
+    "Create your own lines by changing a key noun, verb or adjective while keeping the rhyme and beat.",
+    "Give personal responses with a reason: I enjoyed the poem because it reminds me of the sea."
+  ],
+  "grammar": [
+    {
+      "expression": "The river shines like a silver ribbon.",
+      "description": "Simple simile using like to paint a picture."
+    },
+    {
+      "expression": "I like the hornbill because it looks colourful and proud.",
+      "description": "Personal response joined with because."
+    },
+    {
+      "expression": "If I were a bird, I would fly above the hills.",
+      "description": "Imaginative response expressing a wish."
+    },
+    {
+      "expression": "Bright stars glow above the town, gently floating up and down.",
+      "description": "Rhyming couplet matching town and down."
+    },
+    {
+      "expression": "Perform the chant loudly and cheerfully.",
+      "description": "Adverbs describe how to perform a poem."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "poem",
+      "description": "writing arranged in short lines, often with rhythm or rhyme"
+    },
+    {
+      "expression": "verse",
+      "description": "a group of lines forming part of a poem or song"
+    },
+    {
+      "expression": "rhyme",
+      "description": "words that share the same ending sound"
+    },
+    {
+      "expression": "rhythm",
+      "description": "steady pattern of beats in a poem or song"
+    },
+    {
+      "expression": "couplet",
+      "description": "two lines of poetry that rhyme together"
+    },
+    {
+      "expression": "simile",
+      "description": "comparison using like or as"
+    },
+    {
+      "expression": "imagery",
+      "description": "words that help readers picture a scene"
+    },
+    {
+      "expression": "folktale",
+      "description": "traditional story passed down over generations"
+    },
+    {
+      "expression": "perform",
+      "description": "act, sing or recite for an audience"
+    },
+    {
+      "expression": "expression",
+      "description": "using voice and face to show feeling"
+    },
+    {
+      "expression": "recite",
+      "description": "say a poem aloud from memory or text"
+    },
+    {
+      "expression": "title",
+      "description": "the name of a poem or story"
+    },
+    {
+      "expression": "poet",
+      "description": "a person who writes poems"
+    },
+    {
+      "expression": "favourite",
+      "description": "liked more than others"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete the rhyme: Up in the sky so bright and blue, a little cloud floats over ___.",
+      "steps": [
+        "Choose a word that rhymes with blue."
+      ],
+      "answer": "you"
+    },
+    {
+      "question": "Which words rhyme in this line? 'The happy frog sat on a log.'",
+      "steps": [
+        "Match the ending sound -og."
+      ],
+      "answer": "frog and log"
+    },
+    {
+      "question": "What do we call two rhyming lines together?",
+      "steps": [
+        "A pair of rhyming lines is a couplet."
+      ],
+      "answer": "couplet"
+    },
+    {
+      "question": "Which figure of speech uses like or as to compare two things?",
+      "steps": [
+        "For example: as busy as a bee."
+      ],
+      "answer": "simile"
+    },
+    {
+      "question": "Complete the simile: The cotton is as soft as a ___.",
+      "steps": [
+        "Think of something very soft."
+      ],
+      "answer": "cloud"
+    },
+    {
+      "question": "What is a traditional story passed down in a community called?",
+      "steps": [
+        "Stories like Sang Kancil are folktales."
+      ],
+      "answer": "folktale"
+    },
+    {
+      "question": "Complete the rhyme: We packed our kites and ran to play, beneath the sun on a windy ___.",
+      "steps": [
+        "Match the ending sound of play."
+      ],
+      "answer": "day"
+    },
+    {
+      "question": "What should a performer use to show excitement when reciting a poem?",
+      "steps": [
+        "Voice and facial feeling show expression."
+      ],
+      "answer": "expression"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete the rhyme: In the garden green and bright, fireflies dance through the ___.",
+      "answer": "night",
+      "solution": "Bright and night share the -ight sound."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete the rhyme: Take a brush and paint the sea, then hang the picture next to ___.",
+      "answer": "me",
+      "solution": "Sea and me share the /iː/ ending sound."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete the rhyme: A tiny boat begins to sail, beside a gentle smiling ___.",
+      "answer": "whale",
+      "solution": "Sail and whale rhyme."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which word rhymes with moon? (spoon or star)",
+      "answer": "spoon",
+      "solution": "Moon and spoon share the -oon sound."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which word rhymes with rain? (train or cloud)",
+      "answer": "train",
+      "solution": "Rain and train share the -ain sound."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which word rhymes with hill? (mill or tree)",
+      "answer": "mill",
+      "solution": "Hill and mill share the -ill sound."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "What is a group of lines inside a poem called?",
+      "answer": "verse",
+      "solution": "Poems are often divided into verses."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What is a pair of rhyming lines called?",
+      "answer": "couplet",
+      "solution": "Two rhyming lines form a couplet."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is a person who writes poems called?",
+      "answer": "poet",
+      "solution": "A poet writes poetry."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What do we call the steady beat of a poem?",
+      "answer": "rhythm",
+      "solution": "Rhythm is the pattern of beats."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What do we call a comparison using like or as?",
+      "answer": "simile",
+      "solution": "Similes compare two things using like or as."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete the simile: He is as busy as a ___.",
+      "answer": "bee",
+      "solution": "As busy as a bee is a familiar simile."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What is a traditional story passed down across generations called?",
+      "answer": "folktale",
+      "solution": "Malaysian Sang Kancil stories are well-known folktales."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What verb means to say a poem aloud to an audience?",
+      "answer": "recite",
+      "solution": "To recite is to speak a poem aloud."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Which word means using your voice and face to show feeling?",
+      "answer": "expression",
+      "solution": "Good expression brings poems to life."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Complete the rhyme: The silver fish swam past the tree, and dived into the deep blue ___.",
+      "answer": "sea",
+      "solution": "Tree and sea rhyme."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a two-line rhyming couplet about a Malaysian animal or fruit.",
+      "answer": "The bright hornbill flies very high, beneath the warm and golden sky.",
+      "solution": "Check that both lines have a nice beat and matching ending sounds."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a simile describing the night sky or a tropical rainstorm.",
+      "answer": "The stars shine like tiny silver coins on a dark blanket.",
+      "solution": "Include like or as to create a vivid comparison."
+    }
+  ],
+  "summary": "Read poems aloud to enjoy their rhythm and rhyme, spot similes and vivid imagery, appreciate traditional folktales, and respond creatively with your own lines and reasons.",
+  "relatedTopics": ["primary-3-reading-stories", "primary-3-writing-paragraphs", "primary-3-animals"]
+}

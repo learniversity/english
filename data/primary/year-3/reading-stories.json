@@ -1,0 +1,291 @@
+{
+  "id": "primary-3-reading-stories",
+  "title": "Reading Short Stories and Fables",
+  "level": "primary-3",
+  "category": "Reading",
+  "introduction": "Read short stories and fables carefully to understand characters, settings, events, causes and moral values.",
+  "definition": "Reading comprehension means understanding both the main idea and specific details of a story, as well as the lesson it teaches.",
+  "rules": [
+    "Read the whole story once before looking at the questions.",
+    "Identify the characters (who), the setting (where and when) and the main problem.",
+    "Look for sequence words like first, next, then, after that and finally to follow the order of events.",
+    "Use words like because and so to spot reasons (causes) and results (effects).",
+    "Think about the moral or lesson that the character learns at the end of a fable."
+  ],
+  "grammar": [
+    {
+      "expression": "The mouse deer tricked the crocodile because it wanted to cross the river.",
+      "description": "Because introduces the reason for an action."
+    },
+    {
+      "expression": "It started to rain, so Aina opened her umbrella.",
+      "description": "So introduces the result of an event."
+    },
+    {
+      "expression": "First the ant gathered seeds, and finally it rested during the storm.",
+      "description": "Sequence words track events in order."
+    },
+    {
+      "expression": "The farmer felt proud of his honest son.",
+      "description": "Use felt + adjective to describe character feelings."
+    },
+    {
+      "expression": "Always keep your promises.",
+      "description": "Morals often appear as short imperative advice."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "character",
+      "description": "person or animal in a story"
+    },
+    {
+      "expression": "setting",
+      "description": "place and time where a story happens"
+    },
+    {
+      "expression": "problem",
+      "description": "difficulty a character must solve"
+    },
+    {
+      "expression": "solution",
+      "description": "how a problem is fixed in a story"
+    },
+    {
+      "expression": "moral",
+      "description": "lesson about right behaviour taught by a story"
+    },
+    {
+      "expression": "fable",
+      "description": "short story, often with animals, that teaches a lesson"
+    },
+    {
+      "expression": "clever",
+      "description": "quick at understanding and solving problems"
+    },
+    {
+      "expression": "greedy",
+      "description": "wanting more than you need"
+    },
+    {
+      "expression": "honest",
+      "description": "always telling the truth"
+    },
+    {
+      "expression": "grateful",
+      "description": "thankful for kindness or help"
+    },
+    {
+      "expression": "predict",
+      "description": "make a sensible guess about what happens next"
+    },
+    {
+      "expression": "cause",
+      "description": "the reason something happens"
+    },
+    {
+      "expression": "effect",
+      "description": "what happens as a result"
+    },
+    {
+      "expression": "sequence",
+      "description": "the order in which events take place"
+    },
+    {
+      "expression": "beginning",
+      "description": "the opening part of a story"
+    },
+    {
+      "expression": "ending",
+      "description": "the final part of a story"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Read: Sang Kancil stood by the wide river on a sunny morning. He wanted to eat the sweet rambutans on the other bank. What is the setting?",
+      "steps": [
+        "Find where and when the story takes place."
+      ],
+      "answer": "By the river on a sunny morning."
+    },
+    {
+      "question": "Read: The tortoise walked slowly without stopping. The hare slept under a tree. Who won the race?",
+      "steps": [
+        "The steady walker finished first."
+      ],
+      "answer": "the tortoise"
+    },
+    {
+      "question": "Read: Amir dropped his wallet at the bus stop. A kind boy returned it to him. How did Amir feel?",
+      "steps": [
+        "When someone returns what you lost, you feel thankful."
+      ],
+      "answer": "grateful"
+    },
+    {
+      "question": "Read: The crow dropped pebbles into the jar so the water rose to the top. What was the effect?",
+      "steps": [
+        "Look at what happened after the word so."
+      ],
+      "answer": "The water rose to the top."
+    },
+    {
+      "question": "Read: Lina practised every day because she wanted to play the piano well. Why did Lina practise?",
+      "steps": [
+        "Look at the clause after because."
+      ],
+      "answer": "She wanted to play the piano well."
+    },
+    {
+      "question": "What kind of story uses talking animals to teach a lesson?",
+      "steps": [
+        "Recall the vocabulary word for a teaching animal story."
+      ],
+      "answer": "fable"
+    },
+    {
+      "question": "Read: The dog barked at its reflection and dropped its bone into the river. What quality caused the dog's mistake?",
+      "steps": [
+        "It wanted a second bone even though it already had one."
+      ],
+      "answer": "greedy"
+    },
+    {
+      "question": "Read: First, Danial packed his bag. Next, he tied his shoes. Finally, he boarded the school bus. What happened second?",
+      "steps": [
+        "Check the event after Next."
+      ],
+      "answer": "He tied his shoes."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "What is the place and time of a story called?",
+      "answer": "setting",
+      "solution": "The setting tells where and when the story happens."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "What is a person or animal in a story called?",
+      "answer": "character",
+      "solution": "Characters take part in the events."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "What is the lesson taught by a fable called?",
+      "answer": "moral",
+      "solution": "A moral teaches good values."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Read: Sang Kancil asked the crocodiles to line up across the river so he could count them. Where was Sang Kancil? (river or mountain)",
+      "answer": "river",
+      "solution": "The sentence mentions across the river."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Read: Farah found a RM10 note in the canteen and handed it to her teacher. Which word describes Farah? (honest or greedy)",
+      "answer": "honest",
+      "solution": "Returning lost money shows honesty."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Read: The wind blew hard, so the red kite snapped its string. What was the cause? (wind or string)",
+      "answer": "wind",
+      "solution": "The strong wind caused the string to snap."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Read: First, Bala washed the rice. Next, he poured in water. Finally, he switched on the cooker. Which step came last? (washed, poured or switched)",
+      "answer": "switched",
+      "solution": "Finally marks the last event."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Read: The ant stored food during the dry days, while the grasshopper sang. Which insect planned ahead? (ant or grasshopper)",
+      "answer": "ant",
+      "solution": "The ant stored food before the rain."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Read: Mei Ling thanked the librarian for finding her storybook. Which word means thankful?",
+      "answer": "grateful",
+      "solution": "Grateful means thankful."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Read: The dog lost its bone because it wanted the bigger bone in the water. Which word describes the dog? (clever or greedy)",
+      "answer": "greedy",
+      "solution": "Wanting more than you need is being greedy."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Which word means quick at solving problems?",
+      "answer": "clever",
+      "solution": "Clever characters think of smart solutions."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What do we call making a sensible guess about what happens next?",
+      "answer": "predict",
+      "solution": "Readers predict using clues from the story."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Read: It was late evening when the fishermen reached Pulau Langkawi. Where did they arrive?",
+      "answer": "Pulau Langkawi",
+      "solution": "The place named is Pulau Langkawi."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Read: Ravi solved the puzzle quickly. How is the problem fixed part of a story called?",
+      "answer": "solution",
+      "solution": "The solution ends the problem."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: A story with animals that teaches a lesson is a ___.",
+      "answer": "fable",
+      "solution": "Fables often feature animal characters."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Read: The kitten hid under the bed because of the loud thunder. Which word introduces the reason? (because or finally)",
+      "answer": "because",
+      "solution": "Because links to a reason."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Read: Chong forgot his lunchbox, so Hafiz shared half of his nasi lemak. What moral does this short story show?",
+      "answer": "We should share and help our friends when they are in need.",
+      "solution": "Accept any thoughtful moral about kindness or sharing."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Describe your favourite story character and explain why you like them.",
+      "answer": "I like Sang Kancil because he is clever and stays calm when solving problems.",
+      "solution": "Name a character and give a clear reason."
+    }
+  ],
+  "summary": "When reading stories and fables, identify the characters, setting, problem and solution. Follow sequence words and because/so clues, and think about the moral of the story.",
+  "relatedTopics": ["primary-3-creative-language", "primary-3-writing-paragraphs", "primary-3-past-experiences"]
+}

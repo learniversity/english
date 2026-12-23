@@ -1,0 +1,292 @@
+{
+  "id": "primary-3-writing-punctuation",
+  "title": "Punctuation, Conjunctions and Sentence Accuracy",
+  "level": "primary-3",
+  "category": "Writing",
+  "introduction": "Write clear, accurate sentences using capital letters, commas, apostrophes, question marks, exclamation marks and conjunctions.",
+  "definition": "Punctuation marks show where sentences start, pause and end, while conjunctions (and, but, or, because, so) join related ideas smoothly.",
+  "rules": [
+    "Start every sentence and every proper noun (names, days, months, countries, languages, festivals) with a capital letter.",
+    "End statements with a full stop (.), questions with a question mark (?) and strong feelings with an exclamation mark (!).",
+    "Use commas (,) to separate items in a list: We bought mangoes, durians, papayas and bananas.",
+    "Use an apostrophe (') for contractions (don't, isn't, wasn't) and singular possession (Aina's bag).",
+    "Use and to add similar ideas, but to show contrast, or for choices, because for reasons and so for results.",
+    "Check British English spelling conventions in writing: colour, favourite, metre, centre, travelled, practise (verb)."
+  ],
+  "grammar": [
+    {
+      "expression": "I packed a hat, a towel, a bottle and a snack.",
+      "description": "Use commas between list items and and before the last item."
+    },
+    {
+      "expression": "That is Amir's bicycle.",
+      "description": "Add 's to a singular noun to show ownership."
+    },
+    {
+      "expression": "What a wonderful kite!",
+      "description": "Use an exclamation mark for surprise or excitement."
+    },
+    {
+      "expression": "She likes cycling, but she doesn't like swimming.",
+      "description": "Use but to contrast two ideas."
+    },
+    {
+      "expression": "We stayed indoors because it was raining heavily.",
+      "description": "Use because to explain a reason."
+    },
+    {
+      "expression": "It was very hot, so we drank cold water.",
+      "description": "Use so to introduce the result."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "capital letter",
+      "description": "large letter used to start sentences and proper nouns"
+    },
+    {
+      "expression": "full stop",
+      "description": "dot (.) marking the end of a statement"
+    },
+    {
+      "expression": "comma",
+      "description": "mark (,) separating items in a list or clauses"
+    },
+    {
+      "expression": "question mark",
+      "description": "mark (?) at the end of a question"
+    },
+    {
+      "expression": "exclamation mark",
+      "description": "mark (!) showing surprise, excitement or a warning"
+    },
+    {
+      "expression": "apostrophe",
+      "description": "mark (') showing missing letters or possession"
+    },
+    {
+      "expression": "contraction",
+      "description": "shortened form joining two words, such as isn't"
+    },
+    {
+      "expression": "conjunction",
+      "description": "joining word such as and, but, or, because, so"
+    },
+    {
+      "expression": "and",
+      "description": "joins similar or added ideas"
+    },
+    {
+      "expression": "but",
+      "description": "joins contrasting ideas"
+    },
+    {
+      "expression": "or",
+      "description": "shows a choice between options"
+    },
+    {
+      "expression": "because",
+      "description": "explains the reason why"
+    },
+    {
+      "expression": "so",
+      "description": "shows the result of something"
+    },
+    {
+      "expression": "proper noun",
+      "description": "specific name of a person, place, day, month or festival"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Add punctuation: Watch out",
+      "steps": [
+        "This is an urgent warning, so end with an exclamation mark."
+      ],
+      "answer": "Watch out!"
+    },
+    {
+      "question": "Add commas: Mei bought apples oranges and pears.",
+      "steps": [
+        "Put a comma between apples and oranges."
+      ],
+      "answer": "Mei bought apples, oranges and pears."
+    },
+    {
+      "question": "Choose the conjunction: I brought an umbrella ___ it looked cloudy. (because or or)",
+      "steps": [
+        "The second part gives the reason."
+      ],
+      "answer": "because"
+    },
+    {
+      "question": "Choose the conjunction: It looked cloudy, ___ I brought an umbrella. (so or but)",
+      "steps": [
+        "The second part gives the result."
+      ],
+      "answer": "so"
+    },
+    {
+      "question": "Add the apostrophe: That is Linas pencil case.",
+      "steps": [
+        "The pencil case belongs to Lina, so write Lina's."
+      ],
+      "answer": "That is Lina's pencil case."
+    },
+    {
+      "question": "Write the contraction for do not.",
+      "steps": [
+        "Remove the o in not and place an apostrophe."
+      ],
+      "answer": "don't"
+    },
+    {
+      "question": "Fix the capital letters: on monday we visited kuala lumpur.",
+      "steps": [
+        "Capitalise the sentence start, day and city."
+      ],
+      "answer": "On Monday we visited Kuala Lumpur."
+    },
+    {
+      "question": "Choose the conjunction: Would you like tea ___ Milo? (or or because)",
+      "steps": [
+        "This offers a choice."
+      ],
+      "answer": "or"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Choose the conjunction: I like durians ___ my brother prefers mangoes. (and or but)",
+      "answer": "but",
+      "solution": "Use but to show contrast."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Choose the conjunction: We cheered loudly ___ our team won! (because or or)",
+      "answer": "because",
+      "solution": "Because introduces the reason."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Choose the conjunction: The bus was late, ___ we ran to the gate. (so or because)",
+      "answer": "so",
+      "solution": "So introduces the result."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Choose the conjunction: Do you want noodles ___ fried rice? (or or but)",
+      "answer": "or",
+      "solution": "Or offers a choice."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Choose the conjunction: Siti can swim ___ she can cycle well. (and or but)",
+      "answer": "and",
+      "solution": "And joins two similar positive facts."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which punctuation mark ends a question?",
+      "answer": "question mark",
+      "solution": "Questions always end with a question mark (?)."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which punctuation mark separates items in a list?",
+      "answer": "comma",
+      "solution": "Use commas between items in a list."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Which punctuation mark shows strong excitement or warning?",
+      "answer": "exclamation mark",
+      "solution": "Exclamation marks (!) express strong feelings."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Write the contraction for is not.",
+      "answer": "isn't",
+      "solution": "Replace the o in not with an apostrophe."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Write the contraction for did not.",
+      "answer": "didn't",
+      "solution": "did not shortens to didn't."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Write the contraction for was not.",
+      "answer": "wasn't",
+      "solution": "was not shortens to wasn't."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Fix the apostrophe: This is Ravis ruler.",
+      "answer": "This is Ravi's ruler.",
+      "solution": "Add 's to show the ruler belongs to Ravi.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Add the missing comma: I ate rice fish and vegetables.",
+      "answer": "I ate rice, fish and vegetables.",
+      "solution": "Place a comma between rice and fish.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Fix capitals and end mark: where does aina live",
+      "answer": "Where does Aina live?",
+      "solution": "Capitalise Where and Aina, and add a question mark.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Fix the capital letter: we celebrate deepavali in autumn.",
+      "answer": "We celebrate Deepavali in autumn.",
+      "solution": "Capitalise the start of the sentence and the festival Deepavali.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Choose the British English spelling: favourite or favorite.",
+      "answer": "favourite",
+      "solution": "British English uses -our in favourite and colour."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a sentence listing three Malaysian fruits using a comma correctly.",
+      "answer": "At the fruit stall, we saw papayas, mangosteens and rambutans.",
+      "solution": "Use at least one comma in your list and finish with a full stop."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Join two ideas about your weekend using because or so.",
+      "answer": "We went to the park early because it was cool and breezy.",
+      "solution": "Check capitals, punctuation and the conjunction meaning."
+    }
+  ],
+  "summary": "Check every sentence for capitals, end punctuation, commas in lists, apostrophes and clear conjunctions (and, but, or, because, so). Use British English spelling.",
+  "relatedTopics": ["primary-3-writing-paragraphs", "primary-3-reading-stories", "primary-3-countries"]
+}

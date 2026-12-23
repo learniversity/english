@@ -22,8 +22,8 @@
       "description": "Capitalise the first word and language name."
     },
     {
-      "expression": "Japan",
-      "description": "Japanese is the nationality associated with Japan."
+      "expression": "Kenji is from Japan. He is Japanese.",
+      "description": "Use from with the country and be with the nationality."
     },
     {
       "expression": "He speaks Malay.",
@@ -307,7 +307,7 @@
     },
     {
       "id": "q5",
-      "type": "text",
+      "type": "open",
       "question": "Ask someone about their country.",
       "answer": "Where are you from?",
       "solution": "Use a where question with are."
@@ -405,5 +405,5 @@
     }
   ],
   "summary": "Capitalise country names, nationalities and languages. Use from before a country: I am from Malaysia. Use am, is or are before a nationality.",
-  "relatedTopics": []
+  "relatedTopics": ["primary-3-people", "primary-3-superlatives", "primary-3-reading-information"]
 }

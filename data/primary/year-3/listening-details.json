@@ -1,0 +1,291 @@
+{
+  "id": "primary-3-listening-details",
+  "title": "Listening for Key Details and Sequences",
+  "level": "primary-3",
+  "category": "Listening",
+  "introduction": "Listen carefully to short spoken announcements, dialogues and stories to catch names, times, dates, places and prices.",
+  "definition": "Active listening means focusing on key words (who, what, where, when, how much) and checking details politely when you are unsure.",
+  "rules": [
+    "Ask a partner, parent or teacher to read each 'Partner reads' script aloud while you look away.",
+    "Listen first for the main idea, then listen a second time for exact numbers, times, dates or places.",
+    "Notice signal words such as first, next, then, finally, but and however.",
+    "Listen carefully to teens vs tens: thirteen (13) and thirty (30), fourteen (14) and forty (40).",
+    "Use polite phrases if you miss a detail: Could you repeat that, please? Sorry, did you say fifteen or fifty?"
+  ],
+  "grammar": [
+    {
+      "expression": "Could you repeat the time, please?",
+      "description": "Polite request when you miss spoken information."
+    },
+    {
+      "expression": "Sorry, did you say fourteen or forty?",
+      "description": "Check similar-sounding numbers carefully."
+    },
+    {
+      "expression": "The train leaves at quarter past eight.",
+      "description": "Listen for exact clock phrases after at."
+    },
+    {
+      "expression": "First we visit the museum, and then we have lunch.",
+      "description": "Sequence words help you order spoken events."
+    },
+    {
+      "expression": "She bought three pineapples for twelve ringgit.",
+      "description": "Connect quantities with prices in ringgit."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "announcement",
+      "description": "spoken message shared with a group"
+    },
+    {
+      "expression": "dialogue",
+      "description": "spoken conversation between two or more people"
+    },
+    {
+      "expression": "main idea",
+      "description": "the most important message of a talk"
+    },
+    {
+      "expression": "key detail",
+      "description": "a specific fact such as a name, date or price"
+    },
+    {
+      "expression": "repeat",
+      "description": "say something again"
+    },
+    {
+      "expression": "clarify",
+      "description": "ask or explain to make something clear"
+    },
+    {
+      "expression": "thirteen / thirty",
+      "description": "numbers 13 and 30 that can sound similar"
+    },
+    {
+      "expression": "fifteen / fifty",
+      "description": "numbers 15 and 50 that can sound similar"
+    },
+    {
+      "expression": "quarter past",
+      "description": "fifteen minutes after the hour"
+    },
+    {
+      "expression": "half past",
+      "description": "thirty minutes after the hour"
+    },
+    {
+      "expression": "quarter to",
+      "description": "fifteen minutes before the next hour"
+    },
+    {
+      "expression": "ringgit",
+      "description": "Malaysian currency (RM)"
+    },
+    {
+      "expression": "platform",
+      "description": "area beside a railway track where passengers wait"
+    },
+    {
+      "expression": "speaker",
+      "description": "the person who is talking"
+    },
+    {
+      "expression": "firstly",
+      "description": "in the first place"
+    },
+    {
+      "expression": "finally",
+      "description": "at the very end"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Partner reads: Good morning, pupils. Assembly today is in the school hall because it is raining. Where is assembly?",
+      "steps": [
+        "Listen for the place after in."
+      ],
+      "answer": "school hall"
+    },
+    {
+      "question": "Partner reads: The bus to Melaka leaves at half past nine from gate four. Which gate?",
+      "steps": [
+        "Listen for the number after gate."
+      ],
+      "answer": "4"
+    },
+    {
+      "question": "Partner reads: Aina needs thirty pencils for her class, not thirteen. How many pencils?",
+      "steps": [
+        "Notice the stress on the first syllable of THIRty."
+      ],
+      "answer": "30"
+    },
+    {
+      "question": "Partner reads: First, Daniel bought a bun. Next, he drank milk. Finally, he sat by the window. What did he do second?",
+      "steps": [
+        "Catch the event after Next."
+      ],
+      "answer": "He drank milk."
+    },
+    {
+      "question": "Partner reads: The total is RM14.50. You pay RM20.00. What is the total spoken?",
+      "steps": [
+        "Listen for the exact ringgit and sen amount."
+      ],
+      "answer": "RM14.50"
+    },
+    {
+      "question": "Ask politely to hear a message again.",
+      "steps": [
+        "Use Could you ... please?"
+      ],
+      "answer": "Could you repeat that, please?"
+    },
+    {
+      "question": "Partner reads: On Saturday we visited Penang Hill. We wanted to stay longer, but it got dark. Why did they leave?",
+      "steps": [
+        "Listen for the reason after but."
+      ],
+      "answer": "It got dark."
+    },
+    {
+      "question": "Partner reads: Meet me opposite the clinic at quarter to five. Where is the meeting point?",
+      "steps": [
+        "Listen for the landmark after opposite."
+      ],
+      "answer": "opposite the clinic"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Partner reads: Tomorrow our class trip leaves at 7:30 a.m. What time does the trip leave?",
+      "answer": "7:30 a.m.",
+      "solution": "Listen for the exact clock time after at."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Partner reads: The swimming club meets every Thursday in the sports centre. Which day?",
+      "answer": "Thursday",
+      "solution": "Catch the day after every."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Partner reads: Please hand in your project on 22 August. Which month?",
+      "answer": "August",
+      "solution": "Listen for the month name."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Partner reads: There are fifty chairs in the library. Write the number.",
+      "answer": "50",
+      "solution": "Listen carefully to distinguish fifty (50) from fifteen (15)."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Partner reads: The train arrives at platform three. Write the platform number.",
+      "answer": "3",
+      "solution": "The number follows platform."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Partner reads: Siti bought a notebook for RM6 and a pen for RM2. How much altogether? (e.g. RM8)",
+      "answer": "RM8",
+      "solution": "RM6 + RM2 = RM8."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Partner reads: First, wash the apples. Next, peel the bananas. Finally, slice the mango. Which fruit comes last?",
+      "answer": "mango",
+      "solution": "Listen for the item after Finally."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Partner reads: We planned to play badminton outside, but it started to rain. What stopped them?",
+      "answer": "rain",
+      "solution": "Listen after but for the change of plan."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Partner reads: Mr Tan is a dentist. He works at the town clinic. What is his job?",
+      "answer": "dentist",
+      "solution": "The first sentence states his occupation."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Partner reads: Last night Kavita was at her grandmother's house in Ipoh. Which town?",
+      "answer": "Ipoh",
+      "solution": "Catch the town name after in."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Partner reads: The bakery is between the bank and the post office. Name the landmark right after between the bank and the.",
+      "answer": "post office",
+      "solution": "Between links two places."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Partner reads: Bring RM13 for the book fair, not RM30. Write the correct number only.",
+      "answer": "13",
+      "solution": "Listen for the first amount before not."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Which vocabulary word means a spoken message shared with a group?",
+      "answer": "announcement",
+      "solution": "Announcements share important news with listeners."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Which vocabulary word means to say something again?",
+      "answer": "repeat",
+      "solution": "Politely ask a speaker to repeat if needed."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "What phrase means fifteen minutes before the hour? (quarter to or quarter past)",
+      "answer": "quarter to",
+      "solution": "Quarter to means 15 minutes before the next hour."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Partner reads: Remember to bring your art apron on Wednesday. What must pupils bring? (art apron or sports shoes)",
+      "answer": "art apron",
+      "solution": "Listen for the object after bring your."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a polite sentence you can say if you did not hear whether the bus leaves at 14:00 or 15:00.",
+      "answer": "Excuse me, could you repeat that, please? Did you say two o'clock or three o'clock?",
+      "solution": "Accept any polite clarification question."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Read aloud to a partner: write a 3-sentence school announcement giving an event, day, time and place.",
+      "answer": "Attention, pupils. Reading Club meets on Friday at three o'clock. Please gather in the library.",
+      "solution": "Include who, what, when and where."
+    }
+  ],
+  "summary": "Listen for the main idea first, then focus on key details such as times, dates, places, numbers and prices. Ask politely to repeat or clarify when you miss a word.",
+  "relatedTopics": ["primary-3-listening-instructions", "primary-3-time", "primary-3-numbers"]
+}

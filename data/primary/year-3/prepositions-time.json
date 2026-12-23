@@ -1,0 +1,289 @@
+{
+  "id": "primary-3-prepositions-time",
+  "title": "Prepositions of Time: In, On and At",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Use in, on and at accurately to say when events happen.",
+  "definition": "Prepositions of time (in, on, at) connect an action to a month, season, day, date or clock time.",
+  "rules": [
+    "Use in for months, seasons, years and parts of the day: in June, in summer, in 2026, in the morning, in the afternoon, in the evening.",
+    "Use on for days of the week, dates and special days: on Friday, on 31 August, on my birthday, on Sunday morning.",
+    "Use at for exact clock times and specific points: at seven o'clock, at half past eight, at noon, at midnight, at night.",
+    "Note the British English expression at the weekend (you may also hear on the weekend in other varieties).",
+    "Do not use in, on or at before words like yesterday, today, tomorrow, last week or every day."
+  ],
+  "grammar": [
+    {
+      "expression": "School starts at seven thirty.",
+      "description": "Use at for exact clock times."
+    },
+    {
+      "expression": "We have Music on Wednesday.",
+      "description": "Use on for days of the week."
+    },
+    {
+      "expression": "My birthday is on 14 July.",
+      "description": "Use on for specific dates."
+    },
+    {
+      "expression": "It rains a lot in November.",
+      "description": "Use in for months."
+    },
+    {
+      "expression": "He reads a book in the evening.",
+      "description": "Use in for parts of the day (except night)."
+    },
+    {
+      "expression": "Owls hunt at night.",
+      "description": "Use at with night."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "in the morning",
+      "description": "early part of the day before noon"
+    },
+    {
+      "expression": "in the afternoon",
+      "description": "part of the day between noon and evening"
+    },
+    {
+      "expression": "in the evening",
+      "description": "early part of the night before bedtime"
+    },
+    {
+      "expression": "at night",
+      "description": "during the dark hours after evening"
+    },
+    {
+      "expression": "at noon",
+      "description": "at twelve o'clock in the middle of the day"
+    },
+    {
+      "expression": "at midnight",
+      "description": "at twelve o'clock in the middle of the night"
+    },
+    {
+      "expression": "at the weekend",
+      "description": "on Saturday and Sunday (British English)"
+    },
+    {
+      "expression": "on weekdays",
+      "description": "from Monday to Friday"
+    },
+    {
+      "expression": "on Monday",
+      "description": "during the first day of the school week"
+    },
+    {
+      "expression": "in spring",
+      "description": "during the spring season"
+    },
+    {
+      "expression": "in 2026",
+      "description": "during that year"
+    },
+    {
+      "expression": "on my birthday",
+      "description": "on the date someone was born"
+    },
+    {
+      "expression": "every day",
+      "description": "each day (no preposition needed)"
+    },
+    {
+      "expression": "yesterday",
+      "description": "the day before today (no preposition needed)"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: We wake up ___ six o'clock. (in, on or at)",
+      "steps": [
+        "Six o'clock is an exact clock time, so use at."
+      ],
+      "answer": "at"
+    },
+    {
+      "question": "Complete: Our sports day is ___ Saturday. (in, on or at)",
+      "steps": [
+        "Saturday is a day of the week, so use on."
+      ],
+      "answer": "on"
+    },
+    {
+      "question": "Complete: The festival is ___ February. (in, on or at)",
+      "steps": [
+        "February is a month, so use in."
+      ],
+      "answer": "in"
+    },
+    {
+      "question": "Complete: She visits Penang ___ the afternoon. (in, on or at)",
+      "steps": [
+        "Use in with the afternoon."
+      ],
+      "answer": "in"
+    },
+    {
+      "question": "Complete: Stars shine brightly ___ night. (in, on or at)",
+      "steps": [
+        "Night takes at."
+      ],
+      "answer": "at"
+    },
+    {
+      "question": "Complete: Malaysia Day is ___ 16 September. (in, on or at)",
+      "steps": [
+        "A full date takes on."
+      ],
+      "answer": "on"
+    },
+    {
+      "question": "Which preposition is used with a year such as 2025?",
+      "steps": [
+        "Years take in."
+      ],
+      "answer": "in"
+    },
+    {
+      "question": "Correct: I play badminton on five o'clock.",
+      "steps": [
+        "Replace on with at for a clock time."
+      ],
+      "answer": "I play badminton at five o'clock."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: The bus arrives ___ half past seven. (in, on or at)",
+      "answer": "at",
+      "solution": "Use at for exact clock times."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: We have English ___ Monday. (in, on or at)",
+      "answer": "on",
+      "solution": "Use on for days of the week."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: School holidays often fall ___ December. (in, on or at)",
+      "answer": "in",
+      "solution": "Use in for months."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Complete: I brush my teeth ___ the morning. (in, on or at)",
+      "answer": "in",
+      "solution": "Use in with the morning."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Complete: It is very quiet ___ midnight. (in, on or at)",
+      "answer": "at",
+      "solution": "Use at with midnight."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Complete: Her birthday is ___ 3 April. (in, on or at)",
+      "answer": "on",
+      "solution": "Use on with exact dates."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Complete: Bears sleep a lot ___ winter. (in, on or at)",
+      "answer": "in",
+      "solution": "Use in with seasons."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Complete: My cousin was born ___ 2017. (in, on or at)",
+      "answer": "in",
+      "solution": "Use in with years."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Complete: Bats fly out ___ night. (in, on or at)",
+      "answer": "at",
+      "solution": "Use at with night."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Complete: We eat lunch together ___ noon. (in, on or at)",
+      "answer": "at",
+      "solution": "Use at with noon."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: The canteen opens ___ quarter to ten. (in, on or at)",
+      "answer": "at",
+      "solution": "Use at for clock times."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: We play board games ___ Friday evening. (in, on or at)",
+      "answer": "on",
+      "solution": "Because a day is named, use on."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Family picnics happen ___ the weekend. (British English: in or at)",
+      "answer": "at",
+      "solution": "British English uses at the weekend."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: They visited Melaka ___ May. (in, on or at)",
+      "answer": "in",
+      "solution": "Use in with months."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: We go to school in Mondays.",
+      "answer": "We go to school on Mondays.",
+      "solution": "Use on for days of the week.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: The assembly begins on eight o'clock.",
+      "answer": "The assembly begins at eight o'clock.",
+      "solution": "Use at for clock times.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write three sentences about your week using in, on and at.",
+      "answer": "I go to school at seven o'clock. I have Art on Thursday. My birthday is in June.",
+      "solution": "Include one correct example each of in, on and at."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write a sentence about something you do in the evening and something you do at the weekend.",
+      "answer": "I read stories in the evening. At the weekend, I cycle with my dad.",
+      "solution": "Use in the evening and at the weekend correctly."
+    }
+  ],
+  "summary": "Use in for months, seasons, years and parts of the day; on for days and dates; and at for exact clock times, noon, midnight, night and (in British English) the weekend.",
+  "relatedTopics": ["primary-3-months-seasons", "primary-3-time", "primary-3-routines"]
+}

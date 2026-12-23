@@ -1,0 +1,349 @@
+{
+  "id": "primary-3-months-seasons",
+  "title": "Months, Seasons, Dates and Weather",
+  "level": "primary-3",
+  "category": "Vocabulary",
+  "introduction": "Name the twelve months, four seasons, ordinal dates and weather patterns in Malaysia and around the world.",
+  "definition": "Months, seasons, dates and weather words help us talk about calendars, birthdays, festivals and climates.",
+  "rules": [
+    "Always begin the names of months and festivals with capital letters: January, Hari Raya, Deepavali.",
+    "Use ordinal numbers for dates: the first of May, the thirty-first of August.",
+    "Use in before months and seasons: in March, in winter.",
+    "Use on before specific dates and days: on 31 August, on Monday.",
+    "Malaysia has a tropical climate with hot, sunny days and wet monsoon seasons rather than snowy winters.",
+    "Ask When is your birthday? or What is the weather like in December?"
+  ],
+  "grammar": [
+    {
+      "expression": "My birthday is in October.",
+      "description": "Use in before a month."
+    },
+    {
+      "expression": "National Day is on 31 August.",
+      "description": "Use on before a full date."
+    },
+    {
+      "expression": "It is cool and rainy during the monsoon.",
+      "description": "Use It is + weather adjective."
+    },
+    {
+      "expression": "In Japan, spring starts in March.",
+      "description": "Describe seasons in four-season countries."
+    },
+    {
+      "expression": "When is the school holiday?",
+      "description": "Ask about the month or date of an event."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "January",
+      "description": "the first month of the year"
+    },
+    {
+      "expression": "February",
+      "description": "the second month of the year"
+    },
+    {
+      "expression": "March",
+      "description": "the third month of the year"
+    },
+    {
+      "expression": "April",
+      "description": "the fourth month of the year"
+    },
+    {
+      "expression": "May",
+      "description": "the fifth month of the year"
+    },
+    {
+      "expression": "June",
+      "description": "the sixth month of the year"
+    },
+    {
+      "expression": "July",
+      "description": "the seventh month of the year"
+    },
+    {
+      "expression": "August",
+      "description": "the eighth month of the year"
+    },
+    {
+      "expression": "September",
+      "description": "the ninth month of the year"
+    },
+    {
+      "expression": "October",
+      "description": "the tenth month of the year"
+    },
+    {
+      "expression": "November",
+      "description": "the eleventh month of the year"
+    },
+    {
+      "expression": "December",
+      "description": "the twelfth month of the year"
+    },
+    {
+      "expression": "spring",
+      "description": "season when flowers bloom and weather turns warm"
+    },
+    {
+      "expression": "summer",
+      "description": "the warmest season of the year"
+    },
+    {
+      "expression": "autumn",
+      "description": "season when leaves fall and weather cools"
+    },
+    {
+      "expression": "winter",
+      "description": "the coldest season of the year"
+    },
+    {
+      "expression": "monsoon",
+      "description": "season of heavy rain and strong winds in Southeast Asia"
+    },
+    {
+      "expression": "tropical",
+      "description": "warm and humid climate near the equator"
+    },
+    {
+      "expression": "dry season",
+      "description": "time of year with less rainfall"
+    },
+    {
+      "expression": "rainy season",
+      "description": "time of year with frequent heavy rain"
+    },
+    {
+      "expression": "humid",
+      "description": "warm with lots of moisture in the air"
+    },
+    {
+      "expression": "windy",
+      "description": "having strong blowing wind"
+    },
+    {
+      "expression": "cloudy",
+      "description": "covered with many clouds"
+    },
+    {
+      "expression": "snowy",
+      "description": "having falling snow"
+    },
+    {
+      "expression": "warm",
+      "description": "comfortably hot"
+    },
+    {
+      "expression": "cool",
+      "description": "pleasantly slightly cold"
+    },
+    {
+      "expression": "first (1st)",
+      "description": "number one in order"
+    },
+    {
+      "expression": "second (2nd)",
+      "description": "number two in order"
+    },
+    {
+      "expression": "third (3rd)",
+      "description": "number three in order"
+    },
+    {
+      "expression": "calendar",
+      "description": "chart showing days, weeks and months of a year"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Which month comes after April?",
+      "steps": [
+        "Recall the order: January, February, March, April, May."
+      ],
+      "answer": "May"
+    },
+    {
+      "question": "Which season is the coldest?",
+      "steps": [
+        "Winter has the lowest temperatures and often snow."
+      ],
+      "answer": "winter"
+    },
+    {
+      "question": "Complete: Malaysia Day is ___ September. (in or on)",
+      "steps": [
+        "Use in before a month alone."
+      ],
+      "answer": "in"
+    },
+    {
+      "question": "Complete: Malaysia Day is ___ 16 September. (in or on)",
+      "steps": [
+        "Use on before a specific date."
+      ],
+      "answer": "on"
+    },
+    {
+      "question": "What kind of climate does Malaysia have?",
+      "steps": [
+        "Malaysia lies near the equator."
+      ],
+      "answer": "tropical"
+    },
+    {
+      "question": "Which month is the twelfth month of the year?",
+      "steps": [
+        "The year ends with December."
+      ],
+      "answer": "December"
+    },
+    {
+      "question": "Which season brings falling leaves in four-season countries?",
+      "steps": [
+        "Autumn is between summer and winter."
+      ],
+      "answer": "autumn"
+    },
+    {
+      "question": "Write the ordinal word for 3rd.",
+      "steps": [
+        "1st = first, 2nd = second, 3rd = third."
+      ],
+      "answer": "third"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Which month is the first month of the year?",
+      "answer": "January",
+      "solution": "The calendar year begins with January."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Which month comes between July and September?",
+      "answer": "August",
+      "solution": "July, August, September."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Which month comes just before December?",
+      "answer": "November",
+      "solution": "November is the eleventh month."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Which month is the shortest month of the year?",
+      "answer": "February",
+      "solution": "February has 28 days, or 29 in a leap year."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Which month is National Day (Merdeka) celebrated in Malaysia?",
+      "answer": "August",
+      "solution": "National Day is on 31 August."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Which season comes after winter in four-season countries?",
+      "answer": "spring",
+      "solution": "Flowers bloom in spring."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Which season is the warmest?",
+      "answer": "summer",
+      "solution": "Summer is the hottest season."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "What British English word describes the season between summer and winter?",
+      "answer": "autumn",
+      "solution": "In British English we say autumn."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "What is the season of heavy rain in Malaysia called?",
+      "answer": "monsoon",
+      "solution": "The monsoon brings heavy rainfall."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Which word means warm with lots of moisture in the air?",
+      "answer": "humid",
+      "solution": "Tropical weather is often hot and humid."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Write the ordinal word for 1st.",
+      "answer": "first",
+      "solution": "1st is written as first."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Write the ordinal word for 2nd.",
+      "answer": "second",
+      "solution": "2nd is written as second."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: My sister's birthday is ___ May. (in or on)",
+      "answer": "in",
+      "solution": "Use in before a month name."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Teachers' Day in Malaysia is ___ 16 May. (in or on)",
+      "answer": "on",
+      "solution": "Use on before a full date."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct the capital letter: we celebrate in september.",
+      "answer": "We celebrate in September.",
+      "solution": "Capitalise the sentence start and the month name.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Which weather word describes falling snow?",
+      "answer": "snowy",
+      "solution": "Snowy describes weather with snow."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write a sentence about your favourite month and what happens in that month.",
+      "answer": "My favourite month is August because we celebrate National Day.",
+      "solution": "Capitalise the month and give a clear reason."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Compare the weather in Malaysia with a four-season country.",
+      "answer": "Malaysia is hot and humid all year, but Canada has snowy winters.",
+      "solution": "Mention Malaysian tropical weather and one season abroad."
+    }
+  ],
+  "summary": "Capitalise all twelve months and festival names. Use in with months and seasons, and on with exact dates. Malaysia has a tropical climate with sunny days and monsoon rains.",
+  "relatedTopics": ["primary-3-prepositions-time", "primary-3-environment", "primary-3-countries"]
+}

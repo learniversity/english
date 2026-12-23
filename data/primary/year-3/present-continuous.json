@@ -1,0 +1,307 @@
+{
+  "id": "primary-3-present-continuous",
+  "title": "Actions Happening Now (Present Continuous)",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Talk and ask about actions happening right now using am, is or are and a verb ending in -ing.",
+  "definition": "The present continuous tense describes actions happening at the moment of speaking: subject + am/is/are + verb-ing.",
+  "rules": [
+    "Use am with I, is with he/she/it or singular nouns, and are with you/we/they or plural nouns.",
+    "For most verbs, add -ing directly: play becomes playing, read becomes reading.",
+    "If a verb ends in a single e, drop the e before adding -ing: make becomes making, ride becomes riding.",
+    "For short one-syllable verbs ending in consonant-vowel-consonant (CVC), double the final consonant: run becomes running, swim becomes swimming.",
+    "Make negatives by placing not after am, is or are: He is not (isn't) sleeping. They are not (aren't) running.",
+    "Form yes/no questions by moving am, is or are before the subject: Are you doing your homework?",
+    "Form wh- questions with What/Where + am/is/are + subject + verb-ing: What is Aina doing right now?"
+  ],
+  "grammar": [
+    {
+      "expression": "I am sweeping the floor.",
+      "description": "Use am + verb-ing with I."
+    },
+    {
+      "expression": "She is playing badminton.",
+      "description": "Use is + verb-ing with a singular subject."
+    },
+    {
+      "expression": "They are swimming in the pool.",
+      "description": "Double m before adding -ing and use are with they."
+    },
+    {
+      "expression": "He isn't watching television.",
+      "description": "Negative form with isn't + verb-ing."
+    },
+    {
+      "expression": "Are you making a kite?",
+      "description": "Yes/no question with Are before the subject."
+    },
+    {
+      "expression": "What are the children doing?",
+      "description": "Wh- question asking about current actions."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "playing",
+      "description": "taking part in a game or sport"
+    },
+    {
+      "expression": "swimming",
+      "description": "moving through water"
+    },
+    {
+      "expression": "running",
+      "description": "moving quickly on foot"
+    },
+    {
+      "expression": "riding",
+      "description": "travelling on a bicycle or horse"
+    },
+    {
+      "expression": "making",
+      "description": "creating or building something"
+    },
+    {
+      "expression": "sweeping",
+      "description": "cleaning the floor with a broom"
+    },
+    {
+      "expression": "mopping",
+      "description": "cleaning the floor with a wet mop"
+    },
+    {
+      "expression": "washing",
+      "description": "cleaning with water and soap"
+    },
+    {
+      "expression": "watering",
+      "description": "pouring water on plants"
+    },
+    {
+      "expression": "feeding",
+      "description": "giving food to a pet or person"
+    },
+    {
+      "expression": "tidying",
+      "description": "making a room neat"
+    },
+    {
+      "expression": "cooking",
+      "description": "preparing food with heat"
+    },
+    {
+      "expression": "singing",
+      "description": "making music with the voice"
+    },
+    {
+      "expression": "dancing",
+      "description": "moving to music"
+    },
+    {
+      "expression": "drawing",
+      "description": "making pictures with a pencil or pen"
+    },
+    {
+      "expression": "skipping",
+      "description": "jumping over a turning rope"
+    },
+    {
+      "expression": "right now",
+      "description": "at this exact moment"
+    },
+    {
+      "expression": "at the moment",
+      "description": "happening now"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Complete: Amir ___ (is or are) riding his bicycle.",
+      "steps": [
+        "Amir is singular, so use is."
+      ],
+      "answer": "is"
+    },
+    {
+      "question": "Change make to its -ing form.",
+      "steps": [
+        "Drop the final e and add -ing."
+      ],
+      "answer": "making"
+    },
+    {
+      "question": "Change run to its -ing form.",
+      "steps": [
+        "Double the final consonant n and add -ing."
+      ],
+      "answer": "running"
+    },
+    {
+      "question": "Complete: We ___ watering the plants right now. (am or are)",
+      "steps": [
+        "We takes are."
+      ],
+      "answer": "are"
+    },
+    {
+      "question": "Make negative: She is sleeping.",
+      "steps": [
+        "Add not after is."
+      ],
+      "answer": "She is not sleeping."
+    },
+    {
+      "question": "Answer: Are they playing football? (Yes)",
+      "steps": [
+        "Repeat they and are in the short reply."
+      ],
+      "answer": "Yes, they are."
+    },
+    {
+      "question": "Change mop to its -ing form.",
+      "steps": [
+        "Mop is a CVC verb, so double p and add -ing."
+      ],
+      "answer": "mopping"
+    },
+    {
+      "question": "Put in order: is / what / Mei / doing / ?",
+      "steps": [
+        "Start with What, then is, subject and verb-ing."
+      ],
+      "answer": "What is Mei doing?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Complete: I ___ sweeping the kitchen floor.",
+      "answer": "am",
+      "solution": "Use am with I."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Complete: Siti ___ feeding the cat right now. (is or are)",
+      "answer": "is",
+      "solution": "Siti is singular, so use is."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Complete: The boys ___ playing sepak takraw. (is or are)",
+      "answer": "are",
+      "solution": "The boys is plural, so use are."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Write the -ing form of play.",
+      "answer": "playing",
+      "solution": "Add -ing directly."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Write the -ing form of make.",
+      "answer": "making",
+      "solution": "Drop the final e and add -ing."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Write the -ing form of ride.",
+      "answer": "riding",
+      "solution": "Drop the final e and add -ing."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Write the -ing form of swim.",
+      "answer": "swimming",
+      "solution": "Double m before adding -ing."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Write the -ing form of run.",
+      "answer": "running",
+      "solution": "Double n before adding -ing."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Write the -ing form of skip.",
+      "answer": "skipping",
+      "solution": "Double p before adding -ing."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Write the -ing form of wash.",
+      "answer": "washing",
+      "solution": "Add -ing directly."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Choose the correct word: He ___ doing his homework. (isn't or aren't)",
+      "answer": "isn't",
+      "solution": "He is singular, so use isn't."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Choose the correct word: ___ you drawing a hornbill? (Is or Are)",
+      "answer": "Are",
+      "solution": "You takes are."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Answer negatively: Is Ravi reading a comic? (short form with isn't)",
+      "answer": "No, he isn't.",
+      "solution": "Use No, he isn't for a singular male subject."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Answer positively: Are the girls singing? (short form)",
+      "answer": "Yes, they are.",
+      "solution": "The girls becomes they in the short reply."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Put in order: is / She / the dishes / washing / .",
+      "answer": "She is washing the dishes.",
+      "solution": "Place subject + is + verb-ing + object.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: They is dancing on the stage.",
+      "answer": "They are dancing on the stage.",
+      "solution": "They takes are, not is.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences describing what your classmates are doing right now.",
+      "answer": "Farah is tidying her desk. Hafiz is drawing a poster.",
+      "solution": "Use am, is or are followed by a verb ending in -ing."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one question and one answer about a chore happening at home.",
+      "answer": "Is your brother watering the plants? Yes, he is.",
+      "solution": "Start the question with Is or Are and reply with a matching short answer."
+    }
+  ],
+  "summary": "Use am, is or are + verb-ing for actions happening right now. Drop final e before -ing (make → making), and double the final consonant in short CVC verbs (swim → swimming).",
+  "relatedTopics": ["primary-3-sports", "primary-3-routines", "primary-3-house-possessives"]
+}

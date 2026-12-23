@@ -1,0 +1,291 @@
+{
+  "id": "primary-3-listening-instructions",
+  "title": "Following Multi-Step Instructions and Directions",
+  "level": "primary-3",
+  "category": "Listening",
+  "introduction": "Listen to three-step spoken instructions and town directions, and respond in the exact order given.",
+  "definition": "Following multi-step instructions means catching each action verb, order word and direction phrase so you complete every step accurately.",
+  "rules": [
+    "Listen for the action verbs first: open, fold, draw, cut, pour, turn, cross, walk.",
+    "Track the sequence carefully using first, next, then, after that and finally.",
+    "Count how many steps the speaker gives before you begin.",
+    "Listen for prepositions of place such as left, right, straight on, opposite, past and between.",
+    "Check politely if a step is unclear: Do I fold it before I cut it?"
+  ],
+  "grammar": [
+    {
+      "expression": "First, fold the paper in half. Then, draw a star.",
+      "description": "Use imperative verbs with order words."
+    },
+    {
+      "expression": "Go straight on and turn left at the traffic lights.",
+      "description": "Combine direction verbs with a landmark."
+    },
+    {
+      "expression": "Walk past the bakery, and the clinic is on your right.",
+      "description": "Use past and on your right to guide a listener."
+    },
+    {
+      "expression": "Don't forget to label your diagram after colouring.",
+      "description": "Use Don't + base verb for a gentle reminder."
+    },
+    {
+      "expression": "Should I colour the roof before cutting?",
+      "description": "Confirm the order of steps politely."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "fold",
+      "description": "bend paper neatly so one part lies on another"
+    },
+    {
+      "expression": "crease",
+      "description": "press a sharp line along a fold"
+    },
+    {
+      "expression": "paste",
+      "description": "stick onto paper using glue"
+    },
+    {
+      "expression": "trim",
+      "description": "cut off small edges neatly"
+    },
+    {
+      "expression": "label",
+      "description": "write a name or title next to a part"
+    },
+    {
+      "expression": "underline",
+      "description": "draw a line beneath a word"
+    },
+    {
+      "expression": "circle",
+      "description": "draw a ring around a word or picture"
+    },
+    {
+      "expression": "stir",
+      "description": "mix food or drink in circles with a spoon"
+    },
+    {
+      "expression": "pour",
+      "description": "make a liquid flow into a container"
+    },
+    {
+      "expression": "slice",
+      "description": "cut into thin flat pieces"
+    },
+    {
+      "expression": "go straight on",
+      "description": "keep moving forward without turning"
+    },
+    {
+      "expression": "turn left",
+      "description": "change direction to the left side"
+    },
+    {
+      "expression": "turn right",
+      "description": "change direction to the right side"
+    },
+    {
+      "expression": "walk past",
+      "description": "continue beyond a building or landmark"
+    },
+    {
+      "expression": "junction",
+      "description": "place where two or more roads meet"
+    },
+    {
+      "expression": "traffic lights",
+      "description": "red, amber and green lights controlling traffic"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Partner reads: First, write your name. Next, draw a circle. Finally, colour it blue. What is step 2?",
+      "steps": [
+        "Listen for the action after Next."
+      ],
+      "answer": "Draw a circle."
+    },
+    {
+      "question": "Partner reads: Go straight on. Turn right at the junction. The bookshop is opposite the park. Which way do you turn?",
+      "steps": [
+        "Catch the direction after Turn."
+      ],
+      "answer": "right"
+    },
+    {
+      "question": "Partner reads: Wash the strawberries, slice them, and put them in a bowl. What do you do first?",
+      "steps": [
+        "The first verb is wash."
+      ],
+      "answer": "Wash the strawberries."
+    },
+    {
+      "question": "Partner reads: Open page twenty, underline the title, and close the book. How many steps are there?",
+      "steps": [
+        "Count open, underline and close."
+      ],
+      "answer": "3"
+    },
+    {
+      "question": "Partner reads: Cross at the zebra crossing, then walk past the bank. What landmark do you walk past?",
+      "steps": [
+        "Listen for the place after past."
+      ],
+      "answer": "the bank"
+    },
+    {
+      "question": "Partner reads: Fold the card in half, write 'Thank you' inside, and sign your name. Where do you write 'Thank you'?",
+      "steps": [
+        "Catch the position word inside."
+      ],
+      "answer": "inside"
+    },
+    {
+      "question": "Partner reads: Pour warm water into the cup and stir twice. How many times do you stir?",
+      "steps": [
+        "Twice means two times."
+      ],
+      "answer": "2"
+    },
+    {
+      "question": "Ask politely to confirm which step comes first.",
+      "steps": [
+        "Use Should I ... before ...?"
+      ],
+      "answer": "Should I fold the paper before I cut it?"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Partner reads: First, take out your ruler. Next, draw a triangle. Finally, label the corners. What is the first step? (ruler, triangle or label)",
+      "answer": "ruler",
+      "solution": "The first action mentions your ruler."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Partner reads: First, fold the sheet. Next, draw a flower. Finally, cut out the shape. Which step is last? (fold, draw or cut)",
+      "answer": "cut",
+      "solution": "Finally introduces the cutting step."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Partner reads: Walk straight ahead, turn left at the traffic lights, and stop at the post office. Which way do you turn?",
+      "answer": "left",
+      "solution": "Listen for the word right after turn."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Partner reads: Turn right after the mosque and walk past the clinic. What building do you walk past?",
+      "answer": "clinic",
+      "solution": "Listen for the noun after past."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Partner reads: Put a spoon of cocoa into the mug, pour in hot milk, and stir well. Which verb means mix in circles?",
+      "answer": "stir",
+      "solution": "Stir means mix with a spoon in circles."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Partner reads: Underline the nouns, circle the verbs, and put a tick beside the adjectives. What do you do to the verbs?",
+      "answer": "circle",
+      "solution": "Listen for the verb paired with verbs."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Partner reads: Stick the photo on the left and write your name below it. Which verb means stick with glue?",
+      "answer": "paste",
+      "solution": "Paste means stick with glue."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Partner reads: Open your workbook, turn to page twelve, read the story, and answer question one. How many instructions were given?",
+      "answer": "4",
+      "solution": "Open, turn, read and answer make four steps."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Partner reads: Go past the school gate. The canteen is on your right. Which side is the canteen on?",
+      "answer": "right",
+      "solution": "Listen for on your right."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "What word describes the place where two or more roads meet?",
+      "answer": "junction",
+      "solution": "A junction is where roads join."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "What verb means cut off small edges neatly?",
+      "answer": "trim",
+      "solution": "Trim means cut neatly along the edges."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "What verb means draw a line under a word?",
+      "answer": "underline",
+      "solution": "Underline marks a word from underneath."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "What verb means make a liquid flow into a cup?",
+      "answer": "pour",
+      "solution": "Pour is used for liquids."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "What verb means press a sharp line along a paper fold?",
+      "answer": "crease",
+      "solution": "Crease flattens a fold sharply."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Complete: Walk ___ ahead until you see the bridge. (straight or left)",
+      "answer": "straight",
+      "solution": "We say straight ahead."
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Partner reads: Don't cut the paper until you draw the line. Which action comes first? (cut or draw)",
+      "answer": "draw",
+      "solution": "Until you draw means draw first, then cut."
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write three clear steps telling a classmate how to make a simple sandwich.",
+      "answer": "First, spread butter on two slices of bread. Next, add cucumber and egg. Finally, cut the sandwich in half.",
+      "solution": "Use First, Next and Finally with base action verbs."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write three spoken directions to guide someone from the school gate to the library.",
+      "answer": "Go straight on past the office. Turn left at the garden. The library is opposite the canteen.",
+      "solution": "Include direction verbs and clear landmarks."
+    }
+  ],
+  "summary": "To follow multi-step instructions and directions, listen for base action verbs, count the steps, follow order words (first, next, then, finally) and track landmarks such as left, right, straight on and opposite.",
+  "relatedTopics": ["primary-3-listening-details", "primary-3-directions", "primary-3-rules-obligations"]
+}

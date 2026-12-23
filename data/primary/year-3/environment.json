@@ -22,16 +22,16 @@
       "description": "Saving water reduces waste."
     },
     {
-      "expression": "Rubbish left in public places.",
-      "description": "Litter is waste left where it does not belong."
+      "expression": "There are green hills beside the lake.",
+      "description": "Use there are with plural nouns."
     },
     {
       "expression": "We should put rubbish in a bin.",
       "description": "Use should followed by the base verb."
     },
     {
-      "expression": "To reduce waste.",
-      "description": "A reusable bottle can be used again."
+      "expression": "Turn off the tap because we must save water.",
+      "description": "Use the imperative for instructions and because to give a reason."
     }
   ],
   "vocabulary": [
@@ -281,28 +281,28 @@
     },
     {
       "id": "q3",
-      "type": "text",
+      "type": "open",
       "question": "What is litter?",
       "answer": "Rubbish left in public places.",
       "solution": "Litter is waste left where it does not belong."
     },
     {
       "id": "q4",
-      "type": "text",
+      "type": "open",
       "question": "Give advice about rubbish.",
       "answer": "We should put rubbish in a bin.",
       "solution": "Use should followed by the base verb."
     },
     {
       "id": "q5",
-      "type": "text",
+      "type": "open",
       "question": "Read: Mei brings a reusable bottle. Why?",
       "answer": "To reduce waste.",
       "solution": "A reusable bottle can be used again."
     },
     {
       "id": "q6",
-      "type": "text",
+      "type": "open",
       "question": "Describe a landscape.",
       "answer": "There are green hills beside the lake.",
       "solution": "Use there are with plural hills."
@@ -393,5 +393,5 @@
     }
   ],
   "summary": "Use there is for one thing and there are for more than one. Use should and should not to give advice. Use adjectives before nouns: a clean river.",
-  "relatedTopics": []
+  "relatedTopics": ["primary-3-animals", "primary-3-rules-obligations", "primary-3-months-seasons"]
 }

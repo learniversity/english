@@ -1,0 +1,307 @@
+{
+  "id": "primary-3-superlatives",
+  "title": "Superlatives: Comparing Three or More",
+  "level": "primary-3",
+  "category": "Grammar",
+  "introduction": "Use superlative adjectives with the to point out the top or extreme item in a group of three or more.",
+  "definition": "A superlative adjective compares three or more people, animals, places or things, usually using the + adjective-est or the most + adjective.",
+  "rules": [
+    "Always put the before a superlative adjective: the tallest mountain, the fastest animal.",
+    "Add -est to most short adjectives: tall → the tallest, fast → the fastest.",
+    "If a short adjective ends in e, add -st only: large → the largest, nice → the nicest.",
+    "For short CVC adjectives, double the final consonant before -est: big → the biggest, hot → the hottest.",
+    "Change final consonant + y to -iest: happy → the happiest, heavy → the heaviest.",
+    "Use the most before many longer adjectives: the most colourful, the most interesting.",
+    "Remember irregular superlatives: good → the best, bad → the worst."
+  ],
+  "grammar": [
+    {
+      "expression": "Mount Kinabalu is the highest peak in Malaysia.",
+      "description": "Add -est with the for a short adjective."
+    },
+    {
+      "expression": "The blue whale is the biggest animal on Earth.",
+      "description": "Double g before adding -est."
+    },
+    {
+      "expression": "This is the heaviest bag in the room.",
+      "description": "Change y to iest."
+    },
+    {
+      "expression": "Rafflesia is the largest flower in the world.",
+      "description": "Add -st to an adjective ending in e."
+    },
+    {
+      "expression": "That is the most colourful kite at the festival.",
+      "description": "Use the most with longer adjectives."
+    },
+    {
+      "expression": "This is the best story I have read.",
+      "description": "Irregular superlative form of good."
+    }
+  ],
+  "vocabulary": [
+    {
+      "expression": "the tallest",
+      "description": "having the greatest height"
+    },
+    {
+      "expression": "the shortest",
+      "description": "having the least height or length"
+    },
+    {
+      "expression": "the biggest",
+      "description": "having the greatest size"
+    },
+    {
+      "expression": "the smallest",
+      "description": "having the least size"
+    },
+    {
+      "expression": "the largest",
+      "description": "covering the greatest area or size"
+    },
+    {
+      "expression": "the fastest",
+      "description": "having the greatest speed"
+    },
+    {
+      "expression": "the slowest",
+      "description": "having the least speed"
+    },
+    {
+      "expression": "the heaviest",
+      "description": "having the greatest weight"
+    },
+    {
+      "expression": "the lightest",
+      "description": "having the least weight"
+    },
+    {
+      "expression": "the hottest",
+      "description": "having the highest temperature"
+    },
+    {
+      "expression": "the coldest",
+      "description": "having the lowest temperature"
+    },
+    {
+      "expression": "the highest",
+      "description": "reaching the greatest height above ground"
+    },
+    {
+      "expression": "the longest",
+      "description": "having the greatest length"
+    },
+    {
+      "expression": "the happiest",
+      "description": "feeling the greatest joy"
+    },
+    {
+      "expression": "the best",
+      "description": "irregular superlative of good"
+    },
+    {
+      "expression": "the worst",
+      "description": "irregular superlative of bad"
+    },
+    {
+      "expression": "the most colourful",
+      "description": "having the most bright colours"
+    },
+    {
+      "expression": "the most interesting",
+      "description": "holding the greatest interest"
+    }
+  ],
+  "examples": [
+    {
+      "question": "Write the superlative of tall.",
+      "steps": [
+        "Use the + tall + -est."
+      ],
+      "answer": "the tallest"
+    },
+    {
+      "question": "Write the superlative of big.",
+      "steps": [
+        "Double g before adding -est."
+      ],
+      "answer": "the biggest"
+    },
+    {
+      "question": "Write the superlative of heavy.",
+      "steps": [
+        "Change y to iest."
+      ],
+      "answer": "the heaviest"
+    },
+    {
+      "question": "Write the superlative of large.",
+      "steps": [
+        "Add -st only."
+      ],
+      "answer": "the largest"
+    },
+    {
+      "question": "Write the superlative of good.",
+      "steps": [
+        "Good is irregular."
+      ],
+      "answer": "the best"
+    },
+    {
+      "question": "Write the superlative of bad.",
+      "steps": [
+        "Bad is irregular."
+      ],
+      "answer": "the worst"
+    },
+    {
+      "question": "Choose: Mercury is the closest or the most close planet to the Sun?",
+      "steps": [
+        "Close is short and ends in e, so add -st."
+      ],
+      "answer": "the closest"
+    },
+    {
+      "question": "Correct: This is the more fast train.",
+      "steps": [
+        "Use the fastest for superlative comparison."
+      ],
+      "answer": "This is the fastest train."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "q1",
+      "type": "text",
+      "question": "Superlative of fast (include the)?",
+      "answer": "the fastest",
+      "solution": "Add -est after fast with the."
+    },
+    {
+      "id": "q2",
+      "type": "text",
+      "question": "Superlative of big (include the)?",
+      "answer": "the biggest",
+      "solution": "Double g and add -est."
+    },
+    {
+      "id": "q3",
+      "type": "text",
+      "question": "Superlative of hot (include the)?",
+      "answer": "the hottest",
+      "solution": "Double t and add -est."
+    },
+    {
+      "id": "q4",
+      "type": "text",
+      "question": "Superlative of happy (include the)?",
+      "answer": "the happiest",
+      "solution": "Change y to iest."
+    },
+    {
+      "id": "q5",
+      "type": "text",
+      "question": "Superlative of heavy (include the)?",
+      "answer": "the heaviest",
+      "solution": "Change y to iest."
+    },
+    {
+      "id": "q6",
+      "type": "text",
+      "question": "Superlative of large (include the)?",
+      "answer": "the largest",
+      "solution": "Add -st to words ending in e."
+    },
+    {
+      "id": "q7",
+      "type": "text",
+      "question": "Superlative of long (include the)?",
+      "answer": "the longest",
+      "solution": "Add -est after long."
+    },
+    {
+      "id": "q8",
+      "type": "text",
+      "question": "Superlative of high (include the)?",
+      "answer": "the highest",
+      "solution": "Add -est after high."
+    },
+    {
+      "id": "q9",
+      "type": "text",
+      "question": "Superlative of good (include the)?",
+      "answer": "the best",
+      "solution": "Good has the irregular superlative the best."
+    },
+    {
+      "id": "q10",
+      "type": "text",
+      "question": "Superlative of bad (include the)?",
+      "answer": "the worst",
+      "solution": "Bad has the irregular superlative the worst."
+    },
+    {
+      "id": "q11",
+      "type": "text",
+      "question": "Complete: A cheetah is ___ land animal. (faster or the fastest)",
+      "answer": "the fastest",
+      "solution": "We are comparing among all land animals."
+    },
+    {
+      "id": "q12",
+      "type": "text",
+      "question": "Complete: That is ___ painting in the exhibition. (the most colourful or colourfullest)",
+      "answer": "the most colourful",
+      "solution": "Longer adjectives use the most."
+    },
+    {
+      "id": "q13",
+      "type": "text",
+      "question": "Complete: Which is ___ planet in our solar system? (the biggest or bigger)",
+      "answer": "the biggest",
+      "solution": "We compare all eight planets."
+    },
+    {
+      "id": "q14",
+      "type": "text",
+      "question": "Complete: Yesterday was ___ day of the week. (the coldest or colder)",
+      "answer": "the coldest",
+      "solution": "A week has seven days."
+    },
+    {
+      "id": "q15",
+      "type": "text",
+      "question": "Correct: Mount Kinabalu is highest mountain in Malaysia.",
+      "answer": "Mount Kinabalu is the highest mountain in Malaysia.",
+      "solution": "Always place the before a superlative.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q16",
+      "type": "text",
+      "question": "Correct: This durian is the goodest fruit.",
+      "answer": "This durian is the best fruit.",
+      "solution": "Use the irregular form the best.",
+      "caseSensitive": true
+    },
+    {
+      "id": "q17",
+      "type": "open",
+      "question": "Write two sentences comparing three animals using superlatives.",
+      "answer": "The giraffe is the tallest animal here. The blue whale is the biggest animal on Earth.",
+      "solution": "Use the + superlative adjective accurately."
+    },
+    {
+      "id": "q18",
+      "type": "open",
+      "question": "Write one sentence about the most interesting place in Malaysia using the most.",
+      "answer": "Penang is the most interesting place I have visited.",
+      "solution": "Use the most + longer adjective."
+    }
+  ],
+  "summary": "Use the + -est for short adjectives (the tallest, the biggest, the happiest), the most for longer adjectives, and remember the best and the worst for good and bad.",
+  "relatedTopics": ["primary-3-comparatives", "primary-3-animals", "primary-3-countries"]
+}

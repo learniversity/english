@@ -22,16 +22,16 @@
       "description": "Use has got with a singular subject."
     },
     {
-      "expression": "gills",
-      "description": "Many fish absorb oxygen through their gills."
+      "expression": "Fish breathe through gills.",
+      "description": "Use plural nouns with a plural verb to talk about animals in general."
     },
     {
       "expression": "A camel can survive in dry places.",
       "description": "Use can to express an ability."
     },
     {
-      "expression": "An animal that mainly eats plants.",
-      "description": "Herbivores feed on plant material."
+      "expression": "A herbivore eats plants because it needs energy.",
+      "description": "Use because to explain a reason."
     }
   ],
   "vocabulary": [
@@ -271,7 +271,7 @@
   "exercises": [
     {
       "id": "q1",
-      "type": "text",
+      "type": "open",
       "question": "Where does a tiger live?",
       "answer": "A tiger can live in a forest.",
       "solution": "Use lives in or can live in to name a habitat."
@@ -292,14 +292,14 @@
     },
     {
       "id": "q4",
-      "type": "text",
+      "type": "open",
       "question": "Describe a camel.",
       "answer": "A camel can survive in dry places.",
       "solution": "Use can to express an ability."
     },
     {
       "id": "q5",
-      "type": "text",
+      "type": "open",
       "question": "What is a herbivore?",
       "answer": "An animal that mainly eats plants.",
       "solution": "Herbivores feed on plant material."
@@ -397,5 +397,5 @@
     }
   ],
   "summary": "Use lives in for a habitat and eats for food. Use has got for body features and can for abilities. Use plural nouns when describing animals in general.",
-  "relatedTopics": []
+  "relatedTopics": ["primary-3-comparatives", "primary-3-superlatives", "primary-3-environment"]
 }
