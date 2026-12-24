@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-question-tags-deduction",
+  "title": "Question Tags and Modals of Deduction (Must/Might/Can't)",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Confirm facts smoothly using question tags and make sharp logical deductions with must, might/could and can't.",
+  "definition": "Question tags are mini questions added to the end of statements to check agreement. Modals of deduction express how certain you feel about a clue.",
+  "rules": [
+    "Question tags reverse polarity: POSITIVE statement → NEGATIVE tag (It's locked, isn't it?); NEGATIVE statement → POSITIVE tag (They weren't late, were they?).",
+    "Match the auxiliary verb (is/are/was/were/can/will/have/do/does/did) and use a pronoun subject in the tag (Amir → he, pupils → they).",
+    "Special tag: I am right, AREN'T I? (NOT amn't I?).",
+    "Modals of deduction (+ base verb): MUST = almost certain YES; MIGHT / COULD = possible; CAN'T = almost certain NO.",
+    "Always separate the statement from its question tag with a comma, and finish with a question mark."
+  ],
+  "grammar": [
+    { "expression": "The witness saw a blue bicycle, didn't she?", "description": "Positive past simple statement → negative tag didn't she?" },
+    { "expression": "You haven't lost the map, have you?", "description": "Negative present perfect → positive tag have you?" },
+    { "expression": "The grass is soaking wet — it must be raining heavily outside.", "description": "Use must for strong logical certainty." },
+    { "expression": "That blurred shape might be a hornbill, or it could be an eagle.", "description": "Use might/could for uncertain possibility." },
+    { "expression": "That footprint is huge; it can't belong to a small kitten!", "description": "Use can't for logical impossibility." }
+  ],
+  "vocabulary": [
+    { "expression": "question tag", "description": "short mini-question added to confirm a statement" },
+    { "expression": "polarity", "description": "positive vs negative balance between statement and tag" },
+    { "expression": "must", "description": "modal of deduction meaning almost certain something is true" },
+    { "expression": "can't", "description": "modal of deduction meaning almost certain something is impossible" },
+    { "expression": "might / could", "description": "modals of deduction meaning something is possible" },
+    { "expression": "certainty", "description": "feeling sure that something is true" },
+    { "expression": "impossibility", "description": "knowing something logically cannot be true" },
+    { "expression": "aren't I", "description": "special question tag matching 'I am ...'" },
+    { "expression": "didn't", "description": "negative tag auxiliary for past simple statements" },
+    { "expression": "doesn't", "description": "negative tag auxiliary for he/she/it present simple" },
+    { "expression": "don't", "description": "negative tag auxiliary for I/you/we/they present simple" },
+    { "expression": "hasn't", "description": "negative tag auxiliary matching has" },
+    { "expression": "won't", "description": "negative tag auxiliary matching will" },
+    { "expression": "logical", "description": "based on clear reasoning and clues" },
+    { "expression": "confirm", "description": "to check that a fact or guess is correct" },
+    { "expression": "pronoun", "description": "used inside every question tag instead of repeating nouns" }
+  ],
+  "examples": [
+    { "question": "Add tag: This clue is useful, ___?", "steps": ["Positive is → negative isn't it?"], "answer": "isn't it" },
+    { "question": "Add tag: Mei Ling lives in Ipoh, ___?", "steps": ["Present simple singular positive → doesn't she?"], "answer": "doesn't she" },
+    { "question": "Add tag: They didn't see anyone, ___?", "steps": ["Negative didn't → positive did they?"], "answer": "did they" },
+    { "question": "Add tag: I'm on time today, ___?", "steps": ["Special rule for I am → aren't I."], "answer": "aren't I" },
+    { "question": "Deduction: All the lights are off and nobody answers. They ___ be asleep. (must or can't)", "steps": ["Strong positive certainty = must."], "answer": "must" },
+    { "question": "Deduction: She is in London right now, so that ___ be her outside! (must or can't)", "steps": ["Impossible = can't."], "answer": "can't" },
+    { "question": "Deduction: I'm not sure whose keys these are. They ___ be Bala's. (might or must)", "steps": ["Uncertain possibility = might."], "answer": "might" },
+    { "question": "Correct: hes a clever detective isnt he", "steps": ["Add apostrophes, comma and question mark; capitalise He's."], "answer": "He's a clever detective, isn't he?" }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete the tag: The library is closed, ___?", "answer": "isn't it", "solution": "Positive is → negative isn't it." },
+    { "id": "q2", "type": "text", "question": "Complete the tag: You aren't tired, ___?", "answer": "are you", "solution": "Negative aren't → positive are you." },
+    { "id": "q3", "type": "text", "question": "Complete the tag: Amir likes mysteries, ___?", "answer": "doesn't he", "solution": "Present simple likes → doesn't he." },
+    { "id": "q4", "type": "text", "question": "Complete the tag: They found the clue, ___?", "answer": "didn't they", "solution": "Past simple found → didn't they." },
+    { "id": "q5", "type": "text", "question": "Complete the tag: Farah can't swim yet, ___?", "answer": "can she", "solution": "Negative can't → positive can she." },
+    { "id": "q6", "type": "text", "question": "Complete the tag: We won't be late, ___?", "answer": "will we", "solution": "Negative won't → positive will we." },
+    { "id": "q7", "type": "text", "question": "Complete the tag: He has checked the lock, ___?", "answer": "hasn't he", "solution": "Positive has → negative hasn't he." },
+    { "id": "q8", "type": "text", "question": "Complete the tag: I'm the next speaker, ___?", "answer": "aren't I", "solution": "Special tag for I am is aren't I." },
+    { "id": "q9", "type": "text", "question": "Complete: He just ate three plates of rice — he ___ be full! (must or can't)", "answer": "must", "solution": "Logical certainty = must." },
+    { "id": "q10", "type": "text", "question": "Complete: That locked box weighs almost nothing. It ___ contain heavy stones. (must or can't)", "answer": "can't", "solution": "Logically impossible = can't." },
+    { "id": "q11", "type": "text", "question": "Complete: I'm not completely sure, so it ___ be a prank. (might or must)", "answer": "might", "solution": "Uncertain possibility = might." },
+    { "id": "q12", "type": "text", "question": "Complete: The ground is dry; it ___ be raining outside. (must or can't)", "answer": "can't", "solution": "Dry ground contradicts rain." },
+    { "id": "q13", "type": "text", "question": "Complete: Listen — someone is knocking. It ___ be our neighbour. (could or can't)", "answer": "could", "solution": "Possible deduction = could." },
+    { "id": "q14", "type": "text", "question": "Complete the tag: The boys were brave, ___?", "answer": "weren't they", "solution": "Positive were → negative weren't they." },
+    { "id": "q15", "type": "text", "question": "Which punctuation mark separates a statement from its question tag?", "answer": "comma", "solution": "Always place a comma before the tag." },
+    { "id": "q16", "type": "text", "question": "Correct: she doesnt know the secret does she", "answer": "She doesn't know the secret, does she?", "solution": "Capitalise She, add apostrophe in doesn't, comma before tag and question mark.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences making logical deductions about a puddle of water near a locked classroom door using must, might and can't.", "answer": "A roof leak must be dripping right above that spot. Someone might have spilled their water bottle earlier before locking up. It can't be seawater because our school is far from the coast.", "solution": "Base each modal accurately on certainty level." },
+    { "id": "q18", "type": "open", "question": "Write three short sentences with accurate question tags (one present, one past, one using aren't I).", "answer": "Your sister speaks Tamil fluently, doesn't she? You visited Melaka last weekend, didn't you? I'm sitting in the correct row, aren't I?", "solution": "Reverse polarity, match auxiliaries and use pronouns." }
+  ],
+  "summary": "Reverse positive/negative polarity with matching pronoun tags (and aren't I for I am), and express certainty using must, might/could and can't.",
+  "relatedTopics": ["primary-6-mysteries-clues-evidence", "primary-6-reading-fiction-mysteries", "primary-5-connectors-modals-review"]
+}

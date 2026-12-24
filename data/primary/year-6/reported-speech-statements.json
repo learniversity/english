@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-reported-speech-statements",
+  "title": "Reported Speech: Statements and Pronouns",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Report what other people said accurately by changing pronouns, shifting verb tenses one step back and distinguishing say from tell.",
+  "definition": "Reported (indirect) speech shares the meaning of someone's words without quotation marks.",
+  "rules": [
+    "Use SAY (that) without a person object (He said that...), OR TELL + person (that) (He told me that...). Never say 'He told that...'.",
+    "Remove inverted commas when changing direct speech into reported speech.",
+    "Shift tenses one step back after said/told: present simple → past simple, am/is/are → was/were, can → could, will → would.",
+    "Adjust pronouns and possessives to match the new speaker (I → he/she, my → his/her, we → they).",
+    "Update time/place words when needed: today → that day, tomorrow → the next day, here → there."
+  ],
+  "grammar": [
+    { "expression": "Amir said that he wanted to volunteer on Saturday.", "description": "Direct: \"I want to volunteer on Saturday.\" (I→he, want→wanted)." },
+    { "expression": "Puan Siti told us that the campaign was starting early.", "description": "Use told + person object us; is→was." },
+    { "expression": "Mei Ling said she could design the recycling posters.", "description": "Shift can → could; that is optional." },
+    { "expression": "They told the reporter that they would protect the river.", "description": "Shift will → would and we → they." },
+    { "expression": "Daniel said that his class was ready for the debate that day.", "description": "Shift my→his, is→was, today→that day." }
+  ],
+  "vocabulary": [
+    { "expression": "direct speech", "description": "exact spoken words inside inverted commas" },
+    { "expression": "reported speech", "description": "sharing someone's message without inverted commas" },
+    { "expression": "backshift", "description": "moving a verb tense one step back into the past" },
+    { "expression": "said", "description": "reporting verb used without a listener object (said that...)" },
+    { "expression": "told", "description": "reporting verb needing a listener object (told me that...)" },
+    { "expression": "could", "description": "reported past form of can" },
+    { "expression": "would", "description": "reported past form of will" },
+    { "expression": "was / were", "description": "reported past forms of am/is/are" },
+    { "expression": "that day", "description": "reported form of today" },
+    { "expression": "the next day", "description": "reported form of tomorrow" },
+    { "expression": "the day before", "description": "reported form of yesterday" },
+    { "expression": "there", "description": "reported form of here" },
+    { "expression": "pronoun shift", "description": "changing I/we/my to he/she/they/his/her" },
+    { "expression": "reporting verb", "description": "verb introducing speech, such as said, told, explained" },
+    { "expression": "explained", "description": "clear reporting verb showing someone gave a reason" },
+    { "expression": "promised", "description": "reporting verb for a commitment" }
+  ],
+  "examples": [
+    { "question": "Choose: She ___ me that the bus was late. (said or told)", "steps": ["Listener object me requires told."], "answer": "told" },
+    { "question": "Choose: He ___ that he liked history. (said or told)", "steps": ["No listener object → said."], "answer": "said" },
+    { "question": "Tense shift: will → ___", "steps": ["One step back = would."], "answer": "would" },
+    { "question": "Tense shift: can → ___", "steps": ["One step back = could."], "answer": "could" },
+    { "question": "Report: Farah said, \"I am tired.\"", "steps": ["I → she, am → was."], "answer": "Farah said that she was tired." },
+    { "question": "Time shift: tomorrow → ___", "steps": ["Reported form = the next day."], "answer": "the next day" },
+    { "question": "Time shift: today → ___", "steps": ["Reported form = that day."], "answer": "that day" },
+    { "question": "Correct: bala told that he was happy.", "steps": ["Capitalise Bala; add listener object me after told (or use said)."], "answer": "Bala said that he was happy." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Choose: Our teacher ___ us that the debate was postponed. (said or told)", "answer": "told", "solution": "Listener object us requires told." },
+    { "id": "q2", "type": "text", "question": "Choose: Kavita ___ that she supported the campaign. (said or told)", "answer": "said", "solution": "No listener object takes said." },
+    { "id": "q3", "type": "text", "question": "Tense shift in reported speech: can → ___", "answer": "could", "solution": "Shift can to could." },
+    { "id": "q4", "type": "text", "question": "Tense shift in reported speech: will → ___", "answer": "would", "solution": "Shift will to would." },
+    { "id": "q5", "type": "text", "question": "Tense shift: am / is → ___", "answer": "was", "solution": "Shift am/is to was." },
+    { "id": "q6", "type": "text", "question": "Tense shift: are → ___", "answer": "were", "solution": "Shift are to were." },
+    { "id": "q7", "type": "text", "question": "Pronoun shift: Siti said, \"I love science.\" → Siti said that ___ loved science.", "answer": "she", "solution": "I refers to Siti → she." },
+    { "id": "q8", "type": "text", "question": "Pronoun shift: \"We are ready,\" they said. → They said that ___ were ready.", "answer": "they", "solution": "We refers to them → they." },
+    { "id": "q9", "type": "text", "question": "Time shift: today → ___ day.", "answer": "that", "solution": "Today shifts to that day." },
+    { "id": "q10", "type": "text", "question": "Time shift: tomorrow → the ___ day.", "answer": "next", "solution": "Tomorrow shifts to the next day." },
+    { "id": "q11", "type": "text", "question": "Place shift: here → ___", "answer": "there", "solution": "Here shifts to there." },
+    { "id": "q12", "type": "text", "question": "Complete: Amir said that he ___ swim well. (can or could)", "answer": "could", "solution": "Backshift can → could after said." },
+    { "id": "q13", "type": "text", "question": "Complete: They told me they ___ help recycle. (will or would)", "answer": "would", "solution": "Backshift will → would after told." },
+    { "id": "q14", "type": "text", "question": "Complete: Mei Ling explained that she ___ her notes. (needed or need)", "answer": "needed", "solution": "Backshift present simple need → past needed." },
+    { "id": "q15", "type": "text", "question": "Are inverted commas kept in reported speech? (yes or no)", "answer": "no", "solution": "Reported speech never uses inverted commas." },
+    { "id": "q16", "type": "text", "question": "Correct: ravi said me that he liked art", "answer": "Ravi told me that he liked art.", "solution": "Capitalise Ravi, replace said me with told me and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Rewrite these two quotes in reported speech: (1) \"I will bring recycling bags tomorrow,\" said Aina. (2) \"We can clean the drain,\" the boys told me.", "answer": "(1) Aina said that she would bring recycling bags the next day.\n(2) The boys told me that they could clean the drain.", "solution": "Shift pronouns, tenses and time words cleanly." },
+    { "id": "q18", "type": "open", "question": "Write two reported speech sentences summarising helpful advice a teacher or parent gave you recently.", "answer": "My teacher told us that proofreading carefully prevented silly spelling errors. My mother said that she would help me rehearse my presentation that evening.", "solution": "Use say without an object or tell + object." }
+  ],
+  "summary": "Use said without an object and told + object, drop inverted commas, update pronouns and time words, and backshift tenses one step into the past.",
+  "relatedTopics": ["primary-6-opinions-community-issues", "primary-6-listening-news-interviews", "primary-5-writing-paragraphs-linking"]
+}

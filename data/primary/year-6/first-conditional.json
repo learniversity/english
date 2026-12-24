@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-first-conditional",
+  "title": "First Conditional (If + Present Simple, Will)",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Talk about real, likely future possibilities, warnings, promises and cause-and-effect choices using the first conditional.",
+  "definition": "The first conditional links a real present/future condition (if + present simple) to its likely result (will/won't + base verb).",
+  "rules": [
+    "Structure: If + subject + PRESENT SIMPLE, subject + WILL / WON'T + base verb.",
+    "NEVER put will inside the if-clause! Say If it rains, we will stay (NOT If it will rain...).",
+    "You can swap the clauses: omit the comma when the result comes first (We will stay indoors if it rains).",
+    "Use unless to mean if ... not: You won't succeed unless you try (= if you don't try).",
+    "Modals like might or can can sometimes replace will for weaker possibility or permission."
+  ],
+  "grammar": [
+    { "expression": "If the protagonist tells the truth, everyone will forgive her.", "description": "If + present simple, comma, will + base verb." },
+    { "expression": "We will miss the ferry if we don't hurry to the jetty.", "description": "No comma when the if-clause comes second." },
+    { "expression": "If you drop plastic into the river, turtles may mistake it for food.", "description": "May/might replaces will for possible results." },
+    { "expression": "Unless you check the map carefully, you will take the wrong trail.", "description": "Unless means if ... not." },
+    { "expression": "What will happen if nobody speaks up about bullying?", "description": "Question form in first conditional." }
+  ],
+  "vocabulary": [
+    { "expression": "first conditional", "description": "structure for real, possible future situations and results" },
+    { "expression": "condition", "description": "the if-part that must happen first" },
+    { "expression": "result", "description": "what happens as a consequence of the condition" },
+    { "expression": "if-clause", "description": "the clause beginning with if (uses present simple)" },
+    { "expression": "main clause", "description": "the result clause (uses will/won't + base verb)" },
+    { "expression": "unless", "description": "means 'if not' — followed by a positive verb" },
+    { "expression": "consequence", "description": "an outcome caused by an earlier action or choice" },
+    { "expression": "warning", "description": "alerting someone to a likely future danger" },
+    { "expression": "promise", "description": "firm commitment using will/won't" },
+    { "expression": "likely", "description": "having a good chance of happening" },
+    { "expression": "clause order", "description": "placing either the if-clause or main clause first" },
+    { "expression": "comma rule", "description": "use a comma ONLY when the if-clause comes first" },
+    { "expression": "will not / won't", "description": "negative future result form" },
+    { "expression": "don't / doesn't", "description": "negative present simple inside the if-clause" },
+    { "expression": "forgive", "description": "to stop feeling angry at someone for a mistake" },
+    { "expression": "succeed", "description": "to achieve what you set out to do" }
+  ],
+  "examples": [
+    { "question": "Complete: If it ___ tomorrow, we'll cancel the picnic. (rains or will rain)", "steps": ["If-clause takes present simple rains."], "answer": "rains" },
+    { "question": "Complete: If you study hard, you ___ pass. (will or do)", "steps": ["Main result clause takes will."], "answer": "will" },
+    { "question": "Complete: We will leave early if the bus ___ on time. (arrives or will arrive)", "steps": ["If-clause takes present simple arrives."], "answer": "arrives" },
+    { "question": "Complete: ___ you listen carefully, you won't miss the clue. (If or Unless)", "steps": ["Positive meaning = If."], "answer": "If" },
+    { "question": "Complete: You won't catch the train ___ you run! (if or unless)", "steps": ["If not = unless."], "answer": "unless" },
+    { "question": "Needs a comma? 'We will cheer if they win.'", "steps": ["If-clause is second → no comma needed."], "answer": "no" },
+    { "question": "Complete: If she ___ tell the truth, the mystery will deepen. (doesn't or won't)", "steps": ["Negative present simple for she = doesn't."], "answer": "doesn't" },
+    { "question": "Correct: if he will run, he catches the bus.", "steps": ["Capitalise If; swap tenses cleanly."], "answer": "If he runs, he will catch the bus." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: If Amir ___ his homework early, he will watch the match. (finishes or will finish)", "answer": "finishes", "solution": "Use present simple inside the if-clause." },
+    { "id": "q2", "type": "text", "question": "Complete: If we protect forests, wildlife ___ survive. (will or does)", "answer": "will", "solution": "Use will in the main result clause." },
+    { "id": "q3", "type": "text", "question": "Complete: They ___ get wet if they forget their umbrellas. (will or are)", "answer": "will", "solution": "Result clause takes will." },
+    { "id": "q4", "type": "text", "question": "Complete: If Farah ___ practise daily, she won't improve. (doesn't or won't)", "answer": "doesn't", "solution": "Negative present simple for Farah." },
+    { "id": "q5", "type": "text", "question": "Complete: ___ you pack a torch, you won't see inside the cave. (If or Unless)", "answer": "Unless", "solution": "Unless means if you don't." },
+    { "id": "q6", "type": "text", "question": "Complete: What will happen if the power ___ out? (goes or will go)", "answer": "goes", "solution": "If-clause uses present simple goes." },
+    { "id": "q7", "type": "text", "question": "Complete: If Daniel ___ polite, everyone will help him. (is or will be)", "answer": "is", "solution": "Present simple of be = is." },
+    { "id": "q8", "type": "text", "question": "Complete: She won't trust us ___ we tell the truth. (if or unless)", "answer": "unless", "solution": "Unless = if not." },
+    { "id": "q9", "type": "text", "question": "Complete: If the path ___ tonight, it will get slippery. (freezes or will freeze)", "answer": "freezes", "solution": "Use present simple freezes." },
+    { "id": "q10", "type": "text", "question": "Complete: We will miss the show ___ we leave right now. (unless or and)", "answer": "unless", "solution": "Unless expresses the negative condition." },
+    { "id": "q11", "type": "text", "question": "Complete: If the boys ___ fast, they'll catch the ferry. (walk or will walk)", "answer": "walk", "solution": "Plural boys takes present simple walk." },
+    { "id": "q12", "type": "text", "question": "Complete: If I find your wallet, I ___ return it immediately. (will or would)", "answer": "will", "solution": "First conditional promise takes will." },
+    { "id": "q13", "type": "text", "question": "Complete: If it rains tonight, the match ___ be cancelled. (might or is)", "answer": "might", "solution": "Might expresses weaker future possibility." },
+    { "id": "q14", "type": "text", "question": "Should you place a comma when the main clause comes first? (yes or no)", "answer": "no", "solution": "Only add a comma after an opening if-clause." },
+    { "id": "q15", "type": "text", "question": "Which tense is NEVER allowed inside the if-clause of a first conditional? (present simple or will)", "answer": "will", "solution": "Never use will inside the if-clause." },
+    { "id": "q16", "type": "text", "question": "Correct: if you will listen carefully you will hear the owl", "answer": "If you listen carefully, you will hear the owl.", "solution": "Capitalise If, drop first will, add comma and full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three first conditional sentences about everyday school, environment or safety choices.", "answer": "If we turn off unused fans, our school will save electricity. You will stay safe during a power cut if you keep a torch ready. Unless everyone sorts rubbish properly, our recycling efforts won't succeed.", "solution": "Keep present simple in if/unless clauses and will/won't in result clauses." },
+    { "id": "q18", "type": "open", "question": "Write one first conditional moral-choice sentence for a story hero.", "answer": "If the hero confesses to breaking the heirloom, his grandmother will forgive him and trust him again.", "solution": "Show a clear condition and consequence." }
+  ],
+  "summary": "Always keep present simple inside the if/unless clause, put will/won't (or might) in the result clause, and add a comma only when the if-clause starts the sentence.",
+  "relatedTopics": ["primary-6-story-genres-mysteries", "primary-6-future-arrangements-review", "primary-6-debating-opinions-agreeing"]
+}

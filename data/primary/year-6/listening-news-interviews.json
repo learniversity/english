@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-listening-news-interviews",
+  "title": "Listening to News Bulletins, Interviews and Debates",
+  "level": "primary-6",
+  "category": "Listening",
+  "introduction": "Follow fast-paced news bulletins, expert interviews and short classroom debates by extracting key facts, speaker stances and reported details.",
+  "definition": "Critical listening identifies main news facts (Who, What, Where, When, Why), detects each speaker's viewpoint and spots changes or bias.",
+  "rules": [
+    "Listen for the 5Ws in news bulletins: Who, What, Where, When and Why.",
+    "Distinguish fact from speaker opinion: phrases like 'I believe', 'arguably' or 'in my view' mark opinion.",
+    "Track speaker agreement/disagreement carefully during two-person debates.",
+    "Watch for corrections, numbers, dates and British pronunciation cues (e.g. schedule, aluminium).",
+    "Summarise what a speaker said accurately in reported speech after listening."
+  ],
+  "grammar": [
+    { "expression": "The newsreader reported that normal power supply returned by 6.30 p.m.", "description": "Summarise bulletin updates with reported speech." },
+    { "expression": "While Speaker A supported longer breaks, Speaker B disagreed politely.", "description": "Compare two debate stances concisely." },
+    { "expression": "Did the expert say the figure rose by twelve or twenty percent?", "description": "Verify tricky -teen vs -ty numbers." },
+    { "expression": "Her calm voice suggested she wasn't worried about the delay.", "description": "Infer attitude from vocal tone." },
+    { "expression": "Key takeaway: citizens can save energy simply by switching off standby plugs.", "description": "Distil central message after listening." }
+  ],
+  "vocabulary": [
+    { "expression": "news bulletin", "description": "a brief radio or TV summary of current news stories" },
+    { "expression": "newsreader", "description": "a presenter who reads out the news (British English)" },
+    { "expression": "stance", "description": "a speaker's clear position for or against an issue" },
+    { "expression": "consensus", "description": "general agreement reached by most participants" },
+    { "expression": "discrepancy", "description": "a noticeable mismatch between two facts or figures" },
+    { "expression": "standby", "description": "low-power sleep mode on switched-in appliances" },
+    { "expression": "stress", "description": "extra vocal emphasis placed on an important word" },
+    { "expression": "infer", "description": "to read a speaker's hidden attitude from tone or choice of words" },
+    { "expression": "paraphrase", "description": "to restate what someone said in your own words" },
+    { "expression": "verify", "description": "to confirm exact dates, figures or spelling" },
+    { "expression": "summary", "description": "a brief overview of main points only" },
+    { "expression": "unbiased", "description": "neutral and not favouring any single side" },
+    { "expression": "hesitation", "description": "a brief pause suggesting doubt or careful thinking" },
+    { "expression": "key takeaway", "description": "the single most important lesson or message" },
+    { "expression": "attribution", "description": "naming who gave a specific quote or fact" },
+    { "expression": "follow-up", "description": "a second interview question probing deeper" }
+  ],
+  "examples": [
+    { "question": "Transcript: 'Over 15 — sorry, 50 — volunteers joined the clean-up.' Which number?", "steps": ["Listen after sorry for the corrected number."], "answer": "50" },
+    { "question": "What British English word names a presenter reading out the news?", "steps": ["British English uses newsreader."], "answer": "newsreader" },
+    { "question": "Which word means restating a speaker's point in your own words?", "steps": ["Own words = paraphrase."], "answer": "paraphrase" },
+    { "question": "Which word means general agreement reached in a group?", "steps": ["Group agreement = consensus."], "answer": "consensus" },
+    { "question": "Which word names a speaker's position for or against a topic?", "steps": ["Position = stance."], "answer": "stance" },
+    { "question": "Transcript: 'In my opinion, trains are safer.' Is this a fact or an opinion?", "steps": ["In my opinion signals opinion."], "answer": "opinion" },
+    { "question": "What should you always check between confusing words like fourteen and forty?", "steps": ["Word stress on -teen vs -ty."], "answer": "stress" },
+    { "question": "Correct: the newsreader reported the weather update", "steps": ["Capitalise The and end with a full stop."], "answer": "The newsreader reported the weather update." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Transcript: 'The new station opens in May — actually, June 2027.' Final month?", "answer": "June", "solution": "Listen past self-correction actually." },
+    { "id": "q2", "type": "text", "question": "Transcript: 'Fifteen pupils? No, fifty pupils attended the workshop.' Final number?", "answer": "50", "solution": "Careful with -teen vs -ty corrections." },
+    { "id": "q3", "type": "text", "question": "What British English word names the presenter reading a radio news bulletin?", "answer": "newsreader", "solution": "Newsreader is standard British English." },
+    { "id": "q4", "type": "text", "question": "Which word means a short radio or TV news update? News ___.", "answer": "bulletin", "solution": "News bulletins report the 5Ws quickly." },
+    { "id": "q5", "type": "text", "question": "Which word names a speaker's side for or against an issue?", "answer": "stance", "solution": "Track each speaker's stance during debates." },
+    { "id": "q6", "type": "text", "question": "Which word means broad agreement among speakers?", "answer": "consensus", "solution": "Groups aim for fair consensus." },
+    { "id": "q7", "type": "text", "question": "Which verb means retelling a spoken point in your own words?", "answer": "paraphrase", "solution": "Paraphrasing proves true comprehension." },
+    { "id": "q8", "type": "text", "question": "Which word means a mismatch between two reported numbers?", "answer": "discrepancy", "solution": "Check discrepancies by re-listening." },
+    { "id": "q9", "type": "text", "question": "Which adjective means neutral and not favouring one side?", "answer": "unbiased", "solution": "Good bulletins stay unbiased." },
+    { "id": "q10", "type": "text", "question": "Transcript: 'Arguably, this is Malaysia's finest library.' Fact or opinion?", "answer": "opinion", "solution": "Arguably introduces a viewpoint." },
+    { "id": "q11", "type": "text", "question": "Transcript: 'Water levels fell by 1.2 metres overnight.' Fact or opinion?", "answer": "fact", "solution": "Measurable data = fact." },
+    { "id": "q12", "type": "text", "question": "Which word means extra vocal emphasis distinguishing fourTEEN from FORty?", "answer": "stress", "solution": "Word stress clarifies numbers." },
+    { "id": "q13", "type": "text", "question": "What phrase names the most important message of a broadcast? Key ___.", "answer": "takeaway", "solution": "Capture the key takeaway in one line." },
+    { "id": "q14", "type": "text", "question": "Transcript: 'She hesitated twice before naming the price.' Was she certain or unsure?", "answer": "unsure", "solution": "Hesitation often reflects doubt." },
+    { "id": "q15", "type": "text", "question": "What five question words guide news listening? Who, What, Where, When and ___?", "answer": "Why", "solution": "The 5Ws capture core news facts." },
+    { "id": "q16", "type": "text", "question": "Correct: listen for the five ws in every bulletin", "answer": "Listen for the five Ws in every bulletin.", "solution": "Capitalise Listen and Ws; end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Transcript: 'Speaker A: We should ban plastic bags completely to save marine turtles. Speaker B: I agree turtles need protection, though small shops need affordable paper options first.' Summarise both stances in two sentences.", "answer": "Speaker A firmly supports an immediate ban on plastic bags to protect sea turtles. Speaker B agrees with protecting marine life, but argues small shops need affordable alternatives first.", "solution": "Paraphrase both viewpoints fairly and objectively." },
+    { "id": "q18", "type": "open", "question": "Report this bulletin line in reported speech: The newsreader said, \"Power supply will return across Ipoh by 8.00 p.m. tonight.\"", "answer": "The newsreader said that power supply would return across Ipoh by 8.00 p.m. that night.", "solution": "Backshift will→would and shift tonight→that night." }
+  ],
+  "summary": "Extract the 5Ws from bulletins, catch tricky -teen/-ty stress and self-corrections, separate facts from opinions, and paraphrase debate stances fairly.",
+  "relatedTopics": ["primary-6-reported-speech-statements", "primary-6-debating-opinions-agreeing", "primary-6-reading-reports-persuasive"]
+}

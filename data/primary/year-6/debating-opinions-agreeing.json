@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-debating-opinions-agreeing",
+  "title": "Expressing Opinions, Agreeing and Disagreeing Politely",
+  "level": "primary-6",
+  "category": "Speaking",
+  "introduction": "Participate confidently in Year 6 class discussions and mini-debates by stating opinions clearly, backing them with reasons and disagreeing respectfully.",
+  "definition": "Debate speaking skills help groups explore different perspectives productively using polite agreement, respectful disagreement and evidence.",
+  "rules": [
+    "Introduce viewpoints politely: In my view, ..., I firmly believe ..., Personally, I think ...",
+    "Agree smoothly and build on the idea: I completely agree, and furthermore ... / That's a valid point.",
+    "Disagree respectfully — soften before opposing: I see your point, however ..., I respect your view, but ...",
+    "Support every spoken point with one concrete reason or example (for instance, because).",
+    "Never interrupt another speaker; wait your turn and keep a calm, steady tone."
+  ],
+  "grammar": [
+    { "expression": "I see your point, however I think safer cycle lanes should come first.", "description": "Concede politely before offering an alternative view." },
+    { "expression": "I couldn't agree more — cleaner parks benefit every generation.", "description": "Strong polite agreement expression." },
+    { "expression": "What makes you think printed books are better than e-books?", "description": "Open respectful follow-up question in a debate." },
+    { "expression": "In my view, uniforms keep school life fair and affordable for families.", "description": "Clear opinion + supporting reason." },
+    { "expression": "If I may add one more example, gotong-royong days build neighbourhood trust.", "description": "Polite interruption / addition phrase." }
+  ],
+  "vocabulary": [
+    { "expression": "In my view", "description": "polite phrase introducing a personal opinion" },
+    { "expression": "valid point", "description": "a reasonable, well-supported argument" },
+    { "expression": "I see your point", "description": "phrase showing you understand someone's view before responding" },
+    { "expression": "couldn't agree more", "description": "strong idiom meaning I completely agree" },
+    { "expression": "respectfully", "description": "speaking politely with good manners" },
+    { "expression": "concede", "description": "to admit fairly that an opposing point has merit" },
+    { "expression": "counter-argument", "description": "an opposing reason answering another speaker's point" },
+    { "expression": "summarise", "description": "to sum up the main points of a discussion (British spelling)" },
+    { "expression": "clarify", "description": "to explain a point more clearly when misunderstood" },
+    { "expression": "motion", "description": "the formal statement debated for and against" },
+    { "expression": "proposer", "description": "the speaker arguing in favour of a debate motion" },
+    { "expression": "opposer", "description": "the speaker arguing against a debate motion" },
+    { "expression": "convincing", "description": "strong and believable enough to persuade listeners" },
+    { "expression": "interrupt", "description": "to speak before another person has finished" },
+    { "expression": "tone", "description": "the calm, polite or angry quality of a voice" },
+    { "expression": "conclusion", "description": "the final summary closing a speech" }
+  ],
+  "examples": [
+    { "question": "Best polite way to disagree with a classmate?", "steps": ["Acknowledge first, then disagree calmly."], "answer": "I see your point, however I disagree." },
+    { "question": "Which idiom means 'I completely agree'?", "steps": ["British idiom = I couldn't agree more."], "answer": "I couldn't agree more." },
+    { "question": "What is the formal statement debated in a school debate called?", "steps": ["Debate statement = motion."], "answer": "motion" },
+    { "question": "Which word names a speaker's reply answering an opposing idea?", "steps": ["Reply against = counter-argument."], "answer": "counter-argument" },
+    { "question": "Spell the British English verb meaning briefly sum up main points.", "steps": ["British English uses -ise."], "answer": "summarise" },
+    { "question": "What phrase politely acknowledges a good argument? That's a ___ point.", "steps": ["Reasonable point = valid point."], "answer": "valid" },
+    { "question": "Who argues FOR the motion in a formal debate?", "steps": ["In favour = proposer."], "answer": "proposer" },
+    { "question": "Correct: in my view, teamwork wins debates", "steps": ["Capitalise In and add a full stop."], "answer": "In my view, teamwork wins debates." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete strong agreement: I couldn't ___ more!", "answer": "agree", "solution": "Idiom: I couldn't agree more!" },
+    { "id": "q2", "type": "text", "question": "Complete polite disagreement: I see your ___, however I think differently.", "answer": "point", "solution": "Phrase: I see your point." },
+    { "id": "q3", "type": "text", "question": "Complete opinion opener: In my ___, reading daily builds vocabulary.", "answer": "view", "solution": "Phrase: In my view." },
+    { "id": "q4", "type": "text", "question": "What phrase praises a smart, fair point? That's a ___ point.", "answer": "valid", "solution": "Phrase: valid point." },
+    { "id": "q5", "type": "text", "question": "What is the formal topic statement of a debate called?", "answer": "motion", "solution": "Debaters argue for or against the motion." },
+    { "id": "q6", "type": "text", "question": "Who argues against a debate motion?", "answer": "opposer", "solution": "Proposer supports; opposer challenges." },
+    { "id": "q7", "type": "text", "question": "What is an argument answering the other team's claim called?", "answer": "counter-argument", "solution": "Counter-arguments respond with logic." },
+    { "id": "q8", "type": "text", "question": "Which verb means politely admitting an opponent made one fair point?", "answer": "concede", "solution": "Conceding shows fairness and maturity." },
+    { "id": "q9", "type": "text", "question": "Spell the British English verb meaning sum up key points (s__mm__r__se).", "answer": "summarise", "solution": "British English uses -ise." },
+    { "id": "q10", "type": "text", "question": "Which verb means speaking rudely before someone finishes?", "answer": "interrupt", "solution": "Never interrupt during discussions." },
+    { "id": "q11", "type": "text", "question": "Which adjective describes an argument strong enough to persuade?", "answer": "convincing", "solution": "Evidence makes arguments convincing." },
+    { "id": "q12", "type": "text", "question": "Which verb means explaining your idea more clearly when asked?", "answer": "clarify", "solution": "Clarify using a simple example." },
+    { "id": "q13", "type": "text", "question": "What wraps up a speaker's final main points?", "answer": "conclusion", "solution": "End with a clear conclusion." },
+    { "id": "q14", "type": "text", "question": "What quality of voice keeps a debate calm rather than angry?", "answer": "tone", "solution": "Keep a polite, steady tone." },
+    { "id": "q15", "type": "text", "question": "Complete: ___ I may add one point, cycling also reduces noise.", "answer": "If", "solution": "Polite phrase: If I may add." },
+    { "id": "q16", "type": "text", "question": "Correct: that is a valid point, however i disagree", "answer": "That is a valid point, however I disagree.", "solution": "Capitalise That and I, end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short four-line exchange between two Year 6 pupils politely debating: 'Should schools start thirty minutes later?'", "answer": "Aina: In my view, starting school thirty minutes later would help pupils sleep better and focus in class.\nRavi: I see your point, however parents might struggle to drop children off before heading to work.\nAina: That's a valid point. Perhaps schools could open the library early for pupils who arrive ahead of time.\nRavi: I couldn't agree more — that sounds like a fair compromise!", "solution": "Include polite openers, counter-argument and compromise." },
+    { "id": "q18", "type": "open", "question": "Give two reasons why respectful listening is essential during class debates.", "answer": "Respectful listening helps you understand opposing facts clearly before answering. It also keeps discussions friendly so everyone feels confident sharing ideas.", "solution": "Emphasise fairness, clarity and respect." }
+  ],
+  "summary": "Open opinions clearly, agree with warmth, soften disagreements with I see your point, support claims with evidence and keep a calm, respectful tone.",
+  "relatedTopics": ["primary-6-opinions-community-issues", "primary-6-first-conditional", "primary-6-writing-essays-persuasive"]
+}

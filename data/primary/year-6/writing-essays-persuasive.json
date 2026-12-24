@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-writing-essays-persuasive",
+  "title": "Writing Opinion Essays, Formal Emails and Process Explanations",
+  "level": "primary-6",
+  "category": "Writing",
+  "introduction": "Write structured upper-primary essays, polite formal emails and clear passive-voice process explanations ready for secondary school transition.",
+  "definition": "Formal and structured writing uses clear paragraphing, neutral or polite register, precise passive/modal grammar and well-linked arguments.",
+  "rules": [
+    "Opinion essays: 4 clean paragraphs — Introduction (hook + stance) → Point 1 + reason/example → Point 2 / counter-point → Conclusion (restated view).",
+    "Formal emails: polite greeting (Dear Encik / Dear Puan / Dear Sir or Madam), clear purpose sentence, polite request (I would be grateful if...), formal sign-off (Yours sincerely, if named; Yours faithfully, if Sir/Madam).",
+    "Avoid contractions (don't, I'm, can't) inside formal emails and academic essays — write full forms.",
+    "Process explanations: use present simple passive + clear sequence linkers (First, Next, Subsequently, Finally).",
+    "Keep British English spelling consistent throughout every formal text (organisation, programme, aluminium, neighbour)."
+  ],
+  "grammar": [
+    { "expression": "I am writing to request permission for Year 6 to visit the museum.", "description": "Clear formal email purpose sentence (no contraction)." },
+    { "expression": "Firstly, reading printed books reduces unnecessary screen time.", "description": "Formal paragraph opener for opinion essays." },
+    { "expression": "I would be grateful if you could confirm a suitable date next month.", "description": "Polite formal request using would be grateful." },
+    { "expression": "Subsequently, the sorted glass bottles are washed and crushed.", "description": "Formal linker + passive process sentence." },
+    { "expression": "Yours sincerely, Aina Rahman", "description": "Formal closing when the recipient's name is known." }
+  ],
+  "vocabulary": [
+    { "expression": "register", "description": "level of formality matching your reader (formal vs informal)" },
+    { "expression": "Yours sincerely", "description": "formal British closing when you know the reader's name" },
+    { "expression": "Yours faithfully", "description": "formal British closing after Dear Sir or Madam" },
+    { "expression": "I am writing to", "description": "clear formal opener stating the email's purpose" },
+    { "expression": "I would be grateful", "description": "polite formal phrasing for making a request" },
+    { "expression": "Firstly", "description": "formal linker introducing the first main point" },
+    { "expression": "Moreover", "description": "formal linker adding a stronger supporting point" },
+    { "expression": "On the other hand", "description": "linker introducing an opposing viewpoint" },
+    { "expression": "In conclusion", "description": "formal signpost opening the final summary paragraph" },
+    { "expression": "subsequently", "description": "formal sequence word meaning next or afterwards" },
+    { "expression": "contraction", "description": "shortened word like can't — avoid in formal writing" },
+    { "expression": "formal", "description": "polite, respectful and structured style for officials or essays" },
+    { "expression": "informal", "description": "relaxed everyday style suited to friends and family" },
+    { "expression": "topic sentence", "description": "opening sentence giving a paragraph's main focus" },
+    { "expression": "counter-point", "description": "briefly acknowledging the opposite view before answering it" },
+    { "expression": "proofread", "description": "final check for tone, grammar and British spelling" }
+  ],
+  "examples": [
+    { "question": "Closing after 'Dear Puan Salma,' in a formal email?", "steps": ["Name known → Yours sincerely."], "answer": "Yours sincerely," },
+    { "question": "Closing after 'Dear Sir or Madam,' in a formal email?", "steps": ["Name unknown → Yours faithfully."], "answer": "Yours faithfully," },
+    { "question": "Full formal form of 'I'm writing'?", "steps": ["Avoid contractions in formal emails."], "answer": "I am writing" },
+    { "question": "Which formal linker means 'furthermore / in addition'?", "steps": ["Strong addition = Moreover."], "answer": "Moreover" },
+    { "question": "Which signpost opens the closing essay paragraph?", "steps": ["Closing signpost = In conclusion."], "answer": "In conclusion" },
+    { "question": "Which formal sequence word means 'afterwards / next'?", "steps": ["Next = Subsequently."], "answer": "Subsequently" },
+    { "question": "What term means matching formality to your reader?", "steps": ["Formality level = register."], "answer": "register" },
+    { "question": "Correct: dear encik hakim, i am writing to ask for help.", "steps": ["Capitalise Dear, Encik, Hakim and I."], "answer": "Dear Encik Hakim, I am writing to ask for help." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Formal closing when you KNOW the recipient's name (e.g. Dear Puan Aminah)?", "answer": "Yours sincerely", "solution": "Use Yours sincerely when named." },
+    { "id": "q2", "type": "text", "question": "Formal closing after 'Dear Sir or Madam,'?", "answer": "Yours faithfully", "solution": "Use Yours faithfully when unnamed." },
+    { "id": "q3", "type": "text", "question": "Rewrite formally without contraction: don't → ___", "answer": "do not", "solution": "Avoid contractions in formal writing." },
+    { "id": "q4", "type": "text", "question": "Rewrite formally without contraction: can't → ___", "answer": "cannot", "solution": "Cannot is written as one word." },
+    { "id": "q5", "type": "text", "question": "Which word means level of formality suited to your audience?", "answer": "register", "solution": "Match register to reader and purpose." },
+    { "id": "q6", "type": "text", "question": "Which formal linker introduces the very first argument in an essay?", "answer": "Firstly", "solution": "Sequence essay points: Firstly, Moreover, Finally." },
+    { "id": "q7", "type": "text", "question": "Which formal linker adds an extra supporting point? (Moreover or Unless)", "answer": "Moreover", "solution": "Moreover adds strong support." },
+    { "id": "q8", "type": "text", "question": "Which two-word signpost opens the final paragraph? ___ conclusion,", "answer": "In", "solution": "Signpost: In conclusion," },
+    { "id": "q9", "type": "text", "question": "Which formal sequence word means 'next / afterwards' in a process explanation?", "answer": "Subsequently", "solution": "Subsequently elevates process writing." },
+    { "id": "q10", "type": "text", "question": "Complete polite formal request: I would be ___ if you could reply soon.", "answer": "grateful", "solution": "Phrase: I would be grateful if..." },
+    { "id": "q11", "type": "text", "question": "Complete formal opener: I am ___ to inquire about our visit.", "answer": "writing", "solution": "Standard opener: I am writing to..." },
+    { "id": "q12", "type": "text", "question": "Should formal essays avoid slang like 'cool' and 'gonna'? (yes or no)", "answer": "yes", "solution": "Keep tone neutral and formal." },
+    { "id": "q13", "type": "text", "question": "Which sentence in a paragraph states its main focus? ___ sentence.", "answer": "Topic", "solution": "Every paragraph opens with a topic sentence." },
+    { "id": "q14", "type": "text", "question": "Which verb tense dominates process explanations such as recycling cans? Present simple ___.", "answer": "passive", "solution": "E.g. Cans are collected and melted." },
+    { "id": "q15", "type": "text", "question": "Briefly acknowledging the opposite view adds balance using a ___-point.", "answer": "counter", "solution": "Counter-points strengthen essays." },
+    { "id": "q16", "type": "text", "question": "Correct: yours sincerely, amir hakim", "answer": "Yours sincerely, Amir Hakim", "solution": "Capitalise Yours, Amir and Hakim.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short formal email (6–7 lines) to your school librarian asking permission to start a Friday Book Club. Avoid contractions.", "answer": "Subject: Request to Start a Year 6 Book Club\nDear Puan Salma,\nI am writing to request permission to hold a Friday Book Club in the school library from 2.30 p.m. to 3.30 p.m. Our group wishes to encourage younger pupils to read widely and share book reviews respectfully. I would be grateful if you could let us know whether the reading corner is available.\nYours sincerely,\nAina Rahman", "solution": "Include subject line, named greeting, no contractions, polite request and Yours sincerely." },
+    { "id": "q18", "type": "open", "question": "Write one formal opinion paragraph (4 sentences) answering: 'Should schools keep a small vegetable garden?'", "answer": "Firstly, maintaining a school vegetable garden teaches pupils practical science skills beyond textbooks. Watching seeds grow into fresh herbs builds patience, responsibility and teamwork. Moreover, harvesting pesticide-free greens encourages healthier eating habits in our canteen. In conclusion, a garden brings lasting educational and health benefits to the whole school.", "solution": "Use formal register, topic sentence and strong linkers." }
+  ],
+  "summary": "Match formal register with full verb forms (no contractions), accurate closings (Yours sincerely / Yours faithfully), structured essay linkers and passive-voice process steps.",
+  "relatedTopics": ["primary-6-opinions-community-issues", "primary-6-passive-voice-present", "primary-6-reading-reports-persuasive"]
+}

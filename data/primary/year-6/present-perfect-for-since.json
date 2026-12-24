@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-present-perfect-for-since",
+  "title": "Present Perfect with For, Since and How Long",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Use the present perfect with for, since and How long to explain how long a job, hobby, friendship or situation has continued up to now.",
+  "definition": "For + length of time shows duration; since + starting point shows when something began; both pair with present perfect when it is still true today.",
+  "rules": [
+    "Use FOR with a duration / length of time: for three years, for ten minutes, for a long time, for ages.",
+    "Use SINCE with a specific starting point: since 2019, since Monday, since January, since I was six.",
+    "Ask duration questions with How long + have/has + subject + past participle ...?",
+    "If the action ENDED in the past, use past simple (She lived there for two years before moving).",
+    "Never use since with a duration (say for five months, NOT since five months)."
+  ],
+  "grammar": [
+    { "expression": "How long has Dr Razak worked at the Penang clinic?", "description": "Ask ongoing duration with How long + has + past participle." },
+    { "expression": "She has been a journalist for six years.", "description": "Use for with a total length of time." },
+    { "expression": "They have lived in Shah Alam since 2018.", "description": "Use since with a starting year." },
+    { "expression": "I have known my best friend since we were in Year 1.", "description": "Since can introduce a past-simple starting clause." },
+    { "expression": "He hasn't missed a single training session since March.", "description": "Negative present perfect with since." }
+  ],
+  "vocabulary": [
+    { "expression": "for", "description": "used with a length or duration of time" },
+    { "expression": "since", "description": "used with an exact starting point in time" },
+    { "expression": "how long", "description": "question phrase asking about duration" },
+    { "expression": "duration", "description": "how much time something lasts" },
+    { "expression": "starting point", "description": "the moment when something first began" },
+    { "expression": "since then", "description": "from that past moment until now" },
+    { "expression": "for ages", "description": "for a very long time (natural British idiom)" },
+    { "expression": "known", "description": "past participle of know" },
+    { "expression": "been", "description": "past participle of be" },
+    { "expression": "lived", "description": "past participle of live" },
+    { "expression": "worked", "description": "past participle of work" },
+    { "expression": "taught", "description": "past participle of teach" },
+    { "expression": "built", "description": "past participle of build" },
+    { "expression": "kept", "description": "past participle of keep" },
+    { "expression": "still", "description": "continuing even now" },
+    { "expression": "ongoing", "description": "continuing up to the present moment" }
+  ],
+  "examples": [
+    { "question": "Complete: He has taught English ___ twelve years. (for or since)", "steps": ["Twelve years = duration → for."], "answer": "for" },
+    { "question": "Complete: She has loved Science ___ 2020. (for or since)", "steps": ["2020 = starting point → since."], "answer": "since" },
+    { "question": "Complete: ___ long have you played the violin?", "steps": ["Duration question = How long."], "answer": "How" },
+    { "question": "Complete: We have known Daniel ___ Primary 2. (for or since)", "steps": ["Starting point = since."], "answer": "since" },
+    { "question": "Complete: I haven't seen my cousin ___ ages! (for or since)", "steps": ["British phrase: for ages."], "answer": "for" },
+    { "question": "Past participle of teach:", "steps": ["teach → taught → taught."], "answer": "taught" },
+    { "question": "Complete: How long ___ Aina had that pet cat? (have or has)", "steps": ["Singular Aina takes has."], "answer": "has" },
+    { "question": "Correct: they have lived here since five years.", "steps": ["Capitalise They; duration five years takes for."], "answer": "They have lived here for five years." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: My uncle has been a pilot ___ 2016. (for or since)", "answer": "since", "solution": "2016 is a starting point." },
+    { "id": "q2", "type": "text", "question": "Complete: Farah has played netball ___ four years. (for or since)", "answer": "for", "solution": "Four years is a duration." },
+    { "id": "q3", "type": "text", "question": "Complete: It hasn't rained ___ last Tuesday. (for or since)", "answer": "since", "solution": "Last Tuesday is a starting point." },
+    { "id": "q4", "type": "text", "question": "Complete: We have waited at the clinic ___ forty minutes. (for or since)", "answer": "for", "solution": "Forty minutes is a duration." },
+    { "id": "q5", "type": "text", "question": "Complete: I have wanted to be a vet ___ I was seven. (for or since)", "answer": "since", "solution": "Starting clause takes since." },
+    { "id": "q6", "type": "text", "question": "Complete: Chong hasn't checked his email ___ ages! (for or since)", "answer": "for", "solution": "Idiom: for ages." },
+    { "id": "q7", "type": "text", "question": "Complete: ___ long has your school had a library?", "answer": "How", "solution": "Ask duration with How long." },
+    { "id": "q8", "type": "text", "question": "Complete: How long ___ you known Mei Ling? (have or has)", "answer": "have", "solution": "You takes have." },
+    { "id": "q9", "type": "text", "question": "Write the past participle of know.", "answer": "known", "solution": "know → knew → known." },
+    { "id": "q10", "type": "text", "question": "Write the past participle of teach.", "answer": "taught", "solution": "teach → taught → taught." },
+    { "id": "q11", "type": "text", "question": "Write the past participle of build.", "answer": "built", "solution": "build → built → built." },
+    { "id": "q12", "type": "text", "question": "Write the past participle of keep.", "answer": "kept", "solution": "keep → kept → kept." },
+    { "id": "q13", "type": "text", "question": "Complete: Puan Siti has ___ at this hospital since January. (worked or work)", "answer": "worked", "solution": "Use past participle after has." },
+    { "id": "q14", "type": "text", "question": "Complete: My sister ___ in Sabah for two years, and then moved to Kedah. (lived or has lived)", "answer": "lived", "solution": "Finished past period takes past simple." },
+    { "id": "q15", "type": "text", "question": "Complete: I joined the choir in March and have sung there ___ then. (for or since)", "answer": "since", "solution": "Phrase: since then." },
+    { "id": "q16", "type": "text", "question": "Correct: he has been a mechanic since three years", "answer": "He has been a mechanic for three years.", "solution": "Capitalise He, replace since with for and add a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences about yourself (school, hobby, friendship) using for and since accurately.", "answer": "I have studied at my primary school for six years. I have played badminton since I was eight. I have known my classmate Ravi since Year 3.", "solution": "Pair for with lengths of time and since with starting points." },
+    { "id": "q18", "type": "open", "question": "Write two How long questions you could ask someone about their career or hobby.", "answer": "How long have you worked as a photographer? How long has your brother trained for the cycling team?", "solution": "Use How long + have/has + subject + past participle." }
+  ],
+  "summary": "Pair for with lengths of time (for six years), since with starting points (since 2020), and How long + have/has + past participle for ongoing situations.",
+  "relatedTopics": ["primary-6-jobs-workplaces-skills", "primary-6-present-perfect-ever-never", "primary-6-presenting-experiences-plans"]
+}

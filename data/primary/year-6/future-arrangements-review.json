@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-future-arrangements-review",
+  "title": "Future Forms: Will, Going To and Present Continuous",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Compare all three main English future forms — will, be going to and present continuous — to talk accurately about predictions, plans and fixed arrangements.",
+  "definition": "Choosing the right future form tells your listener whether an event is a prediction/offer (will), an intention (going to), or a confirmed diary arrangement (present continuous).",
+  "rules": [
+    "Use WILL / WON'T for predictions, promises and instant decisions made while speaking: Don't worry, I'll lend you my lyrics sheet.",
+    "Use BE GOING TO for personal plans/intentions decided before speaking: I'm going to practise the guitar tonight.",
+    "Use PRESENT CONTINUOUS (am/is/are + verb-ing) for fixed diary arrangements with a set time/place: The choir is performing at 8 p.m. on Friday.",
+    "Use present simple only for fixed public timetables: The concert starts at 7.30 p.m.",
+    "Always include a future time phrase with present continuous arrangements so they are not confused with right now."
+  ],
+  "grammar": [
+    { "expression": "Our class is performing on stage at 10.00 a.m. this Saturday.", "description": "Present continuous for a confirmed arrangement." },
+    { "expression": "I'm going to learn the kompang during the school holidays.", "description": "Be going to for a personal intention." },
+    { "expression": "I think the audience will love your original melody!", "description": "Will for a prediction or opinion." },
+    { "expression": "The doors open at seven o'clock sharp.", "description": "Present simple for fixed public timetables." },
+    { "expression": "Oh, the microphone is off — I'll switch it on right now.", "description": "Will for an instant decision." }
+  ],
+  "vocabulary": [
+    { "expression": "arrangement", "description": "a confirmed plan with time, place or tickets already booked" },
+    { "expression": "intention", "description": "something you already aim or plan to do" },
+    { "expression": "prediction", "description": "a forecast or opinion about what will happen" },
+    { "expression": "timetable", "description": "fixed schedule for trains, flights, lessons or shows" },
+    { "expression": "spontaneous", "description": "decided suddenly at the moment of speaking" },
+    { "expression": "booked", "description": "reserved and confirmed in advance" },
+    { "expression": "definitely", "description": "certainly; 100% sure" },
+    { "expression": "probably", "description": "very likely; around 80% sure" },
+    { "expression": "this Saturday", "description": "future time marker anchoring an arrangement" },
+    { "expression": "tonight", "description": "the evening of today" },
+    { "expression": "next month", "description": "the calendar month following this one" },
+    { "expression": "in a moment", "description": "very soon" },
+    { "expression": "promise", "description": "commitment expressed with will/won't" },
+    { "expression": "offer", "description": "helpful suggestion expressed with I'll or Shall I" },
+    { "expression": "shall we", "description": "polite British suggestion opener" },
+    { "expression": "confirm", "description": "to make a date or booking certain" }
+  ],
+  "examples": [
+    { "question": "Fixed ticketed arrangement: We ___ the orchestra on Friday night. (are seeing or will see)", "steps": ["Confirmed diary event = present continuous."], "answer": "are seeing" },
+    { "question": "Instant offer: That stand is heavy! ___ carry it. (I'll or I'm carrying)", "steps": ["Instant offer = I'll."], "answer": "I'll" },
+    { "question": "Personal intention: Next year, I ___ join the band. (am going to or am)", "steps": ["Intention = am going to."], "answer": "am going to" },
+    { "question": "Public schedule: The final concert ___ at 8.00 p.m. (starts or is going to)", "steps": ["Fixed timetable = present simple."], "answer": "starts" },
+    { "question": "Prediction: They will ___ win first prize! (definitely)", "steps": ["After will → will definitely."], "answer": "definitely" },
+    { "question": "Complete: ___ we rehearse the chorus again? (polite British suggestion)", "steps": ["British suggestion = Shall we."], "answer": "Shall" },
+    { "question": "Negative prediction: I think it ___ rain during the show. (won't or isn't)", "steps": ["Prediction with think = won't."], "answer": "won't" },
+    { "question": "Correct: we are meet the conductor at noon tomorrow.", "steps": ["Capitalise We; use meeting for arrangement."], "answer": "We are meeting the conductor at noon tomorrow." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete (fixed arrangement): The choir ___ singing at Dewan Budaya tomorrow. (is or will)", "answer": "is", "solution": "Confirmed arrangement uses present continuous is singing." },
+    { "id": "q2", "type": "text", "question": "Complete (intention): Mei Ling is going to ___ a new melody tonight. (write or wrote)", "answer": "write", "solution": "Base verb after going to." },
+    { "id": "q3", "type": "text", "question": "Complete (prediction): I'm sure the audience ___ cheer loudly. (will or are)", "answer": "will", "solution": "Predictions take will." },
+    { "id": "q4", "type": "text", "question": "Complete (instant decision): I forgot my sheet music! Don't worry, ___ share mine.", "answer": "I'll", "solution": "Spontaneous offer = I'll." },
+    { "id": "q5", "type": "text", "question": "Complete (fixed schedule): The show ___ at 7.30 p.m. sharp every evening. (starts or starting)", "answer": "starts", "solution": "Public timetables use present simple." },
+    { "id": "q6", "type": "text", "question": "Complete (suggestion): ___ we buy the tickets online? (Shall or Will)", "answer": "Shall", "solution": "Polite British suggestion: Shall we." },
+    { "id": "q7", "type": "text", "question": "Complete (promise): I promise I ___ be late for rehearsal. (won't or don't)", "answer": "won't", "solution": "Negative promise uses won't." },
+    { "id": "q8", "type": "text", "question": "Word order: She ___ won't forget her lyrics. (probably)", "answer": "probably", "solution": "Place probably before won't." },
+    { "id": "q9", "type": "text", "question": "Word order: They will ___ enjoy the sape solo. (definitely)", "answer": "definitely", "solution": "Place definitely after will." },
+    { "id": "q10", "type": "text", "question": "Complete: Are you ___ your violin to school on Monday? (bringing or bring)", "answer": "bringing", "solution": "Fixed future arrangement uses -ing." },
+    { "id": "q11", "type": "text", "question": "Short answer: Is Bala performing next week? Yes, ___.", "answer": "he is", "solution": "Match Bala (he) with is." },
+    { "id": "q12", "type": "text", "question": "Short answer: Will it be loud? No, ___.", "answer": "it won't", "solution": "Negative short answer for will." },
+    { "id": "q13", "type": "text", "question": "Complete: What time ___ the train to Ipoh leave tomorrow? (does or will)", "answer": "does", "solution": "Timetable question uses present simple does." },
+    { "id": "q14", "type": "text", "question": "Complete: Look at the ticket — we ___ sitting in Row B. (are or will)", "answer": "are", "solution": "Booked arrangement = are sitting." },
+    { "id": "q15", "type": "text", "question": "Which future form fits best for spontaneous offers: will or going to?", "answer": "will", "solution": "Quick decisions made while speaking use will." },
+    { "id": "q16", "type": "text", "question": "Correct: tomorrow, we are going to practises on stage", "answer": "Tomorrow, we are going to practise on stage.", "solution": "Capitalise Tomorrow, use British verb base practise and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences about an upcoming school event using will, be going to and present continuous.", "answer": "Our class is performing at the school hall at 9.00 a.m. next Friday. I am going to rehearse my lines every afternoon this week. I think our parents will feel very proud of our teamwork.", "solution": "Match each future form to its exact meaning." },
+    { "id": "q18", "type": "open", "question": "Explain in two sentences the difference between saying 'I'm going to visit Kuching' and 'I'm visiting Kuching next Tuesday'.", "answer": "'I'm going to visit Kuching' describes a general plan or intention without a fixed date yet. 'I'm visiting Kuching next Tuesday' shows a confirmed arrangement with a set day.", "solution": "Highlight intention vs confirmed arrangement." }
+  ],
+  "summary": "Choose will for predictions/promises/quick offers, be going to for intentions, present continuous for fixed diary arrangements, and present simple for public timetables.",
+  "relatedTopics": ["primary-6-music-genres-concerts", "primary-5-future-going-to-will", "primary-6-presenting-experiences-plans"]
+}

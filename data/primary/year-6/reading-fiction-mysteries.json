@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-reading-fiction-mysteries",
+  "title": "Reading Fiction, Historical Stories and Mysteries",
+  "level": "primary-6",
+  "category": "Reading",
+  "introduction": "Read richer Year 6 fiction, historical extracts and detective mysteries closely — evaluating clues, foreshadowing, tension and character growth.",
+  "definition": "Analytical fiction reading examines not just what happens, but HOW an author creates suspense, reveals clues fairly and transforms characters.",
+  "rules": [
+    "Track clues and red herrings separately — not every odd detail turns out to be the real answer.",
+    "Explain author's craft: short choppy sentences build tension; sensory words establish atmosphere.",
+    "Trace character arcs: notice how a character thinks or behaves differently from chapter one to the ending.",
+    "Infer implicit meanings using text evidence rather than guessing wildly.",
+    "Evaluate themes and moral dilemmas by connecting story lessons to real life."
+  ],
+  "grammar": [
+    { "expression": "The author uses short sentences such as 'The door creaked. Silence fell.' to build suspense.", "description": "Analyse sentence length as a writer's craft." },
+    { "expression": "At first, Daniel doubted his neighbour, yet later he realised he had misjudged him.", "description": "Track character change across a narrative." },
+    { "expression": "The torn ferry ticket acts as a red herring distracting readers from the true culprit.", "description": "Explain plot devices with precise terms." },
+    { "expression": "Evidence from paragraph two suggests the family struggled during the monsoon.", "description": "Cite specific paragraphs cleanly." },
+    { "expression": "Although the setting feels eerie, the narrator's humour lightens the mood.", "description": "Comment on contrasting tones." }
+  ],
+  "vocabulary": [
+    { "expression": "red herring", "description": "a misleading clue deliberately distracting readers from the truth" },
+    { "expression": "atmosphere", "description": "the overall feeling or mood of a scene (e.g. eerie, cosy, tense)" },
+    { "expression": "tension", "description": "growing nervousness or suspense before a key event" },
+    { "expression": "character arc", "description": "how a character changes and learns across a story" },
+    { "expression": "implicit", "description": "suggested indirectly rather than stated plainly" },
+    { "expression": "explicit", "description": "stated directly and clearly in the text" },
+    { "expression": "era", "description": "a distinct historical period in time" },
+    { "expression": "eerie", "description": "strange, spooky and slightly unsettling" },
+    { "expression": "reliable", "description": "trustworthy and accurate (e.g. a reliable narrator)" },
+    { "expression": "foreshadowing", "description": "subtle early hints pointing towards future events" },
+    { "expression": "motivate", "description": "to drive a character to act a certain way" },
+    { "expression": "flashback", "description": "a scene jumping back briefly into an earlier memory" },
+    { "expression": "sensory", "description": "appealing to sight, hearing, smell, taste or touch" },
+    { "expression": "interpret", "description": "to explain the deeper meaning behind a line or event" },
+    { "expression": "justify", "description": "to defend your answer using text evidence" },
+    { "expression": "contrast", "description": "showing striking differences between scenes or characters" }
+  ],
+  "examples": [
+    { "question": "What do we call a misleading clue in a mystery story?", "steps": ["False clue = red herring."], "answer": "red herring" },
+    { "question": "What is a scene jumping back to an earlier memory called?", "steps": ["Jump to past = flashback."], "answer": "flashback" },
+    { "question": "Is a hint you must infer 'explicit' or 'implicit'?", "steps": ["Implied indirectly = implicit."], "answer": "implicit" },
+    { "question": "Short sentence effect: 'Footsteps stopped. Shadows moved.' What does this build?", "steps": ["Choppy rhythm increases suspense/tension."], "answer": "tension" },
+    { "question": "What describes how a character grows wiser from start to end?", "steps": ["Growth path = character arc."], "answer": "character arc" },
+    { "question": "Which adjective means strange and spooky?", "steps": ["Spooky mood = eerie."], "answer": "eerie" },
+    { "question": "Which verb means defending an opinion using quotes?", "steps": ["Support with proof = justify."], "answer": "justify" },
+    { "question": "Correct: the eerie atmosphere kept readers hooked", "steps": ["Capitalise The and add a full stop."], "answer": "The eerie atmosphere kept readers hooked." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "What two-word term names a misleading clue in a detective story?", "answer": "red herring", "solution": "Red herrings keep mysteries surprising." },
+    { "id": "q2", "type": "text", "question": "What is a scene jumping briefly back to a character's past called?", "answer": "flashback", "solution": "Flashbacks reveal hidden motives." },
+    { "id": "q3", "type": "text", "question": "What is the exact opposite of explicit (directly stated)?", "answer": "implicit", "solution": "Implicit meanings must be inferred." },
+    { "id": "q4", "type": "text", "question": "What word describes the overall mood of a setting, such as spooky or peaceful?", "answer": "atmosphere", "solution": "Sensory clues build atmosphere." },
+    { "id": "q5", "type": "text", "question": "Which adjective means strange and slightly spooky?", "answer": "eerie", "solution": "An eerie silence filled the hallway." },
+    { "id": "q6", "type": "text", "question": "What noun means growing nervousness before a big reveal?", "answer": "tension", "solution": "Short sentences heighten tension." },
+    { "id": "q7", "type": "text", "question": "What two-word phrase tracks how a character changes across a book?", "answer": "character arc", "solution": "Many heroes grow braver or kinder." },
+    { "id": "q8", "type": "text", "question": "What verb means explaining the deeper meaning of a line?", "answer": "interpret", "solution": "Readers interpret symbols and clues." },
+    { "id": "q9", "type": "text", "question": "What verb means backing up your answer with proof from the passage?", "answer": "justify", "solution": "Always justify opinions with quotes." },
+    { "id": "q10", "type": "text", "question": "What term names early hints warning of events still to come?", "answer": "foreshadowing", "solution": "Watch for subtle foreshadowing clues." },
+    { "id": "q11", "type": "text", "question": "Read: 'She stood by the lantern. Rain tapped. Then the key clicked.' Which craft builds suspense: short sentences or long lists?", "answer": "short sentences", "solution": "Short sentences create a fast, tense beat." },
+    { "id": "q12", "type": "text", "question": "What noun names a distinct historical time period?", "answer": "era", "solution": "Historical fiction brings a past era alive." },
+    { "id": "q13", "type": "text", "question": "What word means details appealing to sight, sound, smell or touch?", "answer": "sensory", "solution": "Sensory details immerse readers." },
+    { "id": "q14", "type": "text", "question": "Read: 'He smiled warmly and shared his coat.' Is kindness explicit or implicit here?", "answer": "implicit", "solution": "The word kind isn't stated; his actions imply it." },
+    { "id": "q15", "type": "text", "question": "Read: 'Yesterday, I read Chapter 4.' Is that fact explicit or implicit?", "answer": "explicit", "solution": "Directly stated = explicit." },
+    { "id": "q16", "type": "text", "question": "Correct: justify your answer using evidence from the text", "answer": "Justify your answer using evidence from the text.", "solution": "Capitalise Justify and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Read: 'The wooden clock struck midnight. Dust drifted down from the rafters. Slowly, Aina reached for the brass handle — and froze as warm light slipped under the crack.' Explain how the writer creates atmosphere and suspense.", "answer": "The writer builds an eerie atmosphere with sensory details like dust drifting and a clock striking midnight. Words like 'slowly' and 'froze', along with the warm light appearing unexpectedly, create strong suspense about who is behind the door.", "solution": "Refer to specific words and sensory effects." },
+    { "id": "q18", "type": "open", "question": "Describe one character arc from a story you enjoyed, showing how they changed from beginning to end.", "answer": "At the start of the story, the proud merchant cared only about earning coins. After losing his boat and being rescued by generous villagers, he learned to value kindness and community above wealth.", "solution": "Contrast beginning traits with ending growth." }
+  ],
+  "summary": "Read fiction deeply by distinguishing explicit facts from implicit clues, spotting red herrings and foreshadowing, and explaining writer's craft with text evidence.",
+  "relatedTopics": ["primary-6-story-genres-mysteries", "primary-6-mysteries-clues-evidence", "primary-6-creative-language"]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-listening-processes-stories",
+  "title": "Listening to Processes, Travel Updates and Mystery Clues",
+  "level": "primary-6",
+  "category": "Listening",
+  "introduction": "Follow spoken explanations of how things are made, catch rapid travel updates and piece together audio clues in mystery stories.",
+  "definition": "Sequential and deductive listening combines tracking step-by-step order with spotting subtle clues and contradictions.",
+  "rules": [
+    "Draw quick arrows (1 → 2 → 3 → 4) while listening to manufacturing or recipe processes.",
+    "Listen for passive verbs (is sorted, are washed, is packed) to focus on each stage's action.",
+    "In audio mysteries, note exact times, places and alibis to spot contradictions immediately.",
+    "Catch travel status terms: boarding, delayed, diverted, final call, baggage reclaim.",
+    "Re-check numbers, names and spellings right before submitting notes."
+  ],
+  "grammar": [
+    { "expression": "After the cocoa pods are split, the wet beans are laid out to dry.", "description": "Sequence + passive voice in process audio." },
+    { "expression": "He claimed he was at the library, yet the CCTV showed him at the café.", "description": "Spotting alibi contradictions." },
+    { "expression": "This is the final call for passengers flying to Kuching from Gate A5.", "description": "Urgent airport announcement clue." },
+    { "expression": "The witness must have heard the chime at midnight, didn't she?", "description": "Confirming audio clues with deductions and tags." },
+    { "expression": "Due to thick fog, the ferry service has been diverted to Jetty B.", "description": "Catching rerouting updates." }
+  ],
+  "vocabulary": [
+    { "expression": "stage", "description": "one numbered step in a larger process" },
+    { "expression": "flow chart", "description": "diagram showing steps connected by arrows in order" },
+    { "expression": "diverted", "description": "redirected onto a different route or destination" },
+    { "expression": "boarding", "description": "getting onto an aeroplane, ferry or train" },
+    { "expression": "final call", "description": "last urgent announcement before a gate closes" },
+    { "expression": "baggage reclaim", "description": "airport area where passengers collect checked luggage" },
+    { "expression": "chronology", "description": "exact time order of events from first to last" },
+    { "expression": "contradict", "description": "to say the opposite of an earlier fact or clue" },
+    { "expression": "alibi", "description": "claimed proof of being somewhere else" },
+    { "expression": "inspect", "description": "to check carefully for quality or hidden clues" },
+    { "expression": "filter", "description": "to pass liquid through material to remove impurities" },
+    { "expression": "compress", "description": "to press tightly into a smaller block or shape" },
+    { "expression": "timeline", "description": "ordered line of times and events" },
+    { "expression": "clue", "description": "detail helping solve a spoken puzzle" },
+    { "expression": "update", "description": "fresh new information replacing an older schedule" },
+    { "expression": "verify", "description": "to confirm accuracy by comparing details" }
+  ],
+  "examples": [
+    { "question": "Announcement: 'Flight MH2512 has been diverted to Gate B2.' What happened to the gate?", "steps": ["Diverted = redirected/changed."], "answer": "Gate B2" },
+    { "question": "Which diagram uses arrows to record spoken process steps?", "steps": ["Arrows connecting steps = flow chart."], "answer": "flow chart" },
+    { "question": "Which airport area returns suitcases after landing?", "steps": ["Luggage pickup = baggage reclaim."], "answer": "baggage reclaim" },
+    { "question": "Which verb means pressing crushed cans tightly together?", "steps": ["Press smaller = compress."], "answer": "compress" },
+    { "question": "Which verb means removing bits from water or liquid?", "steps": ["Remove bits = filter."], "answer": "filter" },
+    { "question": "Which word means clashing against an earlier statement?", "steps": ["Clashing = contradict."], "answer": "contradict" },
+    { "question": "Which urgent notice warns passengers the gate is about to close?", "steps": ["Last warning = final call."], "answer": "final call" },
+    { "question": "Correct: first, the plastic bottles are washed and sorted", "steps": ["Capitalise First and end with a full stop."], "answer": "First, the plastic bottles are washed and sorted." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Transcript: 'Step 1: wash the beans. Step 2: roast them. Step 3: grind them.' What happens second?", "answer": "roast them", "solution": "Track exact step numbers." },
+    { "id": "q2", "type": "text", "question": "Which diagram uses arrows to capture a process cleanly?", "answer": "flow chart", "solution": "Flow charts make sequence effortless." },
+    { "id": "q3", "type": "text", "question": "Which word means redirected to a different gate or jetty?", "answer": "diverted", "solution": "Stay alert for diverted routes." },
+    { "id": "q4", "type": "text", "question": "Where do travellers collect checked suitcases after landing?", "answer": "baggage reclaim", "solution": "Follow signs to baggage reclaim." },
+    { "id": "q5", "type": "text", "question": "What urgent two-word notice means the gate closes very soon?", "answer": "final call", "solution": "Move straight to the gate on final call." },
+    { "id": "q6", "type": "text", "question": "Which verb means pressing recycled cans tightly into blocks?", "answer": "compress", "solution": "Compressed bales save lorry space." },
+    { "id": "q7", "type": "text", "question": "Which verb means checking finished products for defects?", "answer": "inspect", "solution": "Workers inspect every item before packing." },
+    { "id": "q8", "type": "text", "question": "Which verb means passing liquid through fine mesh to clean it?", "answer": "filter", "solution": "Filtering removes tiny scraps." },
+    { "id": "q9", "type": "text", "question": "Transcript: 'Dan claimed the door was locked at 4 p.m., yet Mei walked straight in at 4.05.' Which verb describes what Dan's claim did to Mei's fact?", "answer": "contradict", "solution": "The two statements contradict each other." },
+    { "id": "q10", "type": "text", "question": "Which word names the exact order of events in time?", "answer": "chronology", "solution": "Check chronology to spot impossible alibis." },
+    { "id": "q11", "type": "text", "question": "Transcript: 'Gate changed from A3 to C1.' Which gate should passengers go to?", "answer": "C1", "solution": "Follow the latest update." },
+    { "id": "q12", "type": "text", "question": "Transcript: 'First cool the chocolate; before packing, wrap it in foil.' Which happens earlier: wrap or cool?", "answer": "cool", "solution": "First marks the earlier stage." },
+    { "id": "q13", "type": "text", "question": "Which word means fresh information replacing an earlier timetable?", "answer": "update", "solution": "Listen carefully for schedule updates." },
+    { "id": "q14", "type": "text", "question": "Transcript: 'The clue lay beneath the mat — no, behind the vase!' Final spot?", "answer": "behind the vase", "solution": "Accept the corrected location." },
+    { "id": "q15", "type": "text", "question": "What do we call getting onto a plane, ferry or train?", "answer": "boarding", "solution": "Have your boarding pass ready." },
+    { "id": "q16", "type": "text", "question": "Correct: next, the juice is filtered and bottled", "answer": "Next, the juice is filtered and bottled.", "solution": "Capitalise Next and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Transcript: 'First, used cooking oil is collected from stalls. Next, it is filtered to remove crumbs. After that, chemists mix it with special ingredients to make biodiesel fuel.' Turn this into a 3-step arrow flow chart.", "answer": "1. Used oil is collected from stalls → 2. Oil is filtered to remove crumbs → 3. Mixed with ingredients to produce biodiesel fuel.", "solution": "Keep stages short, passive and accurately ordered." },
+    { "id": "q18", "type": "open", "question": "Spot the contradiction: 'Amir said he stayed dry indoors during the 3 p.m. downpour, yet witnesses saw his wet umbrella dripping inside the hall at 3.10.' Explain clearly in two sentences.", "answer": "Amir claimed he never stepped outside during the 3 p.m. rain. However, his dripping umbrella at 3.10 contradicts his alibi and suggests he was outdoors in the storm.", "solution": "Identify both clashing facts logically." }
+  ],
+  "summary": "Map process audio into numbered arrow flow charts, stay alert for diverted/final-call travel updates, and check timelines for contradictions in mystery clues.",
+  "relatedTopics": ["primary-6-materials-manufacturing", "primary-6-passive-voice-present", "primary-6-mysteries-clues-evidence"]
+}

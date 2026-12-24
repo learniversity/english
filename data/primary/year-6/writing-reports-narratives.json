@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-writing-reports-narratives",
+  "title": "Writing News Reports, Suspense Stories and Diary Entries",
+  "level": "primary-6",
+  "category": "Writing",
+  "introduction": "Write engaging Year 6 news reports, suspenseful narratives and reflective diary entries using strong verbs, varied sentence lengths and accurate tenses.",
+  "definition": "Effective factual and narrative writing chooses exact structure, tone and tense — crisp facts for news, tension and imagery for stories, personal voice for diaries.",
+  "rules": [
+    "News reports: punchy Headline → Lead (Who/What/Where/When) → objective body paragraphs + eyewitness quote → brief closing update.",
+    "Suspense stories: vary sentence lengths (longer descriptive sentences for mood, short crisp ones for sudden shock), use past continuous + past simple.",
+    "Diary entries: write Date + 'Dear Diary,' + first-person feelings ('I felt...') + reflection on what you learned.",
+    "Replace weak verbs (walked, said, looked) with vivid verbs (tiptoed, gasped, peered, dashed).",
+    "Proofread with CUPS (Capitals, Understanding, Punctuation, British Spelling) before submitting."
+  ],
+  "grammar": [
+    { "expression": "Local Scouts Rescue Stranded Kitten During Flash Flood", "description": "Crisp present-tense headline style omitting small words." },
+    { "expression": "While I was locking the gate, something rustled violently behind the hibiscus hedge.", "description": "Past continuous + past simple narrative opener." },
+    { "expression": "\"We worked together without panicking,\" explained troop leader Farah.", "description": "Eyewitness quote punctuating a news report." },
+    { "expression": "Silence fell. My heart hammered. Someone was standing there.", "description": "Short sentences accelerating suspense." },
+    { "expression": "Dear Diary, today taught me that staying calm really saves the day.", "description": "Reflective first-person diary closing." }
+  ],
+  "vocabulary": [
+    { "expression": "lead paragraph", "description": "opening news paragraph stating essential facts" },
+    { "expression": "byline", "description": "line naming the journalist who wrote the report" },
+    { "expression": "first person", "description": "writing from your own viewpoint using I, me, my, we" },
+    { "expression": "third person", "description": "objective viewpoint using he, she, they, names" },
+    { "expression": "reflection", "description": "thoughtful closing insight about what you learned or felt" },
+    { "expression": "tiptoed", "description": "vivid verb for walking quietly on toes" },
+    { "expression": "gasped", "description": "vivid verb for breathing in sharply from shock" },
+    { "expression": "peered", "description": "vivid verb for looking closely and carefully" },
+    { "expression": "dashed", "description": "vivid verb for running very fast" },
+    { "expression": "sentence variety", "description": "mixing short and longer sentences for rhythm and tension" },
+    { "expression": "eyewitness quote", "description": "exact words spoken by someone at the scene" },
+    { "expression": "show, don't tell", "description": "revealing feelings through actions instead of plain labels" },
+    { "expression": "mood", "description": "the emotional tone created for readers" },
+    { "expression": "chronological", "description": "organised in time order from earliest to latest" },
+    { "expression": "exclamation", "description": "sentence expressing strong shock or urgency (!)" },
+    { "expression": "proofread", "description": "final careful check for errors" }
+  ],
+  "examples": [
+    { "question": "Which viewpoint fits a personal diary entry? (first or third person)", "steps": ["Diary uses I/me/my = first person."], "answer": "first person" },
+    { "question": "Which viewpoint fits an objective news report? (first or third person)", "steps": ["News reports use he/she/they = third person."], "answer": "third person" },
+    { "question": "Better vivid verb than 'walked quietly'?", "steps": ["Walked quietly on toes = tiptoed."], "answer": "tiptoed" },
+    { "question": "What line beneath a headline names the writer?", "steps": ["Author credit = byline."], "answer": "byline" },
+    { "question": "Which technique replaces 'He was scared' with 'His knees shook'?", "steps": ["Action revealing feeling = show, don't tell."], "answer": "show, don't tell" },
+    { "question": "Better vivid verb than 'looked carefully'?", "steps": ["Looked closely = peered."], "answer": "peered" },
+    { "question": "Short or long sentences heighten sudden shock?", "steps": ["Short snappy beats = shock."], "answer": "short" },
+    { "question": "Correct: dear diary, what an unforgettable adventure", "steps": ["Capitalise Dear and Diary; add exclamation mark."], "answer": "Dear Diary, what an unforgettable adventure!" }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Which viewpoint (first person or third person) suits a personal diary entry?", "answer": "first person", "solution": "Use I, my and we in diaries." },
+    { "id": "q2", "type": "text", "question": "Which viewpoint suits an objective newspaper report?", "answer": "third person", "solution": "Use he, she, they and exact names." },
+    { "id": "q3", "type": "text", "question": "What line names the journalist who wrote a news article?", "answer": "byline", "solution": "E.g. By Aina Rahman." },
+    { "id": "q4", "type": "text", "question": "Which vivid verb replaces 'walked quietly on toes'?", "answer": "tiptoed", "solution": "Tiptoed creates instant suspense." },
+    { "id": "q5", "type": "text", "question": "Which vivid verb replaces 'ran quickly in a hurry'?", "answer": "dashed", "solution": "Dashed adds speed and energy." },
+    { "id": "q6", "type": "text", "question": "Which vivid verb replaces 'looked closely into the dark'?", "answer": "peered", "solution": "Peered shows careful caution." },
+    { "id": "q7", "type": "text", "question": "Which vivid verb replaces 'breathed in suddenly in surprise'?", "answer": "gasped", "solution": "Gasped conveys shock clearly." },
+    { "id": "q8", "type": "text", "question": "What writing rule replaces 'She felt nervous' with 'Her hands trembled'?", "answer": "show, don't tell", "solution": "Show feelings through actions." },
+    { "id": "q9", "type": "text", "question": "Do short crisp sentences or very long sentences create sharper suspense?", "answer": "short", "solution": "Short bursts mimic a racing heartbeat." },
+    { "id": "q10", "type": "text", "question": "What closing thought in a diary explains what you learned from the day?", "answer": "reflection", "solution": "Reflection deepens personal writing." },
+    { "id": "q11", "type": "text", "question": "Should a news report include an eyewitness ___ inside inverted commas?", "answer": "quote", "solution": "Direct quotes add realism and trust." },
+    { "id": "q12", "type": "text", "question": "In what time order do most narrative stories unfold?", "answer": "chronological", "solution": "Chronological keeps events clear." },
+    { "id": "q13", "type": "text", "question": "Complete: Use past ___ for ongoing background actions in stories.", "answer": "continuous", "solution": "E.g. Rain was tapping against the glass." },
+    { "id": "q14", "type": "text", "question": "What final editing step checks capitals, punctuation and British spelling?", "answer": "proofread", "solution": "Proofread every finished draft." },
+    { "id": "q15", "type": "text", "question": "What punctuation mark ends an urgent exclamation like 'Look out!'?", "answer": "exclamation mark", "solution": "Use ! sparingly for real impact." },
+    { "id": "q16", "type": "text", "question": "Correct: \"stay calm,\" whispered daniel", "answer": "\"Stay calm,\" whispered Daniel.", "solution": "Capitalise Stay and Daniel, keep comma inside quotes and add full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a brief 4-sentence news report (with Headline + Byline + quote) about Year 6 pupils planting trees in a local park.", "answer": "Year 6 Pupils Plant 50 Trees at Riverside Park\nBy Mei Ling Tan\nYesterday morning, forty Year 6 pupils gathered at Riverside Park to plant fifty native saplings. Equipped with watering cans and gloves, volunteers completed the project before noon despite warm sunshine. \"It feels marvellous knowing future generations will enjoy the shade,\" said class monitor Ravi.", "solution": "Use headline style, 5Ws lead, third person and an eyewitness quote." },
+    { "id": "q18", "type": "open", "question": "Write a 3-sentence suspense moment using one vivid verb, one short crisp sentence and show-don't-tell.", "answer": "I tiptoed past the creaking staircase while rain hammered against the shutters. Something clicked downstairs. My fingers tightened around the torch as I peered cautiously into the hallway.", "solution": "Vary sentence length and avoid plain labels like 'I was scared'." }
+  ],
+  "summary": "Match format and viewpoint — third-person facts and quotes for news, varied sentences and vivid verbs for suspense, and reflective first-person voice for diaries.",
+  "relatedTopics": ["primary-6-past-continuous-when-while", "primary-6-reading-reports-persuasive", "primary-6-writing-essays-persuasive"]
+}

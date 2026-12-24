@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-presenting-experiences-plans",
+  "title": "Sharing Experiences, Interviews and Future Presentations",
+  "level": "primary-6",
+  "category": "Speaking",
+  "introduction": "Deliver clear, confident Year 6 mini-presentations sharing past adventures, personal achievements, ongoing interests and future goals.",
+  "definition": "Presentation speaking combines logical signposting, varied tenses (present perfect, past simple, future forms), eye contact and clear voice projection.",
+  "rules": [
+    "Structure every mini-talk cleanly: Greeting/hook → 2–3 clear points with signposts (First, Next, Finally) → Thank-you conclusion.",
+    "Match tenses accurately: present perfect for experiences/durations, past simple for exact stories, going to/will for future goals.",
+    "Use clear body language: stand tall, look at the audience (eye contact), speak at a steady pace and project your voice.",
+    "Use cue cards with short bullet keywords — never read a full page word-for-word.",
+    "Close politely and invite questions: Thank you for listening. Are there any questions?"
+  ],
+  "grammar": [
+    { "expression": "Good morning everyone; today I'd like to share my camping experience.", "description": "Warm presentation opening and topic preview." },
+    { "expression": "I have been a member of the robotics club since Year 4.", "description": "Present perfect + since for ongoing experience." },
+    { "expression": "Last October, our team travelled to Penang for the state challenge.", "description": "Past simple for specific finished event." },
+    { "expression": "In secondary school, I'm going to join the debating society.", "description": "Be going to for clear future plans." },
+    { "expression": "To sum up, teamwork helped us overcome every obstacle.", "description": "Crisp concluding signpost." }
+  ],
+  "vocabulary": [
+    { "expression": "signpost", "description": "words guiding listeners through a talk (First, Next, To sum up)" },
+    { "expression": "eye contact", "description": "looking naturally at the audience while speaking" },
+    { "expression": "cue card", "description": "a small note card holding short bullet reminders" },
+    { "expression": "pace", "description": "the speed at which you speak (neither rushed nor too slow)" },
+    { "expression": "projection", "description": "speaking clearly and loudly enough for the back row" },
+    { "expression": "hook", "description": "an engaging opening question or fact capturing attention" },
+    { "expression": "to sum up", "description": "signpost introducing a final summary" },
+    { "expression": "confident", "description": "calm and self-assured when speaking to a group" },
+    { "expression": "pause", "description": "a brief deliberate silence giving listeners time to absorb ideas" },
+    { "expression": "gesture", "description": "a natural hand movement reinforcing a point" },
+    { "expression": "posture", "description": "the steady, upright way you stand while presenting" },
+    { "expression": "visual aid", "description": "a slide, chart or prop supporting a spoken talk" },
+    { "expression": "feedback", "description": "helpful advice given after a presentation to improve" },
+    { "expression": "Q&A", "description": "question-and-answer session following a talk" },
+    { "expression": "engage", "description": "to keep listeners interested and focused" },
+    { "expression": "goal", "description": "something meaningful you aim to achieve in the future" }
+  ],
+  "examples": [
+    { "question": "What small cards hold brief keywords during a presentation?", "steps": ["Note cards = cue cards."], "answer": "cue cards" },
+    { "question": "Which signpost introduces the final summary?", "steps": ["Summary signpost = To sum up."], "answer": "To sum up" },
+    { "question": "Should you read a whole essay aloud or look at the audience?", "steps": ["Natural look = eye contact."], "answer": "eye contact" },
+    { "question": "What term describes speaking loudly enough for the back row?", "steps": ["Voice carrying = projection."], "answer": "projection" },
+    { "question": "What is an opening question grabbing attention called?", "steps": ["Attention grabber = hook."], "answer": "hook" },
+    { "question": "Which tense fits: 'I ___ a scout for three years.'", "steps": ["Ongoing duration = have been."], "answer": "have been" },
+    { "question": "Which brief silence lets listeners absorb an important fact?", "steps": ["Deliberate stop = pause."], "answer": "pause" },
+    { "question": "Correct: thank you for listening to my presentation", "steps": ["Capitalise Thank and add a full stop."], "answer": "Thank you for listening to my presentation." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "What small cards hold short bullet reminders during a speech?", "answer": "cue cards", "solution": "Avoid reading full paragraphs off paper." },
+    { "id": "q2", "type": "text", "question": "What phrase means looking naturally at your listeners?", "answer": "eye contact", "solution": "Eye contact connects you with the audience." },
+    { "id": "q3", "type": "text", "question": "Which word names the speed at which a speaker talks?", "answer": "pace", "solution": "Keep a steady, unhurried pace." },
+    { "id": "q4", "type": "text", "question": "Which word names carrying your voice clearly to the back of the hall?", "answer": "projection", "solution": "Good projection avoids mumbling." },
+    { "id": "q5", "type": "text", "question": "What engaging opening fact or question grabs listeners' attention?", "answer": "hook", "solution": "A strong hook starts your talk well." },
+    { "id": "q6", "type": "text", "question": "Which three-word signpost introduces your final summary? To ___ up.", "answer": "sum", "solution": "Signpost: To sum up." },
+    { "id": "q7", "type": "text", "question": "What word means words like First, Next and Finally that guide listeners?", "answer": "signposts", "solution": "Signposts keep talks easy to follow." },
+    { "id": "q8", "type": "text", "question": "What is a poster, chart or object supporting a presentation called?", "answer": "visual aid", "solution": "Simple visual aids clarify ideas." },
+    { "id": "q9", "type": "text", "question": "What short silence gives the audience time to think?", "answer": "pause", "solution": "Pausing beats rushing or saying 'um'." },
+    { "id": "q10", "type": "text", "question": "What word names helpful comments after your speech?", "answer": "feedback", "solution": "Constructive feedback helps you grow." },
+    { "id": "q11", "type": "text", "question": "What stands for questions and answers at the end of a talk?", "answer": "Q&A", "solution": "Invite polite questions during Q&A." },
+    { "id": "q12", "type": "text", "question": "Complete: I have played hockey ___ Year 3. (for or since)", "answer": "since", "solution": "Starting point Year 3 takes since." },
+    { "id": "q13", "type": "text", "question": "Complete: Standing tall with relaxed shoulders shows good ___.", "answer": "posture", "solution": "Good posture boosts confidence." },
+    { "id": "q14", "type": "text", "question": "Complete: Natural hand movements supporting ideas are called ___.", "answer": "gestures", "solution": "Use calm, natural gestures." },
+    { "id": "q15", "type": "text", "question": "Complete: Are there ___ questions? (any or some)", "answer": "any", "solution": "Use any in ordinary questions." },
+    { "id": "q16", "type": "text", "question": "Correct: to sum up, i am going to study hard", "answer": "To sum up, I am going to study hard.", "solution": "Capitalise To and I; keep comma and full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Draft a short 5-sentence mini-presentation introducing a memorable experience and one goal you have for secondary school.", "answer": "Good morning everyone! Have you ever stayed overnight at a nature camp? Last year, I joined our school camp in Perak and learned how to pitch a tent in the rain. I have been much more confident in teamwork since that weekend. Next year in secondary school, I am going to join the Environmental Club. Thank you for listening — are there any questions?", "solution": "Include a hook, signposts, varied tenses and polite close." },
+    { "id": "q18", "type": "open", "question": "List two tips for calming nerves right before speaking in front of a large assembly.", "answer": "First, take three slow deep breaths and remind yourself that everyone wants you to succeed. Second, glance at your bulleted cue cards once, stand tall and begin speaking slowly.", "solution": "Offer practical, encouraging presentation advice." }
+  ],
+  "summary": "Structure presentations with a hook, clear signposts and a closing Q&A, cue off brief bullet cards, project your voice steadily and match tenses to each timeline.",
+  "relatedTopics": ["primary-6-present-perfect-ever-never", "primary-6-present-perfect-for-since", "primary-6-future-arrangements-review"]
+}

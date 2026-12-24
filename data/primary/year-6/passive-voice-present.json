@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-passive-voice-present",
+  "title": "Present Simple Passive Voice",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Use the present simple passive (am/is/are + past participle) to explain how products are made, sorted, recycled and delivered.",
+  "definition": "The passive voice puts the focus on the action or the object receiving it, rather than on the person doing it.",
+  "rules": [
+    "Form: subject + am / is / are + past participle (e.g. Rice is grown in Kedah. Cans are recycled).",
+    "Negative: add not (isn't / aren't): Glass isn't made from wood.",
+    "Question: Is/Are + subject + past participle?: Where is cocoa grown?",
+    "Use by + agent ONLY when knowing who did the action matters: Batik is designed by skilled artisans.",
+    "Match is (singular/uncountable) vs are (plural) to the NEW passive subject!"
+  ],
+  "grammar": [
+    { "expression": "Paddy rice is grown across the wide plains of Kedah.", "description": "Uncountable subject rice takes is + grown." },
+    { "expression": "Plastic bottles are sorted by colour before they are crushed.", "description": "Plural subject bottles takes are + sorted/crushed." },
+    { "expression": "This wooden tray isn't made by a machine; it is carved by hand.", "description": "Contrast negative and affirmative passive with by." },
+    { "expression": "How is chocolate produced from cocoa beans?", "description": "Passive question for process explanations." },
+    { "expression": "Traditional wau kites are decorated with vibrant floral patterns.", "description": "Describe crafts in present simple passive." }
+  ],
+  "vocabulary": [
+    { "expression": "passive voice", "description": "sentence structure focusing on the receiver of an action" },
+    { "expression": "active voice", "description": "sentence structure where the subject performs the action" },
+    { "expression": "agent", "description": "the doer of an action, introduced with by" },
+    { "expression": "is made", "description": "singular/uncountable present passive of make" },
+    { "expression": "are made", "description": "plural present passive of make" },
+    { "expression": "grown", "description": "past participle of grow" },
+    { "expression": "woven", "description": "past participle of weave" },
+    { "expression": "sold", "description": "past participle of sell" },
+    { "expression": "sent", "description": "past participle of send" },
+    { "expression": "kept", "description": "past participle of keep" },
+    { "expression": "drawn", "description": "past participle of draw" },
+    { "expression": "caught", "description": "past participle of catch" },
+    { "expression": "built", "description": "past participle of build" },
+    { "expression": "chosen", "description": "past participle of choose" },
+    { "expression": "frozen", "description": "past participle of freeze" },
+    { "expression": "spoken", "description": "past participle of speak" }
+  ],
+  "examples": [
+    { "question": "Complete: Songket ___ woven carefully by hand. (is or are)", "steps": ["Singular/uncountable songket takes is."], "answer": "is" },
+    { "question": "Complete: New tyres ___ made from rubber. (is or are)", "steps": ["Plural tyres takes are."], "answer": "are" },
+    { "question": "Passive form of grow: Cocoa beans are ___ in Sabah.", "steps": ["grow → grew → grown."], "answer": "grown" },
+    { "question": "Passive form of sell: Fresh durians are ___ at the stall.", "steps": ["sell → sold → sold."], "answer": "sold" },
+    { "question": "Complete: Batik is painted ___ local artists. (by or of)", "steps": ["Introduce the doer/agent with by."], "answer": "by" },
+    { "question": "Turn passive: 'People speak English worldwide.' → English ___ worldwide.", "steps": ["is + spoken."], "answer": "is spoken" },
+    { "question": "Complete: Where ___ these baskets woven? (is or are)", "steps": ["Plural baskets takes are."], "answer": "are" },
+    { "question": "Correct: tea are grown in cameron highlands.", "steps": ["Capitalise Tea and Cameron Highlands; uncountable tea takes is."], "answer": "Tea is grown in Cameron Highlands." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: Tea ___ grown in Cameron Highlands. (is or are)", "answer": "is", "solution": "Uncountable tea takes is." },
+    { "id": "q2", "type": "text", "question": "Complete: Thousands of letters ___ delivered every day. (is or are)", "answer": "are", "solution": "Plural letters takes are." },
+    { "id": "q3", "type": "text", "question": "Complete: Paper is ___ from recycled wood pulp. (make or made)", "answer": "made", "solution": "Use past participle made." },
+    { "id": "q4", "type": "text", "question": "Complete: Rice is ___ in Kedah and Perlis. (grow or grown)", "answer": "grown", "solution": "grow → grew → grown." },
+    { "id": "q5", "type": "text", "question": "Complete: Beautiful baskets are ___ from rattan. (weave or woven)", "answer": "woven", "solution": "weave → wove → woven." },
+    { "id": "q6", "type": "text", "question": "Complete: Fresh fish is ___ at the morning market. (sold or sell)", "answer": "sold", "solution": "sell → sold → sold." },
+    { "id": "q7", "type": "text", "question": "Complete: Ice cream is ___ in a freezer. (keep or kept)", "answer": "kept", "solution": "keep → kept → kept." },
+    { "id": "q8", "type": "text", "question": "Complete: Parcels are ___ across Malaysia by lorry. (send or sent)", "answer": "sent", "solution": "send → sent → sent." },
+    { "id": "q9", "type": "text", "question": "Complete: The designs are drawn ___ skilled craftspeople. (by or from)", "answer": "by", "solution": "Use by before the agent." },
+    { "id": "q10", "type": "text", "question": "Complete: Glass ___ made from cotton. (isn't or aren't)", "answer": "isn't", "solution": "Uncountable glass takes isn't." },
+    { "id": "q11", "type": "text", "question": "Complete: ___ old newspapers collected on Fridays? (Is or Are)", "answer": "Are", "solution": "Plural newspapers takes Are." },
+    { "id": "q12", "type": "text", "question": "Complete: How is batik ___? (create or created)", "answer": "created", "solution": "Use past participle created." },
+    { "id": "q13", "type": "text", "question": "Complete: Bahasa Melayu is ___ across Malaysia. (spoke or spoken)", "answer": "spoken", "solution": "speak → spoke → spoken." },
+    { "id": "q14", "type": "text", "question": "Complete: The best mangoes are ___ by hand. (choose or chosen)", "answer": "chosen", "solution": "choose → chose → chosen." },
+    { "id": "q15", "type": "text", "question": "Complete: Frozen berries are ___ immediately after picking. (freeze or frozen)", "answer": "frozen", "solution": "freeze → froze → frozen." },
+    { "id": "q16", "type": "text", "question": "Correct: wooden toys is carved in that village", "answer": "Wooden toys are carved in that village.", "solution": "Capitalise Wooden, plural toys takes are and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three present simple passive sentences describing things made, grown or spoken in Malaysia.", "answer": "Delicious tea leaves are grown on the cool hills of Cameron Highlands. Traditional batik cloth is dyed using bright waxes and colours. English and Bahasa Melayu are spoken by millions of Malaysians.", "solution": "Match is/are accurately with past participles." },
+    { "id": "q18", "type": "open", "question": "Rewrite these two active sentences in the passive voice: (1) Factories melt old glass bottles. (2) Farmers harvest cocoa pods.", "answer": "(1) Old glass bottles are melted in factories.\n(2) Cocoa pods are harvested by farmers.", "solution": "Move the object to the subject position and use is/are + past participle." }
+  ],
+  "summary": "Form the present simple passive with am/is/are + past participle, agree is/are with the new passive subject, and add by only when the agent matters.",
+  "relatedTopics": ["primary-6-materials-manufacturing", "primary-6-listening-processes-stories", "primary-6-writing-essays-persuasive"]
+}

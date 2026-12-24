@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-present-perfect-ever-never",
+  "title": "Present Perfect: Ever, Never, Just, Already and Yet",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Use the present perfect (have/has + past participle) with ever, never, just, already and yet to share life experiences and recent news.",
+  "definition": "Present perfect connects past experiences or just-finished actions to the present moment without naming a finished past time like yesterday.",
+  "rules": [
+    "Form: I/we/you/they + have ('ve) + past participle; he/she/it + has ('s) + past participle.",
+    "Use ever in experience questions (Have you ever camped?) and never in affirmative verbs (She has never flown).",
+    "Use just for actions completed moments ago and already for actions completed sooner than expected.",
+    "Use yet at the END of negatives and questions: Have they finished yet? / No, they haven't finished yet.",
+    "Never use a finished past time word (yesterday, last year, in 2020) with present perfect — switch to past simple!"
+  ],
+  "grammar": [
+    { "expression": "Have you ever tried snorkelling in Sabah? Yes, I have.", "description": "Experience question with ever + past participle." },
+    { "expression": "Amir has never climbed Mount Kinabalu.", "description": "Negative experience using never + positive verb has." },
+    { "expression": "We have just pitched the tent before the rain started.", "description": "Just marks a very recent completion." },
+    { "expression": "Mei Ling has already packed her compass and whistle.", "description": "Already highlights completion earlier than expected." },
+    { "expression": "Has the guide arrived yet? No, he hasn't arrived yet.", "description": "Yet goes at the end of questions and negatives." }
+  ],
+  "vocabulary": [
+    { "expression": "past participle", "description": "the third form of a verb (gone, seen, done, climbed, eaten)" },
+    { "expression": "ever", "description": "means 'at any time in your life' (used in questions)" },
+    { "expression": "never", "description": "means 'at no time in your life' (with affirmative have/has)" },
+    { "expression": "just", "description": "a very short time ago" },
+    { "expression": "already", "description": "completed before now or sooner than expected" },
+    { "expression": "yet", "description": "used at the end of negatives and questions meaning 'until now'" },
+    { "expression": "been", "description": "past participle of go/be when someone visited and returned" },
+    { "expression": "gone", "description": "past participle of go when someone is still away" },
+    { "expression": "seen", "description": "past participle of see" },
+    { "expression": "eaten", "description": "past participle of eat" },
+    { "expression": "written", "description": "past participle of write" },
+    { "expression": "swum", "description": "past participle of swim" },
+    { "expression": "flown", "description": "past participle of fly" },
+    { "expression": "spoken", "description": "past participle of speak" },
+    { "expression": "taken", "description": "past participle of take" },
+    { "expression": "done", "description": "past participle of do" }
+  ],
+  "examples": [
+    { "question": "Complete: Have you ___ slept in a tent? (ever or never)", "steps": ["Experience question uses ever."], "answer": "ever" },
+    { "question": "Complete: She has ___ seen a wild tiger. (ever or never)", "steps": ["Positive verb has + never."], "answer": "never" },
+    { "question": "Complete: I haven't finished packing ___. (already or yet)", "steps": ["End of negative sentence = yet."], "answer": "yet" },
+    { "question": "Complete: Oh! I have ___ seen a kingfisher! (just or yet)", "steps": ["Moments ago = just."], "answer": "just" },
+    { "question": "Past participle of write:", "steps": ["write → wrote → written."], "answer": "written" },
+    { "question": "Past participle of swim:", "steps": ["swim → swam → swum."], "answer": "swum" },
+    { "question": "Choose: Dad isn't here; he has ___ to Kuching. (been or gone)", "steps": ["Still away = gone."], "answer": "gone" },
+    { "question": "Correct: have you ever ate durian?", "steps": ["Capitalise Have; past participle eaten."], "answer": "Have you ever eaten durian?" }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: ___ you ever explored a limestone cave? (Have or Has)", "answer": "Have", "solution": "You takes Have." },
+    { "id": "q2", "type": "text", "question": "Complete: Daniel ___ never tried kayaking. (have or has)", "answer": "has", "solution": "Singular Daniel takes has." },
+    { "id": "q3", "type": "text", "question": "Complete: Have they pitched the tent ___? (already or yet)", "answer": "yet", "solution": "Yet ends present perfect questions." },
+    { "id": "q4", "type": "text", "question": "Complete: We have ___ arrived at the campsite — our boots are still dusty! (just or yet)", "answer": "just", "solution": "Just means moments ago." },
+    { "id": "q5", "type": "text", "question": "Complete: Siti has ___ finished her journal entry, even though it's early. (already or yet)", "answer": "already", "solution": "Already = sooner than expected." },
+    { "id": "q6", "type": "text", "question": "Write the past participle of see.", "answer": "seen", "solution": "see → saw → seen." },
+    { "id": "q7", "type": "text", "question": "Write the past participle of eat.", "answer": "eaten", "solution": "eat → ate → eaten." },
+    { "id": "q8", "type": "text", "question": "Write the past participle of fly.", "answer": "flown", "solution": "fly → flew → flown." },
+    { "id": "q9", "type": "text", "question": "Write the past participle of write.", "answer": "written", "solution": "write → wrote → written." },
+    { "id": "q10", "type": "text", "question": "Write the past participle of swim.", "answer": "swum", "solution": "swim → swam → swum." },
+    { "id": "q11", "type": "text", "question": "Write the past participle of take.", "answer": "taken", "solution": "take → took → taken." },
+    { "id": "q12", "type": "text", "question": "Write the past participle of speak.", "answer": "spoken", "solution": "speak → spoke → spoken." },
+    { "id": "q13", "type": "text", "question": "Choose: Aina visited Penang and is back home now. She has ___ to Penang. (been or gone)", "answer": "been", "solution": "Visited and returned = been." },
+    { "id": "q14", "type": "text", "question": "Choose: I ___ Langkawi last December. (visited or have visited)", "answer": "visited", "solution": "Finished time last December takes past simple." },
+    { "id": "q15", "type": "text", "question": "Short answer: Has your brother ever cooked curry? No, ___.", "answer": "he hasn't", "solution": "Negative short answer for he." },
+    { "id": "q16", "type": "text", "question": "Correct: she has never went to sabahan islands", "answer": "She has never been to Sabahan islands.", "solution": "Capitalise She and Sabahan; use been and add a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences about your real or dream experiences using ever, never and already.", "answer": "Have you ever watched fireflies along a quiet river at night? I have never tried white-water rafting, though it sounds thrilling. I have already visited three different Malaysian states with my family.", "solution": "Use have/has + past participle accurately." },
+    { "id": "q18", "type": "open", "question": "Write two sentences describing things you have just done and haven't done yet today.", "answer": "I have just finished tidying my school desk. However, I haven't packed my sports uniform for tomorrow yet.", "solution": "Place just before the participle and yet at the end." }
+  ],
+  "summary": "Pair have/has with past participles, put ever in questions, never with positive verbs, just/already before the participle, and yet at the end — never mix with yesterday/last year.",
+  "relatedTopics": ["primary-6-adventure-outdoor-experiences", "primary-6-present-perfect-for-since", "primary-6-presenting-experiences-plans"]
+}

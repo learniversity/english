@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-used-to-past-habits",
+  "title": "Used To and Didn't Use To for Past Habits",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Use used to and didn't use to accurately to talk about past habits, routines and states that are no longer true today.",
+  "definition": "Used to + base verb describes regular past actions or lasting situations that changed over time.",
+  "rules": [
+    "Affirmative: subject + used to + base verb (People used to light oil lamps).",
+    "Negative: subject + didn't use to + base verb — drop the -d on use after didn't!",
+    "Question: Did + subject + use to + base verb? — drop the -d on use after Did!",
+    "Never use used to for a single finished event (say I visited Penang last week, NOT I used to visit Penang last week).",
+    "Do NOT confuse used to (past habit) with usually (present habit)."
+  ],
+  "grammar": [
+    { "expression": "My grandparents used to grow vegetables behind their wooden house.", "description": "Regular past habit no longer happening." },
+    { "expression": "Schools didn't use to have interactive smartboards.", "description": "Negative uses didn't use to (no -d)." },
+    { "expression": "Did your uncle use to walk three kilometres to school? Yes, he did.", "description": "Question uses Did ... use to (no -d)." },
+    { "expression": "There used to be a quiet railway track beside the old town.", "description": "Past state with There used to be." },
+    { "expression": "In the past, villagers used to travel by boat, but nowadays they drive.", "description": "Contrast past used to with present nowadays." }
+  ],
+  "vocabulary": [
+    { "expression": "used to", "description": "past habit or state that no longer continues (affirmative)" },
+    { "expression": "didn't use to", "description": "negative form meaning never did in the past (no -d)" },
+    { "expression": "did ... use to", "description": "question form asking about past habits (no -d)" },
+    { "expression": "habit", "description": "a repeated action done regularly" },
+    { "expression": "state", "description": "a lasting situation such as living somewhere or existing" },
+    { "expression": "no longer", "description": "not happening anymore" },
+    { "expression": "nowadays", "description": "in the present time, contrasting with the past" },
+    { "expression": "back then", "description": "during that earlier period in history" },
+    { "expression": "formerly", "description": "previously, in an earlier time" },
+    { "expression": "changed", "description": "became different from before" },
+    { "expression": "contrasting", "description": "showing differences between past and present" },
+    { "expression": "base verb", "description": "unchanged verb placed directly after used to" },
+    { "expression": "past simple", "description": "used for one-off completed events, not used to" },
+    { "expression": "usually", "description": "adverb for present habits (not past)" },
+    { "expression": "once", "description": "one single time in the past" },
+    { "expression": "there used to be", "description": "expresses something that existed in the past" }
+  ],
+  "examples": [
+    { "question": "Complete: Long ago, people ___ ride bicycles to work. (used to or use to)", "steps": ["Affirmative = used to."], "answer": "used to" },
+    { "question": "Complete: Families didn't ___ have mobile phones. (used to or use to)", "steps": ["After didn't, drop -d → use to."], "answer": "use to" },
+    { "question": "Complete: Did you ___ play congkak? (used to or use to)", "steps": ["After Did, drop -d → use to."], "answer": "use to" },
+    { "question": "Choose: Last Tuesday, I ___ to the museum. (went or used to go)", "steps": ["Single event (last Tuesday) → past simple went."], "answer": "went" },
+    { "question": "Choose: Nowadays, she ___ wakes up at 6 a.m. (usually or used to)", "steps": ["Present habit = usually."], "answer": "usually" },
+    { "question": "Short answer: Did your dad use to live in Ipoh? Yes, ___.", "steps": ["Match dad (he) with did."], "answer": "he did" },
+    { "question": "Complete: There used to ___ a banyan tree here. (be or was)", "steps": ["Base verb after used to → be."], "answer": "be" },
+    { "question": "Correct: they didnt used to drive cars.", "steps": ["Capitalise They, add apostrophe in didn't and drop -d from used."], "answer": "They didn't use to drive cars." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: Fifty years ago, children ___ play traditional games outdoors. (used to or use to)", "answer": "used to", "solution": "Affirmative takes used to." },
+    { "id": "q2", "type": "text", "question": "Complete: My town didn't ___ have a shopping centre. (used to or use to)", "answer": "use to", "solution": "After didn't, drop -d." },
+    { "id": "q3", "type": "text", "question": "Complete: Did merchants ___ sail into Melaka? (used to or use to)", "answer": "use to", "solution": "After Did, drop -d." },
+    { "id": "q4", "type": "text", "question": "Complete: There used to ___ a small wooden bridge over this river.", "answer": "be", "solution": "Use base verb be after used to." },
+    { "id": "q5", "type": "text", "question": "Complete: Yesterday, Aina ___ a history book. (borrowed or used to borrow)", "answer": "borrowed", "solution": "One single past event uses past simple." },
+    { "id": "q6", "type": "text", "question": "Complete: Today, Ravi ___ cycles to tuition. (usually or used to)", "answer": "usually", "solution": "Present habit takes usually." },
+    { "id": "q7", "type": "text", "question": "Short answer: Did your aunt use to collect stamps? Yes, ___.", "answer": "she did", "solution": "Match aunt (she) with did." },
+    { "id": "q8", "type": "text", "question": "Short answer: Did they use to have laptops? No, ___.", "answer": "they didn't", "solution": "Negative short answer for they." },
+    { "id": "q9", "type": "text", "question": "Complete: Writers used to ___ with feathered quills. (write or wrote)", "answer": "write", "solution": "Base verb follows used to." },
+    { "id": "q10", "type": "text", "question": "Complete: Pupils didn't use to ___ online quizzes. (take or took)", "answer": "take", "solution": "Base verb follows didn't use to." },
+    { "id": "q11", "type": "text", "question": "Complete: Did you use to ___ in Sarawak? (live or lived)", "answer": "live", "solution": "Base verb follows Did ... use to." },
+    { "id": "q12", "type": "text", "question": "Complete: Back then, electricity wasn't common, so people ___ oil lamps. (used to light or light)", "answer": "used to light", "solution": "Repeated past habit = used to light." },
+    { "id": "q13", "type": "text", "question": "Complete: In 2023, our school ___ the heritage museum once. (visited or used to visit)", "answer": "visited", "solution": "Once = single completed event." },
+    { "id": "q14", "type": "text", "question": "Complete: She used to be shy, ___ now she speaks confidently. (but or because)", "answer": "but", "solution": "Contrast past with present using but." },
+    { "id": "q15", "type": "text", "question": "Rewrite word: affirmative 'used to' → negative 'didn't ___ to'.", "answer": "use", "solution": "Drop the -d after didn't." },
+    { "id": "q16", "type": "text", "question": "Correct: did your grandfather used to live in kuching", "answer": "Did your grandfather use to live in Kuching?", "solution": "Capitalise Did and Kuching, drop -d in use and add a question mark.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write three sentences comparing how you lived when you were five with how you live now using used to and didn't use to.", "answer": "When I was five, I used to take an afternoon nap every day. I didn't use to read long chapter books by myself. Nowadays, I enjoy reading adventure novels every evening.", "solution": "Use used to / didn't use to correctly with base verbs." },
+    { "id": "q18", "type": "open", "question": "Write two questions you could ask an elderly relative using Did you use to ...?", "answer": "Did you use to play games like batu seremban after school? Did you use to travel by train to visit your cousins?", "solution": "Drop the -d in use and follow with base verbs." }
+  ],
+  "summary": "Use used to for repeated past habits and states, always drop the -d after did/didn't (didn't use to / Did ... use to?), and keep past simple for single events.",
+  "relatedTopics": ["primary-6-life-in-the-past", "primary-6-present-perfect-ever-never", "primary-5-past-simple-negatives-questions"]
+}

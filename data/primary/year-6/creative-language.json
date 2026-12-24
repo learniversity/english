@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-creative-language",
+  "title": "Poetry, Folktales, Plays and Dramatic Expression",
+  "level": "primary-6",
+  "category": "Language Arts",
+  "introduction": "Explore advanced Year 6 Language Arts through expressive poems, short stage scripts, Malaysian folktales and creative performances.",
+  "definition": "Dramatic and poetic Language Arts bring literature off the page using stage directions, imagery, figurative language, voice control and thoughtful responses.",
+  "rules": [
+    "Script format: CHARACTER NAME in capitals + colon + spoken words (no inverted commas), with stage directions in brackets/italics.",
+    "Match poetic devices precisely: simile, metaphor, personification, alliteration, onomatopoeia, imagery and repetition.",
+    "Adjust volume, pace, pitch and pauses to reflect each character's emotions during readings or plays.",
+    "Connect poems and traditional Malaysian stories to universal themes such as courage, honesty, unity and stewardship.",
+    "Use British English theatre terms: playwright, rehearsal, stage, wings, scenery, curtain call, applause."
+  ],
+  "grammar": [
+    { "expression": "FARAH: (peering cautiously behind the curtain) Did you hear that echo?", "description": "Standard stage-script formatting with bracketed stage directions." },
+    { "expression": "Repetition of 'steady, steady' mirrors the rowers' rhythmic paddles.", "description": "Analyse poetic sound craft." },
+    { "expression": "The playwright uses humour to make a serious moral memorable.", "description": "British theatre word playwright." },
+    { "expression": "After the final curtain call, the audience broke into warm applause.", "description": "Stage performance vocabulary." },
+    { "expression": "If I directed this scene, I would lower the lights to deepen the mystery.", "description": "Imaginative creative response." }
+  ],
+  "vocabulary": [
+    { "expression": "script", "description": "written text of a play containing dialogue and directions" },
+    { "expression": "playwright", "description": "an author who writes stage plays" },
+    { "expression": "stage direction", "description": "bracketed note telling actors how to move, look or speak" },
+    { "expression": "prop", "description": "a movable object used on stage during a play" },
+    { "expression": "scenery", "description": "painted backdrops creating a play's setting" },
+    { "expression": "curtain call", "description": "the moment actors bow together to applause at the end" },
+    { "expression": "monologue", "description": "a longer solo speech spoken aloud by one character" },
+    { "expression": "pitch", "description": "how high or low a speaker's voice sounds" },
+    { "expression": "repetition", "description": "repeating a word or line deliberately for rhythm or emphasis" },
+    { "expression": "symbol", "description": "an object representing a deeper idea (e.g. a dove for peace)" },
+    { "expression": "folktale", "description": "a traditional community story passed down orally" },
+    { "expression": "wayang kulit", "description": "traditional Malaysian shadow-puppet theatre" },
+    { "expression": "costume", "description": "clothing worn by actors to portray their characters" },
+    { "expression": "projection", "description": "speaking clearly so the whole theatre hears" },
+    { "expression": "rehearsal", "description": "practice run preparing actors for performance" },
+    { "expression": "applause", "description": "clapping from the audience showing enjoyment and respect" }
+  ],
+  "examples": [
+    { "question": "What do we call an author who writes stage plays?", "steps": ["Play author = playwright."], "answer": "playwright" },
+    { "question": "What note inside brackets guides an actor's movement?", "steps": ["Actor guide = stage direction."], "answer": "stage direction" },
+    { "question": "Are inverted commas needed around spoken lines in a play script?", "steps": ["Scripts use NAME: line, no inverted commas."], "answer": "no" },
+    { "question": "What traditional Malaysian shadow-puppet theatre tells epics and legends?", "steps": ["Shadow theatre = wayang kulit."], "answer": "wayang kulit" },
+    { "question": "What is a solo speech spoken by one character called?", "steps": ["Mono = one → monologue."], "answer": "monologue" },
+    { "question": "What moment at the end lets actors bow to clapping?", "steps": ["Final bow = curtain call."], "answer": "curtain call" },
+    { "question": "What movable object on stage is a torch or teacup held by an actor?", "steps": ["Stage item = prop."], "answer": "prop" },
+    { "question": "Correct: the audience rewarded the actors with warm applause", "steps": ["Capitalise The and add a full stop."], "answer": "The audience rewarded the actors with warm applause." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "What word names a writer of stage plays?", "answer": "playwright", "solution": "Note spelling: playwright (not playwrite)." },
+    { "id": "q2", "type": "text", "question": "What written text contains dialogue and stage notes for a drama?", "answer": "script", "solution": "Actors learn lines from the script." },
+    { "id": "q3", "type": "text", "question": "What bracketed instruction tells actors how to move or sound? A stage ___.", "answer": "direction", "solution": "E.g. (whispering nervously)." },
+    { "id": "q4", "type": "text", "question": "What small movable item used by an actor on stage is called a ___?", "answer": "prop", "solution": "Lanterns, books and cups are props." },
+    { "id": "q5", "type": "text", "question": "What painted backdrop creates the setting behind actors?", "answer": "scenery", "solution": "Simple scenery sets time and place." },
+    { "id": "q6", "type": "text", "question": "What is a longer speech delivered solo by one character?", "answer": "monologue", "solution": "Monologues reveal deep thoughts." },
+    { "id": "q7", "type": "text", "question": "What is the actors' final group bow to applause called? Curtain ___.", "answer": "call", "solution": "Smile warmly during curtain call." },
+    { "id": "q8", "type": "text", "question": "What traditional Malaysian shadow-puppet art brings folktales alive?", "answer": "wayang kulit", "solution": "Wayang kulit blends storytelling, light and music." },
+    { "id": "q9", "type": "text", "question": "In a play script, do spoken words need inverted commas? (yes or no)", "answer": "no", "solution": "Just write NAME: dialogue." },
+    { "id": "q10", "type": "text", "question": "Which word describes repeating a line deliberately for poetic emphasis?", "answer": "repetition", "solution": "Repetition builds rhythm and focus." },
+    { "id": "q11", "type": "text", "question": "Which word describes how high or low a performer's voice sounds?", "answer": "pitch", "solution": "Vary pitch to bring characters alive." },
+    { "id": "q12", "type": "text", "question": "Which word names an object standing for a larger idea, like a lantern representing hope?", "answer": "symbol", "solution": "Symbols deepen meaning in poetry and plays." },
+    { "id": "q13", "type": "text", "question": "What do we call a traditional community story passed down by word of mouth?", "answer": "folktale", "solution": "Folktales teach enduring wisdom." },
+    { "id": "q14", "type": "text", "question": "What practice run prepares cast members before opening night?", "answer": "rehearsal", "solution": "Rehearsals refine timing and cues." },
+    { "id": "q15", "type": "text", "question": "What clapping sound rewards actors at the end of a performance?", "answer": "applause", "solution": "Polite applause encourages every performer." },
+    { "id": "q16", "type": "text", "question": "Correct: wayang kulit preserves malaysian folktales", "answer": "Wayang kulit preserves Malaysian folktales.", "solution": "Capitalise Wayang and Malaysian; end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a short 4-line play script scene with two characters discovering a mysterious locked box. Include one prop and two bracketed stage directions.", "answer": "AMIR: (holding up a rusty key) Look what I found beneath the old floorboard!\nMEI LING: (leaning forward eagerly) Wait — it matches the tiny lock on Grandma's wooden box!\nAMIR: (turning the key carefully) Slowly now... let's see what's inside.\nMEI LING: (gasping joyfully) It's a bundle of her childhood letters from Penang!", "solution": "Use script format without inverted commas and clear stage directions." },
+    { "id": "q18", "type": "open", "question": "Write a short 4-line poem celebrating friendship, courage or Malaysian nature using one symbol or piece of repetition.", "answer": "Steady waves kiss the warm Terengganu sand,\nSteady hope binds every helping hand.\nThrough monsoon clouds, a lantern glows bright,\nGuiding friends safely into the morning light.", "solution": "Include clear rhythm, vivid imagery and repetition or symbol." }
+  ],
+  "summary": "Write clean play scripts with bracketed stage directions, vary vocal pitch and pace, celebrate Malaysian storytelling (wayang kulit and folktales) and craft vivid imagery and symbolism.",
+  "relatedTopics": ["primary-6-reading-fiction-mysteries", "primary-6-music-genres-concerts", "primary-5-creative-language"]
+}

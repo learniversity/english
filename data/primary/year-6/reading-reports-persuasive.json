@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-reading-reports-persuasive",
+  "title": "Reading News Reports, Biographies and Persuasive Texts",
+  "level": "primary-6",
+  "category": "Reading",
+  "introduction": "Read non-fiction news reports, persuasive articles and biographies critically — recognising bias, headlines, quotes, statistics and author intent.",
+  "definition": "Critical non-fiction reading checks who wrote a text, why they wrote it, what evidence backs their claims and whether both sides appear fairly.",
+  "rules": [
+    "Check news-report structure: Headline → Lead sentence (Who, What, Where, When) → Body details & witness quotes → Closing update.",
+    "Evaluate statistics and sources carefully — reliable reports quote named experts or official data.",
+    "Spot persuasive techniques: rhetorical questions, strong emotive adjectives, rule of three, calls to action.",
+    "Watch for bias (showing only one side strongly while hiding fair counter-points).",
+    "Distinguish balanced reporting (objective) from opinion pieces (subjective)."
+  ],
+  "grammar": [
+    { "expression": "Three hundred volunteers joined Saturday's beach clean-up, officials confirmed.", "description": "Objective news sentence using official attribution." },
+    { "expression": "Don't you think every child deserves clean parks to play in?", "description": "Rhetorical question engaging readers." },
+    { "expression": "According to the Meteorological Department, heavy rain is expected tonight.", "description": "Reliable source attribution." },
+    { "expression": "The article appears biased because it praises one plan without naming any drawbacks.", "description": "Critique balance objectively." },
+    { "expression": "Act today — bring a reusable bottle whenever you head out!", "description": "Persuasive call to action." }
+  ],
+  "vocabulary": [
+    { "expression": "headline", "description": "bold short title summarising a news report" },
+    { "expression": "lead sentence", "description": "opening sentence packing Who, What, Where and When" },
+    { "expression": "eyewitness", "description": "someone present who describes what actually happened" },
+    { "expression": "quote", "description": "exact spoken words reprinted inside inverted commas" },
+    { "expression": "statistic", "description": "numerical data such as percentages or counts" },
+    { "expression": "bias", "description": "unfairly favouring one side while ignoring the other" },
+    { "expression": "objective", "description": "fair, neutral and based purely on facts" },
+    { "expression": "subjective", "description": "shaped by personal opinions or feelings" },
+    { "expression": "rhetorical question", "description": "a question asked to make readers think, not expecting a reply" },
+    { "expression": "emotive language", "description": "strong words chosen to stir feelings such as pride or worry" },
+    { "expression": "call to action", "description": "closing phrase urging readers to do something" },
+    { "expression": "credible", "description": "believable and backed by reliable evidence" },
+    { "expression": "persuade", "description": "to convince readers to share a viewpoint or act" },
+    { "expression": "source", "description": "the person, agency or document supplying facts" },
+    { "expression": "balanced", "description": "giving fair space to both sides of an issue" },
+    { "expression": "verify", "description": "to double-check accuracy using independent proof" }
+  ],
+  "examples": [
+    { "question": "Which part of a news article summarises Who, What, Where and When?", "steps": ["First sentence = lead sentence."], "answer": "lead sentence" },
+    { "question": "Which term describes unfairly favouring only one side?", "steps": ["One-sided view = bias."], "answer": "bias" },
+    { "question": "Which word describes neutral, fact-based reporting?", "steps": ["Fair & factual = objective."], "answer": "objective" },
+    { "question": "What question encourages thought without expecting an answer?", "steps": ["Persuasive question = rhetorical question."], "answer": "rhetorical question" },
+    { "question": "What phrase urges readers to take action at the end?", "steps": ["Urge to act = call to action."], "answer": "call to action" },
+    { "question": "Which adjective means trustworthy and backed by proof?", "steps": ["Trustworthy = credible."], "answer": "credible" },
+    { "question": "Numerical evidence like '75% of pupils recycled' is a ___.", "steps": ["Data figure = statistic."], "answer": "statistic" },
+    { "question": "Correct: according to the report, 80% recycled", "steps": ["Capitalise According and end with a full stop."], "answer": "According to the report, 80% recycled." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "What bold short title catches readers' attention at the top of a news story?", "answer": "headline", "solution": "Headlines summarise the main news." },
+    { "id": "q2", "type": "text", "question": "What is the opening sentence answering Who, What, Where and When called?", "answer": "lead sentence", "solution": "The lead packs essential facts up front." },
+    { "id": "q3", "type": "text", "question": "Which word means unfair favouritism towards only one side?", "answer": "bias", "solution": "Always check persuasive articles for bias." },
+    { "id": "q4", "type": "text", "question": "Which adjective describes fair, neutral, fact-based reporting?", "answer": "objective", "solution": "News reports aim to stay objective." },
+    { "id": "q5", "type": "text", "question": "Which adjective describes personal, opinion-based writing?", "answer": "subjective", "solution": "Editorials and reviews are subjective." },
+    { "id": "q6", "type": "text", "question": "What is a persuasive question asked for effect rather than a spoken reply?", "answer": "rhetorical question", "solution": "E.g. Can we ignore polluted rivers?" },
+    { "id": "q7", "type": "text", "question": "What phrase urges readers to act at the end of a campaign leaflet?", "answer": "call to action", "solution": "E.g. Join Saturday's clean-up!" },
+    { "id": "q8", "type": "text", "question": "What word means numerical evidence such as percentages?", "answer": "statistic", "solution": "Verify every statistic against its source." },
+    { "id": "q9", "type": "text", "question": "What adjective means believable and supported by reliable sources?", "answer": "credible", "solution": "Official agencies are credible sources." },
+    { "id": "q10", "type": "text", "question": "Which word names a person quoted after witnessing news firsthand?", "answer": "eyewitness", "solution": "Eyewitness quotes add human detail." },
+    { "id": "q11", "type": "text", "question": "What kind of language deliberately triggers feelings like urgency or pride? ___ language.", "answer": "Emotive", "solution": "Emotive language persuades powerfully." },
+    { "id": "q12", "type": "text", "question": "Which verb means checking a claim against a second reliable source?", "answer": "verify", "solution": "Verify before sharing news online." },
+    { "id": "q13", "type": "text", "question": "Which adjective describes an article showing both sides fairly?", "answer": "balanced", "solution": "Balanced reports build trust." },
+    { "id": "q14", "type": "text", "question": "Is a quote marked by inverted commas? (yes or no)", "answer": "yes", "solution": "Quotes appear inside inverted commas." },
+    { "id": "q15", "type": "text", "question": "Read: 'Join our school recycling drive today!' What technique is this?", "answer": "call to action", "solution": "Urging readers to act = call to action." },
+    { "id": "q16", "type": "text", "question": "Correct: reliable news stays balanced and objective", "answer": "Reliable news stays balanced and objective.", "solution": "Capitalise Reliable and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Read: 'Isn't it heartbreaking to see our beautiful beaches choked with plastic? Every single bottle counts — switch to a reusable flask today!' Name two persuasive techniques used and explain their effect.", "answer": "First, the writer uses a rhetorical question ('Isn't it heartbreaking...?') to make readers feel responsible straight away. Second, emotive words ('heartbreaking', 'choked') and the final call to action ('switch to a reusable flask today!') urge immediate change.", "solution": "Identify exact quotes and explain reader impact." },
+    { "id": "q18", "type": "open", "question": "Write two short questions you should ask to test whether an online news article is credible.", "answer": "Does this article name a reliable official source or expert? Does it present balanced facts objectively or try to push only one emotional side?", "solution": "Focus on source quality, balance and verification." }
+  ],
+  "summary": "Read non-fiction critically: inspect headlines, lead facts and quotes, verify statistics and sources, and distinguish objective balance from bias and persuasion.",
+  "relatedTopics": ["primary-6-opinions-community-issues", "primary-6-writing-essays-persuasive", "primary-6-writing-reports-narratives"]
+}

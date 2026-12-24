@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-as-as-too-enough",
+  "title": "Comparisons with As ... As, Too and Enough",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Compare things fairly using (not) as ... as, and express excess or sufficiency clearly using too and enough.",
+  "definition": "As ... as compares whether two things are equal; too means more than needed (a problem); enough means the right or sufficient amount.",
+  "rules": [
+    "Always use the BASE adjective (NOT -er / more) between as and as: The bus is as fast as the taxi.",
+    "Use not as ... as for unequal comparisons: Driving isn't as eco-friendly as cycling.",
+    "Put TOO BEFORE adjectives/adverbs (too crowded, too slowly); put TOO + adjective + TO + verb (too heavy to lift).",
+    "Put ENOUGH AFTER adjectives/adverbs (fast enough, warm enough), but BEFORE nouns (enough seats, enough time).",
+    "Pair not + adjective + enough + to + verb when something falls short: The lane isn't wide enough to pass."
+  ],
+  "grammar": [
+    { "expression": "The new electric train is as quiet as a library.", "description": "Use as + base adjective + as for equality." },
+    { "expression": "A lorry isn't as nimble as a bicycle in narrow streets.", "description": "Negative equality comparison." },
+    { "expression": "This rucksack is too heavy to carry up the steep hill.", "description": "Too + adjective + to + base verb." },
+    { "expression": "Is the bridge wide enough for two cyclists?", "description": "Enough goes AFTER the adjective wide." },
+    { "expression": "We don't have enough time to catch the earlier ferry.", "description": "Enough goes BEFORE the noun time." }
+  ],
+  "vocabulary": [
+    { "expression": "as ... as", "description": "structure showing two things are equal in a quality" },
+    { "expression": "not as ... as", "description": "structure showing one thing has less of a quality than another" },
+    { "expression": "too", "description": "more than is good, safe or needed" },
+    { "expression": "enough", "description": "as much or as many as needed; sufficient" },
+    { "expression": "not enough", "description": "less than required" },
+    { "expression": "equality", "description": "being the same in amount, speed or level" },
+    { "expression": "excess", "description": "more than is necessary or sensible" },
+    { "expression": "sufficient", "description": "having the exact right amount; enough" },
+    { "expression": "affordable", "description": "priced reasonably so people can pay" },
+    { "expression": "spacious", "description": "having plenty of room inside" },
+    { "expression": "narrow", "description": "not wide; tight across" },
+    { "expression": "safe enough", "description": "sufficiently safe (enough after adjective)" },
+    { "expression": "enough seats", "description": "sufficient seats (enough before noun)" },
+    { "expression": "too slow", "description": "slower than desired (too before adjective)" },
+    { "expression": "just as", "description": "exactly equally" },
+    { "expression": "nearly as", "description": "almost equally" }
+  ],
+  "examples": [
+    { "question": "Complete: A ferry isn't as ___ as an aeroplane. (fast or faster)", "steps": ["Always use the base adjective between as ... as."], "answer": "fast" },
+    { "question": "Complete: It is ___ windy to sail today. (too or enough)", "steps": ["Excess causing a problem = too."], "answer": "too" },
+    { "question": "Complete: The pavement is wide ___ for wheelchairs. (too or enough)", "steps": ["After adjective = enough."], "answer": "enough" },
+    { "question": "Complete: Do we have ___ petrol for the trip? (enough petrol or petrol enough)", "steps": ["Enough goes before nouns."], "answer": "enough petrol" },
+    { "question": "Complete: This jacket is ___ small for me. (too or enough)", "steps": ["Before adjective showing problem = too."], "answer": "too" },
+    { "question": "Complete: Cycling is just ___ healthy as swimming. (as or than)", "steps": ["Pair just as ... as."], "answer": "as" },
+    { "question": "Order: enough / old / isn't / He / drive / to.", "steps": ["He isn't old enough to drive."], "answer": "He isn't old enough to drive." },
+    { "question": "Correct: the bus is as faster as the car", "steps": ["Capitalise The; use base adjective fast and add full stop."], "answer": "The bus is as fast as the car." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: The LRT is as ___ as the MRT. (convenient or more convenient)", "answer": "convenient", "solution": "Use the base adjective between as ... as." },
+    { "id": "q2", "type": "text", "question": "Complete: Walking isn't as ___ as cycling. (fast or faster)", "answer": "fast", "solution": "Use base adjective fast." },
+    { "id": "q3", "type": "text", "question": "Complete: The train was ___ crowded to find a seat. (too or enough)", "answer": "too", "solution": "Too shows excess problem." },
+    { "id": "q4", "type": "text", "question": "Complete: The street lights are bright ___ at night. (too or enough)", "answer": "enough", "solution": "Enough follows adjectives." },
+    { "id": "q5", "type": "text", "question": "Complete: Is there ___ for everyone? (room enough or enough room)", "answer": "enough room", "solution": "Enough comes before nouns." },
+    { "id": "q6", "type": "text", "question": "Complete: The water is ___ cold to swim right now. (too or enough)", "answer": "too", "solution": "Too + adjective + to + verb." },
+    { "id": "q7", "type": "text", "question": "Complete: Farah isn't tall ___ to reach the top shelf. (too or enough)", "answer": "enough", "solution": "Not + adjective + enough." },
+    { "id": "q8", "type": "text", "question": "Complete: We saved ___ money for return tickets. (enough or too)", "answer": "enough", "solution": "Sufficient before noun money." },
+    { "id": "q9", "type": "text", "question": "Complete: This suitcase is ___ heavy to lift alone. (too or enough)", "answer": "too", "solution": "Excess weight = too heavy." },
+    { "id": "q10", "type": "text", "question": "Complete: Kota Kinabalu is just ___ lively as Kuching. (as or than)", "answer": "as", "solution": "Pair as ... as." },
+    { "id": "q11", "type": "text", "question": "Complete: Is this helmet big ___? (enough or too)", "answer": "enough", "solution": "Place enough after big." },
+    { "id": "q12", "type": "text", "question": "Complete: The lane is ___ narrow for a lorry. (too or enough)", "answer": "too", "solution": "Excess problem = too narrow." },
+    { "id": "q13", "type": "text", "question": "Complete: She ran fast ___ to win the bronze medal. (too or enough)", "answer": "enough", "solution": "Place enough after adverb fast." },
+    { "id": "q14", "type": "text", "question": "Complete: Are there ___ helmets for every pupil? (enough or too)", "answer": "enough", "solution": "Before plural noun helmets = enough." },
+    { "id": "q15", "type": "text", "question": "Rewrite word meaning 'not wide enough' using too: The path is ___ narrow.", "answer": "too", "solution": "Not wide enough = too narrow." },
+    { "id": "q16", "type": "text", "question": "Correct: we havent got time enough to walk", "answer": "We haven't got enough time to walk.", "solution": "Capitalise We, add apostrophe in haven't, put enough before time and end with full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write two sentences comparing two transport options using as ... as and not as ... as.", "answer": "Cycling to the nearby park is as quick as driving during rush hour. However, walking isn't as convenient as taking the bus on rainy afternoons.", "solution": "Keep the base adjective between as and as." },
+    { "id": "q18", "type": "open", "question": "Write two sentences describing a journey problem and a solution using too and enough.", "answer": "The express bus was too full for our group to sit together. Thankfully, we left early enough to wait comfortably for the next departure.", "solution": "Put too before adjectives and enough after adjectives or before nouns." }
+  ],
+  "summary": "Always use base adjectives inside (not) as ... as, put too before adjectives, and place enough AFTER adjectives/adverbs but BEFORE nouns.",
+  "relatedTopics": ["primary-6-transport-journeys", "primary-5-superlatives-can-might", "primary-6-passive-voice-present"]
+}

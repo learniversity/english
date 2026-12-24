@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-reporting-emergencies-safety",
+  "title": "Reporting Emergencies and Giving Clear Safety Advice",
+  "level": "primary-6",
+  "category": "Speaking",
+  "introduction": "Practise staying calm, speaking clearly on the phone to Malaysia's 999 emergency operator, and giving crisp step-by-step safety instructions.",
+  "definition": "Emergency speaking skills focus on stating exact locations, describing dangers plainly and using strong imperative safety verbs without panicking.",
+  "rules": [
+    "In Malaysia, dial 999 and clearly ask for the service you need: fire brigade (Bomba), ambulance or police.",
+    "Always give the EXACT location first (street name, building, landmark, floor) before describing details.",
+    "State what happened, whether anyone is injured, and stay on the line until the operator tells you to hang up.",
+    "Give calm safety instructions using clear imperatives and modals: Stay low! Don't use the lift! Call an adult immediately!",
+    "Never make prank calls to emergency numbers — they put real lives at risk."
+  ],
+  "grammar": [
+    { "expression": "Hello, I need the fire brigade at Jalan Merdeka, opposite the post office.", "description": "Lead with exact service and location." },
+    { "expression": "There's thick smoke coming from the kitchen, and nobody is injured.", "description": "Report facts concisely and calmly." },
+    { "expression": "Stay low beneath the smoke and move calmly towards the green exit sign.", "description": "Clear imperative instructions." },
+    { "expression": "Should I stay on the line until the ambulance arrives?", "description": "Polite confirmation question." },
+    { "expression": "Don't touch fallen electrical wires after a thunderstorm!", "description": "Urgent negative safety warning." }
+  ],
+  "vocabulary": [
+    { "expression": "operator", "description": "the trained person who answers emergency calls" },
+    { "expression": "location", "description": "the exact address, landmark or spot where help is needed" },
+    { "expression": "landmark", "description": "a well-known nearby building helping rescuers locate you" },
+    { "expression": "injured", "description": "physically hurt in an accident or emergency" },
+    { "expression": "conscious", "description": "awake and able to respond to questions" },
+    { "expression": "hang up", "description": "to end a telephone call" },
+    { "expression": "remain calm", "description": "to stay steady and focused without panicking" },
+    { "expression": "exit", "description": "a marked doorway leading safely out of a building" },
+    { "expression": "assembly point", "description": "a safe open spot outside where everyone gathers" },
+    { "expression": "urgent", "description": "needing immediate attention right away" },
+    { "expression": "prank call", "description": "a false joking call that wastes emergency resources" },
+    { "expression": "dispatch", "description": "to send rescue vehicles immediately to a scene" },
+    { "expression": "bleeding", "description": "losing blood from a wound or cut" },
+    { "expression": "clear", "description": "easy to hear, exact and free from confusion" },
+    { "expression": "speak up", "description": "to talk louder so the listener can hear clearly" },
+    { "expression": "follow instructions", "description": "to obey calm guidance given by rescuers" }
+  ],
+  "examples": [
+    { "question": "Which crucial detail should you give an emergency operator FIRST?", "steps": ["Rescuers must know where to go first = location."], "answer": "location" },
+    { "question": "What phrase means to end a telephone call?", "steps": ["Phrasal verb = hang up."], "answer": "hang up" },
+    { "question": "Where should pupils gather outside after evacuating?", "steps": ["Designated safe spot = assembly point."], "answer": "assembly point" },
+    { "question": "Which word means awake and responding?", "steps": ["Awake = conscious."], "answer": "conscious" },
+    { "question": "Which emergency number do we dial in Malaysia?", "steps": ["Malaysia uses 999."], "answer": "999" },
+    { "question": "What verb means sending an ambulance immediately to the scene?", "steps": ["Operators dispatch help."], "answer": "dispatch" },
+    { "question": "Complete: ___ calm and speak slowly so the operator understands you.", "steps": ["Stay/Remain calm."], "answer": "Stay" },
+    { "question": "Correct: dont hang up until the operator tells you", "steps": ["Capitalise Don't, add apostrophe and full stop."], "answer": "Don't hang up until the operator tells you." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Which service number is used for emergencies in Malaysia?", "answer": "999", "solution": "Dial 999 only for real emergencies." },
+    { "id": "q2", "type": "text", "question": "What must you state FIRST so rescuers know where to go?", "answer": "location", "solution": "Give the exact address and landmark first." },
+    { "id": "q3", "type": "text", "question": "Who answers a 999 emergency telephone call?", "answer": "operator", "solution": "Answer the operator's questions clearly." },
+    { "id": "q4", "type": "text", "question": "What safe open spot outside do pupils gather at during a fire drill?", "answer": "assembly point", "solution": "Wait quietly for roll call at the assembly point." },
+    { "id": "q5", "type": "text", "question": "Which word means awake and able to answer questions?", "answer": "conscious", "solution": "Operators ask if an injured person is conscious." },
+    { "id": "q6", "type": "text", "question": "Which phrasal verb means ending a phone call?", "answer": "hang up", "solution": "Wait until the operator says you may hang up." },
+    { "id": "q7", "type": "text", "question": "Which word describes a false joking call to 999?", "answer": "prank call", "solution": "Prank calls delay real rescues." },
+    { "id": "q8", "type": "text", "question": "Which word means physically hurt in an accident?", "answer": "injured", "solution": "Tell the operator how many are injured." },
+    { "id": "q9", "type": "text", "question": "Which adjective means needing immediate action right now?", "answer": "urgent", "solution": "Treat urgent dangers calmly." },
+    { "id": "q10", "type": "text", "question": "Which verb means sending ambulances or fire engines quickly?", "answer": "dispatch", "solution": "Rescuers are dispatched straight away." },
+    { "id": "q11", "type": "text", "question": "Complete: Use the nearest green ___ sign to leave the hall. (exit or lift)", "answer": "exit", "solution": "Follow exit signs, never lifts." },
+    { "id": "q12", "type": "text", "question": "Complete: ___ calm when reporting an emergency. (Panic or Remain)", "answer": "Remain", "solution": "Remaining calm keeps messages clear." },
+    { "id": "q13", "type": "text", "question": "What nearby well-known building helps rescuers find your street?", "answer": "landmark", "solution": "Mention clear landmarks like a mosque or school." },
+    { "id": "q14", "type": "text", "question": "Complete: Please speak ___ so I can hear you over the siren. (up or down)", "answer": "up", "solution": "Speak up means speak more loudly." },
+    { "id": "q15", "type": "text", "question": "Complete: Never ___ fallen electrical cables after a storm. (touch or avoid)", "answer": "touch", "solution": "Warn adults and stay well back." },
+    { "id": "q16", "type": "text", "question": "Correct: stay low and follow the green exit signs", "answer": "Stay low and follow the green exit signs.", "solution": "Capitalise Stay and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write a calm four-line roleplay call reporting a fallen tree blocking a road after a thunderstorm in your town.", "answer": "Operator: Emergency 999, which service do you need?\nCaller: Please send the fire brigade. A huge tree has just fallen across Jalan Taman, opposite the community clinic.\nOperator: Is anyone trapped or injured?\nCaller: No, thankfully nobody is hurt, but cars cannot pass. I'll wait safely on the pavement.", "solution": "Include service needed, exact location/landmark and injury status." },
+    { "id": "q18", "type": "open", "question": "Give two calm safety instructions for a classmate who hears the fire alarm during recess.", "answer": "Stop what you are doing immediately and walk calmly towards the nearest marked exit — never run or use the lift. Line up quietly with your class at the assembly point until teachers finish the headcount.", "solution": "Use clear imperatives and accurate safety steps." }
+  ],
+  "summary": "Dial 999 calmly in Malaysia, give your exact location and landmark first, report injuries honestly, stay on the line and give clear imperative safety steps.",
+  "relatedTopics": ["primary-6-emergencies-safety", "primary-6-past-continuous-when-while", "primary-6-listening-news-interviews"]
+}

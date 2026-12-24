@@ -1357,6 +1357,216 @@
       "title": "Poetry, Folktales, Graphic Novels and Creative Responses",
       "path": "data/primary/year-5/creative-language.json",
       "category": "Language Arts"
+    },
+    {
+      "id": "primary-6-emergencies-safety",
+      "level": "primary-6",
+      "title": "Emergencies, Safety and Power Cuts",
+      "path": "data/primary/year-6/emergencies-safety.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-past-continuous-when-while",
+      "level": "primary-6",
+      "title": "Past Continuous and Past Simple (When / While)",
+      "path": "data/primary/year-6/past-continuous-when-while.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-life-in-the-past",
+      "level": "primary-6",
+      "title": "Life in the Past, Heritage and History",
+      "path": "data/primary/year-6/life-in-the-past.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-used-to-past-habits",
+      "level": "primary-6",
+      "title": "Used To and Didn't Use To for Past Habits",
+      "path": "data/primary/year-6/used-to-past-habits.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-adventure-outdoor-experiences",
+      "level": "primary-6",
+      "title": "Outdoor Adventures, Expeditions and Challenges",
+      "path": "data/primary/year-6/adventure-outdoor-experiences.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-present-perfect-ever-never",
+      "level": "primary-6",
+      "title": "Present Perfect: Ever, Never, Just, Already and Yet",
+      "path": "data/primary/year-6/present-perfect-ever-never.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-jobs-workplaces-skills",
+      "level": "primary-6",
+      "title": "Careers, Workplaces and Professional Skills",
+      "path": "data/primary/year-6/jobs-workplaces-skills.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-present-perfect-for-since",
+      "level": "primary-6",
+      "title": "Present Perfect with For, Since and How Long",
+      "path": "data/primary/year-6/present-perfect-for-since.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-transport-journeys",
+      "level": "primary-6",
+      "title": "Transport, Journeys and Eco-Friendly Travel",
+      "path": "data/primary/year-6/transport-journeys.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-as-as-too-enough",
+      "level": "primary-6",
+      "title": "Comparisons with As ... As, Too and Enough",
+      "path": "data/primary/year-6/as-as-too-enough.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-materials-manufacturing",
+      "level": "primary-6",
+      "title": "Materials, Processes and How Things Are Made",
+      "path": "data/primary/year-6/materials-manufacturing.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-passive-voice-present",
+      "level": "primary-6",
+      "title": "Present Simple Passive Voice",
+      "path": "data/primary/year-6/passive-voice-present.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-music-genres-concerts",
+      "level": "primary-6",
+      "title": "Music Genres, Instruments and Live Performances",
+      "path": "data/primary/year-6/music-genres-concerts.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-future-arrangements-review",
+      "level": "primary-6",
+      "title": "Future Forms: Will, Going To and Present Continuous",
+      "path": "data/primary/year-6/future-arrangements-review.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-story-genres-mysteries",
+      "level": "primary-6",
+      "title": "Story Genres, Plot Twists and Moral Choices",
+      "path": "data/primary/year-6/story-genres-mysteries.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-first-conditional",
+      "level": "primary-6",
+      "title": "First Conditional (If + Present Simple, Will)",
+      "path": "data/primary/year-6/first-conditional.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-opinions-community-issues",
+      "level": "primary-6",
+      "title": "Opinions, Debates and Community Issues",
+      "path": "data/primary/year-6/opinions-community-issues.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-reported-speech-statements",
+      "level": "primary-6",
+      "title": "Reported Speech: Statements and Pronouns",
+      "path": "data/primary/year-6/reported-speech-statements.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-mysteries-clues-evidence",
+      "level": "primary-6",
+      "title": "Mysteries, Clues and Detective Vocabulary",
+      "path": "data/primary/year-6/mysteries-clues-evidence.json",
+      "category": "Vocabulary"
+    },
+    {
+      "id": "primary-6-question-tags-deduction",
+      "level": "primary-6",
+      "title": "Question Tags and Modals of Deduction (Must/Might/Can't)",
+      "path": "data/primary/year-6/question-tags-deduction.json",
+      "category": "Grammar"
+    },
+    {
+      "id": "primary-6-reporting-emergencies-safety",
+      "level": "primary-6",
+      "title": "Reporting Emergencies and Giving Clear Safety Advice",
+      "path": "data/primary/year-6/reporting-emergencies-safety.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-6-debating-opinions-agreeing",
+      "level": "primary-6",
+      "title": "Expressing Opinions, Agreeing and Disagreeing Politely",
+      "path": "data/primary/year-6/debating-opinions-agreeing.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-6-presenting-experiences-plans",
+      "level": "primary-6",
+      "title": "Sharing Experiences, Interviews and Future Presentations",
+      "path": "data/primary/year-6/presenting-experiences-plans.json",
+      "category": "Speaking"
+    },
+    {
+      "id": "primary-6-reading-fiction-mysteries",
+      "level": "primary-6",
+      "title": "Reading Fiction, Historical Stories and Mysteries",
+      "path": "data/primary/year-6/reading-fiction-mysteries.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-6-reading-reports-persuasive",
+      "level": "primary-6",
+      "title": "Reading News Reports, Biographies and Persuasive Texts",
+      "path": "data/primary/year-6/reading-reports-persuasive.json",
+      "category": "Reading"
+    },
+    {
+      "id": "primary-6-listening-news-interviews",
+      "level": "primary-6",
+      "title": "Listening to News Bulletins, Interviews and Debates",
+      "path": "data/primary/year-6/listening-news-interviews.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-6-listening-processes-stories",
+      "level": "primary-6",
+      "title": "Listening to Processes, Travel Updates and Mystery Clues",
+      "path": "data/primary/year-6/listening-processes-stories.json",
+      "category": "Listening"
+    },
+    {
+      "id": "primary-6-writing-reports-narratives",
+      "level": "primary-6",
+      "title": "Writing News Reports, Suspense Stories and Diary Entries",
+      "path": "data/primary/year-6/writing-reports-narratives.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-6-writing-essays-persuasive",
+      "level": "primary-6",
+      "title": "Writing Opinion Essays, Formal Emails and Process Explanations",
+      "path": "data/primary/year-6/writing-essays-persuasive.json",
+      "category": "Writing"
+    },
+    {
+      "id": "primary-6-creative-language",
+      "level": "primary-6",
+      "title": "Poetry, Folktales, Plays and Dramatic Expression",
+      "path": "data/primary/year-6/creative-language.json",
+      "category": "Language Arts"
     }
   ]
 }

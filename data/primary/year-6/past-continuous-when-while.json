@@ -1,0 +1,72 @@
+{
+  "id": "primary-6-past-continuous-when-while",
+  "title": "Past Continuous and Past Simple (When / While)",
+  "level": "primary-6",
+  "category": "Grammar",
+  "introduction": "Describe background actions in progress using past continuous, and show sudden interrupting events using past simple with when and while.",
+  "definition": "Past continuous (was/were + verb-ing) describes a longer action happening at a specific moment in the past; past simple describes a shorter action interrupting it.",
+  "rules": [
+    "Use was + verb-ing with I/he/she/it and were + verb-ing with we/you/they.",
+    "Use WHILE before the longer ongoing action (past continuous): While we were studying, the lights went out.",
+    "Use WHEN before the shorter interrupting action (past simple): We were studying when the lights went out.",
+    "Use two past continuous verbs with while when two long actions happened at the same time.",
+    "Put a comma after a while/when clause if it opens the sentence."
+  ],
+  "grammar": [
+    { "expression": "Amir was doing his homework when the thunder shook the windows.", "description": "Long action (was doing) interrupted by short action (shook)." },
+    { "expression": "While the pupils were lining up, the fire engine arrived.", "description": "While introduces the past continuous background action." },
+    { "expression": "Were you sleeping at nine o'clock last night? No, I wasn't.", "description": "Past continuous question and short answer." },
+    { "expression": "While Mum was cooking, Dad was sweeping the kitchen floor.", "description": "Two simultaneous longer actions." },
+    { "expression": "They weren't running; they were walking calmly to the field.", "description": "Contrast negative and affirmative past continuous." }
+  ],
+  "vocabulary": [
+    { "expression": "past continuous", "description": "was/were + verb-ing showing an ongoing past action" },
+    { "expression": "past simple", "description": "tense showing a completed or sudden past event" },
+    { "expression": "while", "description": "connector placed before a longer ongoing action" },
+    { "expression": "when", "description": "connector often placed before a sudden interrupting event" },
+    { "expression": "interrupt", "description": "to break into or stop an action already in progress" },
+    { "expression": "simultaneous", "description": "happening at the exact same time" },
+    { "expression": "background", "description": "what was already happening when a main event occurred" },
+    { "expression": "wasn't", "description": "negative short form of was not" },
+    { "expression": "weren't", "description": "negative short form of were not" },
+    { "expression": "suddenly", "description": "happening quickly and unexpectedly" },
+    { "expression": "at that moment", "description": "at that exact point in time" },
+    { "expression": "meanwhile", "description": "at the same time as another action" },
+    { "expression": "clause", "description": "a group of words containing a subject and a verb" },
+    { "expression": "comma", "description": "punctuation mark separating an introductory time clause" },
+    { "expression": "scene", "description": "the situation described at the opening of a story" },
+    { "expression": "action", "description": "something a person or thing does" }
+  ],
+  "examples": [
+    { "question": "Complete: Mei Ling ___ reading when the phone rang. (was or were)", "steps": ["Singular Mei Ling takes was."], "answer": "was" },
+    { "question": "Complete: ___ we were cycling, it began to drizzle. (While or When)", "steps": ["Ongoing past continuous takes While."], "answer": "While" },
+    { "question": "Complete: They were eating dinner ___ the power cut happened. (while or when)", "steps": ["Sudden interrupting past simple takes when."], "answer": "when" },
+    { "question": "Complete: Ravi was crossing the bridge when he ___ an otter. (saw or was seeing)", "steps": ["Short sudden action = past simple saw."], "answer": "saw" },
+    { "question": "Complete: What ___ you doing at 7 p.m. yesterday?", "steps": ["You pairs with were."], "answer": "were" },
+    { "question": "Complete: The neighbours ___ watching TV when the alarm rang. (was or were)", "steps": ["Plural neighbours takes were."], "answer": "were" },
+    { "question": "Short answer: Was Farah holding the torch? Yes, ___.", "steps": ["Match Farah (she) with was."], "answer": "she was" },
+    { "question": "Correct: while he was walk home, he met bala.", "steps": ["Capitalise While and Bala; use walking."], "answer": "While he was walking home, he met Bala." }
+  ],
+  "exercises": [
+    { "id": "q1", "type": "text", "question": "Complete: I ___ walking to school when I saw a rainbow.", "answer": "was", "solution": "I takes was in past continuous." },
+    { "id": "q2", "type": "text", "question": "Complete: The children ___ playing hockey when it started to pour.", "answer": "were", "solution": "Plural children takes were." },
+    { "id": "q3", "type": "text", "question": "Complete: ___ Siti was packing her rucksack, her taxi arrived. (While or When)", "answer": "While", "solution": "Use While before was packing." },
+    { "id": "q4", "type": "text", "question": "Complete: We were singing the anthem ___ the flag reached the top. (when or while)", "answer": "when", "solution": "Use when before past simple reached." },
+    { "id": "q5", "type": "text", "question": "Complete: Daniel was washing dishes when he ___ a glass. (dropped or was dropping)", "answer": "dropped", "solution": "Sudden event = past simple dropped." },
+    { "id": "q6", "type": "text", "question": "Complete: While my parents were ___ dinner, I set the table. (cook or cooking)", "answer": "cooking", "solution": "Past continuous uses verb-ing." },
+    { "id": "q7", "type": "text", "question": "Complete: They ___ listening when the teacher gave the hint. (wasn't or weren't)", "answer": "weren't", "solution": "Plural they takes weren't." },
+    { "id": "q8", "type": "text", "question": "Complete: ___ Kavita sleeping at midnight? (Was or Were)", "answer": "Was", "solution": "Singular Kavita takes Was." },
+    { "id": "q9", "type": "text", "question": "Short answer: Were they climbing the hill? Yes, ___.", "answer": "they were", "solution": "Match they with were." },
+    { "id": "q10", "type": "text", "question": "Short answer: Was Amir wearing his helmet? No, ___.", "answer": "he wasn't", "solution": "Negative short answer for he." },
+    { "id": "q11", "type": "text", "question": "Complete: While the rain ___ falling, the paramedics helped the driver. (was or were)", "answer": "was", "solution": "Uncountable rain takes was." },
+    { "id": "q12", "type": "text", "question": "Complete: What ___ the boys doing when the lights went out?", "answer": "were", "solution": "Plural boys takes were." },
+    { "id": "q13", "type": "text", "question": "Complete: While Chong was revising, his sister was ___ the piano. (practise or practising)", "answer": "practising", "solution": "Drop final e before -ing." },
+    { "id": "q14", "type": "text", "question": "Complete: She was riding her bike when the chain ___ off. (fell or was falling)", "answer": "fell", "solution": "Short interrupting event takes past simple fell." },
+    { "id": "q15", "type": "text", "question": "Which punctuation mark follows an opening While clause?", "answer": "comma", "solution": "E.g. While we were resting, the bell rang." },
+    { "id": "q16", "type": "text", "question": "Correct: we were sleeping when the storm begin", "answer": "We were sleeping when the storm began.", "solution": "Capitalise We, use past began and end with a full stop.", "caseSensitive": true },
+    { "id": "q17", "type": "open", "question": "Write two sentences describing a sudden power cut or thunderstorm using when and while.", "answer": "I was reading a mystery book in the living room when the lights suddenly went out. While my parents were looking for the torch, my little brother stayed calm beside me.", "solution": "Pair past continuous background actions with past simple events." },
+    { "id": "q18", "type": "open", "question": "Write one sentence describing two actions happening at the exact same time yesterday evening using while.", "answer": "While my sister was sketching a hornbill, I was tidying our study desk.", "solution": "Use past continuous in both clauses." }
+  ],
+  "summary": "Pair past continuous (background ongoing action) with past simple (interrupting event), using while before continuous and when before simple actions.",
+  "relatedTopics": ["primary-6-emergencies-safety", "primary-6-writing-reports-narratives", "primary-5-past-simple-consolidation"]
+}
